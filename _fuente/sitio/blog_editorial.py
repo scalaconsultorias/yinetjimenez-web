@@ -51,6 +51,24 @@ ED_CSS = '''
 .ed-w .a-tab td{padding:14px 14px 14px 0;border-top:0;border-bottom:1px solid var(--rule)}
 .ed-w .a-tab td:last-child{white-space:normal}
 .ed-w figure.cap{margin:30px 0 36px}
+.ed-rec{margin:0 0 30px;padding:20px;border-radius:22px;background:#141416;color:#fff;background-image:radial-gradient(110% 80% at 100% 0%,rgba(181,83,43,.5),transparent 60%)}
+.ed-rec>b{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#E8A27F;margin-bottom:14px}
+.ed-rec>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.ed-w .ed-rec a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff !important;text-decoration:none;font-size:15px;line-height:1.3;font-weight:500;transition:background .2s,transform .2s}
+.ed-w .ed-rec a:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.ed-rec i{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#E8A27F;color:#1D1D1F}
+.ed-rec i svg,.ed-tag svg{width:20px;height:20px}
+.ed-rec .rc-check i{background:#86EFAC}.ed-rec .rc-prompt i{background:#C4B5FD}.ed-rec .rc-quiz i{background:#FDE68A}.ed-rec .rc-pdf i,.ed-rec .rc-plant i{background:#93C5FD}
+.ed-rec span{flex:1;min-width:0}
+.ed-rec small{display:block;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600;margin-bottom:2px}
+.ed-rec em{font-style:normal;color:#E8A27F;font-size:18px}
+.ed-tag{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding:3px 9px 3px 7px;border-radius:999px;font:600 11px/1.3 "Inter",sans-serif;font-style:normal;white-space:nowrap;background:#FBF2EC;color:#B5532B;vertical-align:middle}
+.ed-tag svg{width:13px;height:13px}
+.ed-tag.rc-check{background:#DCF5E6;color:#15803D}.ed-tag.rc-prompt{background:#EDE9FE;color:#6D28D9}.ed-tag.rc-quiz{background:#FEF3C7;color:#B45309}.ed-tag.rc-pdf,.ed-tag.rc-plant{background:#DBEAFE;color:#1D4ED8}
+.ed-tag{margin-top:2px}
+[id^="herramienta-"]{scroll-margin-top:90px}
+@media(max-width:620px){.ed-rec{padding:16px}.ed-rec>div{grid-template-columns:1fr}}
+
 .ed-body{counter-reset:sec}
 .ap .ed-body>h2{counter-increment:sec}
 .ap .ed-body>h2::before{content:counter(sec,decimal-leading-zero);display:block;width:max-content;font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;color:#B5532B;background:#FBF2EC;border:1px solid #F0D9CB;padding:6px 9px;border-radius:999px;margin-bottom:14px}
@@ -278,6 +296,54 @@ def semaforo(h):
         partes[i] = p
     return ''.join(partes)
 
+_ICO = {'calc': '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M16 14v4M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/>',
+  'check': '<path d="m3 17 2 2 4-4M3 7l2 2 4-4M13 6h8M13 12h8M13 18h8"/>',
+  'prompt': '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M13 8H7M17 12H7"/>',
+  'pdf': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M12 18v-6M9 15l3 3 3-3"/>',
+  'quiz': '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/>',
+  'plant': '<path d="M12.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v9.5"/><path d="M14 2v4a2 2 0 0 0 2 2h4M13.4 15.6a1 1 0 1 0-3-3l-5 5a2 2 0 0 0-.5.9l-.8 2.8a.5.5 0 0 0 .6.6l2.9-.8a2 2 0 0 0 .8-.5z"/>'}
+_TIPO = {'calc': 'Calculadora', 'check': 'Lista interactiva', 'prompt': 'Instrucciones para copiar', 'pdf': 'Plantilla en PDF', 'quiz': 'Test rápido', 'plant': 'Plantilla para llenar'}
+def _svg(k): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{_ICO[k]}</svg>'
+
+def recursos(h):
+    rec = []; n = [0]; vistos = set()
+    pat = re.compile(r'<iframe [^>]*title="([^"]+)"[^>]*>|<div class="wg([^"]*)"([^>]*)>(?:<p class="wg-t">[^<]*</p>)?(?:<h3>(.*?)</h3>)?|<div class="a-dl"><p>(.*?)</p><a class="btn btn-a"[^>]*>(.*?)</a>', re.S)
+    def _m(m):
+        t0 = m.group(0)
+        if m.group(1): k, tit = ('pdf', 'Arma tu contrato con influencers y descárgalo en PDF') if 'ontrato' in m.group(1) else ('calc', m.group(1))
+        elif m.group(6) is not None: k, tit = 'pdf', re.sub(r'<[^>]+>', '', m.group(6))
+        else:
+            cls, at, h3 = m.group(2), m.group(3), re.sub(r'<[^>]+>', '', m.group(4) or '')
+            if 'data-calc' in at or 'wg-crm' in cls: k = 'calc'
+            elif 'data-quiz' in at: k = 'quiz'
+            elif 'data-lista' in at: k = 'check'
+            elif 'wg-pms' in cls: k = 'prompt'
+            elif 'data-arma' in at or 'data-plantilla' in at: k = 'plant'
+            else: return t0
+            tit = h3 or _TIPO[k]
+        if k == 'prompt':
+            if 'prompt' in vistos: return t0
+            tit = 'Instrucciones listas para copiar y pegar en Claude'
+        vistos.add(k); n[0] += 1; rid = f'herramienta-{n[0]}'
+        rec.append((rid, k, tit, m.start()))
+        return re.sub(r'^<(iframe|div)', lambda x: f'<{x.group(1)} id="{rid}"', t0, 1)
+    h = pat.sub(_m, h)
+    # sección (h2) de cada recurso
+    h2s = [(m.start(), m.group(1)) for m in re.finditer(r'<h2 id="([^"]+)"', h)]
+    por_sec = {}
+    for rid, k, tit, _ in rec:
+        p = h.find(f'id="{rid}"'); sec = None
+        for pos, sid in h2s:
+            if pos < p: sec = sid
+        if sec: por_sec.setdefault(sec, [])
+        if sec and k not in por_sec[sec]: por_sec[sec].append(k)
+    return h, rec, por_sec
+
+def caja_recursos(rec):
+    if not rec: return ''
+    it = ''.join(f'<a href="#{rid}" class="rc-{k}"><i>{_svg(k)}</i><span><small>{_TIPO[k]}</small>{tit}</span><em aria-hidden="true">↓</em></a>' for rid, k, tit, _ in rec)
+    return f'<nav class="ed-rec" aria-label="Herramientas de esta guía"><b>Úsalo mientras lees · {len(rec)} herramienta{"s" if len(rec) > 1 else ""} gratis</b><div>{it}</div></nav>'
+
 def banner_a(c0, href, nom):
     return (f'<aside class="ed-ban"><small>Sin ventas no hay negocio</small><p class="ed-ban-t">{GANCHO.get(c0, GANCHO["estrategias"])}</p>'
             f'<p>Reviso tu caso y te digo qué haría yo con tus números, tu ciudad y tu presupuesto. Respuesta en 48 horas.</p>'
@@ -322,6 +388,7 @@ def articulo_ed(a):
     rel = sorted((b for b in arts if b is not a), key=lambda b: -_afin(a, b))[:3]
     pre, faqs = faq_de(a['body'])
     cuerpo_h, idx = md_ed(pre)
+    cuerpo_h, rec, por_sec = recursos(cuerpo_h)
     cuerpo_h = con_banners(semaforo(partir_parrafos(cuerpo_h)), c0 if c0 in GANCHO else 'estrategias', href, nom)
     f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
     top_h = (f'<div class="ed-prog" aria-hidden="true"></div><header class="ed-top"><a class="ed-k" href="blog.html?cat={c0}">{" · ".join(cats(a))}</a>'
@@ -331,14 +398,14 @@ def articulo_ed(a):
     resp = f'<div class="ed-resp"><b>En pocas palabras</b><p>{inl(a["RESP"])}</p></div>' if a.get('RESP') else ''
     ind = ''
     if len(idx) >= 3:
-        ind = f'<details class="ed-ind"><summary><b>Índice</b><span>{len(idx)} temas · toca para abrir</span></summary><ol>' + ''.join(f'<li><a href="#{s}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for s, t in idx) + '</ol></details>'
+        ind = f'<details class="ed-ind"><summary><b>Índice</b><span>{len(idx)} temas{f" · {len(rec)} herramientas" if rec else ""} · toca para abrir</span></summary><ol>' + ''.join(f'<li><a href="#{s}"><span>{re.sub(r"<[^>]+>", "", t)}' + ''.join(f'<em class="ed-tag rc-{k}">{_svg(k)}{_TIPO[k]}</em>' for k in por_sec.get(s, [])) + '</span></a></li>' for s, t in idx) + '</ol></details>'
     faq_h = ''
     if faqs:
         faq_h = '<section class="ed-faq" id="preguntas-frecuentes"><h2>Preguntas frecuentes</h2>' + ''.join(
             f'<details><summary>{q}<i aria-hidden="true">+</i></summary><div>{md(r)}</div></details>' for q, r in faqs) + '</section>'
     pilar = (f'<aside class="ed-pilar"><small>¿Lo vemos en tu negocio?</small><p>Te digo qué haría yo con tus números, tu ciudad y tu presupuesto. '
              f'Sin compromiso y con respuesta en 48 horas.</p><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="{href}">Ver {nom}</a></aside>')
-    cuerpo = top_h + f'<article class="ed-art"><div class="ed-w">{resp}{ind}<div class="ed-body">{cuerpo_h}</div>{faq_h}{pilar}{AUTORA}</div></article>'
+    cuerpo = top_h + f'<article class="ed-art"><div class="ed-w">{caja_recursos(rec)}{resp}{ind}<div class="ed-body">{cuerpo_h}</div>{faq_h}{pilar}{AUTORA}</div></article>'
     cuerpo += f'<section class="ed-rel"><div class="ed-rel-w"><h2>Sigue leyendo</h2><div class="cards">{"".join(card(b) for b in rel)}</div></div></section>'
     t = pagina2(a['slug'], a['TITULO'] + ' | Yinet Jiménez', a['DESC'], cuerpo, 'blog.html')
     t = t.replace('</style>', ED_CSS + '</style>', 1)
