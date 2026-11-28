@@ -7,8 +7,9 @@ if os.path.exists(DST):
         p=os.path.join(DST,f); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
 else: os.makedirs(DST)
 shutil.copytree(SRC+'/img', DST+'/img')
-NOINDEX={'mapa.html','gracias.html','newsletter-gracias.html','inicio.html'}
+NOINDEX={'mapa.html','gracias.html','newsletter-gracias.html','inicio.html','eventia.html'}
 pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html')  # mapa.html = revisión interna viejo→nuevo, no se publica
+import sys; sys.path.insert(0,'sitio/seo_final'); import seo_pass
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
@@ -19,6 +20,7 @@ def clean(slug): return '/' if slug=='index' else '/'+slug
 for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
     slug=f[:-5]
+    if '</head>' not in h: h=h.replace('</title>','</title></head>',1)  # p. ej. eventia.html no cierra <head>
     # enlaces internos a URLs limpias
     h=re.sub(r'href="(?!https?:|#|mailto:|tel:|/)([a-z0-9\-]+)\.html([?#][^"]*)?"', lambda m: f'href="{clean(m.group(1))}{m.group(2) or ""}"', h)
     h=re.sub(r'(src|href)="img/', r'\1="/img/', h)
@@ -29,6 +31,7 @@ for f in pages:
     h=h.replace('<p class="fine">Toma 2 minutos. Tus datos son confidenciales.</p>','<p class="fine">Toma 2 minutos. Tus datos son confidenciales: lee el <a href="/politica-de-privacidad" style="color:inherit;text-decoration:underline">aviso de privacidad</a>.</p>')
     if '<form' in h:
         k=h.rindex('</body>'); h=h[:k]+ENVIO_JS+h[k:]
+    h=seo_pass.aplicar(h, slug, canon, f in NOINDEX)
     open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
 # sitemap
 hoy=datetime.date.today().isoformat()
@@ -59,6 +62,8 @@ idx=open(DST+'/index.html',encoding='utf-8').read()
 n0=idx.index('<nav'); n1=idx.index('</nav>')+6; s0=idx.rindex('<section',0,n0); f0=idx.index('<footer')
 caja='<div style="min-height:60vh;display:grid;place-items:center;text-align:center;padding:80px 24px"><div><h1 style="font:600 clamp(40px,6vw,72px)/1 \'Inter Tight\',sans-serif;letter-spacing:-.04em;margin:0 0 16px">Esta página no existe.</h1><p style="font:18px/1.5 Inter,sans-serif;color:#5b5550">Pero tu negocio sí. <a href="/" style="color:#B5532B">Vuelve al inicio</a>.</p></div></div>'
 p404=idx[:s0]+'<section class="scr">'+idx[n0:n1]+caja+'</section>\n'+idx[f0:]
+p404=re.sub(r'<script type="application/ld\+json">.*?</script>','',p404,flags=re.S)
+p404=re.sub(r'<title>.*?</title>','<title>Página no encontrada | Yinet Jiménez</title>',p404,count=1,flags=re.S)
 p404=p404.replace('</head>','<meta name="robots" content="noindex"></head>',1)
 open(DST+'/404.html','w',encoding='utf-8').write(p404)
 print(len(pages),'paginas',len(urls),'en sitemap',len(red),'redirecciones')
