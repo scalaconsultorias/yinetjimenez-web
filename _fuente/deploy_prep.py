@@ -79,4 +79,5 @@ p404=re.sub(r'<script type="application/ld\+json">.*?</script>','',p404,flags=re
 p404=re.sub(r'<title>.*?</title>','<title>Página no encontrada | Yinet Jiménez</title>',p404,count=1,flags=re.S)
 p404=p404.replace('</head>','<meta name="robots" content="noindex"></head>',1)
 open(DST+'/404.html','w',encoding='utf-8').write(p404)
+import optimizar; optimizar.optimizar(DST)  # WebP y CSS sin usar (sitio/seo_final/optimizar.py), siempre al final
 print(len(pages),'paginas',len(urls),'en sitemap',len(red),'redirecciones')
