@@ -1,0 +1,93 @@
+TITULO: Flujo de caja: cómo hacerlo y no quedarte sin efectivo
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Haz tu flujo de caja en una sola hoja con un ejemplo en números: anticipa faltantes de efectivo y decide con calma. Aplícalo esta semana en tu negocio.
+RESP: Un flujo de caja es una hoja que registra, semana a semana, el efectivo que realmente entra y sale de tu negocio. Para hacerlo: anota tu saldo inicial, proyecta cobros reales, resta pagos fijos y variables, y revisa el saldo final de cada semana. Si alguna semana queda en negativo, ya sabes qué ajustar antes de que llegue.
+ALT: Documentos administrativos y una pluma sobre un escritorio claro
+FOTO: blog-tareas-de-administracion-con-claude.jpg
+---
+Tu negocio vende. La agenda está llena y el mes cerró con buena facturación. Aun así, el día de la nómina revisas el banco con el estómago apretado. Ese hueco entre lo que vendes y lo que tienes disponible se mide con el flujo de caja. Y es la razón más común por la que un negocio rentable se queda sin aire.
+No es un tema solo de contadores. Es un tema de dirección. Tu contador te dice cuánto ganaste el mes pasado. El flujo de caja te dice si vas a poder pagar el martes dentro de tres semanas. Son preguntas distintas y necesitas las dos respuestas.
+Al terminar este artículo vas a saber armar tu flujo de caja en una sola hoja. También vas a poder leerlo con un ejemplo en números y decidir qué mover cuando una semana se pinta de rojo. Sin software caro y sin teoría.
+## ¿Por qué vendes bien y aun así te falta dinero?
+Porque la venta y el cobro no llegan el mismo día. La utilidad es lo que ganaste en el papel. El efectivo es lo que hay en el banco hoy. Un negocio puede tener utilidad y quedarse sin efectivo al mismo tiempo.
+Lo veo en casi todos los rubros con los que trabajo:
+- **Clínicas y consultorios:** tratamientos a plazos, pagos de aseguradoras o convenios que tardan semanas y laboratorio que se paga antes de cobrarle al paciente.
+- **Inmobiliarias:** la comisión llega hasta la firma, pero la publicidad y los asesores se pagan cada mes.
+- **Bodas y eventos:** cobras anticipos meses antes. Si ese dinero se usó para operar, el día del evento pagas proveedores sin respaldo.
+- **Despachos de abogados y contadores:** igualas que se cobran tarde y honorarios por avance que se atoran.
+- **Hoteles y agencias de viajes:** la temporada alta llena la cuenta y la baja la vacía con los mismos gastos fijos.
+- **Ecommerce:** compras inventario hoy y lo recuperas cuando se vende, si se vende.
+La solución no es vender más a ciegas. Sin ventas no hay negocio, sí. Pero sin efectivo, tampoco.
+## Qué lleva una hoja de flujo de caja
+Una hoja, nada más. En las columnas van las semanas. En las filas, el dinero que entra y el que sale. Yo trabajo con un horizonte de 13 semanas, que es un trimestre: alcanza para ver venir un problema y deja tiempo para resolverlo.
+La estructura tiene cuatro bloques:
+- **Saldo inicial:** lo que hay en las cuentas del negocio al empezar la semana. Solo las del negocio.
+- **Entradas:** cobros reales, separados por origen: contado y tarjeta, pagos a plazos, anticipos y cuentas por cobrar.
+- **Salidas:** nómina, renta, proveedores, publicidad, impuestos, créditos y servicios. Cada una va en la semana en que realmente sale del banco.
+- **Saldo final:** saldo inicial + entradas − salidas. Ese número se convierte en el saldo inicial de la semana siguiente.
+La regla de oro es esta: registras el dinero cuando se mueve, no cuando facturas. Si vendiste el lunes con tarjeta y tu terminal te deposita días después, el cobro va en la semana del depósito.
+## Cómo hacer un flujo de caja paso a paso
+1. **Abre una hoja de cálculo y crea 13 columnas**, una por semana, empezando por la próxima.
+1. **Anota tu saldo inicial real.** Entra al banco y copia el número, no el que crees tener.
+1. **Lista tus salidas fijas con su fecha:** nómina, renta, créditos, software y servicios. Ponlas en la semana exacta en que se pagan.
+1. **Agrega las salidas variables y las de calendario:** proveedores, publicidad, impuestos, aguinaldo, mantenimiento y compras de temporada. Los montos y fechas de impuestos confírmalos con tu contador.
+1. **Proyecta las entradas con tu historial, no con tu meta.** Revisa cuánto cobraste esas mismas semanas el año pasado y cómo viene tu [embudo de ventas](embudo-de-ventas.html). Si tienes CRM, ahí ves qué oportunidades están por cerrarse.
+1. **Calcula el saldo final de cada semana** con una fórmula que lo arrastre como saldo inicial de la siguiente.
+1. **Marca en rojo toda semana que quede por debajo de tu colchón mínimo**, no solo las negativas.
+1. **Cada lunes, cambia la proyección de la semana pasada por lo que realmente pasó** y agrega una semana nueva al final.
+Eso es todo. La primera vez te toma una tarde. Después, media hora a la semana.
+## Ejemplo: el flujo de efectivo de una clínica dental en diciembre
+Pongamos una clínica dental en Celaya que cobra entre $400,000 y $450,000 pesos al mes. Es un negocio sano: en un mes normal le queda margen. Los números son ilustrativos, no de un cliente real. Las semanas 1 a 4 son diciembre y la 5 y la 6, enero.
+!tabla Concepto|Sem. 1|Sem. 2|Sem. 3|Sem. 4|Sem. 5|Sem. 6||**Saldo inicial**|$60,000|$108,000|$96,000|$49,000|-$26,000|-$13,000||Cobros de contado y tarjeta|$100,000|$105,000|$95,000|$60,000|$50,000|$90,000||Cobros de tratamientos a plazos|$25,000|$10,000|$15,000|$10,000|$25,000|$10,000||**Total entradas**|$125,000|$115,000|$110,000|$70,000|$75,000|$100,000||Nómina|—|$90,000|—|$90,000|—|$90,000||Renta|$35,000|—|—|—|$35,000|—||Laboratorio y materiales|$30,000|$25,000|$30,000|$15,000|$15,000|$25,000||Publicidad (Google y Meta)|$12,000|$12,000|$12,000|$12,000|$12,000|$12,000||Impuestos|—|—|$25,000|—|—|—||Aguinaldo|—|—|$90,000|—|—|—||Pago del equipo a crédito|—|—|—|$28,000|—|—||**Total salidas**|$77,000|$127,000|$157,000|$145,000|$62,000|$127,000||**Saldo final**|$108,000|$96,000|$49,000|**-$26,000**|**-$13,000**|**-$40,000**
+Qué te dice esta hoja:
+- **La clínica no tiene un problema de rentabilidad. Tiene un problema de calendario.**
+- En la semana 3 coinciden los impuestos y el aguinaldo, que la Ley Federal del Trabajo (artículo 87) obliga a pagar antes del 20 de diciembre.
+- En la semana 4 la agenda baja por las fiestas, pero la nómina y el crédito del equipo no bajan.
+- Enero arranca con renta y con la agenda todavía lenta. El saldo sigue en rojo hasta la semana 6.
+Sin la hoja, el dueño se entera en la semana 4, frente al banco. Con la hoja, se entera hoy, a finales de noviembre, con cuatro semanas para actuar.
+## ¿Qué haces cuando la hoja te marca una semana en rojo?
+Tienes tres palancas, en este orden: traer entradas antes, mover salidas después y reducir salidas. Las dos primeras no le quitan fuerza a tu negocio. La tercera sí, si la usas mal.
+Así cambia el ejemplo de la clínica con dos ajustes:
+!tabla Escenario|Qué cambias|Saldo más bajo|Semana||Sin cambios|Nada|-$40,000|6||A. Laboratorio a 30 días|Los materiales de las semanas 3 y 4 ($45,000) se pagan en la semana 7|$5,000|6||B. A + anticipos|Además, 10 pacientes con tratamiento aprobado dejan un anticipo de $3,000 en la semana 2|$35,000|6
+Ojo con el escenario A: el pago no desaparece, solo se mueve a la semana 7. Por eso la hoja tiene que ver 13 semanas hacia adelante y no solo el mes en curso.
+### Traer entradas antes
+- Pide anticipos en tratamientos o servicios ya aprobados. Una campaña corta a pacientes o clientes con presupuesto pendiente suele funcionar mejor que buscar gente nueva. Si te interesa ese enfoque, aquí explico [cómo retener clientes y reactivar a los que ya te conocen](como-retener-clientes.html).
+- Ponle fecha y responsable a cada cuenta por cobrar. Lo que nadie persigue no se cobra.
+### Mover salidas después
+- Negocia plazos con proveedores antes de necesitarlos, no la semana en que ya no te alcanza.
+- Revisa si algún pago anual o semestral se puede mensualizar.
+### Reducir salidas, con cuidado
+La tentación es apagar la publicidad. Cuidado: los pacientes de enero se consiguen en diciembre. Antes de cortar, revisa qué campañas traen clientes a un costo que sí te paga y recorta solo las que no.
+Y si cada semana sale justo, aunque la agenda esté llena, quizá el problema no es el flujo sino el precio. Te dejo la guía para [calcular el precio de un servicio con números reales](como-calcular-el-precio-de-un-servicio.html).
+## ¿Cada cuánto se actualiza el flujo de caja y quién lo hace?
+Cada semana. Mi recomendación es el lunes a primera hora, en media hora fija en la agenda. Tu administrador o tu contador interno puede llenar la hoja. La lectura y las decisiones son tuyas. Ese es el control financiero de tu negocio que de verdad cambia resultados: una cita fija contigo mismo, no un reporte que llega a fin de mes.
+En el flujo de efectivo de las pymes que acompaño, el error no suele ser la hoja. Es dejar de actualizarla en la tercera semana. Para que no pase, automatiza lo pesado. Una herramienta de IA como Claude puede comparar lo proyectado contra lo real, señalarte las diferencias grandes y preparar el resumen para tu junta. Aquí explico [qué tareas de administración puedes delegarle a Claude](tareas-de-administracion-con-claude.html).
+## Cómo lo hago yo en Scala
+Cuando entro a una empresa, el flujo de caja es de lo primero que reviso, antes de mover un peso de publicidad. Si el negocio es una orquesta, el flujo de caja es el compás. Puedes tener los mejores músicos, pero si cada uno entra a destiempo, no suena.
+Mi proceso:
+1. **Armo la hoja con los estados de cuenta de los últimos tres meses**, no con lo que el dueño recuerda.
+1. **Conecto las entradas con el CRM.** En las cuentas que manejo con Kommo, proyecto los cobros con las oportunidades reales por etapa del embudo, no con la meta del mes. Si todavía no tienes CRM, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html) antes de decidir.
+1. **Cruzo el flujo con la publicidad:** cuánto cuesta conseguir un cliente y cuántas semanas tarda en pagar. Si recuperas tu inversión en publicidad hasta el día 60, tu caja tiene que aguantar 60 días.
+Los errores que más veo:
+- Proyectar con la meta de ventas y no con el historial.
+- Mezclar cuentas personales y del negocio.
+- Olvidar los gastos de calendario: aguinaldo, impuestos anuales, renovaciones y seguros.
+- Contar como entrada una venta que se va a cobrar en dos meses.
+Qué mido cada semana:
+- **Saldo mínimo de las próximas 13 semanas** y en qué semana cae.
+- **Días promedio de cobro:** cuánto tarda en entrar el dinero desde que se vende.
+- **Desviación entre lo proyectado y lo real.** Si se pasa del 10 % dos semanas seguidas, reviso los supuestos de la hoja.
+## ¿Quieres revisar tu flujo de caja conmigo?
+Si al llenar la hoja te aparece una semana en rojo, o si ni siquiera sabes por dónde empezar, lo vemos juntos. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende, con la caja en orden. Puedes [pedir un diagnóstico aquí](contacto.html) o conocer cómo trabajo en [consultoría de ventas](consultoria-de-ventas.html).
+## Preguntas frecuentes
+### ¿Necesito un software o me basta con Excel?
+Te basta con Excel o Google Sheets. Un software sirve cuando tienes varias cuentas, sucursales o mucho volumen de movimientos. Para empezar, una hoja bien llevada vale más que un sistema que nadie actualiza.
+### ¿El flujo de caja es lo mismo que el presupuesto?
+No. El presupuesto dice cuánto planeas vender y gastar en el periodo. El flujo de caja dice en qué semana entra y sale cada peso. Puedes cumplir tu presupuesto y aun así quedarte sin efectivo una semana concreta.
+### ¿Cómo registro el IVA y los demás impuestos?
+Registra los cobros con el IVA incluido, porque así llegan al banco. Luego pon el pago de impuestos como salida en la semana en que lo pagas. Los montos y fechas exactos según tu régimen te los confirma tu contador.
+### ¿Qué hago si mi dinero personal y el del negocio están mezclados?
+Sepáralos primero. Abre o usa una cuenta solo para el negocio y asígnate un sueldo fijo que aparezca como salida en la hoja. Si no, nunca vas a saber cuánto efectivo genera realmente tu empresa.
+### ¿Incluyo ventas que todavía no cierro?
+Solo con cautela. Pon únicamente las oportunidades en etapa avanzada y en la semana en que realmente cobrarías. Lo demás va aparte, como escenario optimista, no en el flujo principal.

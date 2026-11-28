@@ -1,0 +1,86 @@
+TITULO: Cuánto cuesta un community manager en México (2027)
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: ¿Cuánto cuesta un community manager en México? Rangos de freelance, empleado y agencia, costos ocultos y cómo decidir. Arma tu presupuesto 2027.
+RESP: En México, un community manager freelance cobra de $3,000 a $15,000 MXN al mes. Uno de planta gana entre $10,000 y $25,000 mensuales según Glassdoor (2026), más 30 a 40 % de carga patronal. Una agencia cobra de $8,000 a $25,000. Las herramientas, el contenido y la pauta se pagan aparte.
+ALT: Creadora de contenido grabando un video en su estudio con micrófono y laptop
+FOTO: blog-contrato-con-influencers.jpg
+---
+Estás armando el presupuesto de 2027 y aparece la misma línea de cada año: redes sociales. Alguien te cotizó $4,000 al mes, otra persona $18,000 y una agencia te mandó un PDF de $25,000. Antes de firmar, tienes que saber **cuánto cuesta un community manager** de verdad, con todo lo que no viene en la cotización.
+El problema casi nunca es el precio. El problema es contratar sin saber qué te van a entregar ni cómo vas a medir si eso te trae clientes. Así terminas pagando publicaciones bonitas que no se convierten en citas, visitas ni ventas.
+Al terminar de leer vas a saber cuánto se paga hoy en México en cada modalidad (freelance, de planta o agencia). También vas a saber cuánto cuesta en realidad cada una y qué medir para que esa inversión se justifique en ventas.
+## ¿Qué hace un community manager (y qué no)?
+Un community manager se encarga de la presencia de tu marca en redes. Planea qué se publica, lo programa, contesta comentarios y mensajes directos, cuida la reputación y te entrega un reporte. Es la persona que conversa con tu comunidad en tu nombre.
+Esto **no** suele estar incluido, salvo que lo acuerdes por escrito:
+- **Producción de contenido profesional:** sesiones de fotos, video y reels con guion y edición.
+- **Publicidad pagada:** crear y optimizar campañas en Meta Ads o Google Ads es otro oficio. Si lo necesitas, revisa mi página de [gestión de campañas en Meta Ads](experta-meta-ads.html).
+- **Ventas:** contestar un mensaje no es cerrar una venta. Si los mensajes que llegan no se convierten, el problema está en tu [proceso de ventas](proceso-de-ventas.html), no en Instagram.
+- **Estrategia de negocio:** definir a quién le vendes, a qué precio y con qué oferta.
+Si aclaras esto desde el primer día, te ahorras la mitad de los conflictos. La mayoría de las decepciones que veo vienen de esperar ventas de alguien a quien contrataste para publicar.
+## ¿Cuánto cuesta un community manager en México hoy?
+Estos son los rangos publicados durante 2026. Para 2027, toma estos números como piso y pide una cotización actualizada: [VERIFICAR: ajuste de tarifas 2027 cuando se publique el nuevo salario mínimo].
+!tabla Modalidad|Rango mensual (MXN)|Fuente|Qué suele incluir||Freelance junior|$3,000 – $5,000|communitymanager.mx (2026)|Publicar y contestar en 1 o 2 redes||Freelance con experiencia|$8,000 – $15,000|communitymanager.mx (2026)|Calendario, diseño básico, comunidad y reporte||Freelance por hora|$150 – $400 por hora|Cronoshare, citado por communitymanager.mx (2026)|Tareas puntuales||Empleado de planta (sueldo)|$10,000 – $25,000|Glassdoor (2026)|Dedicación exclusiva a tu marca||Agencia|$8,000 – $25,000|communitymanager.mx (2026)|Equipo, contenido y respaldo si alguien falta
+### Freelance
+Es la opción más barata y flexible. El riesgo es depender de una sola persona: si se enferma o consigue un cliente más grande, tu cuenta se detiene. Pregúntale cuántas marcas maneja al mismo tiempo y cuántas horas a la semana le dedica a la tuya.
+### De planta
+Para Ciudad de México, Glassdoor (2026) reporta un pago total típico de entre $10,000 y $25,000 al mes, con una mediana cercana a $13,000. Hireline (2026) calcula un promedio de $15,220 netos mensuales y Jooble (agosto de 2026) lo ubica en $12,828 al mes. Ningún sueldo puede quedar por debajo del salario mínimo general de $315.04 diarios vigente en 2026, fijado por la CONASAMI (BDO México, 2025). Salario mínimo de 2027: [VERIFICAR: salario mínimo 2027 de la CONASAMI].
+### Agencia
+Pagas más, pero compras continuidad y un equipo detrás: diseño, redacción y a veces video. Antes de comparar precios, compara entregables: cuántas piezas y cuántos videos, en qué horario contestan mensajes y qué incluyen en el reporte.
+## El costo real: lo que no viene en la cotización
+El sueldo o la tarifa es solo la primera línea. Para saber cuánto cuesta un community manager de verdad, suma esto:
+- **Carga patronal (si es de planta):** el costo adicional al sueldo ronda entre 30 % y 40 %. Incluye cuotas del IMSS, 5 % de INFONAVIT, impuesto sobre nómina estatal y provisiones de aguinaldo y prima vacacional (Distrito Emprendedor, 2026). Confírmalo con tu contador, porque depende de tu clase de riesgo y de tu estado.
+- **Herramientas:** Metricool tiene un plan gratuito para una marca. Su plan Starter empieza en US$20 al mes con pago anual o US$25 con pago mensual (ContentStudio, 2026). [VERIFICAR: precio vigente en la página oficial de Metricool y de Canva Pro en México].
+- **Equipo:** computadora y celular, si es de planta.
+- **Contenido:** las fotos y el video profesional casi siempre se cotizan aparte.
+- **Pauta:** sin presupuesto para anuncios, el alcance orgánico es limitado. Aquí te explico [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+Así se ve un mes con números redondos (sin contar la pauta):
+!tabla Concepto|Freelance con experiencia|De planta|Agencia||Tarifa o sueldo|$12,000|$14,000|$18,000||Carga patronal (30–40 %)|—|$4,200 – $5,600|—||Herramienta de programación|~US$25|~US$25|Incluida [VERIFICAR con la agencia]||Producción de foto y video|Aparte|Aparte|Depende del paquete||**Total aproximado**|**$12,000 + herramienta**|**$18,200 – $19,600 + herramienta**|**$18,000**
+Fíjate en esto: un empleado con sueldo de $14,000 te cuesta casi lo mismo que una agencia de $18,000. Lo que cambia es que uno trabaja solo para ti y la otra te da un equipo.
+## Community manager vs agencia: ¿cuál te conviene?
+Depende de cuántos mensajes recibes, de cuánto contenido necesitas producir y de cuánto te afecta que la cuenta se detenga.
+### Clínicas y consultorios
+Cada mensaje es un paciente potencial. Si tardas cuatro horas en contestar, ese paciente ya agendó en otro lado. Aquí la velocidad de respuesta y el seguimiento pesan más que el diseño. Un freelance con buen horario y un CRM suelen funcionar. Si quieres profundizar, revisa mi enfoque de [marketing médico](marketing-medico.html).
+### Inmobiliarias
+Necesitas video de cada propiedad y responder rápido a quien pregunta el precio. Una agencia con producción, o un empleado de planta que salga a grabar, tiene más sentido que un freelance remoto.
+### Despachos de abogados y contadores
+Publicas menos y con más cuidado. Suele bastar con un freelance con experiencia y un calendario mensual que tú apruebes.
+### Hoteles, agencias de viajes, bodas y eventos
+Viven de lo visual y de las temporadas. Te conviene una agencia, o un freelance más un fotógrafo por evento, con el calendario listo antes de cada temporada alta.
+### Ecommerce
+Llegan muchos mensajes del tipo "¿tienes talla?" o "¿cuánto tarda el envío?". Aquí un [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html) resuelve lo repetitivo y el community manager se concentra en el contenido y la comunidad.
+## ¿Cómo saber si tu community manager se paga solo?
+Sin ventas no hay negocio. Así que la cuenta es simple: lo que te cuesta al mes contra los clientes que te trae.
+Pongamos el ejemplo de una clínica dental en Celaya. Si el costo total es de $12,000 al mes y cada paciente nuevo te deja $3,000 de margen en su primer tratamiento, necesitas 4 pacientes al mes que lleguen por redes para salir tablas. Lo que pase de ahí es ganancia. Si no sabes cuántos pacientes llegan por redes, eso es lo primero que tienes que resolver.
+Mide tres cosas cada mes:
+- **Mensajes recibidos** por Instagram, Facebook y WhatsApp.
+- **Tiempo de respuesta** promedio.
+- **Clientes cerrados** que llegaron por redes y su costo por cliente.
+Los likes y los seguidores pueden ir en el reporte, pero no sirven para decidir nada. Para hacer este cálculo con tu margen real, usa la guía de [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Cómo contratar un community manager en 7 pasos
+1. **Pon el objetivo en números:** por ejemplo, 40 mensajes calificados o 10 citas agendadas al mes.
+1. **Escribe los entregables:** cuántas publicaciones, historias y reels por semana, y en qué redes.
+1. **Define el horario de respuesta:** quién contesta los mensajes, en qué horario y en cuánto tiempo.
+1. **Pide un portafolio con resultados**, no solo con diseños: qué pasó con las ventas de esas marcas (sin nombres, si hay confidencialidad).
+1. **Asegúrate de ser dueño de las cuentas:** accesos con tu correo, rol de administrador en Meta Business y contraseñas en tu poder.
+1. **Haz una prueba de 90 días** y revisa cada mes los tres indicadores de arriba.
+1. **Conecta los mensajes a un CRM** para saber cuántos se volvieron clientes. Si no tienes uno, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+## Cómo lo hago yo en Scala
+Cuando entro a una empresa, las redes no son una pieza suelta. Son un instrumento más de la orquesta: los anuncios, los mensajes, el CRM, el equipo de ventas y las finanzas tienen que sonar juntos, y yo dirijo cada parte.
+Lo primero que reviso es qué pasa con los mensajes. En las cuentas que manejo, el error más frecuente no está en el contenido. Está en las conversaciones de Instagram y WhatsApp a las que nadie les da seguimiento después del primer "hola". Por eso conecto los mensajes a Kommo, donde cada conversación queda registrada como oportunidad, con su etapa y su responsable.
+Otros errores que veo seguido:
+- Cuentas de redes a nombre del freelance o de la agencia, no del negocio.
+- Reportes de alcance y seguidores sin una sola línea de ventas.
+- Un community manager haciendo anuncios sin presupuesto ni objetivo claro.
+- Nadie revisa el tiempo de respuesta el fin de semana, que es cuando más preguntan.
+Cada mes mido el costo por cliente, el tiempo de respuesta y las ventas que vienen de redes. Con eso decidimos si conviene freelance, planta o agencia, y cuánto invertir en pauta. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## ¿Quieres saber cuánto deberías invertir tú?
+Si ya vendes y quieres saber si tus redes te traen clientes o solo gastos, puedo revisar tus números contigo: mensajes, tiempo de respuesta, costo por cliente y la modalidad que te conviene. [Pide tu diagnóstico aquí](contacto.html) o conoce cómo trabajo como [agencia de marketing](agencia-de-marketing.html).
+## Preguntas frecuentes
+### ¿Un community manager también maneja los anuncios?
+Algunos sí, pero son habilidades distintas. Crear contenido y manejar un presupuesto publicitario con objetivos de venta requieren experiencia diferente. Si le encargas las dos cosas, pide resultados de campañas, no solo de publicaciones.
+### ¿Cuántas publicaciones debería incluir un paquete mensual?
+No hay un número oficial. Más que la cantidad, define la constancia y el objetivo de cada publicación. Para un negocio local, vale más un ritmo que puedas sostener todo el año que un mes intenso seguido de dos meses en silencio.
+### ¿Conviene contratar por honorarios o por nómina?
+Si la persona trabaja con horario fijo, con exclusividad y bajo tus órdenes, la relación puede considerarse laboral aunque se firme por honorarios. Consulta a tu contador o a un abogado laboral antes de decidir.
+### ¿Puedo usar IA en lugar de un community manager?
+La IA acelera los borradores, las ideas y las respuestas a preguntas frecuentes, pero alguien tiene que aprobar, conversar y cuidar la marca. Si quieres ver qué tareas puedes delegar, lee [agentes de IA para empresas](agentes-de-ia-para-empresas.html).

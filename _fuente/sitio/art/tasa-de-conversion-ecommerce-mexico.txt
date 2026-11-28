@@ -1,0 +1,74 @@
+TITULO: Tasa de conversión ecommerce: cuál es normal en México
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Tasa de conversión ecommerce en México: qué cifra es normal, por qué se abandona el carrito y 7 pasos para subirla. Revisa tu tienda hoy mismo.
+RESP: En México, una tienda en línea convierte en promedio entre 1.3% y 1.5% de sus visitas, según NubeCommerce y la AMVO (2026). El promedio global ronda 2.3% (Triple Whale, 2026). Si estás debajo de 1%, hay fugas graves; arriba de 2.5%, vas bien. Se sube con envío claro, más formas de pago y un checkout corto.
+ALT: Persona usando una computadora portátil con una tienda online en pantalla
+FOTO: blog-ia-para-tiendas-online.jpg
+---
+Tu tienda recibe visitas. Pagas anuncios, publicas en redes y el tráfico llega. Pero las ventas no suben al mismo ritmo y no sabes si el problema está en la publicidad, en el precio o en la tienda. Casi siempre la respuesta está en un número que muchos dueños no revisan: la **tasa de conversión ecommerce**. Es decir, cuántas de cada 100 visitas terminan en un pedido pagado.
+Ese número separa una tienda que crece de una que solo gasta. Si conviertes 1% y subes a 1.5%, vendes 50% más con la misma inversión en anuncios. Y no tocas el presupuesto.
+Al terminar de leer vas a saber qué tasa es normal en México con datos de 2026, dónde se te van los compradores, por qué abandonan el carrito y qué cambiar primero para vender más.
+## ¿Qué es la tasa de conversión de una tienda en línea y cómo se calcula?
+La fórmula es simple:
+**Tasa de conversión = (pedidos pagados ÷ sesiones) × 100**
+Si en noviembre tu tienda tuvo 15,000 sesiones y 210 pedidos pagados, tu tasa es 1.4%.
+Tres reglas para que el número te sirva:
+- **Cuenta solo pedidos pagados.** No cuentes carritos ni pedidos pendientes. Un pedido en efectivo que nunca se pagó no es una venta.
+- **Usa siempre la misma base.** Puedes usar sesiones o usuarios, pero no los mezcles. Si comparas meses, usa la misma métrica en todos.
+- **Sepárala por canal.** Google Ads, Meta Ads, orgánico, correo y WhatsApp convierten distinto. Un promedio general esconde qué canal te está costando dinero.
+## ¿Cuál es una tasa de conversión normal en México?
+No hay una sola cifra oficial. Estos son los datos más recientes que encontré, con su fuente:
+!tabla Indicador|Dato|Fuente||Conversión promedio del ecommerce en México|1.31%|Informe NubeCommerce México 2026 (citado por InfoChannel, 2026)||Visitas que terminan en compra en México|1.5%|AMVO (citada por Los Tubos, 2026)||Visitas que agregan productos al carrito en México|9.4%|AMVO (citada por Los Tubos, 2026)||Referencia global de conversión ecommerce|2.26%|Triple Whale (2026)||Conversión promedio de una tienda Shopify|1.74%|Triple Whale (2026)||Rango por industria en tráfico pagado|De 1.50% (electrónica) a 2.53% (alimentos y bebidas)|Triple Whale, noviembre 2025 a octubre 2026
+Así leo yo la **conversión de una tienda en línea en México**:
+- **Menos de 0.8%:** hay un problema serio de confianza, de tráfico mal segmentado o de checkout.
+- **De 0.8% a 1.5%:** estás en el promedio nacional y tienes margen claro para crecer.
+- **De 1.5% a 2.5%:** vas bien. Toca afinar por producto y por canal.
+- **Más de 2.5%:** muy buen nivel. El reto ahora es traer más tráfico sin que la tasa caiga.
+Ojo: el rubro pesa. Una tienda de café o de cosméticos, con ticket bajo y compra repetida, convierte más que una de muebles o electrónica, donde la gente compara durante días. Primero compárate contigo mismo, mes contra mes.
+## Dónde se pierde la venta: el embudo de tu tienda
+El dato de la AMVO es claro: en México, 9.4% de las visitas agrega algo al carrito, pero solo 1.5% compra. La misma asociación calcula que se abandonan 84 de cada 100 carritos (citada por Los Tubos, 2026). O sea, **el interés existe; la venta se cae al final**.
+Por eso no basta con mirar la tasa final. Mide cada escalón:
+!tabla Etapa|Qué mides|Señal de alerta||Visita a página de producto|% de sesiones que ven al menos un producto|Mucha gente se va desde la portada||Producto a carrito|% que agrega al carrito|Fotos pobres, precio poco claro, faltan tallas o medidas||Carrito a checkout|% que empieza a pagar|Envío sorpresa, cupón que no funciona||Checkout a pedido pagado|% que termina|Formulario largo, pocas formas de pago, errores con la tarjeta
+Si quieres ver el embudo completo, más allá de la tienda, lo explico en esta guía de [embudo de ventas](embudo-de-ventas.html).
+## Carrito abandonado: ¿por qué los compradores mexicanos no terminan la compra?
+El **carrito abandonado** tiene causas muy concretas. Según la AMVO (citada por Los Tubos, 2026), 49% de los compradores abandona porque el envío le parece caro y 32% se va cuando el sitio no le da seguridad. La AMVO también señala otros frenos: pocas formas de pago, desconfianza, mala experiencia en el celular y gente que solo entra a comparar.
+En el mundo, el Baymard Institute calcula un abandono promedio de 70.22% a partir de 50 estudios (actualizado en 2025). En su encuesta de 2026 a compradores de Estados Unidos, 40% abandonó por costos extra como el envío. Otro 18% se fue porque le pedían crear una cuenta y 17% porque el proceso era largo o complicado.
+El envío no solo frena la primera compra. También frena la siguiente. La AMVO reporta quejas por paquetes dañados (45%), plazos incumplidos (38%) y pedidos incompletos (33%) (citada por El Destape, 2026). Una mala entrega hoy es una venta perdida mañana.
+## Cómo vender más en tienda online: 7 pasos en orden
+Este es el orden que sigo, de lo que más dinero recupera a lo que solo afina:
+1. **Muestra el costo de envío antes del checkout.** Ponlo en la página de producto o en el carrito, calculado con el código postal. Si das envío gratis, fija un monto mínimo que cuide tu margen y anúncialo en la barra superior.
+1. **Ofrece las formas de pago que usa tu cliente.** Tarjeta, meses sin intereses, transferencia, efectivo en tiendas de conveniencia y billeteras digitales. [VERIFICAR: porcentaje de compradores en México que paga en efectivo o con transferencia, según el Estudio de Venta Online AMVO 2026].
+1. **Deja comprar sin crear cuenta.** La cuenta puede esperar a después del pago.
+1. **Recorta el formulario.** Pide solo lo indispensable y completa la dirección a partir del código postal.
+1. **Pon la confianza a la vista.** Políticas claras de cambios y devoluciones, datos de contacto reales, reseñas con foto, sellos de pago seguro y un WhatsApp que conteste.
+1. **Compra en tu propia tienda desde el celular, como cliente.** Hazlo de principio a fin con datos móviles. Mide cuánto tardas y anota cada duda que te surja.
+1. **Recupera los carritos que sí se van.** Manda correo y WhatsApp automáticos en las primeras horas. Usa [retargeting en Meta](retargeting-en-meta.html) para quienes vieron un producto y no compraron. Con un [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html) resuelves dudas de talla o envío a cualquier hora.
+### Ejemplos por rubro
+- **Tienda de moda en León:** el freno suele ser la talla. Una tabla de medidas clara y cambios fáciles pesan más que un descuento.
+- **Ecommerce de cosméticos en Querétaro:** ticket bajo y compra repetida. Aquí rinden el envío gratis desde cierto monto y los correos de recompra.
+- **Mueblería en línea en Celaya:** compra cara y pensada. Meses sin intereses, fecha de entrega garantizada y un asesor por WhatsApp hacen la diferencia.
+## ¿Cuánto dinero vale subir tu tasa de conversión?
+Ejemplo con una tienda que recibe 20,000 sesiones al mes y tiene un ticket promedio de $1,200 MXN. Lo que inviertes en anuncios no cambia:
+!tabla Escenario|Tasa de conversión|Pedidos al mes|Ventas al mes||Actual|1.3%|260|$312,000 MXN||Mejora moderada|1.8%|360|$432,000 MXN||Tienda optimizada|2.5%|500|$600,000 MXN
+Pasar de 1.3% a 1.8% son $120,000 MXN más al mes con el mismo tráfico. Además baja tu costo por cliente, porque traer cada visita te sigue costando lo mismo. Si quieres saber cuánto tienes que vender para que tus anuncios dejen ganancia, lo explico en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+Antes de invertir más en tráfico, arregla la tienda. Comprar visitas para una tienda que no convierte es llenar una cubeta con agujeros.
+## Cómo lo hago yo en Scala
+Cuando entro a una tienda, no empiezo por los anuncios. Empiezo por el dinero: cuántas sesiones, cuántos carritos, cuántos pagos y cuánto costó cada cliente. Una tienda es como una orquesta: si el checkout desafina, da igual qué tan bien suenen los anuncios.
+Este es mi proceso:
+- **Semana 1:** reviso que la medición esté bien hecha. Es común encontrar compras duplicadas, pedidos sin pagar contados como venta o campañas sin etiquetar. Sin datos limpios, cualquier decisión es adivinar.
+- **Semana 2:** hago compras reales desde el celular y la computadora. Reviso el embudo por etapa y por canal, y leo las conversaciones de WhatsApp para saber qué pregunta la gente antes de comprar.
+- **Semanas 3 a 6:** hago los cambios en el orden de la lista de arriba y medimos el efecto de cada uno.
+Estos son los errores que más veo en las cuentas que manejo: el envío aparece hasta el último paso, solo hay una forma de pago, las campañas de [Google Ads](experta-google-ads.html) mandan tráfico a la portada en lugar de al producto y nadie le da seguimiento a los carritos abandonados.
+Cada semana mido la tasa de conversión por canal, el abandono de carrito, el ticket promedio, el costo de adquisición por cliente y el retorno de la inversión en publicidad. Todo en un solo tablero. Sin ventas no hay negocio, y si no mides, no sabes por dónde se te van.
+## ¿Quieres saber cuánto está dejando ir tu tienda?
+Si tu tienda vende pero sientes que podría vender más con el mismo tráfico, empecemos con un diagnóstico. Reviso tu embudo, tus formas de pago, tu checkout y tus campañas, y te digo qué cambiar primero. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce cómo trabajo la [gestión de ecommerce](gestion-ecommerce.html) o [pide tu diagnóstico aquí](contacto.html).
+## Preguntas frecuentes
+### ¿Conviene ofrecer envío gratis a todos?
+No siempre. Primero calcula tu margen por pedido. Lo más sano suele ser dar envío gratis a partir de un monto que suba tu ticket promedio y te deje utilidad. Lo que nunca conviene es esconder el costo hasta el final.
+### ¿Puedo comparar la tasa de conversión de un marketplace con la de mi tienda?
+No directamente. En un marketplace el cliente ya llega con ganas de comprar y confía en la plataforma. Tu tienda tiene que ganarse esa confianza, así que compárala con tu propio historial.
+### ¿Cada cuánto debo revisar mi tasa de conversión?
+Revísala cada semana por canal y haz un análisis a fondo cada mes. Con pocas ventas, un solo día bueno o malo mueve mucho el número. No decidas con tres días de datos.
+### ¿Cuánto cuesta montar una tienda que convierta bien desde el inicio?
+Depende de la plataforma, de cómo conectes pagos y envíos y del diseño. Lo desgloso en [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).

@@ -1,0 +1,95 @@
+TITULO: Reporte de marketing mensual: qué debe tener para decidir
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Qué debe tener un reporte de marketing mensual para tomar decisiones: ventas, costo por cliente y retorno. Revisa el tuyo con esta guía y plantilla.
+RESP: Un reporte de marketing mensual sirve si conecta la inversión con las ventas: cuánto gastaste, cuántos prospectos llegaron, cuántos se cerraron, cuánto te costó cada cliente y cuánto regresó. Debe comparar contra el mes anterior y la meta, explicar qué pasó y terminar con tres decisiones concretas para el próximo mes.
+ALT: Equipo de oficina reunido en una mesa con computadoras portátiles
+FOTO: blog-como-contratar-claude-para-tu-empresa.jpg
+---
+Cada mes te llega un reporte de marketing mensual. Trae veinte páginas, gráficas de colores, impresiones, alcance y clics. Lo abres, lo hojeas y lo cierras con la misma pregunta con la que lo abriste: **¿estoy vendiendo más o no?**
+No es tu culpa. Muchos informes de marketing están hechos para demostrar que se trabajó, no para ayudarte a decidir. Y un dueño de negocio no necesita pruebas de esfuerzo. Necesita saber si sube, baja o mantiene la inversión, qué campaña apaga y dónde se le están escapando los clientes.
+Al terminar de leer vas a saber qué debe tener un reporte de publicidad para que sirva, qué métricas son de adorno, cómo armar el tuyo en seis pasos y cómo leer el reporte de resultados de tu agencia sin perderte.
+## ¿Para qué sirve un reporte de marketing mensual?
+Para una sola cosa: **tomar decisiones con dinero**. Si después de leerlo no cambias nada, o el reporte no sirvió o todo va perfecto. Casi nunca va todo perfecto.
+Un buen reporte responde tres preguntas:
+- **¿Cuánto me costó conseguir cada cliente?** Ese es tu costo de adquisición (CAC).
+- **¿Cuánto dinero regresó por cada peso invertido?** Ese es tu retorno.
+- **¿Dónde se atoró el proceso?** En los anuncios, en la atención por WhatsApp, en la cita o en el cierre.
+Si tu reporte se queda en lo que pasó dentro de Google o de Meta y no llega a tu caja, te está contando la mitad de la historia. Sin ventas no hay negocio.
+## ¿Qué debe tener un reporte de publicidad para que sirva?
+Estos son los bloques que reviso en cualquier reporte, en este orden. El orden importa: primero el dinero y al final el detalle.
+### 1. Resumen en una pantalla
+Arriba de todo van cinco números: inversión, prospectos, clientes nuevos, costo por cliente e ingresos atribuidos. Si tienes que bajar tres páginas para encontrarlos, el reporte está mal armado.
+### 2. Comparación contra el mes anterior y contra la meta
+Un número solo no dice nada. "Conseguimos 40 clientes" puede ser excelente o un desastre, según la meta y lo que pasó el mes pasado. Cada indicador clave debe ir con su comparación.
+### 3. El embudo completo
+Prospectos → contactados → calificados → cita o cotización → venta. Aquí se ve dónde se pierde la gente. Si todavía no tienes claras las etapas, empieza por definir tu [embudo de ventas](embudo-de-ventas.html).
+### 4. Resultados por canal y por campaña
+Google Ads, Meta Ads, SEO, referidos, orgánico en redes. ¿Cuál trae clientes y no solo clics? Aquí decides dónde poner el siguiente peso.
+### 5. Qué pasó y por qué
+Dos o tres párrafos de interpretación: subió el costo por clic por temporada, cayó la asistencia a citas, una campaña nueva todavía está aprendiendo. Sin explicación, los números son ruido.
+### 6. Decisiones para el próximo mes
+Máximo tres, concretas y con responsable: "Pasar 20 % del presupuesto de la campaña A a la B", "Activar recordatorio por WhatsApp 24 horas antes de la cita". Si el reporte no trae decisiones, no es un reporte: es un archivo.
+### 7. Anexo técnico
+Impresiones, CTR, frecuencia, términos de búsqueda. Sirven para el equipo que opera las campañas. Van al final, no al principio.
+## Las métricas que deciden y las que adornan
+No todas las métricas son inútiles. Algunas son de diagnóstico: sirven para el especialista, no para que tú decidas el presupuesto.
+!tabla Métrica|¿Para quién es?|¿Sirve para decidir presupuesto?||Ventas o clientes nuevos|Dirección|Sí, es la principal||Costo por cliente (CAC)|Dirección|Sí||Ingresos atribuidos y retorno|Dirección|Sí||Tasa de cierre (clientes ÷ prospectos)|Dirección y ventas|Sí, muestra si el problema es comercial||Costo por prospecto|Marketing|A veces: un prospecto barato que no compra sale caro||Clics y CTR|Especialista|No, es diagnóstico del anuncio||Impresiones y alcance|Especialista|No||Seguidores y "me gusta"|Redes|No
+Las fórmulas son sencillas:
+- **CAC** = inversión total en marketing ÷ clientes nuevos del mes.
+- **Retorno** = ingresos de esos clientes ÷ inversión.
+- **Tasa de cierre** = clientes nuevos ÷ prospectos.
+Si quieres saber cuál es el retorno mínimo que necesitas según tu margen, lo explico paso a paso en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Cómo armar tu reporte de marketing mensual en 6 pasos
+1. **Define qué es una venta en tu negocio.** No un clic, no un mensaje: un paciente que inicia tratamiento, un contrato firmado, un pedido pagado. Escríbelo.
+1. **Usa tu CRM como fuente de verdad.** Google y Meta pueden atribuirse la misma venta, porque cada plataforma cuenta con su propio modelo. Lo que manda es lo que registró tu equipo de ventas. Si no tienes CRM, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html) antes de seguir con hojas de cálculo.
+1. **Etiqueta el origen de cada prospecto.** Campaña, canal y fecha. Sin esto no sabrás qué campaña trajo qué venta.
+1. **Fija una meta mensual** de clientes y de costo por cliente. Sin meta, no hay contra qué comparar.
+1. **Cierra el mes con los mismos indicadores, siempre en el mismo orden.** Cambiar métricas cada mes impide ver tendencias.
+1. **Agenda una reunión de 30 minutos para decidir.** El reporte se lee con quien opera la publicidad y con quien vende. Salen tres decisiones y se revisan el mes siguiente.
+## Ejemplo: cómo se lee un reporte que sí sirve
+Pongamos una clínica dental en Celaya. Los números son de ejemplo, para ilustrar la lectura, no de una clínica real.
+!tabla Indicador|Mes anterior|Este mes|Lectura||Inversión en anuncios|20,000 MXN|20,000 MXN|Igual||Prospectos|140|160|Mejor||Costo por prospecto|143 MXN|125 MXN|Mejor||Citas agendadas|65|70|Mejor||Asistieron|48 (74 %)|45 (64 %)|**Peor**||Iniciaron tratamiento|17|18|Casi igual||Costo por paciente (CAC)|1,176 MXN|1,111 MXN|Ligeramente mejor||Ingresos (ticket de 4,500 MXN)|76,500 MXN|81,000 MXN|Mejor
+Un reporte de adorno diría: "Excelente mes, bajó el costo por prospecto 12 %". Es cierto, pero no ayuda.
+Un reporte que decide diría: **los anuncios funcionan; el problema está en la asistencia.** Llegaron más prospectos y más citas, pero diez puntos menos de pacientes asistieron. Si la asistencia se hubiera mantenido en 74 %, habrían llegado unos siete pacientes más a consulta.
+Decisiones para el próximo mes:
+1. No subir presupuesto todavía: primero arreglar la fuga.
+1. Activar confirmación y recordatorio automático por WhatsApp antes de cada cita.
+1. Revisar quién atiende los mensajes de la tarde y cuánto tarda en responder.
+Eso es un informe de marketing útil: te dice dónde meter las manos el lunes. Si tu negocio es de salud, en [marketing médico](marketing-medico.html) te cuento cómo trabajo este embudo con clínicas y consultorios.
+## Qué medir según tu rubro
+El CAC y el retorno aplican a todos. Lo que cambia es qué cuentas como venta y qué etapa vigilas de cerca.
+!tabla Rubro|Qué cuenta como venta|Indicador que más vigilo|Cómo leerlo||Clínicas y consultorios|Paciente que paga primera consulta o inicia tratamiento|Asistencia a cita y tratamientos aceptados|Mensual||Inmobiliarias|Apartado o contrato firmado|Visitas agendadas y prospectos calificados|Acumulado de varios meses, porque el ciclo es largo||Despachos (abogados, contadores)|Cliente que firma honorarios|Consultas iniciales y tasa de cierre|Mensual y trimestral||Hoteles y agencias de viajes|Reserva pagada|Ticket promedio y reservas directas|Mensual, comparando contra la misma temporada||Bodas y eventos|Contrato con anticipo|Cotizaciones enviadas y tiempo de respuesta|Por temporada||Ecommerce|Pedido pagado y no devuelto|Ticket promedio y recompra|Mensual
+En inmobiliarias y despachos, un mes "malo" puede ser solo un mes de siembra. Por eso conviene ver el acumulado y no castigar una campaña a las cuatro semanas. En ecommerce, la recompra cambia por completo el cálculo del CAC; si te interesa ese tema, lee [cómo retener clientes](como-retener-clientes.html).
+## ¿Cómo saber si el reporte de resultados de tu agencia te dice la verdad?
+No se trata de desconfiar por deporte. Se trata de que el reporte de resultados de tu agencia, o de tu equipo interno, te permita decidir. Estas señales me indican que algo falta:
+- **Solo trae métricas de plataforma.** Clics, alcance, impresiones. Ni una palabra de ventas.
+- **Llama "conversión" a cualquier cosa.** Un clic al botón de WhatsApp no es una venta. Pregunta siempre qué se está contando como conversión.
+- **Cambia los indicadores cada mes.** Cuando un número sale mal, desaparece del reporte.
+- **No compara contra nada.** Sin mes anterior y sin meta, todo parece bueno.
+- **No hay recomendaciones.** Si nadie te propone qué cambiar, nadie está dirigiendo.
+- **Los números de la plataforma no cuadran con tu CRM** y nadie lo explica.
+Cuando veo varias de estas señales, la pregunta no es "¿qué agencia contrato?", sino "¿quién está conectando la publicidad con las ventas?". Si estás en ese punto, te sirve esta guía para [evaluar agencias de Google Ads](evaluar-agencias-google-ads.html).
+## Cómo lo hago yo en Scala
+En las cuentas que manejo, el reporte mensual no es un PDF que mando por correo. Es una reunión. Me siento con el dueño o el director, con la persona de ventas y con quien opera las campañas, y en media hora salimos con decisiones.
+Mi proceso:
+- **Una sola fuente de verdad.** Conecto anuncios, formularios y WhatsApp al CRM (trabajo con Kommo, del que soy partner) para que cada prospecto tenga origen y etapa. Así el reporte sale del CRM, no de lo que cada plataforma dice de sí misma.
+- **Un tablero vivo** que el cliente puede abrir cuando quiera, con los mismos indicadores cada mes [ENLACE PENDIENTE: cómo armar un tablero de ROI].
+- **IA para el análisis.** Uso Claude para revisar conversaciones, detectar por qué no cierran los prospectos y resumir patrones. Lo explico en [cómo analizar ventas con IA](analizar-ventas-con-ia.html).
+Los errores que más veo cuando reviso cuentas nuevas:
+1. Se mide el costo por prospecto y nadie mide el costo por cliente.
+1. Se sube presupuesto cuando el problema está en la atención, no en los anuncios.
+1. Nadie registra por qué se perdió una venta, así que el mismo error se repite cada mes.
+1. Google Ads y Meta Ads se reportan por separado, cada uno se lleva el crédito y la suma no cuadra con la caja.
+Lo que mido siempre: clientes nuevos, costo por cliente, retorno, tasa de cierre y tiempo de respuesta al prospecto. Pienso en el negocio como una orquesta: el reporte es lo que me dice qué sección está desafinada antes de que se note en el concierto. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## ¿Quieres que revisemos tu reporte?
+Si tienes un reporte que no te ayuda a decidir, o no tienes ninguno, puedo revisar contigo cómo estás midiendo hoy y qué falta para que cada peso invertido se pueda rastrear hasta una venta. [Pide un diagnóstico aquí](contacto.html) o conoce cómo trabajo en [consultoría de ventas](consultoria-de-ventas.html).
+## Preguntas frecuentes
+### ¿Cuántas páginas debe tener un reporte de marketing mensual?
+La parte para dirección cabe en una o dos pantallas: resumen, comparación, embudo y decisiones. El detalle técnico va en un anexo para quien opera las campañas. Si el resumen ocupa diez páginas, nadie lo va a leer.
+### ¿Quién debe hacer el reporte: la agencia o mi equipo?
+La agencia o el especialista prepara los datos de publicidad; tu equipo de ventas aporta lo que pasó con cada prospecto. Uno sin el otro queda incompleto. Lo ideal es que una sola persona dirija y junte ambas partes.
+### ¿Qué hago si todavía no tengo CRM?
+Empieza con una hoja de cálculo con cinco columnas: fecha, nombre, origen, etapa y monto de venta. Es imperfecta, pero ya te deja calcular el costo por cliente. Cuando el volumen crece, la hoja se rompe y un CRM se vuelve necesario.
+### ¿Se puede automatizar el reporte?
+Sí, en buena parte. La información de anuncios y del CRM se puede conectar a un tablero que se actualiza solo. Lo que no se automatiza es la interpretación y las decisiones. Te cuento más en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).

@@ -1,0 +1,99 @@
+TITULO: Landing page que convierte: 12 elementos clave
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Una landing page que convierte no es cuestión de diseño bonito. Te comparto los 12 elementos que reviso en cada página y cómo medirlos. Revisa la tuya.
+RESP: Una landing page que convierte tiene una sola oferta y una sola acción: título claro, beneficio concreto, prueba social real, formulario corto, botón visible, carga rápida en celular y medición configurada. Su tasa de conversión se calcula así: conversiones entre visitas por cien. Con mil visitas y 30 contactos, conviertes al 3 %.
+ALT: Escritorio con laptop y monitor mostrando el diseño y código de una landing page
+FOTO: blog-diseno-landing-page.jpg
+---
+Estás pagando anuncios. Los clics llegan, el presupuesto se gasta y los mensajes no. Revisas la campaña, cambias la segmentación, subes la inversión, y nada. En muchas de las cuentas que reviso el problema no está en el anuncio. Está en la página a la que llega la gente. Una **landing page que convierte** es la diferencia entre pagar por visitas y pagar por clientes.
+La mayoría de las páginas que veo tienen un diseño bonito y fallan en lo básico. Un título que no dice nada, un menú con diez opciones, un formulario de ocho campos y ninguna razón para confiar. El visitante llega con una intención clara y se encuentra con una página que no le responde.
+Al terminar de leer vas a saber qué es una landing page, cuáles son los 12 elementos que reviso en cada una, cómo calcular tu tasa de conversión y cómo hacer una auditoría de tu página en una tarde.
+## ¿Qué es una landing page y en qué se diferencia de tu página web?
+Una landing page es una página creada para que el visitante haga **una sola cosa**: agendar, cotizar, escribir por WhatsApp, descargar o comprar. No sirve para presentar toda tu empresa. Responde a una oferta concreta, normalmente la misma que prometiste en el anuncio.
+Tu sitio web, en cambio, es tu casa. Ahí cuentas quién eres, todos tus servicios, tu equipo y tu historia. Las dos son necesarias, pero hacen trabajos distintos.
+!tabla Aspecto|Sitio web|Landing page||Objetivo|Informar y dar confianza general|Una acción concreta||Oferta|Todos tus servicios|Un servicio o promoción||Navegación|Menú completo|Sin menú o mínimo||Tráfico típico|Orgánico, directo, referidos|Anuncios en Google y Meta, campañas||Cómo se mide|Visitas, tiempo en el sitio|Tasa de conversión y costo por contacto
+Si mandas tus anuncios a la página de inicio, le pides al visitante que busque solo lo que vino a buscar. Muchos no lo hacen. Se van.
+## Los 12 elementos de una landing page que convierte
+Estos son los elementos que reviso, en este orden, cada vez que audito una página. Úsalos como lista de control.
+### 1. Una sola oferta y un solo objetivo
+Una página, una promesa, una acción. Si ofreces limpieza dental, ortodoncia y blanqueamiento en la misma landing, el visitante se dispersa. Haz una página por servicio o por campaña.
+### 2. Un título que repite la promesa del anuncio
+Si el anuncio dice "Valoración de ortodoncia en Celaya", el título de la página debe decir lo mismo. Cuando el anuncio promete una cosa y la página habla de otra, el visitante siente que se equivocó de lugar. A eso se le llama coherencia de mensaje, y es de lo primero que corrijo.
+### 3. Un subtítulo que aterriza
+El título atrapa y el subtítulo concreta. Responde para quién es, dónde y en cuánto tiempo. Por ejemplo: "Para familias en Querétaro. Agenda hoy y te atendemos esta semana."
+### 4. Un llamado a la acción visible desde el primer vistazo
+En celular, el botón debe verse sin hacer scroll. Usa un verbo concreto: "Agenda tu valoración", "Cotiza tu evento", "Escríbenos por WhatsApp". El texto "Enviar" no le dice al visitante qué va a obtener. Repite el botón a lo largo de la página.
+### 5. Imágenes reales
+Tu consultorio, tu equipo, tu propiedad, tu salón de eventos. Las fotos de banco que salen en mil páginas no generan confianza. Una foto honesta tomada con buena luz funciona mejor que una imagen perfecta y ajena.
+### 6. Beneficios antes que características
+"Equipo de rayos X digital" es una característica. "Tu diagnóstico en la misma cita, sin volver otro día" es un beneficio. Al visitante le importa qué gana. Traduce cada característica a lo que cambia en su vida o en su negocio.
+### 7. Prueba social verificable
+Reseñas de Google, testimonios con nombre y permiso, certificaciones, años de experiencia, número de casos atendidos si lo tienes documentado. No inventes testimonios ni pongas logos sin autorización. Una sola reseña real pesa más que diez frases genéricas.
+### 8. Un formulario corto o un acceso directo a WhatsApp
+Pide solo lo que necesitas para dar el siguiente paso. Muchas veces basta con nombre y teléfono. Cada campo extra es una razón más para abandonar. En México y Latinoamérica, el botón de WhatsApp suele funcionar muy bien, siempre que alguien conteste rápido. Si quieres automatizar esa primera respuesta, te explico cómo en [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+### 9. Respuestas a las objeciones
+¿Cuánto cuesta? ¿Duele? ¿Cuánto tarda? ¿Aceptan tarjeta? ¿Atienden fines de semana? Si la duda queda sin respuesta, el visitante no escribe. Pon una sección corta de preguntas frecuentes y, cuando puedas, un precio o un rango "desde".
+### 10. Carga rápida y diseño pensado para celular
+La mayor parte del tráfico de anuncios llega desde el teléfono [VERIFICAR: porcentaje de tráfico móvil en campañas de Google y Meta, con fuente y año]. Diseña primero para la pantalla chica. Mide la velocidad con PageSpeed Insights, la herramienta gratuita de Google, y comprime las imágenes pesadas.
+### 11. Sin fugas
+Quita el menú, los enlaces a redes sociales y los banners de otros servicios. Cada salida es una oportunidad para que el visitante se vaya sin dejar sus datos. Lo único que debe quedar es tu aviso de privacidad, que es obligatorio cuando recibes datos personales [VERIFICAR: requisitos vigentes del aviso de privacidad según la ley de protección de datos de tu país].
+### 12. Medición y seguimiento conectados
+Sin medición no sabes qué funciona. Configura la etiqueta de conversión de Google Ads, el píxel de Meta y parámetros UTM en tus enlaces. Además, cada contacto debe llegar a tu CRM para que nadie se pierda. Una landing perfecta no sirve de nada si el contacto se queda tres días sin respuesta. Si todavía no tienes CRM, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+## ¿Cuál es una buena tasa de conversión para una landing?
+La fórmula es simple:
+**Tasa de conversión = (conversiones ÷ visitas) × 100**
+Una conversión es la acción que definiste: un formulario enviado, un clic en WhatsApp, una cita agendada.
+Sobre los promedios: los valores de referencia cambian mucho según la industria, el país y el tipo de tráfico [VERIFICAR: promedio de tasa de conversión en landing pages por industria, con fuente y año]. Por eso prefiero que compares tu página contra ella misma, mes a mes, y que conectes la tasa con lo que te cuesta cada contacto.
+Mira este ejemplo ilustrativo con la misma inversión y el mismo tráfico:
+!tabla Escenario|Visitas|Tasa|Contactos|Inversión|Costo por contacto||Landing actual|1,000|1 %|10|500 USD|50 USD||Ajustes básicos|1,000|2 %|20|500 USD|25 USD||Página optimizada|1,000|4 %|40|500 USD|12.50 USD
+No gastaste un peso más en anuncios y tu costo por contacto bajó a una cuarta parte. Por eso, antes de subir el presupuesto, reviso la página. Si quieres saber cuánto necesitas vender para que tus anuncios dejen ganancia, lee [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Qué cambia según tu rubro
+Los 12 elementos aplican a todos los negocios, pero el énfasis cambia.
+### Clínicas y consultorios
+La confianza lo decide todo. Muestra cédula profesional, instalaciones reales y reseñas. Evita prometer resultados de salud, porque la publicidad médica tiene reglas propias [VERIFICAR: requisitos vigentes de COFEPRIS para publicidad de servicios de salud]. Profundizo en esto en [marketing médico](marketing-medico.html).
+### Inmobiliarias
+Una landing por desarrollo o por tipo de propiedad, con ubicación, rango de precio y planos. El visitante quiere saber si le alcanza antes de dejar sus datos.
+### Despachos de abogados y contadores
+Explica el problema que resuelves en palabras del cliente, no en lenguaje técnico. Ofrece una primera llamada de diagnóstico con un alcance claro.
+### Agencias de viajes y hoteles
+Fotos reales, fechas, qué incluye y qué no incluye. Si recibes turistas de EE. UU. o Canadá, considera una versión en inglés. Lo explico en [landing web bilingüe en EE. UU.](landing-web-bilingue-en-eeuu.html).
+### Bodas y eventos
+Galería de eventos reales, capacidad, paquetes con un precio "desde" y un formulario que pregunte la fecha. Con la fecha sabes de inmediato si tienes disponibilidad.
+### Ecommerce
+Aquí la landing suele ser la ficha de producto o una página de promoción. Envío, devoluciones y formas de pago deben verse antes del botón de compra.
+## Cómo revisar tu landing en una tarde
+1. **Abre tu anuncio y tu landing al mismo tiempo, en el celular.** ¿El título repite la promesa? ¿El botón se ve sin hacer scroll?
+1. **Cuenta las salidas.** Menú, enlaces, redes sociales. Quita todo lo que no lleve a la acción principal.
+1. **Cuenta los campos del formulario.** Elimina los que no necesitas para la primera llamada.
+1. **Lee la página como si fueras tu cliente.** Anota las dudas que quedan sin respuesta y agrégalas a las preguntas frecuentes.
+1. **Mide la velocidad** en PageSpeed Insights y comprime las imágenes más pesadas.
+1. **Haz una conversión de prueba.** Llena el formulario o da clic en WhatsApp y confirma que llega a tu CRM y que la etiqueta de conversión se registra.
+1. **Anota tu tasa actual** y vuelve a medir en 30 días con los cambios aplicados.
+1. **Cambia una cosa a la vez** cuando quieras probar variantes, para saber qué movió el resultado [ENLACE PENDIENTE: pruebas A/B en landing pages].
+## Cómo lo hago yo en Scala
+En las cuentas que manejo, la landing nunca se diseña sola. La pienso junto con el anuncio, el guion de ventas y el seguimiento en Kommo. Una landing es un instrumento de la orquesta: si el anuncio toca una melodía y la página toca otra, todo desafina, aunque cada pieza suene bien por separado.
+Mi proceso tiene cuatro pasos:
+- **Antes de diseñar**, defino con el dueño cuál es la oferta, qué objeción frena más ventas y cuánto puede pagar por cliente sin perder dinero.
+- **Al construir**, escribo primero el texto y después el diseño. Un diseño bonito no rescata un mensaje confuso.
+- **Al lanzar**, verifico que cada conversión llegue al CRM con su origen: campaña, anuncio y palabra clave.
+- **Cada semana**, reviso tasa de conversión, costo por contacto y, sobre todo, cuántos contactos se convirtieron en ventas.
+Estos son los errores que más veo:
+- **Mandar todo el tráfico a la página de inicio.**
+- **Formularios que piden RFC, presupuesto y empresa** antes de la primera llamada.
+- **Landings que convierten bien con contactos que nadie atiende.** El problema no siempre es la página. A veces es el proceso de ventas.
+- **Medir solo los formularios enviados** sin cruzarlos con ventas cerradas.
+Sin ventas no hay negocio. Por eso mido hasta la venta, no hasta el clic.
+## ¿Quieres que revise tu landing?
+Si tus anuncios traen clics y no traen clientes, puedo revisar tu página, tu medición y tu seguimiento, y decirte qué cambiar primero. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce cómo trabajo en [páginas web y landing pages](paginas-web.html) o [pide tu diagnóstico aquí](contacto.html).
+## Preguntas frecuentes
+### ¿Cuántas landing pages necesito?
+Una por oferta y por tipo de público. Si promocionas dos servicios distintos, o un mismo servicio para pacientes particulares y para empresas, conviene tener páginas separadas.
+### ¿Necesito una landing distinta para Google Ads y para Meta Ads?
+Muchas veces sí. En Google la persona ya busca tu servicio y quiere actuar rápido. En Meta la interrumpes mientras navega, y suele necesitar más contexto y más confianza antes de escribir. Te ayudo con ambos canales en [Google Ads](experta-google-ads.html) y [Meta Ads](experta-meta-ads.html).
+### ¿Conviene poner el precio en la landing?
+Si tu precio es competitivo o el cliente lo va a preguntar de todos modos, sí, aunque sea un rango "desde". Filtra a quienes no pueden pagarlo y ahorra tiempo a tu equipo de ventas.
+### ¿Cuánto tiempo debo esperar antes de cambiar algo?
+Hasta tener suficientes visitas y contactos para que el dato sea estable. Con cinco contactos no puedes concluir nada. Define un periodo, por ejemplo un mes, y compara contra el periodo anterior.
+### ¿Puedo hacerla yo con una plantilla?
+Sí, siempre que cumpla los 12 elementos y tenga la medición bien conectada. La plantilla es lo de menos. Lo que convierte es el mensaje, la oferta y la rapidez con la que respondes.

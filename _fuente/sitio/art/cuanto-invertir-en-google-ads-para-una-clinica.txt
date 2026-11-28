@@ -1,0 +1,106 @@
+TITULO: ¿Cuánto invertir en Google Ads para una clínica en 2027?
+CATEGORIA: Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Cuánto invertir en Google Ads para una clínica dental o estética en 2027: fórmula, escenarios en USD y MXN y costo por paciente. Calcula el tuyo.
+RESP: Depende de cuántos pacientes nuevos quieres y de cuánto te cuesta cada lead. En EE. UU., el lead dental promedió 83.93 USD (WordStream, 2025). Si 1 de cada 3 leads se vuelve paciente, 20 pacientes al mes requieren unos 5,036 USD (≈99,000 MXN). En México, calcúlalo con el costo por clic de tu ciudad.
+ALT: Persona calculando el presupuesto de publicidad con una calculadora en el escritorio
+FOTO: blog-calculadora-presupuesto-publicidad.jpg
+---
+Muchos dueños de clínicas dentales y estéticas quieren saber cuánto invertir en Google Ads para una clínica el próximo año. Casi siempre ya traen una cifra redonda en la cabeza, como 5,000 o 10,000 pesos. La sacan de lo que gastó un colega o de lo que "se siente cómodo". Y casi siempre esa cifra no tiene nada que ver con los pacientes que necesitan.
+El presupuesto no se adivina. Se calcula hacia atrás: empiezas por los pacientes nuevos que quieres en tu agenda y llegas a los clics que tienes que comprar para conseguirlos. Si lo haces al revés, terminas pagando anuncios que no llenan sillones ni cabinas.
+Al terminar de leer vas a tener la fórmula, datos de referencia con su fuente y tres escenarios en USD y MXN (dental en México, dental en EE. UU. y estética). También vas a saber cuánto puedes pagar como máximo por paciente y qué cambia en el presupuesto por ser un negocio de salud.
+## ¿Cuánto cuesta un clic y un lead para una clínica?
+Empecemos con datos. Los estudios públicos más sólidos son de Estados Unidos. Para México no encontré un estudio equivalente por especialidad. Usa estos datos para darte una idea de la escala, no como precio local.
+!tabla Referencia (búsqueda en Google Ads)|Costo por clic|Costo por lead|Fuente y año||Promedio de todas las industrias|5.26 USD|70.11 USD|WordStream, 2025||Dentistas y servicios dentales|7.85 USD|83.93 USD|WordStream, 2025||Dentistas y servicios dentales (abr. 2025 a mar. 2026)|8.00 USD|72.97 USD|WordStream/LocaliQ 2026, citado por DentX (2026)||Odontología general|7.03 USD|84.77 USD|LocaliQ, informe de salud (oct. 2024 a sep. 2025), citado por Digital Floss (2026)||Urgencias dentales|7.85 USD|75.19 USD|LocaliQ, mismo informe||Clínicas estéticas y medicina estética|[VERIFICAR: CPC y costo por lead de medicina estética en una fuente primaria]|[VERIFICAR]|—||Clínica dental en tu ciudad de México|[VERIFICAR: CPC de "dentista", "implantes dentales" y "ortodoncia" en el Planificador de palabras clave de Google Ads]|[VERIFICAR]|Tu propia cuenta
+De la tabla salen dos cosas importantes:
+- **El clic dental es de los más caros.** En el estudio de WordStream (2025), solo los servicios legales pagan más por clic.
+- **Un lead no es un paciente.** Un lead es alguien que llamó, escribió por WhatsApp o llenó un formulario. Entre ese mensaje y la primera cita está tu equipo de recepción, y ahí se gana o se pierde la inversión.
+Por eso el dato que importa es el **costo por paciente**, no el costo por clic.
+## La fórmula para calcular tu presupuesto de Google Ads
+Antes de mover un solo peso, hago este cálculo con cada clínica. Necesitas cuatro números:
+1. **Pacientes nuevos que quieres al mes** por Google Ads. No el total de la clínica: solo los que esperas de este canal.
+1. **Tasa de cierre**: de cada 10 leads, cuántos llegan a consulta y pagan. Sácala de tu CRM o de la libreta de recepción de los últimos tres meses.
+1. **Tasa de conversión de la página**: de cada 100 clics, cuántos te contactan. Como referencia, LocaliQ reporta 7.74 % en odontología general (informe 2024-2025, citado por FlashCrafter, 2026).
+1. **Costo por clic** de tus búsquedas en tu ciudad. Lo sacas del Planificador de palabras clave.
+Con eso:
+- Leads necesarios = pacientes ÷ tasa de cierre
+- Clics necesarios = leads ÷ tasa de conversión
+- **Presupuesto mensual = clics × costo por clic**
+- Presupuesto diario = presupuesto mensual ÷ 30.4
+**¿Por qué 30.4?** En un día con mucha búsqueda, Google puede gastar hasta el doble de tu presupuesto diario. Pero en el mes no te cobra más de 30.4 veces ese presupuesto diario, según la Ayuda de Google Ads que cita ClickTrends (2026).
+Además, desde el 1 de junio de 2026 Google reparte el gasto hasta llegar a ese límite mensual completo, aunque tu campaña se apague algunos días de la semana (Nupact, 2026, citando la Ayuda de Google Ads). Si solo anuncias de lunes a viernes, el gasto se concentra en esos días.
+## Escenarios: clínica dental y clínica estética
+En los escenarios de México, el costo por clic es un supuesto para el ejemplo, no un precio de mercado. Cámbialo por el que te dé el Planificador.
+Para pasar a pesos uso el tipo de cambio FIX de Banxico del 27 de noviembre de 2026: 19.6598 MXN por dólar (publicado por El Comercio, 2026). Las cifras van redondeadas.
+### Escenario 1: clínica dental en Celaya
+La clínica quiere 15 pacientes nuevos al mes. Cierra 3 de cada 10 leads y su página convierte 8 %. El supuesto para el ejemplo es un clic promedio de 20 MXN.
+- 15 ÷ 0.30 = 50 leads
+- 50 ÷ 0.08 = 625 clics
+- 625 × 20 MXN = **12,500 MXN al mes (≈636 USD)**, unos 411 MXN diarios
+- Costo por paciente: **≈833 MXN**
+### Escenario 2: clínica dental en EE. UU.
+Una clínica con atención bilingüe quiere 20 pacientes al mes y cierra 1 de cada 3 leads. Aquí uso el costo por lead dental de WordStream (2025): 83.93 USD.
+- 20 × 3 = 60 leads
+- 60 × 83.93 USD = **5,036 USD al mes (≈99,000 MXN)**
+- Costo por paciente: **≈252 USD (≈4,950 MXN)**
+Con el dato de 2026 (72.97 USD por lead), la misma meta costaría unos 4,378 USD (≈86,075 MXN).
+### Escenario 3: clínica estética en Querétaro
+La clínica quiere 10 pacientes nuevos para tratamientos faciales. Cierra 1 de cada 4 leads, porque la paciente compara más antes de decidir. Su página convierte 6 %. El supuesto para el ejemplo es un clic promedio de 35 MXN.
+- 10 ÷ 0.25 = 40 leads
+- 40 ÷ 0.06 ≈ 667 clics
+- 667 × 35 MXN = **≈23,345 MXN al mes (≈1,187 USD)**, unos 768 MXN diarios
+- Costo por paciente: **≈2,335 MXN**
+!tabla Escenario|Meta|Presupuesto mensual|Costo por paciente||Dental, Celaya (supuestos)|15 pacientes|12,500 MXN / ≈636 USD|≈833 MXN / ≈42 USD||Dental, EE. UU. (WordStream 2025)|20 pacientes|≈5,036 USD / ≈99,000 MXN|≈252 USD / ≈4,950 MXN||Estética, Querétaro (supuestos)|10 pacientes|≈23,345 MXN / ≈1,187 USD|≈2,335 MXN / ≈119 USD
+En este ejemplo, la clínica estética gasta casi el doble que la dental y consigue menos pacientes. Eso no la hace peor inversión. Todo depende de cuánto deja cada paciente.
+## ¿Cuánto puedo pagar por paciente sin perder dinero?
+Aquí se decide si la inversión es buena o no. El costo por paciente tiene un techo: el margen que te deja ese paciente, no el precio que cobra recepción.
+Para calcularlo:
+1. Multiplica el **ingreso del primer tratamiento por tu margen bruto**.
+1. Si tus pacientes regresan (limpiezas, mantenimientos de toxina, retoques), **suma el margen** de lo que compran en los siguientes 12 meses.
+1. El resultado es **lo máximo que puedes pagar** por conseguir a ese paciente.
+Un ejemplo con números ilustrativos: una paciente de estética deja 4,000 MXN de margen en su primer tratamiento y otros 4,000 MXN durante el año. Puedes pagar hasta 8,000 MXN por conseguirla y seguir ganando. Con un costo de 2,335 MXN por paciente, hay espacio para crecer.
+En cambio, si tu margen fuera de 1,500 MXN y la paciente solo viene una vez, perderías dinero con cada cita.
+Si quieres profundizar en este cálculo, tengo dos guías: [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html) y [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html). Y si tu precio está mal calculado desde el origen, empieza por [cuánto cobrar una consulta](cuanto-cobrar-una-consulta.html).
+Sin ventas no hay negocio. Y si no conoces tu costo por paciente, no sabes si tus anuncios venden o solo gastan.
+## ¿Qué cambia en Google Ads para médicos y clínicas?
+Una clínica no se anuncia igual que una tienda de ropa. Hay tres temas que afectan tu presupuesto antes del primer clic.
+### Permiso de COFEPRIS en México
+El Reglamento de la Ley General de Salud en materia de Publicidad pide **permiso** para anunciar servicios de salud y servicios y procedimientos de embellecimiento (artículo 79, explicado por Sandía Films, 2026). La excepción son los servicios que se prestan de forma individual. El médico que atiende así solo presenta un **aviso**, que es gratuito y se hace en línea (misma fuente).
+En la práctica, una clínica dental con varios doctores o una clínica estética necesitan permiso:
+- **Cuánto cuesta:** según Hillflare (2026), la cuota para televisión e internet en 2026 es de 44,252.23 MXN por producto y tipo de mensaje [VERIFICAR: cuota vigente en la ficha COFEPRIS-02-001 de gob.mx]. Súmala a tu presupuesto del primer año.
+- **Por qué no puedes saltártelo:** en agosto de 2026, COFEPRIS informó que revisó 36,973 anuncios y suspendió 31,155 por irregulares en redes sociales y comercio electrónico (comunicado citado por AdCenter, 2026).
+### Restricciones de segmentación de Google
+La política de Google sobre salud en publicidad personalizada considera sensibles los procedimientos médicos invasivos. Eso incluye la cirugía estética, las cirugías y las inyecciones (Ayuda de Políticas Publicitarias de Google, 2026).
+Para una clínica estética, esto significa que no puedes contar con remarketing ni con listas de clientes para promover esos tratamientos. Tu presupuesto tiene que vivir de la búsqueda, es decir, de gente que ya está buscando el tratamiento.
+### La página a la que llega el clic
+Con clics de 7 u 8 USD en EE. UU., mandar el tráfico a la portada de tu sitio es tirar dinero. Cada tratamiento necesita su propia página: implantes, ortodoncia, blanqueamiento, rejuvenecimiento facial. Si tu web no está lista, revisa mi servicio de [páginas web y landing pages](paginas-web.html) antes de subir el presupuesto.
+## Cómo repartir el presupuesto en el mes
+No todo el dinero va a la misma campaña. Así lo reparto normalmente:
+- **Por tratamiento, no por clínica.** Una campaña para implantes y otra para limpiezas. El valor de cada paciente es distinto y no deben competir por el mismo presupuesto.
+- **Primero lo que más deja.** Si tu presupuesto es corto, ponlo completo en el tratamiento con mejor margen y deja el resto para después.
+- **Urgencias aparte.** Quien busca "dentista urgente" quiere cita hoy. Necesita su propio horario y alguien que conteste el teléfono. Tienes más ideas en [cómo vender servicios de urgencias](como-vender-servicios-urgencias.html).
+- **Poco para tu propia marca.** Un presupuesto chico para que nadie se quede con las búsquedas de tu nombre.
+## Cómo lo hago yo en Scala
+Una clínica es una orquesta: anuncios, página, recepción, CRM y doctor tienen que sonar al mismo tiempo. Yo dirijo cada pieza. Un anuncio perfecto no sirve si nadie contesta el WhatsApp en dos horas.
+Este es mi proceso en las cuentas que manejo:
+1. **Diagnóstico de números.** Ticket, margen, tasa de cierre real y espacio en la agenda. Si la agenda está llena, no subo presupuesto: primero se ordena la operación.
+1. **Medición antes de invertir.** Llamadas, formularios y WhatsApp quedan conectados como conversiones, y cada lead entra al CRM con su origen. Trabajo con Kommo. Si todavía no tienes uno, aquí explico [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+1. **Presupuesto con la fórmula**, empezando por uno o dos tratamientos.
+1. **Revisión del costo por lead cada semana** y del costo por paciente cada mes.
+Estos son los errores que más veo cuando reviso cuentas de clínicas:
+- **Concordancia amplia sin control.** Atrae a quien busca "dentista gratis" o "curso de estética".
+- **Conversiones mal configuradas.** Cuentan clics en un botón como si fueran pacientes.
+- **Leads que nadie cruza con la agenda.** No sabes cuáles llegaron a consulta.
+Mido tres cosas: costo por lead, costo por paciente y retorno por tratamiento.
+No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## ¿Quieres saber cuánto debería invertir tu clínica?
+Si quieres revisar tus números conmigo (tu ticket, tu tasa de cierre y tu costo por clic real), [pide un diagnóstico](contacto.html). También puedes ver cómo trabajo [Google Ads](experta-google-ads.html) y [marketing médico](marketing-medico.html) para clínicas y consultorios.
+## Preguntas frecuentes
+### ¿Cuánto tiempo tarda Google Ads en dar resultados para una clínica?
+Si la cuenta está bien hecha, los primeros leads llegan en días. Pero para tener un costo por paciente confiable necesitas datos de varias semanas y que se complete tu ciclo de cierre. En estética o implantes, la paciente puede tardar en decidir.
+### ¿Puedo empezar con un presupuesto chico?
+Sí, si lo concentras. Es mejor una campaña con suficiente presupuesto para un tratamiento que cinco campañas cuyo dinero se acaba a mediodía.
+### ¿El presupuesto incluye lo que cobra la agencia?
+No. La fórmula solo calcula la inversión en Google. El manejo de la cuenta, la página y el permiso de COFEPRIS van aparte. Si estás comparando proveedores, te sirve esta guía para [evaluar agencias de Google Ads](evaluar-agencias-google-ads.html).
+### ¿Google Ads o Meta Ads para una clínica estética?
+Google llega a quien ya está buscando el tratamiento. Meta despierta el interés de quien todavía no lo busca. Si arrancas con un presupuesto limitado, yo empiezo por la búsqueda y después sumo Meta con [mi servicio de Meta Ads](experta-meta-ads.html).

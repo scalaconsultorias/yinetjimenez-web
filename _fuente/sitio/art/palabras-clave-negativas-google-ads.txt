@@ -1,0 +1,76 @@
+TITULO: Palabras clave negativas en Google Ads: guía práctica
+CATEGORIA: Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Usa palabras clave negativas en Google Ads para dejar de pagar clics que no compran. Te dejo pasos, ejemplos por rubro y una lista para empezar hoy.
+RESP: Las palabras clave negativas le dicen a Google Ads en qué búsquedas no mostrar tus anuncios. Se sacan del informe de términos de búsqueda. Revisa qué escribió la gente que hizo clic, marca lo que nunca te compraría (gratis, empleo, curso, otra ciudad) y agrégalo como negativa. Hazlo cada semana al inicio y luego cada quince días.
+ALT: Persona haciendo una búsqueda en Google desde su laptop
+FOTO: blog-busqueda-google-laptop.jpg
+---
+Abres tu cuenta, ves cientos de clics y el teléfono no suena en la misma proporción. Casi nunca el problema es el anuncio o el presupuesto. Tus anuncios aparecen en búsquedas de gente que nunca te iba a comprar. Para eso existen las **palabras clave negativas en Google Ads**. En la mayoría de las cuentas que reviso están vacías o tienen cinco palabras que alguien puso el primer día.
+Cada clic de alguien que buscaba "dentista gratis", "vacante de recepcionista" o "curso de bienes raíces" lo pagas igual que el de un cliente listo para agendar. Ese es el gasto desperdiciado en Google Ads. No aparece con ese nombre en ningún reporte, pero se come tu margen todos los meses.
+Al terminar este artículo vas a saber qué son las negativas y qué tipo de concordancia usar. También vas a saber cómo sacarlas del informe de términos de búsqueda en media hora a la semana y qué lista armar según tu rubro.
+## ¿Qué son las palabras clave negativas en Google Ads?
+Tus palabras clave le dicen a Google dónde quieres aparecer. Las negativas le dicen dónde **no**.
+Un ejemplo. Una clínica dental en Celaya puja por "dentista en Celaya". Sin negativas, su anuncio puede salir cuando alguien busca "dentista gratis en Celaya" o "trabajo de asistente dental Celaya". Si agregas "gratis" y "trabajo" como negativas, esas búsquedas dejan de activar tu anuncio. Ese dinero se queda disponible para quien sí quiere agendar.
+Las negativas no te quitan ventas. Mueven tu presupuesto hacia la gente que sí compra. Sin ventas no hay negocio, y cada peso que pagas por un clic inútil es un peso que no llegó a un cliente.
+## ¿Por qué pago clics de gente que no me va a comprar?
+Porque Google interpreta la intención de las búsquedas y te muestra en términos "relacionados" con tus palabras clave. Con la concordancia amplia, que hoy es la que Google más recomienda junto con las pujas automáticas, ese rango se abre mucho. "Abogado laboral" puede traerte "derechos laborales PDF". "Casas en venta" puede traerte "casas en renta".
+Hay un efecto que casi nadie ve. Si esos clics malos generan formularios o llamadas, por ejemplo gente pidiendo empleo, la puja automática los cuenta como conversiones. Entonces aprende a buscar más gente como esa. El error se multiplica solo.
+Te pongo un ejemplo con números redondos, no de un cliente real. Una inmobiliaria en Querétaro invierte 25.000 MXN al mes. Al revisar sus términos de búsqueda encuentra que 3.800 MXN se fueron en "renta", "empleo asesor inmobiliario" y "cómo sacar crédito". Es poco más del 15 % del presupuesto pagado por gente que no iba a comprarle una casa.
+Si todavía estás definiendo cuánto invertir, primero revisa [cuánto cuesta Google Ads y cómo se calcula el presupuesto](cuanto-cuesta-google-ads.html). Las negativas no sustituyen un buen presupuesto. Hacen que rinda.
+## Los tres tipos de concordancia negativa y cuándo usar cada uno
+Aquí se equivoca mucha gente. Las negativas tienen su propia lógica de concordancia, distinta a la de las palabras clave normales.
+!tabla Tipo|Cómo se escribe|Qué bloquea|Qué NO bloquea|Úsala para||Amplia negativa|gratis|Cualquier búsqueda que contenga todas las palabras de la negativa, en cualquier orden|Sinónimos, plurales o errores de escritura ("gratuito", "grátis")|Palabras sueltas que nunca te sirven: empleo, gratis, curso||Frase negativa|"consulta gratis"|Búsquedas con esas palabras en ese orden, aunque tengan otras antes o después|"gratis consulta"|Combinaciones donde el orden cambia el sentido||Exacta negativa|[abogado]|Solo esa búsqueda exacta, sin palabras extra|"abogado laboral en León"|Términos demasiado genéricos, sin bloquear sus versiones útiles
+El detalle que más dinero cuesta es este: **las negativas no se extienden a variantes cercanas**. Google lo explica en el centro de ayuda de Google Ads. Si bloqueas "empleo", sigue entrando "empleos". Si bloqueas "gratis", sigue entrando "gratuito". Tienes que agregar plurales, sinónimos y errores comunes a mano.
+## Cómo encontrar negativas en el informe de términos de búsqueda
+El informe de términos de búsqueda muestra lo que la gente escribió antes de hacer clic en tu anuncio. Es tu mina de negativas. Este es el proceso que sigo:
+1. **Abre el informe.** Está en Estadísticas e informes, en la sección de términos de búsqueda. El nombre del menú cambia según la versión de la interfaz.
+1. **Elige el rango.** Usa los últimos 30 días. Si gastas mucho al día, basta con 14.
+1. **Ordena por costo,** de mayor a menor. Empieza por donde más dinero se va.
+1. **Agrega columnas de conversiones y costo por conversión.** Así ves qué términos traen resultados y cuáles solo gastan.
+1. **Clasifica cada término en tres grupos:** sirve, no sirve y dudoso. Los dudosos se quedan en observación otra semana.
+1. **De los que no sirven, extrae la palabra que los vuelve malos.** No hace falta bloquear "empleo dentista celaya centro" completo. Basta con bloquear "empleo".
+1. **Decide la concordancia y el nivel:** cuenta, lista compartida, campaña o grupo. Lo explico más abajo.
+1. **Revisa los avisos de conflicto.** Google te alerta si una negativa bloquea una de tus propias palabras clave.
+1. **Anota la fecha y lo que agregaste.** Si algo baja de golpe, sabrás qué tocaste.
+Dos aclaraciones. Primero, no siempre necesitas esperar conversiones para decidir. Si alguien buscó "trabajo", es negativa desde el primer clic. Segundo, Google no muestra todas las búsquedas: las de muy poco volumen quedan ocultas por privacidad. Verás una parte del panorama, y por eso conviene pensar por adelantado en las negativas evidentes de tu rubro.
+## Listas de negativas para empezar, por rubro
+Estas son las negativas que suelo poner antes de encender una campaña. Úsalas como punto de partida y ajústalas a lo que vendes. Mira bien la última columna: ahí está lo que **no** conviene bloquear a ciegas.
+!tabla Rubro|Negativas que casi siempre aplican|Revisa antes de bloquear||Clínicas y consultorios|gratis, gratuito, empleo, vacante, sueldo, curso, universidad, IMSS, ISSSTE|"precio", "síntomas": ahí hay pacientes que comparan||Inmobiliarias|empleo, vacante asesor, curso, planos gratis, renta (si solo vendes)|"Infonavit", "crédito": hay compradores reales||Despachos de abogados y contadores|gratis, formato, machote, plantilla, PDF, ejemplo|"cuánto cobra": quien compara precio sí contrata||Agencias de viajes y hoteles|empleo, trabajo, historia, mapa, clima|"barato", "oferta": depende de tu posicionamiento||Bodas y eventos|ideas, hazlo tú mismo, plantilla, imprimible, gratis|"económico": puede ser tu cliente si tienes paquetes de entrada||Ecommerce|usado, segunda mano, cómo hacer, reparación, manual, mayoreo (si no lo vendes)|"barato", "descuento": muchas ventas en línea empiezan así
+Las negativas universales, como empleo, vacante y gratis, conviene guardarlas en una **lista compartida** para aplicarlas a todas tus campañas de una vez.
+## Dónde poner cada negativa: cuenta, campaña o grupo de anuncios
+### A nivel cuenta o en listas compartidas
+Aquí van las que nunca te sirven, sin importar la campaña. La lista compartida se crea en la biblioteca compartida de Google Ads y la vinculas a las campañas que quieras. Google pone un límite al número de listas y de palabras por lista [VERIFICAR: límites vigentes de listas de negativas por cuenta y de palabras por lista en 2026].
+### A nivel campaña
+Aquí van las que dependen de lo que promueves en esa campaña. Por ejemplo, ciudades que no atiendes o servicios que no ofreces en esa línea. Un despacho en León que solo atiende en Guanajuato bloquea "CDMX" o "Monterrey" en su campaña local.
+### A nivel grupo de anuncios
+Sirven para ordenar el tráfico dentro de la misma campaña. Si tienes un grupo de "ortodoncia" y otro de "implantes", pon "implantes" como negativa en el grupo de ortodoncia y al revés. Así cada búsqueda cae en el anuncio y la página correctos.
+### En Performance Max
+Las campañas Performance Max tienen opciones propias de exclusión de búsquedas. Revísalas aparte, porque no funcionan igual que en las campañas de búsqueda [VERIFICAR: disponibilidad y límites de palabras clave negativas a nivel cuenta y a nivel campaña en Performance Max en 2026].
+## Errores que te cuestan ventas al usar negativas
+- **Bloquear de más.** Negar "precio" o "barato" sin revisar puede cortarte a compradores reales. Las negativas también pueden hacer daño.
+- **Chocar con tus propias palabras clave.** Si pujas por "consulta dermatológica gratis la primera vez" y bloqueas "gratis", apagaste tu propia campaña.
+- **Bloquear el término completo en exacta.** Eso bloquea una búsqueda y deja pasar cien parecidas. Busca la raíz del problema.
+- **Copiar listas de internet de 500 palabras.** Muchas no aplican a tu rubro, tu país ni tu forma de vender.
+- **Ponerlas una vez y olvidarte.** La gente cambia cómo busca y Google cambia cómo interpreta. Lo que hoy está limpio se ensucia en un mes.
+- **Medir solo clics y formularios.** Un término puede traer muchos formularios y cero ventas. Cruzar Google Ads con tu CRM es lo que te dice la verdad. Te explico cómo en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+## Cómo lo hago yo en Scala
+En las cuentas que manejo, las negativas son la primera tarea, no la última. En una orquesta no subes el volumen para tapar un instrumento desafinado: lo afinas. Con Google Ads es igual. Antes de subir presupuesto, limpio por dónde se está yendo.
+Mi proceso:
+- **Antes de encender:** armo la lista base del rubro, como la de la tabla de arriba, y la ajusto con el dueño. Nadie conoce mejor que tú qué clientes no te sirven.
+- **Primeras cuatro semanas:** reviso los términos de búsqueda cada semana. Después, cada quince días.
+- **Cruce con ventas reales:** conecto Google Ads con el CRM, normalmente Kommo, para ver qué búsquedas terminaron en venta y no solo en un mensaje.
+- **IA para el trabajo pesado:** cuando una cuenta tiene miles de términos, exporto el informe y le pido a Claude que los clasifique en sirve, no sirve y dudoso. La decisión final la tomo yo, pero ahorro horas. Si quieres hacer algo parecido, lee [cómo analizar tus ventas con IA](analizar-ventas-con-ia.html).
+Lo que más veo al revisar cuentas: informes de términos que nadie abre desde hace meses. También negativas que bloquean el nombre de la propia marca y pujas automáticas entrenadas con conversiones basura.
+Lo que mido: el porcentaje del gasto que va a términos irrelevantes, el costo por cliente (no por clic) y cuántos de los contactos están calificados para comprar.
+## ¿Quieres saber cuánto se está yendo en clics que no compran?
+Si sospechas que tu cuenta paga por búsquedas que no te traen clientes, puedo revisarla contigo. Te digo cuánto se va en términos irrelevantes y qué cambiaría primero. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce cómo trabajo como [experta en Google Ads](experta-google-ads.html) o [pide un diagnóstico aquí](contacto.html).
+## Preguntas frecuentes
+### ¿Cuántas palabras clave negativas debe tener una campaña?
+No hay un número correcto. Una campaña muy específica puede funcionar con veinte. Una con concordancia amplia puede necesitar cientos. Lo que importa es que el gasto en términos irrelevantes baje mes a mes.
+### ¿Las negativas reducen mis resultados?
+Reducen clics, no ventas, si están bien puestas. Es normal ver menos clics y un costo por clic algo distinto. Lo que debes vigilar es el costo por cliente y el número de ventas.
+### ¿Debo poner como negativa el nombre de mi competencia?
+Depende de tu estrategia. Si no quieres pagar por esa búsqueda, sí. Si te interesa aparecer ahí, déjala y mide si esas búsquedas terminan en ventas. Decide con datos, no por intuición.
+### ¿Puedo dejar que Google lo haga todo con concordancia amplia y pujas automáticas?
+Puedes, pero el sistema solo es tan bueno como lo que le enseñas. Sin negativas y sin conversiones bien medidas, aprende de clics malos. La automatización necesita supervisión.

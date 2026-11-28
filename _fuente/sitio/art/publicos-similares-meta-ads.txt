@@ -1,0 +1,77 @@
+TITULO: Públicos similares Meta Ads: cómo crearlos y cuándo usarlos
+CATEGORIA: Meta Ads
+FECHA: 28 de noviembre de 2026
+DESC: Aprende a crear públicos similares en Meta Ads, qué fuente usar, qué porcentaje elegir y cuándo sí funcionan. Revisa la guía y aplícala en tu cuenta.
+RESP: Un público similar (lookalike) es una audiencia que Meta arma con personas parecidas a una fuente tuya: clientes, leads o visitantes. Necesitas al menos 100 personas de un mismo país, aunque Meta recomienda entre 1.000 y 5.000. Funciona mejor con compradores reales y, en campañas de ventas o clientes potenciales, hoy opera como sugerencia.
+ALT: Ícono de Instagram en 3D
+FOTO: blog-icono-instagram-retargeting.jpg
+---
+Ya vendes. Tienes clientes que pagaron y pacientes que regresaron. Y aun así, cada campaña en Facebook e Instagram empieza casi desde cero, con intereses que no se parecen a quien de verdad te compra. Para eso existen los **públicos similares en Meta Ads**: le das a Meta una lista de tus mejores clientes y le pides que encuentre gente parecida.
+El problema es que muchas cuentas los usan mal: suben toda su base sin filtrar, eligen el 10% "para llegar a más" o usan a todos los visitantes de la web. Y en 2025 Meta cambió cómo se comportan estas audiencias, así que muchas guías viejas ya no sirven.
+Al terminar de leer vas a saber qué necesitas para crear un lookalike en Facebook, cómo hacerlo paso a paso, qué porcentaje elegir, en qué rubros sí funciona y en cuáles Meta ni siquiera te deja usarlo.
+## ¿Qué son los públicos similares en Meta Ads y qué cambió?
+Un público similar es una audiencia de gente que todavía no te conoce. Meta la construye a partir de una **fuente**, que es un público personalizado tuyo: tu lista de clientes, los visitantes de tu sitio o las personas que llenaron un formulario. Meta estudia lo que tienen en común y busca personas parecidas en el país que elijas.
+Lo que cambió es su papel dentro de la campaña. Según la página oficial de Público Advantage+ de Meta (consultada el 28/11/2026), cuando agregas un público similar como **sugerencia de público**, el sistema da prioridad a las personas que coinciden con ese perfil. Pero también muestra tus anuncios a otras audiencias cuando calcula que así le irá mejor a la campaña.
+Jon Loomer Digital (2025) documentó que en campañas Advantage+ con objetivo de Ventas, Clientes potenciales o Promoción de apps, los públicos similares entran como sugerencia por defecto. Además, la casilla para desactivar esa ampliación aparece cada vez menos.
+En la práctica: con esos objetivos, el público similar ya no es una barda. Es una pista de por dónde empezar a buscar. Por eso la calidad de la fuente pesa más que nunca.
+## Qué necesitas antes de crear un lookalike en Facebook
+Antes de abrir el Administrador de anuncios, revisa tres cosas.
+**1. Una fuente con tamaño suficiente.** Según el Centro de ayuda para empresas de Meta, citado por Creahive (2026), la fuente necesita al menos 100 personas, y Meta recomienda en general entre 1.000 y 5.000. Otras guías de 2026 basadas en ese mismo centro de ayuda, como AdPlay (2026), precisan que esas 100 personas deben ser de un mismo país. Si la fuente es demasiado chica, el público aparece con el estado "Público no creado" [VERIFICAR: texto exacto del estado en la interfaz en español].
+**2. Los permisos correctos.** De acuerdo con Creahive (2026), necesitas rol de administrador o anunciante en la cuenta publicitaria. Si usas la página o el píxel como fuente, también necesitas ser administrador de ellos.
+**3. Una fuente que represente lo que quieres vender.** Un público similar copia el perfil que le das: si le das curiosos, te trae curiosos.
+Estas son las fuentes más comunes y cuándo conviene cada una:
+!tabla Fuente|Qué tan cerca está de la venta|Cuándo la uso||Lista de clientes que ya pagaron (exportada del CRM)|Muy cerca|Siempre que haya volumen. Es la mejor semilla.||Lista de clientes con valor (gasto total o recurrencia)|Muy cerca, y además ordenada|Ecommerce y servicios donde unos clientes gastan mucho más que otros.||Leads calificados o citas que sí asistieron|Cerca|Clínicas, despachos, inmobiliarias: negocios que venden por conversación.||Personas que enviaron un formulario instantáneo|Media|Cuando hay pocos clientes, pero muchos leads.||Visitantes del sitio|Lejos|Solo de páginas de alta intención (precios, agenda, carrito).||Interacción con Instagram o Facebook|Lejos|Para alcance o reconocimiento, no para ventas directas.
+## Cómo crear un público similar paso a paso
+Este es el proceso en el Administrador de anuncios. Los nombres de los botones pueden variar un poco según tu cuenta.
+1. **Arma la fuente.** Exporta desde tu CRM a los clientes que compraron en los últimos meses (correo y teléfono con lada). En Kommo, filtra solo a los que están en la etapa de venta ganada, no a todos los contactos. Si aún no tienes CRM, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+1. **Súbela como público personalizado.** Ve a Públicos → Crear público → Público personalizado → Lista de clientes, y carga el archivo.
+1. **Si tienes datos de valor, inclúyelos.** Klaviyo (2026) explica en su guía que, para crear un público similar basado en valor, eliges una lista de clientes como fuente e indicas que el archivo incluye el valor de cada cliente. Esa columna le dice a Meta qué clientes pesan más.
+1. **Crea el público similar.** En Públicos → Crear público → Público similar, elige la fuente que acabas de subir.
+1. **Elige la ubicación.** El país o países donde vendes. Si solo atiendes en el Bajío, igual eliges México y luego limitas la ubicación en el conjunto de anuncios.
+1. **Elige el tamaño.** En el Administrador de anuncios el rango va del 1% al 10% de la población del país (Flighted, 2026). Más abajo te digo cómo decidir.
+1. **Úsalo en el conjunto de anuncios.** Agrégalo como sugerencia en Público Advantage+ o, si tu objetivo lo permite, como público fijo. Excluye a tus clientes actuales si la campaña es para conseguir clientes nuevos.
+1. **Actualiza la fuente.** Una lista de hace un año es una foto vieja. Reemplázala cada mes o cada trimestre, según cuánto vendas.
+Un dato útil: según Wittelsbach (2026), que resume la documentación de Meta, puedes crear hasta 500 públicos similares por fuente. Además, las personas que ya están en la fuente quedan fuera del público similar.
+## ¿Qué porcentaje elegir: 1%, 3% o 10%?
+Meta lo plantea como un intercambio: los porcentajes pequeños se parecen más a tu fuente y los grandes crean audiencias más amplias y menos parecidas (Centro de ayuda de Meta, citado por Creahive, 2026).
+!tabla Escenario|Porcentaje que pruebo primero|Por qué||Servicio de ticket alto y cliente muy definido (cirugía estética, inmobiliaria residencial de lujo, despacho corporativo)|1%|Necesitas parecido, no volumen.||Clínica o consultorio con varias especialidades en una ciudad mediana|1% a 3%|Equilibrio entre calidad y suficiente alcance para que la campaña aprenda.||Ecommerce con envíos a todo el país|3% a 5%|Hay más compradores posibles y el presupuesto suele ser mayor.||Bodas, eventos o turismo con temporadas fuertes|2% a 5% en temporada|Necesitas escalar rápido cuando la demanda sube.||Presupuesto chico y fuente pequeña (cerca de 100 personas)|Mejor no usar lookalike todavía|La señal es débil; conviene juntar más clientes primero.
+Estos rangos son mi punto de partida, no una regla de Meta. Al final decide el número que importa: **cuánto te cuesta conseguir un cliente** en cada conjunto. Si no tienes claro cuál es tu costo máximo, revisa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## ¿Cuándo funcionan los públicos similares y cuándo no?
+### Cuándo sí
+- **Cuentas con poco historial.** Si el píxel tiene pocas conversiones, una buena lista de clientes le da a Meta un punto de partida real.
+- **Clientes muy distintos al "promedio".** A un despacho que atiende a empresas o a una agencia de viajes de lujo le conviene decirle a Meta exactamente a quién buscar.
+- **Cuando tienes datos de valor.** En ecommerce, una fuente ordenada por gasto orienta a Meta hacia compradores parecidos a los que más dejan.
+### Cuándo no, o con cuidado
+- **Fuentes contaminadas o mínimas.** Si mezclas clientes con proveedores o con contactos que nunca respondieron, el parecido sale pobre. Lo mismo pasa si te quedas en el mínimo de 100 personas.
+- **Clínicas y negocios de salud.** La documentación para desarrolladores de Meta (2025) indica que desde el 2 de septiembre de 2025 Meta marca los públicos personalizados y similares que sugieran condiciones de salud, como "diabetes" o "artritis", o situación financiera, como "ingresos altos". Esos públicos ya no se pueden usar en campañas nuevas. Además, Wheelhouse DMG (2026) reporta que los anunciantes de salud en EE. UU. y Canadá que Meta clasifica en esa categoría ya no pueden crear públicos con datos de conversión para retargeting ni públicos similares. [VERIFICAR: alcance de estas restricciones de salud para anunciantes y audiencias en México y otros países de Latinoamérica]. Si tienes una clínica, ponle a tus públicos nombres neutros. En [marketing médico](marketing-medico.html) trabajo justo con estas limitaciones.
+- **Inmobiliarias con anuncios de vivienda en categoría especial.** La documentación para desarrolladores de Meta sobre categorías especiales (consultada el 28/11/2026) señala que los públicos similares no están disponibles en anuncios de vivienda, empleo y productos o servicios financieros. ArdorSEO (2026) explica que la categoría especial de vivienda aplica a anunciantes de EE. UU. y a anuncios que llegan a EE. UU., Canadá o algunas partes de Europa. Si vendes propiedades en Querétaro a compradores en Texas, esto te aplica. [VERIFICAR: si la categoría especial de vivienda es obligatoria para anuncios dirigidos solo a México].
+## Públicos similares, segmentación amplia y retargeting: cómo se combinan
+Hoy la segmentación en Meta Ads es una estructura con funciones distintas:
+- **Captación con segmentación amplia:** dejas que Meta busque por su cuenta, guiado por tus anuncios y tus conversiones.
+- **Captación con público similar como sugerencia:** le das una buena pista para arrancar.
+- **Retargeting:** vuelves a mostrar anuncios a quien ya te vio, visitó tu web o te escribió y no compró. Si aún no lo tienes montado, aquí explico [cómo hacer retargeting en Meta](retargeting-en-meta.html) paso a paso.
+Yo dirijo la cuenta como una orquesta: el público similar no sustituye al retargeting ni a la campaña amplia. Entra cuando la partitura lo pide.
+Excluye a tus clientes actuales y a tus públicos de retargeting de las campañas de captación. Si no lo haces, pagas por llegar a gente que ya te conoce y tu costo por cliente nuevo sale maquillado.
+## Cómo lo hago yo en Scala
+En las cuentas que manejo, lo primero no es el público similar: es la fuente. Sin una lista limpia de clientes reales, cualquier configuración es adivinanza.
+### Mi proceso
+1. **Limpio la base en el CRM.** Separo a los clientes que pagaron, a los leads que nunca compraron y los contactos basura. En Kommo esto se resuelve con etapas claras del [embudo de ventas](embudo-de-ventas.html).
+1. **Armo dos o tres fuentes distintas.** Por ejemplo: compradores de los últimos 180 días, clientes recurrentes y leads que llegaron a cita.
+1. **Pruebo contra segmentación amplia.** Mismo presupuesto, mismos anuncios, distinto público. Así la comparación es justa.
+1. **Mido costo por cliente, no costo por clic.** Un clic barato que no compra no le sirve a nadie. Sin ventas no hay negocio.
+### Errores frecuentes que veo en cuentas
+- Públicos similares de hace años que nadie actualiza.
+- Fuentes armadas con "todos los visitantes del sitio".
+- Clínicas con públicos que llevan el nombre del padecimiento, algo que Meta puede bloquear.
+- Comparar contra campañas con anuncios distintos y concluir que "no funciona".
+### Lo que mido
+Costo por lead calificado, porcentaje de leads que llegan a cita o compra, costo de adquisición por cliente (CAC) y retorno de la inversión publicitaria. Todo cruzado con el CRM, no solo con lo que reporta Meta. Para armar ese análisis, te sirve la guía para [analizar ventas con IA](analizar-ventas-con-ia.html).
+## ¿Quieres saber si tus públicos están trabajando a favor de tus ventas?
+Si tienes públicos similares viejos, fuentes mezcladas o no sabes cuánto te cuesta cada cliente nuevo, vale la pena revisarlo con números en la mano. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Puedes conocer cómo trabajo la publicidad en [Meta Ads](experta-meta-ads.html) o [pedir un diagnóstico](contacto.html).
+## Preguntas frecuentes
+### ¿Puedo crear un público similar si mi negocio es nuevo y no tengo clientes?
+Sí, usando a quienes interactuaron con tu perfil o visitaron tu sitio, pero la señal será débil. Mientras juntas tus primeros clientes, suele rendir más la segmentación amplia con buenos anuncios.
+### ¿Puedo usar públicos similares en campañas de tráfico o reconocimiento?
+Sí. En su análisis de 2025, Jon Loomer Digital observó que con objetivos como Reconocimiento, Tráfico o Interacción el público similar seguía funcionando a la manera clásica, más parecido a un público fijo [VERIFICAR: si sigue así en tu cuenta hoy]. Solo recuerda que con esos objetivos optimizas para clics o alcance, no para ventas.
+### ¿Cuánto presupuesto necesito para probar un público similar?
+Depende de tu costo por resultado: el suficiente para que cada conjunto de anuncios junte varias conversiones por semana. Para rangos de inversión, revisa [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).

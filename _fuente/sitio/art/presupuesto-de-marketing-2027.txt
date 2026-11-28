@@ -1,0 +1,81 @@
+TITULO: Presupuesto de marketing 2027: cuánto invertir y repartir
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Presupuesto de marketing 2027: cuánto invertir según tu facturación y cómo repartirlo, con ejemplos de 10.000, 30.000 y 100.000 USD al mes. Haz el tuyo.
+RESP: Las referencias más citadas ubican el presupuesto de marketing entre 7 % y 9 % de la facturación: 7,8 % según Gartner (2026), 9 % según The CMO Survey (2026) y 7 a 8 % según la SBA para pymes. Si facturas 30.000 USD al mes, eso son unos 2.100 a 2.700 USD, y no todo va a anuncios.
+ALT: Agenda de planeación mensual abierta con marcadores de colores
+FOTO: blog-plan-de-marketing.jpg
+---
+Diciembre es el mes en que casi todos los dueños de negocio se preguntan lo mismo: ¿cuánto le meto a marketing el próximo año? Y casi todos responden igual: "lo que sobre". Así, un **presupuesto de marketing** termina siendo un gasto que sube y baja con el humor del mes, no una inversión con una meta.
+Lo veo seguido en clínicas, inmobiliarias y despachos que ya venden. Invierten 300 USD un mes, 2.000 al siguiente y luego nada, porque "no funcionó". El problema no era el canal. Nadie había definido cuánto cuesta conseguir un cliente ni cuántos clientes necesita el negocio.
+Al terminar de leer vas a saber qué porcentaje de tu facturación tiene sentido invertir en 2027, cómo calcularlo con tus propios números y cómo repartirlo si facturas 10.000, 30.000 o 100.000 USD al mes.
+## ¿Cuánto invertir en marketing? Lo que dicen los datos de 2026
+Vale la pena conocer tres referencias. Son puntos de partida, no leyes.
+- **Gartner, CMO Spend Survey 2026.** Encuestó a 401 líderes de marketing. El presupuesto promedio quedó en 7,8 % de la facturación, apenas arriba del 7,7 % de 2025. Ojo: la mayoría de esas empresas son corporativos grandes, no pymes.
+- **The CMO Survey (Duke, Deloitte y la American Marketing Association), primavera 2026.** Ubica el promedio en 9 % de la facturación.
+- **SBA, la agencia de pequeñas empresas de EE. UU.** Su guía para armar un plan de marketing recomienda invertir de 7 % a 8 % de la facturación bruta en negocios que facturan menos de 5 millones de dólares al año, siempre que tengan un margen neto de 10 % a 12 %.
+El tipo de negocio mueve mucho la cifra. Estos son los promedios que reporta The CMO Survey (2026) según el modelo de negocio:
+!tabla Modelo de negocio|% de la facturación en marketing|Ejemplos de rubros||Venta de productos a consumidor (B2C)|12,0 %|Ecommerce, tiendas||Servicios a consumidor (B2C)|7,2 %|Clínicas, hoteles, eventos, bodas||Productos a empresas (B2B)|7,0 %|Distribuidoras, manufactura||Servicios a empresas (B2B)|10,1 %|Despachos, consultorías
+Otro dato útil: según la encuesta de Gartner de 2025 (comunicado publicado en Business Wire, 2025), los medios pagados se llevaron el 30,6 % del presupuesto de marketing. O sea, en las empresas grandes la mayor parte del dinero de marketing no se va en anuncios. Se va en equipo, agencias y tecnología.
+## Qué entra en el presupuesto de marketing (y qué no)
+Aquí está el primer error. Mucha gente llama "presupuesto de marketing" solo a lo que paga en Google o en Meta. Tu presupuesto real tiene cuatro partes:
+1. **Medios:** lo que pagas directamente a Google Ads, Meta Ads y otras plataformas.
+1. **Gestión y equipo:** quien diseña, opera y optimiza las campañas, ya sea tu equipo interno o una agencia. Aquí entra también el contenido: fotos, video y textos.
+1. **Herramientas:** CRM, página web y landing pages, hosting, software de correo, WhatsApp e IA. Si no sabes cuánto pesa cada una, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html) y [cuánto cuesta una página web](cuanto-cuesta-una-pagina-web.html).
+1. **Pruebas:** una bolsa fija para probar un canal, un mensaje o una oferta nueva sin tocar lo que ya funciona.
+Lo que **no** entra: los sueldos de tu equipo comercial ni las comisiones de venta. Esos van en el costo de ventas. Si los mezclas, nunca vas a saber cuánto te cuesta de verdad conseguir un cliente.
+## Dos maneras de calcular tu presupuesto de marketing
+El porcentaje sirve de referencia. Pero el número que defiendo con mis clientes sale de la meta comercial. Te recomiendo usar los dos métodos y comparar.
+### Método 1: por porcentaje de la facturación
+Multiplica tu facturación mensual por un porcentaje según el momento de tu negocio:
+- **Mantener:** cerca del 7 % al 8 % que marcan la SBA y Gartner.
+- **Crecer:** de 9 % a 12 %, en línea con lo que reporta The CMO Survey para servicios B2B y productos B2C.
+- **Lanzar algo nuevo o entrar a otra ciudad:** más que eso, pero por un tiempo definido y con fecha de revisión.
+### Método 2: por meta de clientes (el que yo uso)
+1. Define cuántos clientes nuevos necesitas al mes para llegar a tu meta de ventas.
+1. Calcula cuánto te deja cada cliente en el primer año: ticket promedio × compras al año × margen bruto.
+1. Fija tu costo de adquisición (CAC) máximo. Mi regla para empezar: que el cliente deje al menos tres veces lo que cuesta conseguirlo.
+1. Multiplica los clientes nuevos por el CAC máximo. Ese es tu presupuesto total de adquisición.
+1. Compáralo con el método 1. Si el número por meta queda muy por encima del porcentaje, hay dos opciones: la meta no es realista con tus márgenes actuales o tu embudo pierde demasiados prospectos.
+**Ejemplo con números ilustrativos:** una clínica dental en Celaya factura 30.000 USD al mes y quiere 30 pacientes nuevos. Cada paciente deja 500 USD en el primer año, con un margen de 60 %: 300 USD. Con la regla de 3 a 1, su CAC máximo es de 100 USD. 30 pacientes × 100 USD = 3.000 USD al mes, el 10 % de su facturación. Si quieres el cálculo completo para tu caso, aquí explico [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html) y [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html).
+## Presupuesto de marketing para pymes: ejemplos con 10.000, 30.000 y 100.000 USD al mes
+Estos escenarios usan porcentajes dentro del rango de las referencias anteriores y el reparto que aplico en las cuentas que manejo. Son un punto de partida, no una receta: tu rubro, tu margen y tu ciudad los cambian.
+!tabla Facturación mensual|% sugerido|Presupuesto total|Medios|Gestión y contenido|Herramientas|Pruebas||10.000 USD|10 %|1.000 USD|600 USD|250 USD|100 USD|50 USD||30.000 USD|9 %|2.700 USD|1.550 USD|650 USD|250 USD|250 USD||100.000 USD|8 %|8.000 USD|4.800 USD|1.800 USD|600 USD|800 USD
+### Si facturas 10.000 USD al mes
+Con 1.000 USD no te alcanza para estar en todos lados. Elige **un** canal principal y hazlo bien. Si la gente ya busca lo que vendes (urgencias, abogados, dentistas), empieza por Google. Si tu producto se vende por lo visual (bodas, hoteles, moda), empieza por Meta. El porcentaje es más alto porque todavía necesitas volumen.
+Como referencia de costos, WordStream y LocaliQ (Google Ads Benchmarks 2026) reportan un costo por clic promedio de 5,42 USD y un costo por prospecto de 66,69 USD, con datos de campañas en EE. UU. En México y Latinoamérica los costos suelen ser distintos: [VERIFICAR: costo por clic y por prospecto promedio en México para tu rubro]. Lo que sí te digo: con 600 USD en medios, cada prospecto cuenta. Tu WhatsApp tiene que contestar en minutos.
+### Si facturas 30.000 USD al mes
+Aquí ya puedes tener dos canales: uno que capta la demanda que ya existe (Google) y otro que la genera y recupera a quien no compró (Meta con [retargeting](retargeting-en-meta.html)). También es momento de tener un CRM: con 2.700 USD al mes, perder prospectos por desorden te sale más caro que la herramienta. Una inmobiliaria en Querétaro de este tamaño, por ejemplo, necesita saber qué anuncio trajo cada cita, no solo cuántos mensajes llegaron.
+### Si facturas 100.000 USD al mes
+El porcentaje baja un poco porque ya tienes clientes que regresan, recomendaciones y marca. Pero el monto en dólares sube, y con él la obligación de medir. A este nivel conviene repartir la inversión entre búsqueda, redes, [SEO](posicionamiento-seo.html) y retención de clientes. La bolsa de pruebas de 800 USD te permite probar un canal nuevo cada trimestre sin poner en riesgo la operación.
+## ¿Cómo repartir el presupuesto entre Google, Meta y lo demás?
+No hay un reparto único. Depende de cómo te compra la gente. Este es el punto de partida que uso por rubro, y lo ajusto con datos después de 60 a 90 días:
+!tabla Rubro|Canal principal|Canal de apoyo|Por qué||Clínicas y consultorios|Google Ads|Meta Ads y SEO local|El paciente busca cuando tiene el problema||Inmobiliarias|Meta Ads|Google Ads|Decisión muy visual y ciclo de venta largo||Despachos|Google Ads|LinkedIn y contenido|Búsqueda con intención y necesidad de confianza||Agencias de viajes y hoteles|Meta Ads|Google Ads|Primero la inspiración, después la reserva||Bodas y eventos|Meta Ads|Google Ads|Se decide por fotos, video y recomendaciones||Ecommerce|Meta Ads y Google Shopping|Correo y retargeting|Volumen y recompra
+Un ejemplo de por qué importa el canal: WordStream (2025) reporta que en EE. UU. un prospecto inmobiliario cuesta en promedio 102,51 USD en Google y 13,74 USD en Facebook. Eso no significa que Facebook sea mejor. Significa que hay que medir hasta la venta, no hasta el formulario. Para ver los costos por plataforma, revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html) y [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+## ¿Cuándo subir o bajar la inversión en marketing?
+Tu plan de inversión publicitaria necesita reglas claras, decididas antes de ver los resultados. Estas son las mías:
+- **Sube** cuando tu CAC real esté por debajo de tu CAC máximo dos meses seguidos y tu equipo pueda atender más prospectos sin que baje la tasa de cierre.
+- **Mantén** cuando el CAC esté en el límite. Antes de meter más dinero, mejora el embudo: respuesta, seguimiento y oferta.
+- **Baja o pausa** un canal cuando, después de 60 a 90 días bien medidos, no genere ventas. No antes: un mes casi nunca alcanza para decidir.
+- **Nunca recortes todo de golpe.** Apagar los anuncios te ahorra dinero este mes y te vacía la agenda los dos siguientes.
+Si te llegan prospectos pero no cierran, el problema no es el presupuesto. Revisa tu [embudo de ventas](embudo-de-ventas.html) antes de invertir más.
+## Cómo lo hago yo en Scala
+Cuando un cliente me pide armar su presupuesto de marketing, no empiezo por los anuncios. Empiezo por su estado de resultados. Me siento con el dueño y llegamos a tres números: margen por cliente, clientes nuevos que necesita y capacidad real de atención. De ahí salen el CAC máximo y el presupuesto.
+Después reparto el dinero y dirijo cada pieza con el equipo: publicidad, CRM, página web y seguimiento comercial. Funciona como una orquesta: si los anuncios suenan fuerte y ventas no contesta, el resultado suena mal aunque cada músico sea bueno.
+Los errores que más veo en las cuentas que reviso:
+- El presupuesto cambia cada mes sin razón y el algoritmo nunca termina de aprender.
+- Se miden clics o mensajes en lugar de ventas.
+- No hay dinero para herramientas: buena publicidad, pero los prospectos se pierden en un WhatsApp personal.
+- Todo se va a un solo canal "porque a la competencia le funciona".
+Lo que mido cada mes: inversión total, prospectos, citas, ventas, CAC por canal y retorno sobre la inversión. Todo en un tablero que el dueño entiende en cinco minutos. Para el análisis también uso IA; aquí explico cómo [analizar ventas con IA](analizar-ventas-con-ia.html).
+## Arma tu presupuesto 2027 con números reales
+Sin ventas no hay negocio, y sin un presupuesto claro las ventas dependen de la suerte. Si quieres que revisemos juntos cuánto invertir y dónde, con tus márgenes y tu meta, [pide un diagnóstico](contacto.html) o conoce cómo trabajo en [consultoría de ventas](consultoria-de-ventas.html). No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## Preguntas frecuentes
+### ¿El presupuesto de marketing se calcula sobre las ventas o sobre la utilidad?
+Gartner, The CMO Survey y la SBA lo expresan como porcentaje de la facturación. Yo lo calculo sobre la facturación y lo comparo con el margen: si tu margen es muy bajo, hay que ajustar el porcentaje.
+### ¿Cuánto tiempo tengo que esperar para ver resultados?
+En anuncios, los primeros datos útiles llegan en semanas. Pero para decidir sobre un canal te recomiendo esperar de 60 a 90 días y medir hasta la venta. El SEO tarda más.
+### ¿Conviene invertir en marketing si mi negocio está en temporada baja?
+Sí, pero con otra meta: construir una base de prospectos, recuperar a los clientes inactivos y preparar la temporada alta. Para eso, revisa [cómo retener clientes](como-retener-clientes.html).
+### ¿Puedo empezar con menos del 7 %?
+Puedes, pero con un solo canal y metas modestas. Lo que no funciona es repartir poco dinero entre muchos canales.

@@ -1,0 +1,83 @@
+TITULO: Performance Max: qué es, cuándo usarla y cuándo no
+CATEGORIA: Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Performance Max: qué es, cuándo conviene en ecommerce o servicios y cuándo te quema presupuesto. Datos oficiales de Google Ads y pasos para decidir hoy.
+RESP: Performance Max es una campaña de Google Ads basada en objetivos que, desde una sola campaña, muestra anuncios en Búsqueda, YouTube, Display, Discover, Gmail y Maps con la IA de Google. Conviene si ya mides ventas reales y tienes volumen de conversiones; no conviene si tu medición está rota o tu presupuesto apenas alcanza para aprender.
+ALT: Laptop con un tablero de resultados de campañas y gráficos de rendimiento
+FOTO: blog-tablero-resultados-google-ads.jpg
+---
+Abres tu cuenta de Google Ads y ahí está otra vez la recomendación: "Crea una campaña Performance Max". Te prometen más conversiones con menos trabajo. Pero también te han dicho que gasta sin control y que se queda con las búsquedas de tu marca.
+Las dos versiones tienen algo de verdad. La diferencia casi nunca está en la campaña. Está en lo que le das para trabajar: medición, datos, creativos y metas claras.
+Al terminar de leer vas a saber qué es Performance Max según la información oficial de Google Ads, qué controles tienes hoy, en qué negocios conviene, en cuáles no y cómo lanzarla sin apostar tu presupuesto a ciegas.
+## ¿Qué es Performance Max y cómo funciona?
+La Ayuda de Google Ads (página "Acerca de las campañas de máximo rendimiento", consultada en noviembre de 2026) define Performance Max como un tipo de campaña basado en objetivos. Desde una sola campaña te da acceso a todo el inventario de Google Ads: YouTube, Display, Búsqueda, Discover, Gmail y Maps. En la versión en español de la plataforma la vas a encontrar como **campaña de máximo rendimiento**.
+Funciona así: tú pones los insumos y la IA de Google decide dónde, a quién y con qué anuncio aparecer. Los insumos son textos, imágenes, videos, feed de productos, señales de audiencia, presupuesto y meta de puja. Según la misma fuente, Performance Max está pensada para **complementar** tus campañas de Búsqueda por palabras clave, no para sustituirlas.
+En la página "Crear una campaña de máximo rendimiento" (Ayuda de Google Ads, consultada en 2026), Google la recomienda en dos casos: cuando quieres llegar a todos sus canales con una sola campaña y cuando buscas alcance y valor de conversión adicionales a lo que ya te dan tus campañas de Búsqueda. Además deja claro algo importante: puedes crearla sin seguimiento de conversiones, pero el gasto de la campaña puede quedar limitado. Dicho de otra forma: sin medición, Performance Max no sabe hacia dónde ir.
+## Qué controlas en las campañas PMax (y qué no)
+La crítica de siempre era que funcionaba como una "caja negra". En 2025 eso cambió bastante, según los anuncios oficiales de Google:
+- **Informe de rendimiento por canal:** ves cómo se reparten los resultados entre Búsqueda, YouTube, Display y los demás canales, con columnas de retorno y segmentación (Ayuda de Google Ads, "Lo más destacado de Google Ads en 2025").
+- **Informe completo de términos de búsqueda:** el mismo nivel de detalle que en Búsqueda y Shopping estándar (misma fuente, 2025).
+- **Palabras clave negativas a nivel de campaña.** Desde agosto de 2025 también puedes aplicar listas de negativas a Performance Max (Ayuda de Google Ads, anuncio del 7 de agosto de 2025).
+- **Temas de búsqueda:** el límite subió de 25 a 50 por grupo de recursos (misma fuente, 2025).
+- **Exclusiones de marca**, para que la campaña no se quede con las búsquedas de tu propio nombre, y **objetivo de adquisición de clientes nuevos** (Google, "Answering Your Top Questions About Performance Max", Accelerate with Google, 2026).
+Fíjate en un detalle: según la guía de idoneidad de marca de la Ayuda de Google Ads (consultada en 2026), las negativas de Performance Max solo aplican al inventario de Búsqueda y Shopping. No controlan dónde sale tu video en YouTube ni tu banner en Display.
+!tabla Lo que sí controlas|Lo que decide Google||Meta de conversión y estrategia de puja (CPA o ROAS objetivo)|En qué canal aparece cada anuncio||Presupuesto diario|Qué combinación de recursos muestra||Recursos, feed de productos y URL finales|A qué persona exacta le muestra el anuncio||Negativas, exclusiones de marca y temas de búsqueda|Cuánto paga en cada subasta||Señales y exclusiones de audiencia|Cómo reparte el gasto entre canales
+## ¿Cuándo conviene usar Performance Max?
+Performance Max funciona bien cuando tiene tres cosas: conversiones bien medidas, volumen suficiente para aprender y buen material creativo.
+### Ecommerce con catálogo y feed sano
+Aquí es donde da sus mejores resultados. Con Merchant Center bien configurado, la campaña usa tu feed para crear anuncios de producto en todos los canales.
+### Negocios con ubicación física
+Google tiene una modalidad de Performance Max para objetivos de tienda. Está enfocada en visitas y metas fuera de línea, y aparece en Maps, Búsqueda, YouTube, Gmail y Display (Ayuda de Google Ads, consultada en 2026). Le puede servir a un hotel boutique en San Miguel de Allende o a una cadena de ópticas, siempre que tengan su Perfil de Negocio vinculado y las ubicaciones aprobadas.
+### Servicios con CRM conectado
+Una clínica dental en Celaya o una inmobiliaria en Querétaro pueden usarla, pero solo si la campaña aprende de **clientes reales** y no de formularios llenados. Para eso tienes que importar a Google Ads las ventas que de verdad se cerraron en tu CRM. Si quieres ver cómo se arma esa conexión, revisa [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+## ¿Cuándo no usar Performance Max?
+Aquí es donde veo que se pierde más dinero. No la lances si:
+- **Tu medición está rota.** Si cuentas como conversión un clic en WhatsApp, la IA te va a conseguir más clics. No más ventas.
+- **Tus leads no se filtran.** En servicios, si la campaña no recibe datos del CRM, premia la cantidad de formularios y no la calidad.
+- **Tu presupuesto apenas alcanza para Búsqueda.** Primero cubre las búsquedas de alta intención.
+- **Necesitas control fino por palabra clave.** A un despacho que solo quiere aparecer en "abogado laboral en León" le conviene más una campaña de Búsqueda.
+- **No tienes creativos.** Google reporta que los anunciantes que usan al menos un video en sus campañas de Performance Max obtuvieron en promedio un 12 % más de conversiones (Accelerate with Google, 2026). Sin video ni buenas imágenes, la campaña no rinde lo que podría.
+Si todavía no tienes claro si Google es tu canal, empieza por [Google Ads: el canal correcto](google-ads-el-canal-correcto.html).
+## Performance Max para ecommerce: lo que tiene que estar listo antes
+Para usar Performance Max con productos, tu cuenta de Google Ads tiene que estar vinculada a una cuenta de Merchant Center (Google Ads API, Google for Developers, 2026). Google también publica una guía de buenas prácticas para venta minorista con Performance Max. Ahí el feed es la base: si tu meta es vender en línea, a partir de él se crean y se muestran tus anuncios (Ayuda de Google Ads, consultada en 2026).
+Revisa esto antes de lanzar:
+- **Títulos del feed** con las palabras que usa la gente al buscar, y precios iguales a los de tu tienda.
+- **Valor de conversión real** enviado en cada compra. Así puedes pujar por ROAS y no solo por número de pedidos.
+- **Márgenes por producto.** Separa campañas solo si hay una razón de negocio. Google recomienda campañas separadas únicamente cuando necesitan metas, presupuestos u objetivos de ROAS o CPA distintos (Accelerate with Google, 2026).
+- **Si ya tienes Shopping estándar**, Google sugiere darle a Performance Max un presupuesto parecido al de tus campañas de Shopping para los mismos productos, para que el rendimiento no se vea afectado (Ayuda de Google Ads, consultada en 2026).
+Si tu tienda todavía no está lista para escalar, te puede servir [gestión de ecommerce](gestion-ecommerce.html) o leer [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+## ¿Cuánto presupuesto y cuántas conversiones necesita?
+Google no publica un presupuesto mínimo fijo para Performance Max. Al crear la campaña, el panel de presupuesto te muestra sugerencias (AdBacklog, 2026). Lo que importa es que tu presupuesto alcance para conseguir las conversiones que la IA necesita para aprender.
+Sobre el volumen tampoco hay un número oficial, y las fuentes de la industria no coinciden. El estudio State of Performance Max 2025 de Smarter Ecommerce habla de un mínimo de 30 conversiones al mes, idealmente más de 60 (citado por Risely Digital, 2026). El tiempo de aprendizaje también varía según quién lo diga: [VERIFICAR: duración oficial actual del periodo de aprendizaje de Performance Max en la Ayuda de Google Ads; fuentes de terceros mencionan de 1 a 2 semanas y hasta 6 semanas].
+Mi regla práctica: **presupuesto mensual mínimo = tu costo por cliente objetivo × 30 conversiones.** Estos escenarios son ejemplos para que hagas tus cuentas, no tarifas:
+!tabla Escenario (ejemplo)|Costo por conversión objetivo|Conversiones al mes|Presupuesto mensual mínimo||Ecommerce de accesorios|250 MXN|30|7,500 MXN||Clínica estética (cita pagada)|600 MXN|30|18,000 MXN||Inmobiliaria (visita agendada)|1,500 MXN|30|45,000 MXN
+Si la cifra de la última columna es mayor que todo tu presupuesto de Google, Performance Max no debería ser tu primera campaña. Para saber cuánto tienes que vender para que eso sea rentable, usa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html). Para el panorama general de inversión, lee [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).
+## Cómo lanzar una campaña Performance Max paso a paso
+1. **Revisa tu medición.** Define una sola conversión principal: compra con valor, cliente calificado o cita confirmada.
+1. **Conecta tus fuentes.** Merchant Center si vendes productos, Perfil de Negocio si tienes ubicaciones, importación de conversiones desde tu CRM si vendes servicios.
+1. **Protege tu marca.** Aplica exclusiones de marca si quieres que Performance Max busque clientes nuevos y no se lleve el crédito de quien ya te buscaba por nombre.
+1. **Carga negativas desde el primer día.** Empleo, gratis, cursos y todo lo que no vendes.
+1. **Arma grupos de recursos por tema.** Incluye al menos un video propio, usa tus listas de clientes como señal y suma tus temas de búsqueda más rentables.
+1. **Empieza con una meta realista.** Usa Maximizar conversiones o Maximizar valor, y agrega CPA o ROAS objetivo cuando ya haya historial.
+1. **No cambies todo en las primeras semanas.** Si mueves presupuesto, puja y recursos al mismo tiempo, el aprendizaje vuelve a empezar.
+1. **Revisa cada semana** el informe por canal y los términos de búsqueda. Lo que no vende, va a negativas.
+## Cómo lo hago yo en Scala
+En las cuentas que manejo, Performance Max nunca es la primera campaña. Antes me aseguro de que Búsqueda capte la demanda y de que la medición diga la verdad.
+Lo que más veo cuando audito cuentas:
+- **Conversiones infladas.** En el panel la campaña se ve bien, pero el negocio no vende más.
+- **Marca canibalizada.** Performance Max reporta un ROAS espectacular porque se quedó con las búsquedas de gente que de todos modos iba a comprar.
+- **Un solo grupo de recursos para todo.** Los mismos textos para implantes y para limpieza dental. Así la IA no tiene cómo distinguir.
+Lo que mido: costo por cliente real (no por lead), ventas atribuidas comparadas con las ventas del CRM, reparto del gasto por canal y porcentaje de clientes nuevos. Una campaña es solo un instrumento. Mi trabajo es dirigir la orquesta completa, de los anuncios al CRM y a las finanzas, para que todo suene a ventas. Sin ventas no hay negocio.
+## ¿Te conviene Performance Max a ti?
+Depende de tu medición, tu volumen y tus márgenes, no de lo que te recomiende el panel. Si quieres que revise tu cuenta y te diga con números si Performance Max te va a traer más ventas o solo más gasto, [pide un diagnóstico](contacto.html) o conoce cómo trabajo como [experta en Google Ads](experta-google-ads.html). No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## Preguntas frecuentes
+### ¿Performance Max reemplaza a mis campañas de Búsqueda?
+No. Google la presenta como complemento (Ayuda de Google Ads, consultada en 2026). Búsqueda capta la demanda clara y Performance Max sale a buscar más.
+### ¿Puedo ver en qué búsquedas aparece mi campaña PMax?
+Sí. Desde 2025 todas las campañas Performance Max tienen informe de términos de búsqueda, también disponible por API (Ayuda de Google Ads, 2025).
+### ¿Puedo excluir YouTube o Display?
+No existe una exclusión de canal directa [VERIFICAR: si Google habilitó exclusiones de canal en Performance Max después de 2025]. Lo que sí puedes hacer es excluir ubicaciones a nivel de cuenta y usar el informe por canal para ajustar tus recursos.
+### ¿Sirve Performance Max para una clínica o consultorio?
+Puede servir si importas citas confirmadas o pacientes reales desde tu CRM. Si solo mides formularios, el riesgo de recibir leads de baja calidad es alto. Encuentras más contexto en [marketing médico](marketing-medico.html).
+### ¿Qué diferencia hay con AI Max para Búsqueda?
+AI Max se usa en campañas de Búsqueda. Comparte con Performance Max varios controles: negativas a nivel de campaña, lineamientos de texto, exclusiones de marca e informe de términos de búsqueda (Accelerate with Google, 2026). La diferencia es que Performance Max cubre además todos los canales de Google.

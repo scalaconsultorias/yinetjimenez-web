@@ -1,0 +1,144 @@
+TITULO: Kommo CRM para clínicas: deja de perder pacientes
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Kommo CRM para clínicas: arma tu embudo de ventas, ordena el WhatsApp de recepción y da seguimiento a cada paciente. Te muestro los pasos, empieza hoy.
+RESP: Kommo CRM para clínicas reúne en una sola bandeja los mensajes de WhatsApp, Instagram y Facebook. Crea una tarjeta por cada paciente y la mueve por un embudo de ventas: nuevo contacto, valoración agendada, asistió, tratamiento aceptado. Con tareas automáticas y recordatorios, ningún paciente se queda sin respuesta ni sin seguimiento.
+ALT: Médica atendiendo una llamada de un paciente mientras revisa su laptop
+FOTO: blog-medica-atencion-pacientes.jpg
+---
+Tu clínica invierte en anuncios, el teléfono de recepción se llena de mensajes y aun así la agenda tiene huecos. Ese es el problema que resuelve un **Kommo CRM para clínicas**. Los pacientes sí escriben. Lo que pasa es que nadie les contesta a tiempo, nadie sabe quién preguntó por el blanqueamiento hace dos semanas y nadie vuelve a escribirle a quien dijo "lo pienso y te aviso".
+En las cuentas que manejo lo veo siempre igual. La clínica cree que tiene un problema de publicidad y en realidad tiene un problema de seguimiento. El WhatsApp de la clínica vive en un celular, lo contesta quien esté libre, y los mensajes del viernes en la noche se pierden debajo de los del lunes.
+Al terminar este artículo vas a saber qué hace Kommo en una clínica y cómo armar tu embudo de ventas paso a paso. También vas a saber qué automatizar y qué medir para comprobar que estás recuperando pacientes.
+## ¿Por qué una clínica pierde pacientes por WhatsApp?
+Casi nunca es por mala atención. Es porque nadie diseñó el proceso. Estas son las fugas que más encuentro:
+- **Un solo celular para todo.** Lo contesta la recepcionista y, cuando sale a comer o termina su turno, nadie más lo ve.
+- **Sin dueño por conversación.** Si dos personas contestan, ninguna se siente responsable de dar seguimiento.
+- **Respuestas lentas.** El paciente que pregunta por un tratamiento suele preguntar en dos o tres clínicas a la vez. Gana la que responde primero y con claridad.
+- **Cero seguimiento a quien no agendó.** Quien preguntó el precio y no respondió queda olvidado, aunque ya mostró interés.
+- **No sabes de dónde viene cada paciente.** Sin ese dato no puedes saber si tus anuncios en Google o en Meta están trayendo pacientes o solo mensajes.
+Sin ventas no hay negocio, y en una clínica la venta empieza en ese primer mensaje. Si ese mensaje se pierde, el dinero que pagaste por el anuncio también se pierde.
+## ¿Qué hace Kommo CRM en una clínica?
+Kommo es un CRM construido alrededor de la mensajería. Para una clínica, eso significa que el WhatsApp deja de ser un chat suelto y se vuelve un sistema de seguimiento de pacientes.
+Lo que te da en la práctica:
+- **Bandeja única.** WhatsApp, Instagram y Facebook Messenger llegan al mismo lugar y varias personas los atienden con su propio usuario.
+- **Una tarjeta por paciente.** Cada conversación queda ligada a una ficha con nombre, tratamiento de interés, fuente y responsable.
+- **Embudos de ventas visuales.** Ves en columnas en qué etapa está cada paciente y arrastras la tarjeta cuando avanza.
+- **Automatizaciones por etapa.** Cuando una tarjeta entra a una etapa, Kommo puede enviar un mensaje, crear una tarea o asignar a una persona.
+- **Salesbot.** Un bot que responde preguntas básicas, pide datos y clasifica al paciente antes de que llegue con tu equipo.
+- **Reportes.** Muestran cuántos contactos entraron, cuántos avanzaron y dónde se atoran.
+!tabla Situación|WhatsApp en un celular|Con Kommo CRM||Quién responde|Quien tenga el teléfono|Responsable asignado por regla||Mensajes fuera de horario|Se acumulan sin respuesta|Bot de bienvenida y tarea para la mañana||Paciente que no agendó|Se olvida|Tarea de seguimiento con fecha||Origen del paciente|Se adivina|Campo de fuente en cada tarjeta||Supervisión del director|Revisar el celular|Tablero con etapas y números||Cambio de personal|El historial se va con el teléfono|El historial queda en el CRM
+Si quieres comparar opciones y presupuesto antes de decidir, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+## Cómo armar el embudo de ventas de tu clínica en Kommo
+Aquí está el trabajo de fondo. El CRM solo ordena lo que tú le digas, así que primero diseñas el proceso y después lo configuras. Si quieres la base teórica, en [embudo de ventas](embudo-de-ventas.html) explico la lógica general. Aquí vamos directo a la clínica.
+### Paso 1: Define las etapas con nombres que tu equipo entienda
+Una etapa es un momento real del paciente, no una etiqueta bonita. Este es el embudo base que uso como punto de partida:
+1. **Nuevo contacto:** escribió por primera vez.
+1. **Calificado:** ya sabemos qué tratamiento le interesa y si está en tu zona.
+1. **Valoración agendada:** tiene fecha y hora.
+1. **Asistió a valoración:** llegó a la cita.
+1. **Presupuesto entregado:** recibió el plan de tratamiento con precio.
+1. **Tratamiento aceptado:** pagó o firmó.
+1. **Perdido:** con motivo obligatorio (precio, distancia, no contestó, eligió otra clínica).
+Menos de cinco etapas te deja sin visibilidad. Más de nueve vuelve lento el trabajo de recepción.
+### Paso 2: Conecta tus canales
+Conecta el WhatsApp de la clínica, Instagram y Facebook. Para usar WhatsApp en un CRM necesitas la API oficial de WhatsApp Business, no la app normal del celular. Considera dos reglas de Meta:
+- Puedes escribir libremente dentro de las 24 horas posteriores al último mensaje del paciente.
+- Fuera de esa ventana necesitas plantillas aprobadas, y esos mensajes tienen costo. [VERIFICAR: tarifa vigente de Meta por mensaje de plantilla en tu país y la fecha de consulta]
+### Paso 3: Crea los campos que vas a necesitar para decidir
+Los campos que no se usan solo estorban. Para una clínica bastan estos:
+- Tratamiento de interés (lista cerrada, no texto libre).
+- Fuente: Google Ads, Meta Ads, orgánico, recomendación o paciente anterior.
+- Sucursal, si tienes más de una.
+- Fecha de valoración.
+- Valor estimado del tratamiento.
+- Motivo de pérdida.
+### Paso 4: Automatiza cada etapa
+Esta es la parte que convierte el embudo en un sistema que trabaja solo:
+- **Nuevo contacto:** mensaje de bienvenida inmediato con dos o tres preguntas para calificar y asignación automática a la persona de turno.
+- **Calificado sin cita a las 24 horas:** tarea para que recepción vuelva a escribir.
+- **Valoración agendada:** confirmación con dirección y un recordatorio el día anterior.
+- **Asistió sin presupuesto:** tarea para el coordinador clínico.
+- **Presupuesto entregado sin respuesta:** seguimiento a los 3 días y a los 7 días con un mensaje humano, no genérico.
+- **Perdido:** dentro de unos meses, un mensaje de reactivación según el motivo.
+Si quieres llevar esto más lejos con inteligencia artificial, lo explico en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+### Paso 5: Escribe las reglas del equipo
+El CRM no sustituye los acuerdos. Pon por escrito:
+- Quién atiende cada horario.
+- Cuál es la meta de tiempo de primera respuesta. Yo propongo pocos minutos en horario de atención.
+- Qué se responde por chat y qué se pasa a llamada.
+- Que ninguna tarjeta se queda sin tarea abierta.
+### Paso 6: Revisa números cada semana
+Quince minutos cada lunes con el tablero abierto. Si mucha gente se queda en "Calificado", el problema es la invitación a agendar. Si se queda en "Presupuesto entregado", el problema está en cómo se presenta el tratamiento o en el precio. Para eso te sirve [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html).
+## Seguimiento de pacientes: qué automatizar y qué dejar a una persona
+La automatización sirve para que nada se olvide, no para que el paciente hable con una máquina todo el tiempo. Mi regla es sencilla:
+**Automatiza:**
+- La bienvenida.
+- Las preguntas de calificación.
+- Las confirmaciones de cita.
+- Los recordatorios.
+- Las tareas internas.
+- Los mensajes de reactivación.
+**Deja a una persona:**
+- Dudas clínicas.
+- Explicación del plan de tratamiento.
+- Objeciones de precio.
+- Cualquier tema delicado de salud.
+El bot nunca debe dar diagnósticos ni recomendar tratamientos.
+Un punto importante es la privacidad. En el CRM vas a guardar datos personales y, a veces, datos de salud. Antes de configurar campos, define qué información sí se registra ahí y cuál se queda solo en el expediente clínico. Revisa también tu aviso de privacidad. [VERIFICAR: obligaciones vigentes sobre datos personales sensibles y de salud según el país de la clínica]
+Para retener al paciente después del tratamiento, crea un segundo embudo de recall: revisiones, limpiezas, controles y mantenimiento. Te dejo ideas en [cómo retener clientes](como-retener-clientes.html).
+## Ejemplos por tipo de clínica
+El embudo base se ajusta según el tratamiento. Estos son los ajustes más comunes:
+!tabla Tipo de clínica|Etapa donde más se pierde|Automatización clave||Clínica dental en Celaya|Presupuesto entregado (ortodoncia, implantes)|Seguimiento a 3 y 7 días con opciones de pago||Medicina estética en Querétaro|Calificado (preguntan precio y desaparecen)|Bot que pide zona y objetivo antes de dar rango de precio||Fisioterapia en León|Asistió, pero no regresa a sesiones|Embudo de paquetes con recordatorio por sesión||Oftalmología|Valoración agendada, pero no asiste|Confirmación y recordatorio el día anterior||Fertilidad o ginecología|Decisión larga, de semanas o meses|Contenido educativo programado y llamada del coordinador
+### Escenario: la clínica dental que "no tenía pacientes"
+Pensemos en una clínica dental en Celaya con anuncios activos y la queja de siempre: "los anuncios no funcionan". Al abrir los chats, el patrón típico es este:
+- Muchos mensajes preguntando el precio de ortodoncia.
+- Respuestas al día siguiente.
+- Ningún segundo mensaje a quien no contestó.
+La primera tarea no es cambiar el anuncio. Es armar el embudo, asignar responsable y crear las tareas de seguimiento. Después de eso sí tiene sentido evaluar la publicidad. Para saber cuántos pacientes necesitas al mes, revisa [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html).
+## ¿Cuánto cuesta Kommo y cuándo vale la pena?
+Kommo cobra por usuario y por plan, con pago mensual o anual. [VERIFICAR: precios por usuario de cada plan de Kommo publicados hoy en su página oficial, 28/11/2026] A eso súmale el costo de los mensajes de plantilla de WhatsApp y, si lo necesitas, la implementación.
+La pregunta útil no es cuánto cuesta, sino cuántos pacientes necesitas recuperar para pagarlo. Haz esta cuenta:
+1. Calcula el valor promedio de un tratamiento aceptado.
+1. Multiplícalo por tu porcentaje de pacientes que aceptan tratamiento.
+1. Divide el costo mensual total del CRM entre ese resultado.
+Eso te dice cuántos pacientes extra al mes cubren la herramienta. En clínicas con tratamientos de ticket medio o alto, ese número suele ser pequeño frente al volumen de mensajes que ya reciben.
+Si además pagas publicidad, cruza este cálculo con [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html). Para ver qué cambia en el costo de los anuncios, revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).
+Kommo vale la pena cuando cumples estas tres condiciones:
+- Recibes mensajes todos los días.
+- Más de una persona los contesta.
+- Inviertes en anuncios.
+Si recibes muy pocos mensajes a la semana, primero trabaja la atracción de pacientes.
+## Cómo lo hago yo en Scala
+Soy partner de Kommo y dirijo la implementación junto con la publicidad y las ventas. Si cada área toca su propia melodía, el paciente lo nota. Mi trabajo es dirigir la orquesta completa para que el anuncio, el mensaje de bienvenida y la recepción suenen como una sola clínica.
+**Mi proceso:**
+1. Leo conversaciones reales de WhatsApp antes de tocar el CRM. Ahí está el diagnóstico.
+1. Diseño el embudo con el director y con recepción, no solo con el director.
+1. Configuro canales, campos, automatizaciones y Salesbot.
+1. Capacito al equipo con casos de su propia clínica.
+1. Reviso el tablero con el dueño cada semana durante el arranque.
+**Errores frecuentes que veo en cuentas:**
+- Embudos copiados de una plantilla, con etapas que nadie usa.
+- Bots que hacen diez preguntas antes de dejar hablar con una persona.
+- Tarjetas sin responsable y sin tarea.
+- Campo de fuente vacío, por lo que nadie sabe qué anuncio trae pacientes.
+- Comprar el CRM y nunca mover las tarjetas.
+**Lo que mido:**
+- Tiempo de primera respuesta.
+- Porcentaje de contactos que agendan valoración.
+- Porcentaje de asistencia.
+- Porcentaje de tratamientos aceptados.
+- Costo por paciente que acepta tratamiento, separado por fuente.
+Con eso sabes dónde poner el siguiente peso. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## Da el siguiente paso
+Si tu clínica recibe mensajes todos los días y sientes que la agenda no lo refleja, empecemos por revisar dónde se están perdiendo los pacientes. En [marketing médico](marketing-medico.html) te explico cómo trabajo con clínicas y consultorios. Si prefieres que revisemos tu caso directamente, [pide un diagnóstico aquí](contacto.html).
+## Preguntas frecuentes
+### ¿Puedo seguir usando el número de WhatsApp que ya conocen mis pacientes?
+En general, sí. Para conectarlo a Kommo, ese número tiene que pasar a la API oficial de WhatsApp Business. Antes de migrar, revisa qué pasa con el historial de la app y si el número queda inhabilitado en el celular. [VERIFICAR: proceso vigente de migración de número de la app de WhatsApp Business a la API]
+### ¿Kommo sustituye mi software de expediente clínico?
+No. Kommo gestiona el contacto, la agenda comercial y el seguimiento de pacientes. El expediente clínico debe seguir en el sistema que uses para eso. Lo ideal es que los dos no dupliquen información sensible.
+### ¿Mi recepcionista va a poder usarlo sin conocimientos técnicos?
+Sí, si el embudo es simple y la capacitación usa casos reales de tu clínica. Lo que más ayuda es tener pocas etapas, campos con listas cerradas y una regla clara: ninguna tarjeta sin tarea.
+### ¿Sirve si tengo varias sucursales?
+Sí. Puedes manejar un campo de sucursal y asignar automáticamente cada paciente al equipo que corresponde, o crear un embudo por sucursal si los procesos son distintos. Para clínicas en varias ciudades del Bajío, este orden es lo que permite comparar resultados entre sedes.
+### ¿Cuánto tarda la implementación?
+Depende de cuántos canales, embudos e integraciones necesites. [VERIFICAR: tiempo promedio de implementación de Kommo en clínicas según la experiencia de Scala]

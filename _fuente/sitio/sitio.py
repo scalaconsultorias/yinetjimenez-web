@@ -270,6 +270,8 @@ FOTO_ART = {
  'caso-medica-impaciente': ('blog-medica-atencion-pacientes.jpg', 'Médica atendiendo una llamada de un paciente mientras revisa su laptop')}
 for _a in arts:
     if _a['slug'] not in FOTO_ART and os.path.exists(OUT + 'img/blog-' + _a['slug'] + '.jpg'): FOTO_ART[_a['slug']] = ('blog-' + _a['slug'] + '.jpg', _a.get('ALT', _a['TITULO']))
+    # sin foto propia: FOTO en la cabecera del .txt reutiliza una imagen que ya está en img/ (ALT debe describir esa imagen)
+    elif _a['slug'] not in FOTO_ART and _a.get('FOTO') and os.path.exists(OUT + 'img/' + _a['FOTO']): FOTO_ART[_a['slug']] = (_a['FOTO'], _a.get('ALT', _a['TITULO']))
 _DIM = {k: _Im.open(OUT + 'img/' + v[0]).size for k, v in FOTO_ART.items()}
 TINTE = {'ia-aplicada': '#6E3A24', 'herramientas': '#A8552E', 'google-ads': '#B5532B', 'meta-ads': '#D9785A', 'analisis-de-casos': '#8C4A2F', 'estrategias': '#C9963F', 'marketing-b2b': '#5E4636'}
 def portada(a, cls='fo', lazy=True):

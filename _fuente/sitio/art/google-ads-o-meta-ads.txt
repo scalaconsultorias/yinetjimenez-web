@@ -1,0 +1,70 @@
+TITULO: Google Ads o Meta Ads: cuál conviene según tu negocio
+CATEGORIA: Google Ads · Meta Ads
+FECHA: 28 de noviembre de 2026
+DESC: ¿Google Ads o Meta Ads? Te explico cuál conviene según tu rubro y ticket, con tabla por tipo de negocio y pasos para decidir. Pide tu diagnóstico.
+RESP: Google Ads conviene cuando la gente ya busca lo que vendes: urgencias, servicios profesionales, clínicas, B2B. Meta Ads conviene cuando tienes que despertar el deseo: viajes, bodas, inmobiliarias de preventa, moda y ecommerce visual. Si tu negocio factura más de 5.000 USD al mes, casi siempre conviene combinar ambos y medir el costo por cliente de cada uno.
+ALT: Equipo reunido alrededor de una computadora portátil revisando un trabajo
+FOTO: blog-claude-o-chatgpt-para-negocios.jpg
+---
+Tienes presupuesto para publicidad y una duda que te persigue desde hace meses: ¿Google Ads o Meta Ads? Un conocido te dice que en Facebook e Instagram "todo es más barato". Otro jura que lo único que vende es Google. Y tú sigues sin mover el dinero, o lo mueves a ciegas.
+Te lo digo directo: la mejor plataforma de publicidad no existe en abstracto. Existe la que encaja con cómo te compra tu cliente. Una clínica dental, un hotel boutique y un despacho contable no deberían anunciarse igual. Tampoco deberían medir lo mismo.
+Al terminar de leer vas a saber qué canal suele ir primero en tu rubro, cómo comparar las dos plataformas con un solo número (el costo por cliente) y qué pasos dar esta misma semana para decidir dónde anunciarte sin adivinar.
+## ¿Cuál es la diferencia real entre Google Ads y Meta Ads?
+La diferencia no está en el precio del clic. Está en **el momento de la persona** cuando ve tu anuncio.
+- **Google Ads trabaja sobre la demanda que ya existe.** Alguien escribe "dentista en Celaya" o "contador para persona moral en Querétaro". Tiene un problema y está buscando quién se lo resuelva. Tu anuncio aparece justo ahí. Además de la Búsqueda, Google Ads incluye YouTube, Maps, Gmail, la red de Display y campañas como Performance Max.
+- **Meta Ads crea demanda donde todavía no la hay.** La persona está viendo historias en Instagram o revisando Facebook. No buscaba nada. Tu anuncio la interrumpe y tiene que provocarle algo: curiosidad, deseo, urgencia. Meta Ads cubre Facebook, Instagram, Messenger y los anuncios que abren conversación en WhatsApp.
+Por eso la comparación "Google Ads vs Facebook Ads" suele estar mal planteada. No compiten por lo mismo: una plataforma **cosecha** y la otra **siembra**.
+Si quieres profundizar en cuándo Google es la apuesta correcta, ya lo expliqué en [cuándo Google Ads es el canal correcto para tu negocio](google-ads-el-canal-correcto.html). Aquí voy a la comparación por rubro.
+## Tabla comparativa: qué canal va primero en cada rubro
+Esta tabla resume lo que veo en las cuentas que manejo. Es un punto de partida, no una regla fija: tu mercado, tu ciudad y tu oferta pueden cambiar el orden.
+!tabla Rubro|Canal que suele ir primero|Por qué|Qué medir||Clínicas y consultorios (dental, ginecología, ortopedia)|**Google Ads**|El paciente busca especialista con nombre de ciudad. Hay intención clara. Meta entra para tratamientos estéticos o de deseo (blanqueamiento, armonización).|Costo por cita que **sí asistió**||Servicios de urgencia (cerrajería, plomería, veterinaria 24 h, grúas)|**Google Ads**|Nadie busca un cerrajero deslizando historias. Busca en Google y llama al primero confiable.|Costo por llamada atendida y cerrada||Despachos de abogados y contadores|**Google Ads**|El cliente busca un problema concreto ("despido injustificado", "declaración anual"). Meta sirve para autoridad y remarketing.|Costo por consulta pagada||Inmobiliarias y desarrollos|**Meta Ads** (preventa) / **Google Ads** (reventa y renta)|La preventa necesita mostrar el proyecto antes de que alguien lo busque. Quien ya busca "casa en venta en León" está en Google.|Costo por visita al desarrollo o al inmueble||Agencias de viajes y hoteles|**Meta Ads**|El viaje se decide por inspiración: fotos, video, temporada. Google captura a quien ya tiene destino y fechas.|Costo por reservación confirmada||Bodas y eventos|**Meta Ads**|Es una compra emocional y muy visual. La segmentación por intereses y etapa de vida (según lo que la plataforma permita hoy) ayuda a llegar antes que la competencia.|Costo por cotización con fecha definida||Ecommerce|**Meta Ads** para producto nuevo o visual / **Google Ads** (Shopping y Performance Max) para producto que ya se busca|Si nadie conoce tu producto, nadie lo va a buscar. Si es un producto conocido, Google te pone frente a quien está por comprar.|Retorno sobre inversión publicitaria y costo por cliente **nuevo**
+Un apunte para el sector salud: en México la publicidad de servicios médicos está regulada por COFEPRIS, y tanto Google como Meta tienen políticas propias para anuncios de salud. Antes de lanzar, revisa [VERIFICAR: requisitos vigentes de aviso o permiso de publicidad COFEPRIS según el tipo de servicio]. Si tienes una clínica, en [marketing médico](marketing-medico.html) te explico cómo lo trabajo.
+## ¿Qué plataforma es más barata para conseguir clientes?
+Aquí está el error más caro que veo: comparar **el costo por clic** o **el costo por mensaje**. Ese número engaña.
+En Meta los prospectos suelen llegar en mayor volumen, pero muchos están "tibios": preguntaron por curiosidad. En Google suelen llegar menos, pero con más intención. Lo único que importa es cuánto te cuesta **un cliente que paga**.
+Ejemplo con números redondos, inventados a propósito para ilustrar el cálculo (no son promedios de mercado):
+!tabla Concepto|Google Ads|Meta Ads||Inversión del mes|1.000 USD|1.000 USD||Prospectos recibidos|40|120||Costo por prospecto|25 USD|8,33 USD||Clientes cerrados|10|8||**Costo por cliente**|**100 USD**|**125 USD**
+Si solo miraras el costo por prospecto, Meta "ganaría" por mucho. Mirando el costo por cliente, en este ejemplo gana Google. En otro negocio el resultado puede ser al revés. Por eso no te puedo decir cuál es más barata sin ver tus números.
+Para saber cuánto puedes pagar por cliente sin perder dinero, usa la guía de [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html). Y si quieres rangos de inversión por plataforma, revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html) y [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+## Cómo decidir dónde anunciarte: 6 pasos para esta semana
+No necesitas una estrategia de 40 páginas. Necesitas responder seis cosas con honestidad.
+1. **Busca tu servicio como lo buscaría tu cliente.** Escribe en Google lo que vendes más tu ciudad. ¿Aparecen anuncios? ¿Competidores? Luego abre el Planificador de palabras clave de Google Ads y revisa si hay búsquedas suficientes en tu zona. Si casi nadie busca lo que vendes, Google no puede cosechar lo que no existe.
+1. **Define tu ticket y tu ciclo de decisión.** Un servicio de urgencia se decide en minutos. Un departamento o una boda, en meses. Entre más largo el ciclo, más pesa el remarketing y la presencia constante, donde Meta suele ser fuerte.
+1. **Evalúa qué tan visual es lo que vendes.** Si tu producto se vende con una foto o un video de 15 segundos (un hotel, un vestido, una cocina terminada), Meta tiene ventaja. Si tu servicio no se "ve" (una contabilidad, un juicio laboral), Google suele rendir mejor.
+1. **Revisa tu capacidad de respuesta.** Meta puede llenarte el WhatsApp en horas. Si nadie contesta rápido, quemas presupuesto. Antes de anunciarte, asegúrate de tener quién responda y un [embudo de ventas](embudo-de-ventas.html) claro.
+1. **Calcula tu costo por cliente máximo.** Con tu margen y tu ticket, define cuánto puedes pagar por un cliente nuevo. Ese número es el juez de cualquier plataforma.
+1. **Arranca con un canal y mide antes de abrir el segundo.** Ambas plataformas tienen una fase de aprendizaje en la que el rendimiento todavía no es estable. No juzgues una campaña en su primera semana, y no repartas un presupuesto chico entre dos canales: los diluyes a los dos.
+## ¿Cuándo conviene usar las dos plataformas juntas?
+Cuando tu negocio ya vende de forma constante y quieres crecer, la pregunta deja de ser "Google Ads o Meta Ads" y pasa a ser "cómo hacer que trabajen juntas". Estos son los escenarios que más uso.
+### Google captura, Meta recuerda
+La persona te encuentra en Google, entra a tu página y no agenda. Con Meta le vuelves a mostrar tu oferta en Instagram durante los días siguientes. Funciona muy bien en clínicas, despachos y servicios con ticket medio o alto. Lo explico paso a paso en [retargeting en Meta](retargeting-en-meta.html).
+### Meta siembra, Google cosecha
+Lanzas un desarrollo inmobiliario o un paquete de viaje en Meta. La gente lo ve, se queda con el nombre y días después lo busca en Google. Si no tienes una campaña de marca en Google, ese prospecto puede terminar en el anuncio de tu competencia.
+### Cada canal con su producto
+En ecommerce y en clínicas con varios tratamientos es común separar: los productos o servicios que la gente ya busca van a Google; los que hay que presentar, a Meta. Cada uno con su presupuesto y su meta de costo por cliente.
+## Errores que hacen que cualquier plataforma "no funcione"
+Muchas veces el problema no es el canal. Es lo que pasa antes y después del clic.
+- **Mandar todo el tráfico a la página de inicio.** Un anuncio de "implantes dentales" debe llevar a una página de implantes, con precio o rango y botón de agendar. Si tu sitio no está listo, revisa [páginas web y landing pages](paginas-web.html).
+- **No medir conversiones reales.** Si solo mides clics o "mensajes iniciados", la plataforma optimiza para eso. Google permite importar conversiones fuera de línea y Meta tiene la API de Conversiones: úsalas para enseñarles qué es una venta de verdad.
+- **No registrar de dónde vino cada cliente.** Sin un CRM, no sabes si la venta del martes vino de Google, de Meta o de una recomendación. Aquí te explico [cómo automatizar ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+- **Contestar tarde.** Un prospecto que espera horas una respuesta por WhatsApp probablemente ya le escribió a otro.
+- **Cambiar todo cada tres días.** Las campañas necesitan datos para estabilizarse. Mover presupuestos y anuncios sin criterio reinicia el aprendizaje.
+## Cómo lo hago yo en Scala
+En Scala yo dirijo publicidad, ventas, CRM y finanzas bajo una sola dirección. Es como dirigir una orquesta: Google Ads y Meta Ads son dos secciones distintas, y lo que importa es que suenen juntas y al ritmo de tus ventas, no que cada una toque a su volumen.
+Mi proceso, en corto:
+1. **Diagnóstico de números antes de tocar anuncios.** Ticket promedio, margen, tasa de cierre del equipo y costo por cliente máximo. Sin esto, cualquier campaña es una apuesta.
+1. **Elección del primer canal según el rubro y la búsqueda real.** Reviso volumen de búsqueda en tu ciudad y la competencia que ya se anuncia. Ahí decido si arrancamos en [Google Ads](experta-google-ads.html), en [Meta Ads](experta-meta-ads.html) o en ambos.
+1. **Conexión con el CRM.** Como partner de Kommo, conecto cada prospecto a su origen. Así sabemos qué canal trae clientes que pagan, no solo mensajes.
+1. **Revisión semanal con un solo tablero.** Inversión, prospectos, citas o visitas, ventas y costo por cliente por canal. Nada de veinte métricas que nadie lee.
+El error más frecuente que encuentro cuando reviso cuentas: campañas que "se ven bien" en la plataforma (muchos clics, muchos mensajes) y que nadie ha cruzado con las ventas reales. Sin ventas no hay negocio. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## ¿Quieres saber cuál te conviene a ti?
+Si ya vendes y quieres invertir en publicidad con números en la mano, puedo revisar tu caso: tu rubro, tu ciudad, tu ticket y lo que ya has probado. Te digo con qué canal arrancaría y qué costo por cliente deberías buscar. [Pide tu diagnóstico aquí](contacto.html) o conoce cómo trabajo como [experta en Google Ads](experta-google-ads.html) y como [experta en Meta Ads](experta-meta-ads.html).
+## Preguntas frecuentes
+### ¿Puedo empezar con poco presupuesto?
+Sí. Ambas plataformas te dejan fijar un presupuesto diario y pausar cuando quieras. Lo que no te recomiendo es dividir un presupuesto pequeño entre las dos: ninguna junta datos suficientes para optimizar. Empieza con una y abre la segunda cuando la primera tenga un costo por cliente estable.
+### ¿Los anuncios que abren WhatsApp son de Meta o de Google?
+Los anuncios que llevan a una conversación de WhatsApp se crean en Meta Ads y pueden aparecer en Facebook e Instagram. Son muy útiles para negocios que cierran por chat, siempre que tengas a alguien respondiendo rápido y un guion claro. Si quieres automatizar parte de esa atención, revisa cómo funciona un [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+### ¿Necesito página web para anunciarme?
+En Meta puedes empezar con formularios dentro de la plataforma o con conversaciones de WhatsApp. En Google, prácticamente siempre necesitas una página de destino, y su calidad influye en cuánto pagas y en cuántos prospectos conviertes. A mediano plazo, una buena landing mejora los resultados en las dos.
+### Ya probé y "no funcionó". ¿Cambio de plataforma?
+Antes de cambiar, revisa la configuración: qué se medía como conversión, a dónde llevaba el anuncio y qué pasaba con los prospectos después. Muchas veces el canal era el correcto y la ejecución no. Esta guía te ayuda a [evaluar una agencia o una cuenta de Google Ads](evaluar-agencias-google-ads.html) con criterios claros.
