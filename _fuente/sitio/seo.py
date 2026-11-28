@@ -884,7 +884,7 @@ def e_casotienda(p, d):
 <a href="https://sarahguilhem.com" target="_blank" rel="noopener">Ver sarahguilhem.com →</a></div></div>
 <div class="x-fl6">{fl}</div>
 <div class="x-cs2 x-inv"><figure class="rv"><img src="img/caso-brote-web.jpg" alt="Tienda online Brote: plantas y macetas en Montevideo" width="1280" height="529" loading="lazy" decoding="async"></figure>
-<div class="rv"><span class="tg">Brote · tienda de plantas, Montevideo</span><h3>Google y Meta trabajando juntos para vender.</h3><ul>{lb}</ul>
+<div class="rv"><span class="tg">Brote · tienda de plantas · Montevideo, Uruguay</span><h3>Google y Meta trabajando juntos para vender.</h3><ul>{lb}</ul>
 <a href="https://www.brote.uy" target="_blank" rel="noopener">Ver brote.uy →</a></div></div></section>'''
 
 EXTRA += '''
