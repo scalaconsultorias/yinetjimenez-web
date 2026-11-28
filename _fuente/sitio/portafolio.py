@@ -2,6 +2,11 @@
 # Regla de Yinet: marcas con su nombre y sin cifras de ventas; clínicas sin nombre (por rubro y ciudad), con resultados reales.
 # Se ejecuta después de ciudades.py y antes de mapa.py (usa top, pagina2, ic, b_cierre, svg, IC).
 from PIL import Image as _ImP
+_qs = open('../sitio/quien.py').read(); exec(_qs[_qs.index('FLAG = {'):_qs.index('\n}\n', _qs.index('FLAG = {')) + 3].replace('FLAG', '_PF_FLAG', 1))
+_PF_PAIS = {'mx': 'México', 'us': 'EE. UU.', 'ca': 'Canadá', 'uy': 'Uruguay'}
+def _pf_flag(p):
+    k = next(f for f in p['filtros'] if f in _PF_PAIS)
+    return f'<span class="pf-bd" role="img" aria-label="{_PF_PAIS[k]}" title="{_PF_PAIS[k]}">{_PF_FLAG[k]}</span>'
 
 IC.update({
  'mail': '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
@@ -70,7 +75,7 @@ PORTAFOLIO = [
   extra_link=('eventia.html', 'Ver Eventia con datos de muestra →')),
 
  dict(slug='auto-gatineau', nombre='Auto Gatineau', lugar='Gatineau, Canadá', icon='car', anonima=False,
-  img='caso-auto-gatineau.jpg', alt='Anuncio de Auto Gatineau con un Mazda3 de su inventario', tinte='#2F4A6B',
+  img='caso-auto-gatineau-h.jpg', alt='Anuncio de Auto Gatineau con un Mazda3 de su inventario', tinte='#2F4A6B',
   filtros=['publicidad', 'crm', 'ca'],
   rubro='Concesionario de autos',
   corto='Cada auto del inventario convertido en un anuncio que trae conversaciones.',
@@ -84,7 +89,7 @@ PORTAFOLIO = [
   tools=['Meta Ads', 'Catálogo de Meta', 'Google Sheets', 'Guiones de video']),
 
  dict(slug='shines-king', nombre="Shine's King Floor Polisher", lugar='Tampa, EE. UU.', icon='wrench', anonima=False,
-  img='caso-shines-king.jpg', alt="Equipo de Shine's King junto a su camioneta de trabajo", tinte='#3E5F8A',
+  img='caso-shines-king-h.jpg', alt="Equipo de Shine's King junto a su camioneta de trabajo", tinte='#3E5F8A',
   filtros=['publicidad', 'us'],
   rubro='Pulido de pisos',
   corto='Anuncios y reels que llenan la agenda de un equipo de pulido de pisos.',
@@ -98,7 +103,7 @@ PORTAFOLIO = [
   tools=['Meta Ads', 'Guiones de video', 'Instagram', 'Facebook']),
 
  dict(slug='veta-productora', nombre='Veta Productora', lugar='México', icon='qr', anonima=False,
-  img='web-ejemplo-invitaciones-digitales.jpg', alt='Invitaciones digitales de Veta Productora', tinte='#C9963F', url='https://davidrochephotography.mx',
+  img='web-ejemplo-invitaciones-digitales-h.jpg', alt='Invitaciones digitales de Veta Productora', tinte='#C9963F', url='https://davidrochephotography.mx',
   filtros=['web', 'ia', 'mx'],
   rubro='Invitaciones digitales',
   corto='Invitaciones con registro, pase QR y control de puerta.',
@@ -114,7 +119,7 @@ PORTAFOLIO = [
   tools=['HTML a medida', 'Netlify', 'Google Sheets', 'Apps Script', 'Correo automático']),
 
  dict(slug='gallo-travel', nombre='Gallo Travel', lugar='Miami, EE. UU.', icon='plane', anonima=False,
-  img='caso-gallo-travel.jpg', alt='Viajeros de Gallo Travel en San Agustín, Florida', tinte='#5E4636',
+  img='caso-gallo-travel-h.jpg', alt='Viajeros de Gallo Travel en San Agustín, Florida', tinte='#5E4636',
   filtros=['publicidad', 'us'],
   rubro='Agencia de viajes',
   corto='Publicidad y contenido para vender viajes que la CEO vive primero.',
@@ -129,7 +134,7 @@ PORTAFOLIO = [
   logro='Líder en viajes por carretera en Florida'),
 
  dict(slug='gallo-multiservices', nombre='Gallo Multiservices', lugar='Miami, EE. UU.', icon='truck', anonima=False,
-  img='caso-gallo-multiservices.jpg', alt='Anuncio del Mercadito de Gallo Multiservices para envíos a Cuba', tinte='#5E7F3A',
+  img='caso-gallo-multiservices-h.jpg', alt='Anuncio del Mercadito de Gallo Multiservices para envíos a Cuba', tinte='#5E7F3A',
   filtros=['publicidad', 'us'],
   rubro='Envíos y trámites',
   corto='Envíos a Cuba, vuelos, paquetería y trámites, cada servicio con su campaña.',
@@ -143,7 +148,7 @@ PORTAFOLIO = [
   tools=['Meta Ads', 'Facebook', 'Instagram', 'Diseño de anuncios']),
 
  dict(slug='luisana-afrodit', nombre='Luisana Afrodit Beauty Studio', lugar='México', icon='spark', anonima=False,
-  img='caso-afrodit.jpg', alt='Anuncio de micropigmentación de cejas y labios de Luisana Afrodit', tinte='#9C3B4A',
+  img='caso-afrodit-h.jpg', alt='Anuncio de micropigmentación de cejas y labios de Luisana Afrodit', tinte='#9C3B4A',
   filtros=['publicidad', 'mx'],
   rubro='Estudio de belleza',
   corto='Promociones de micropigmentación que se convierten en citas.',
@@ -199,7 +204,7 @@ PORTAFOLIO = [
   tools=['Meta Ads', 'Instagram', 'Diseño de anuncios']),
 
  dict(slug='mudanzas-dlujo', nombre="Mudanzas D'Lujo", lugar='Montevideo, Uruguay', icon='truck', anonima=False,
-  img='caso-mudanzas-dlujo.jpg', alt="Anuncio de Mudanzas D'Lujo: de tu depa viejo al nuevo", tinte='#1F3A7A',
+  img='caso-mudanzas-dlujo-h.jpg', alt="Anuncio de Mudanzas D'Lujo: de tu depa viejo al nuevo", tinte='#1F3A7A',
   filtros=['publicidad', 'uy'],
   rubro='Mudanzas',
   corto='Paquetes de mudanza con precio claro y anuncios que piden presupuesto.',
@@ -226,7 +231,7 @@ PORTAFOLIO = [
   tools=['Google Ads', 'Shopping', 'Meta Ads']),
 
  dict(slug='clinicas-dentales-montevideo', nombre='Red de 11 clínicas dentales', lugar='Uruguay', icon='tooth', anonima=True,
-  img='consultorio-dental.jpg', alt='Dentista atendiendo a un paciente', tinte='#B5532B',
+  img='consultorio-dental-h.jpg', alt='Dentista atendiendo a un paciente', tinte='#B5532B',
   filtros=['publicidad', 'salud', 'ia', 'uy'],
   corto='De la base de pacientes a anuncios que llenan la agenda.',
   reto='Pagar mucho por cada clic sin saber qué pacientes dejaban más.',
@@ -249,6 +254,9 @@ def _pf_dim(f):
 def _pf_titulo(p): return p['nombre'] if not p['anonima'] else f'{p["nombre"]} en {p["lugar"].split(",")[0]}'
 def _pf_rubro(p): return p.get('rubro') or ('Salud' if 'salud' in p['filtros'] else '')
 
+def _pf_cv(p):
+    w, h = _pf_dim(p['img']); return ' class="cv"' if 1.3 <= w / h <= 1.75 else ''
+
 def _pf_img(p, key='img', alt='alt', lazy=True):
     f = p[key]; w, h = _pf_dim(f)
     return f'<img src="img/{f}" alt="{p[alt]}" width="{w}" height="{h}"{" loading=\"lazy\"" if lazy else ""} decoding="async">'
@@ -256,7 +264,7 @@ def _pf_img(p, key='img', alt='alt', lazy=True):
 def pf_card(p, i=0):
     tags = ''.join(f'<span>{t}</span>' for t in p['tools'][:3])
     return (f'<a class="pf-c rv" href="{_pf_url(p)}" data-f="{" ".join(p["filtros"])}" style="--t:{p["tinte"]};--i:{i}">'
-            f'<figure>{_pf_img(p)}</figure><div class="bd"><small>{svg(p["icon"], "", "1.8")}{p["lugar"]}</small>'
+            f'<figure{_pf_cv(p)}>{_pf_img(p)}</figure><div class="bd"><small>{_pf_flag(p)}{p["lugar"]}</small>'
             f'<h3>{_pf_titulo(p)}</h3><p>{p["corto"]}</p><div class="pf-tg">{tags}</div><em>Ver ficha →</em></div></a>')
 
 PF_CSS = '''
@@ -277,6 +285,7 @@ PF_CSS = '''
 .pf-tg span{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
 .pf-c[hidden]{display:none}
 @media (min-width:621px) and (max-width:900px){.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}.pf-g.idx .pf-c:first-child figure{position:relative;min-height:300px;flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;object-fit:cover}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:28px}}
+.pf-ch button .pf-bd{min-height:0;padding:0;border:0;border-radius:3px;width:20px;height:14px;margin-right:7px;vertical-align:-2px}
 .pf-ch .pf-sep{flex-basis:100%;height:0}
 /* ficha */
 .pf-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
@@ -294,6 +303,7 @@ PF_CSS = '''
 .pf-num em{display:block;font-style:normal;font-size:13.5px;color:var(--gray);margin-top:4px}
 .pf-nota{margin:18px 0 0;font-size:13.5px;color:var(--gray);text-wrap:pretty}
 .pf-h{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:h}
+.pf-c figure.cv img,.pf-hero figure.cv img{object-fit:cover}.pf-bd{display:inline-flex;flex:0 0 auto;width:20px;height:14px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.08);vertical-align:-2px;margin-right:2px}.pf-bd svg{width:100%;height:100%;display:block}
 .pf-h.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-hero figure.pt{aspect-ratio:1/1}
 .pf-h .it{position:relative;counter-increment:h}
 .pf-h .it::after{content:counter(h,decimal-leading-zero);position:absolute;top:22px;right:24px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--gray);opacity:.7}
@@ -337,9 +347,9 @@ def pag_ficha(p, k):
     tit = _pf_titulo(p)
     sub = p['corto']
     chips = '<div class="pf-tg in d3" style="margin-top:22px">' + ''.join(f'<span>{t}</span>' for t in p['tools']) + '</div>'
-    x = top(f'{_pf_rubro(p) or "Portafolio"} · {p["lugar"].split(",")[0]}', tit, '', sub, extra=chips)
+    x = top(f'{_pf_flag(p)}{_pf_rubro(p) or "Portafolio"} · {p["lugar"].split(",")[0]}', tit, '', sub, extra=chips)
     # imagen + reto/solución
-    x += f'<section class="blk" style="padding-top:40px;--t:{p["tinte"]}"><div class="blk-w"><div class="pf-hero"><figure class="rv{" pt" if _pf_dim(p["img"])[1] > _pf_dim(p["img"])[0] else ""}">{_pf_img(p, lazy=False)}</figure><div class="pf-rs"><div class="bx rv"><small>El reto</small><p>{p["reto"]}</p></div><div class="bx rv"><small>Lo que hicimos</small><p>{p["solucion"]}</p></div>'
+    x += f'<section class="blk" style="padding-top:40px;--t:{p["tinte"]}"><div class="blk-w"><div class="pf-hero"><figure class="rv{" cv" if _pf_cv(p) else ""}">{_pf_img(p, lazy=False)}</figure><div class="pf-rs"><div class="bx rv"><small>El reto</small><p>{p["reto"]}</p></div><div class="bx rv"><small>Lo que hicimos</small><p>{p["solucion"]}</p></div>'
     if p.get('logro'): x += f'<span class="pf-logro rv">{svg("trend", "", "2")}{p["logro"]}</span>'
     lk = []
     if p.get('url'): lk.append(f'<a href="{p["url"]}" target="_blank" rel="noopener">Ver {p["url"].split("//")[1]} →</a>')
@@ -373,7 +383,7 @@ for k, p in enumerate(PORTAFOLIO):
 # página índice
 _pi = top('Portafolio', 'Empresas que dirijo.', 'Una ficha por cuenta.', 'Lo que hicimos en cada una, paso a paso. <b class="sb">Sin ventas no hay negocio.</b>', centro=True)
 _pi += '<section class="blk" style="padding-top:24px"><div class="blk-w"><div class="pf-ch chips">' + ''.join(
-    ('<i class="pf-sep"></i>' if k == '|' else f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>') for k, t in PF_FILTROS) + '</div><div class="pf-g idx">' + ''.join(pf_card(p, i) for i, p in enumerate(PORTAFOLIO)) + '</div></div></section>'
+    ('<i class="pf-sep"></i>' if k == '|' else f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{(f'<span class="pf-bd" aria-hidden="true">{_PF_FLAG[k]}</span>' if k in _PF_PAIS else "")}{t}</button>') for k, t in PF_FILTROS) + '</div><div class="pf-g idx">' + ''.join(pf_card(p, i) for i, p in enumerate(PORTAFOLIO)) + '</div></div></section>'
 _pi += '<section class="blk alt tech"><div class="blk-w"><div class="pf-num">' + ''.join(f'<div class="rv">{_pf_num(v)}<span>{t}</span><em>{e}</em></div>' for v, t, e in [
     ('12,3x', 'retorno en un mes', 'clínica estética en Miami'), ('6', 'países con empresas que dirijo', 'Canadá, EE. UU., España, México, Uruguay y Cuba'), ('+10', 'años en publicidad y ventas', 'agencias y consultora propia')]) + '</div></div></section>'
 _pi += b_cierre(None, None)
