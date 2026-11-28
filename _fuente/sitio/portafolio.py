@@ -346,7 +346,7 @@ PF_CSS = '''
 .pf-c{border-top:4px solid var(--t) !important;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--rule);border-radius:26px;overflow:hidden;transition:translate .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
 .pf-c:hover{translate:0 -6px;box-shadow:0 24px 50px -24px rgba(60,30,15,.35)}
 .pf-c figure{margin:0;aspect-ratio:3/2;background:linear-gradient(160deg,#fff,color-mix(in srgb,var(--t) 16%,#fff));display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--rule)}
-.pf-c figure img{width:100%;height:100%;object-fit:contain;transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+.pf-c figure img{width:100%;height:100%;object-fit:cover;transition:scale .8s cubic-bezier(.2,.7,.2,1)}
 .pf-c:hover figure img{scale:1.04}
 .pf-c .bd{background:linear-gradient(180deg,color-mix(in srgb,var(--t) 7%,#fff),#fff 70%);padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .pf-c small{display:inline-flex;align-items:center;gap:7px;font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2)}
@@ -357,7 +357,7 @@ PF_CSS = '''
 .pf-tg{display:flex;flex-wrap:wrap;gap:6px}
 .pf-tg span{font-size:12.5px;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--t) 13%,#fff);color:color-mix(in srgb,var(--t) 80%,#000)}
 .pf-c[hidden]{display:none}
-@media (min-width:621px){.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}.pf-g.idx .pf-c:first-child figure{position:relative;flex:0 0 58%;aspect-ratio:auto;min-height:300px;align-self:stretch;border-bottom:0;border-right:1px solid var(--rule);background:linear-gradient(180deg,#BC6341,#C67A56)}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:28px}}
+@media (min-width:621px){.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}.pf-g.idx .pf-c:first-child figure{position:relative;flex:0 0 58%;aspect-ratio:auto;min-height:300px;align-self:stretch;border-bottom:0;border-right:1px solid var(--rule);}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:28px}}
 .pf-ch button .pf-bd{min-height:0;padding:0;border:0;border-radius:3px;width:20px;height:14px;margin-right:7px;vertical-align:-2px}
 .pf-ch .pf-sep{flex-basis:100%;height:0}
 /* ficha */
