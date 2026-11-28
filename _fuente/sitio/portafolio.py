@@ -148,6 +148,34 @@ PORTAFOLIO = [
   flujo=[('mega', 'Anuncio'), ('msg', 'Consulta'), ('store', 'Servicio'), ('truck', 'Envío')],
   tools=['Meta Ads', 'Facebook', 'Instagram', 'Diseño de anuncios']),
 
+ dict(slug='arme-su-viaje', nombre='Arme su Viaje', lugar='Mérida, México', icon='plane', anonima=False,
+  img='caso-arme-su-viaje-h.jpg', alt='Anuncio de Arme su Viaje: vuelos de Mérida a La Habana', tinte='#1F4E8C',
+  filtros=['publicidad', 'mx'],
+  rubro='Agencia de viajes',
+  corto='Vuelos desde Mérida a Cuba, Monterrey y Cancún, cada ruta con su anuncio.',
+  reto='Competir por precio con aerolíneas y buscadores de vuelos.',
+  solucion='Anuncios por ruta, con el precio desde y un botón para cotizar con un agente.',
+  hechos=[('plane', 'Una campaña por ruta', 'La Habana, Monterrey, Cancún y la oferta nacional, cada una con su anuncio.'),
+          ('layout', 'Cada formato a medida', 'Versiones para feed, historias y horizontal en cada pieza.'),
+          ('users', 'Agentes para Cuba', 'Campaña para sumar agentes que venden desde Mérida.'),
+          ('msg', 'Cotizar en un mensaje', 'Del anuncio a la conversación con la agencia.')],
+  flujo=[('mega', 'Anuncio'), ('msg', 'Cotización'), ('dollar', 'Reserva'), ('plane', 'Vuelo')],
+  tools=['Meta Ads', 'Diseño de anuncios', 'Manual de marca']),
+
+ dict(slug='preggoland-mamas', nombre='Preggoland Mamas', lugar='Tampa, EE. UU.', icon='camera', anonima=False,
+  img='caso-preggoland-h.jpg', alt='Sesión de fotos de embarazo de Preggoland Mamas en la playa', tinte='#3B6FA8',
+  filtros=['publicidad', 'us'],
+  rubro='Ultrasonido 3D/4D y fotos',
+  corto='Reels por semana de embarazo para llenar la agenda de ultrasonidos y sesiones.',
+  reto='Mamás que no saben cuándo es el mejor momento para ver a su bebé.',
+  solucion='Un reel para cada etapa del embarazo, en inglés y en español, con su llamada a agendar.',
+  hechos=[('video', 'Reels por etapa', 'De 7 a 39 semanas: qué se puede ver en cada momento.'),
+          ('mic', 'Inglés y español', 'Guiones bilingües para el público de Tampa.'),
+          ('camera', 'Fotos de embarazo', 'Sesiones al aire libre y de recién nacido.'),
+          ('cal', 'Agendar en un toque', 'Cada video termina con una invitación a reservar.')],
+  flujo=[('video', 'Reel'), ('mega', 'Anuncio'), ('msg', 'Mensaje'), ('cal', 'Sesión')],
+  tools=['Meta Ads', 'Guiones de video', 'Instagram']),
+
  dict(slug='luisana-afrodit', nombre='Luisana Afrodit Beauty Studio', lugar='Mérida, México', icon='spark', anonima=False,
   img='caso-afrodit-h.jpg', alt='Anuncio de micropigmentación de cejas y labios de Luisana Afrodit', tinte='#9C3B4A',
   filtros=['publicidad', 'mx'],
@@ -256,7 +284,7 @@ def _pf_titulo(p): return p['nombre'] if not p['anonima'] else f'{p["nombre"]} e
 def _pf_rubro(p): return p.get('rubro') or ('Salud' if 'salud' in p['filtros'] else '')
 
 def _pf_cv(p):
-    w, h = _pf_dim(p['img']); return ' class="cv"' if 1.3 <= w / h <= 1.75 else ''
+    w, h = _pf_dim(p['img']); return ' class="cv"' if 1.3 <= w / h <= 2 else ''
 
 def _pf_img(p, key='img', alt='alt', lazy=True):
     f = p[key]; w, h = _pf_dim(f)
@@ -285,7 +313,7 @@ PF_CSS = '''
 .pf-tg{display:flex;flex-wrap:wrap;gap:6px}
 .pf-tg span{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
 .pf-c[hidden]{display:none}
-@media (min-width:621px) and (max-width:900px){.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}.pf-g.idx .pf-c:first-child figure{position:relative;min-height:300px;flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;object-fit:cover}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:28px}}
+@media (min-width:621px){.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}.pf-g.idx .pf-c:first-child figure{position:relative;min-height:300px;flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;object-fit:cover}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:28px}}
 .pf-ch button .pf-bd{min-height:0;padding:0;border:0;border-radius:3px;width:20px;height:14px;margin-right:7px;vertical-align:-2px}
 .pf-ch .pf-sep{flex-basis:100%;height:0}
 /* ficha */
