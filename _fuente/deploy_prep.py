@@ -12,6 +12,7 @@ pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html
 import sys; sys.path.insert(0,'sitio/seo_final'); import seo_pass
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
+shutil.copy('sitio/envio/enviar-scala.php', DST+'/enviar-scala.php')  # formularios de scalaconsultorias.com (Cloudflare)
 shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
 shutil.copy('sitio/google03cc6525c56789e5.html', DST+'/google03cc6525c56789e5.html')  # verificación de Search Console: no borrar
 for _n in ('32','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
