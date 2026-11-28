@@ -880,7 +880,7 @@ def e_casotienda(p, d):
     lb = ''.join(f'<li>{S(i)}<span>{t}</span></li>' for i, t in hb)
     return f'''<section class="scr"><p class="eye rv">Casos reales</p><h2 class="rv">Tiendas en Uruguay.<br><span class="gt">De punta a punta.</span></h2>
 <div class="x-cs2"><figure class="rv"><img src="img/caso-tienda-moda.jpg" alt="Tienda online Sarah Guilhem: vestidos, camisas y cardigans" width="1280" height="699" loading="lazy" decoding="async"></figure>
-<div class="rv"><span class="tg">Sarah Guilhem · moda femenina</span><h3>Publicidad, tienda y recompra bajo una sola dirección.</h3><ul>{li}</ul>
+<div class="rv"><span class="tg">Sarah Guilhem · moda femenina · Montevideo, Uruguay</span><h3>Publicidad, tienda y recompra bajo una sola dirección.</h3><ul>{li}</ul>
 <a href="https://sarahguilhem.com" target="_blank" rel="noopener">Ver sarahguilhem.com →</a></div></div>
 <div class="x-fl6">{fl}</div>
 <div class="x-cs2 x-inv"><figure class="rv"><img src="img/caso-brote-web.jpg" alt="Tienda online Brote: plantas y macetas en Montevideo" width="1280" height="529" loading="lazy" decoding="async"></figure>

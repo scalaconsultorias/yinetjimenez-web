@@ -234,7 +234,7 @@ PORTAFOLIO = [
   flujo=[('mega', 'Anuncio'), ('msg', 'Mensaje'), ('cal', 'Cita'), ('spark', 'Resultado')],
   tools=['Meta Ads', 'Instagram', 'Diseño de anuncios']),
 
- dict(slug='sarah-guilhem', nombre='Sarah Guilhem', lugar='Uruguay', icon='bag', anonima=False,
+ dict(slug='sarah-guilhem', nombre='Sarah Guilhem', lugar='Montevideo, Uruguay', icon='bag', anonima=False,
   img='pf-sarah-guilhem.jpg', alt='Vestidos de la tienda online Sarah Guilhem', tinte='#D9785A', url='https://sarahguilhem.com',
   filtros=['publicidad', 'ecommerce', 'web', 'uy'],
   rubro='Moda femenina',
