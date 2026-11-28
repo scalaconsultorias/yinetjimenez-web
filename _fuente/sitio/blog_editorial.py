@@ -415,6 +415,35 @@ def _afin(a, b):
     if _CIU.search(b['slug']) and not _CIU.search(a['slug']): sc -= 6
     return sc
 
+
+_AUTO = [('Gallo Travel','portafolio-gallo-travel.html'),('Eventia','portafolio-eventia.html'),('embudo de ventas','embudo-de-ventas.html'),('proceso de ventas','proceso-de-ventas.html'),
+ ('plan de marketing','plan-de-marketing.html'),('Perfil de Negocio','como-publicar-mi-negocio-en-google.html'),('ROAS','cuanto-vender-para-que-la-publicidad-sea-rentable.html'),
+ ('Google Ads','experta-google-ads.html'),('Meta Ads','experta-meta-ads.html'),('Kommo','cuanto-cuesta-un-crm.html'),('CRM','cuanto-cuesta-un-crm.html'),
+ ('agentes de IA','agentes-de-ia-para-empresas.html'),('página web','cuanto-cuesta-una-pagina-web.html'),('tienda online','cuanto-cuesta-una-tienda-online.html'),
+ ('Claude','que-es-claude-para-empresas.html'),('calcular el precio','como-calcular-el-precio-de-un-servicio.html')]
+def autoenlaces(h, slug):
+    w = len(re.sub(r'<[^>]+>', ' ', h).split())
+    falta = min(6, max(0, -(-3 * w // 1000) - len(re.findall(r'href="(?!https?:|#)[a-z0-9-]+\.html', h))))
+    if not falta: return h
+    hechos = set(re.findall(r'href="([a-z0-9-]+\.html)', h)) | {slug + '.html'}
+    partes = re.split(r'(<[^>]+>)', h); pila = []
+    for i, p in enumerate(partes):
+        if not falta: break
+        if p.startswith('<'):
+            m = re.match(r'<(/?)([a-z0-9]+)', p)
+            if m and m.group(2) in ('a', 'h2', 'h3', 'figcaption', 'table', 'summary', 'aside', 'button', 'script', 'style'):
+                if m.group(1): pila and pila.pop()
+                elif not p.endswith('/>'): pila.append(m.group(2))
+            continue
+        if pila or not p.strip(): continue
+        for frase, url in _AUTO:
+            if url in hechos: continue
+            mm = re.search(r'(?<![\wáéíóúñ])' + re.escape(frase) + r'(?![\wáéíóúñ])', p)
+            if mm:
+                p = p[:mm.start()] + f'<a href="{url}">{frase}</a>' + p[mm.end():]; hechos.add(url); falta -= 1
+                partes[i] = p; break
+    return ''.join(partes)
+
 def articulo_ed(a):
     c0 = CAT_SLUG[cats(a)[-1]]
     href, nom = SERV_REL['meta-ads' if 'Meta Ads' in cats(a) else c0]
@@ -422,6 +451,7 @@ def articulo_ed(a):
     pre, faqs = faq_de(a['body'])
     cuerpo_h, idx = md_ed(pre)
     cuerpo_h, rec, por_sec = recursos(cuerpo_h)
+    cuerpo_h = autoenlaces(cuerpo_h, a['slug'])
     cuerpo_h = con_banners(semaforo(partir_parrafos(cuerpo_h)), c0 if c0 in GANCHO else 'estrategias', href, nom)
     f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
     top_h = (f'<div class="ed-prog" aria-hidden="true"></div><header class="ed-top"><a class="ed-k" href="blog.html?cat={c0}">{" · ".join(cats(a))}</a>'

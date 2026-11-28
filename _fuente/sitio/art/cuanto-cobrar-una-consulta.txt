@@ -1,7 +1,7 @@
 TITULO: Cuánto cobrar una consulta: cálculo para tu consultorio
 CATEGORIA: Herramientas
 FECHA: 28 de noviembre de 2026
-DESC: Calcula cuánto cobrar una consulta con tus números: horas vendidas, gastos fijos, material, honorarios, IVA y comisiones. Ejemplos en pesos y calculadora gratis.
+DESC: Calcula cuánto cobrar una consulta con tus números: horas vendidas, gastos fijos, material, honorarios, IVA y comisiones. Con ejemplos y calculadora gratis.
 RESP: Para saber cuánto cobrar una consulta divide tus gastos fijos del mes entre las horas que de verdad vendes, suma el material de cada hora y divide el resultado entre lo que queda después de honorarios, impuestos, comisión y ganancia. En México una consulta privada va de $400 a $1 200, pero tu precio sale de tu agenda.
 ALT: Médico atendiendo a una paciente en su consultorio
 ---
