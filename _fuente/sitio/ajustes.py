@@ -4,9 +4,9 @@ YT = 'https://www.youtube.com/@yinet.jimenez'
 def arreglar_pie(t):
     t = t.replace('<a href="#" aria-label="YouTube" title="YouTube">', f'<a href="{YT}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">')
     t = t.replace('<a href="#">Aviso de privacidad</a>', '<a href="politica-de-privacidad.html">Aviso de privacidad</a>')
-    t = t.replace('<a href="#">Términos y condiciones</a>', '<a href="aviso-legal.html#condiciones">Términos y condiciones</a>')
+    t = t.replace('<a href="#">Términos y condiciones</a>', '<a href="terminos-y-condiciones.html">Términos y condiciones</a>')
     t = t.replace('<a href="#">Política de cookies</a>', '<a href="politica-de-cookies.html">Política de cookies</a>')
-    t = t.replace('<a href="#">Aviso legal</a>', '<a href="aviso-legal.html">Aviso legal</a><a href="mapa.html">Mapa del sitio</a>')
+    t = t.replace('<a href="#">Aviso legal</a>', '<a href="aviso-legal.html">Aviso legal</a><a href="mapa-del-sitio.html">Mapa del sitio</a>')
     t = t.replace('<ul><li>contacto@scalaconsultorias.com</li></ul>', '<ul><li><a href="mailto:contacto@scalaconsultorias.com">contacto@scalaconsultorias.com</a></li><li><a href="contacto.html">Escríbeme</a></li><li><a href="blog.html">Blog</a></li><li><a href="newsletter.html">Newsletter Más Estrategia</a></li><li><a href="comunidad.html">Comunidad</a></li></ul>')
     return t
 pie = arreglar_pie(pie)

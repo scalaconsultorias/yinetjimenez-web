@@ -1,31 +1,27 @@
 TITULO: Política de cookies
 CATEGORIA: Legal
-FECHA: Última actualización: 12 de abril de 2025
-DESC: Qué cookies usa este sitio, para qué sirven y cómo puedes gestionarlas o desactivarlas.
+FECHA: Última actualización: 28 de noviembre de 2026
+DESC: Qué cookies y tecnologías similares usa yinetjimenez.com, para qué sirven y cómo puedes gestionarlas o desactivarlas.
 VIEJA: /politica-de-cookies/
 ---
-## 1. ¿Qué son las cookies?
-Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo cuando navegas por un sitio web. Sirven para recordar información sobre tu visita (como preferencias de idioma, inicio de sesión, análisis de uso del sitio, etc.) y mejorar tu experiencia de navegación.
-Este sitio web utiliza cookies propias y de terceros para fines analíticos, funcionales y publicitarios. Algunas cookies son esenciales para el funcionamiento del sitio; otras nos ayudan a comprender cómo lo usas para mejorar nuestros servicios.
-## 2. ¿Qué tipos de cookies usamos?
-### a) Según su finalidad
-- **Cookies técnicas:** necesarias para que el sitio funcione correctamente (por ejemplo, guardar tu sesión o preferencias).
-- **Cookies de análisis o rendimiento:** nos permiten conocer el comportamiento de navegación en el sitio y mejorar la experiencia.
-- **Cookies de personalización:** permiten recordar tus preferencias (idioma, país, dispositivo, etc.).
-- **Cookies publicitarias:** permiten mostrarte anuncios relevantes, incluso en otros sitios, basados en tu navegación.
-### b) Según su origen
-- **Cookies propias:** gestionadas directamente por Yinet Jiménez.
-- **Cookies de terceros:** gestionadas por servicios externos como Google, Meta, Hotmart u otros.
-## 3. Cookies utilizadas en este sitio
-!tabla Cookie|Tipo|Finalidad|Duración|Proveedor||_ga, _gid|Análisis|Analiza el comportamiento de navegación con Google Analytics|1 a 2 años|Google||_fbp|Publicitaria|Publicidad personalizada en Facebook e Instagram|3 meses|Meta||PHPSESSID|Técnica|Mantiene la sesión del usuario|Sesión|Propia||viewed_cookie_policy|Técnica|Guarda tu consentimiento sobre el uso de cookies|11 meses|Propia||Cookies de Hotmart|Técnica y marketing|Gestionan acceso, pagos y analítica si accedes a nuestros productos allí|Variable|Hotmart
-Esta lista se actualiza regularmente. Puede variar si se incorporan nuevos servicios o herramientas.
-## 4. ¿Cómo puedes gestionar o desactivar las cookies?
-Puedes configurar tu navegador para aceptar, rechazar o eliminar cookies. Ten en cuenta que bloquear algunas cookies puede afectar el funcionamiento del sitio.
-Enlaces útiles para gestionar cookies según tu navegador:
+Esta política explica qué cookies y tecnologías similares usa yinetjimenez.com. Complementa el [aviso de privacidad](politica-de-privacidad.html).
+## 1. Qué son las cookies
+Las cookies son pequeños archivos que un sitio guarda en tu navegador para recordar información de tu visita. Hay tecnologías parecidas, como el almacenamiento local del navegador o los píxeles de medición, que cumplen funciones similares.
+## 2. Qué usa este sitio hoy
+Esta web está hecha para cargar rápido y recoger lo mínimo. **Hoy no instala cookies de análisis ni de publicidad.** Esto es lo que funciona al visitarla:
+!tabla Tecnología|Tipo|Para qué sirve|Duración|Proveedor||Conexión segura y servidor|Técnica|Entregar las páginas de forma segura y protegerlas de abusos|Sesión|Hostinger (alojamiento)||Tipografías web|Técnica|Mostrar los textos con sus fuentes; tu navegador pide los archivos a Google Fonts, que recibe tu dirección IP|No guarda cookies|Google||Formularios|Técnica|Enviar tu solicitud o suscripción a mi correo de trabajo|Solo al enviar|Propia
+Si llegas desde un anuncio, la dirección de la página puede incluir parámetros de campaña (como utm_campaign o gclid). Cuando envías un formulario, esos parámetros viajan con tu solicitud para saber qué anuncio te trajo. No se guardan en tu navegador.
+## 3. Herramientas que podría activar más adelante
+Para medir y mejorar mis campañas, en el futuro puedo activar herramientas como:
+- **Google Analytics y Google Ads** (cookies _ga, _gid, _gcl_au): miden visitas y conversiones de forma estadística.
+- **Píxel de Meta** (cookie _fbp): mide los resultados de los anuncios en Facebook e Instagram.
+Si las activo, actualizaré esta tabla y te pediré tu consentimiento con un aviso visible antes de instalarlas cuando la ley lo exija.
+## 4. Cómo gestionar o borrar las cookies
+Puedes configurar tu navegador para bloquear o borrar cookies en cualquier momento. Bloquear las técnicas puede hacer que algunas partes del sitio no funcionen bien.
 - [Google Chrome](https://support.google.com/chrome/answer/95647)
 - [Mozilla Firefox](https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web-rastrear-preferencias)
 - [Microsoft Edge](https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09)
 - [Safari](https://support.apple.com/es-es/guide/safari/sfri11471/mac)
-También puedes retirar tu consentimiento en cualquier momento usando el banner de cookies (si está activo) o escribiendo a **contacto@scalaconsultorias.com**.
-## 5. Aceptación y cambios
-Al continuar navegando por este sitio, se entiende que aceptas el uso de cookies según los términos descritos. Esta política puede actualizarse para adaptarse a cambios normativos o técnicos. Te recomendamos revisarla periódicamente.
+También puedes limitar los anuncios personalizados en [Mi Centro de Anuncios de Google](https://myadcenter.google.com/) y en la [configuración de anuncios de Meta](https://accountscenter.facebook.com/ad_preferences).
+## 5. Cambios y contacto
+Esta política se actualiza cada vez que cambian las herramientas del sitio. Si tienes dudas, escribe a **contacto@scalaconsultorias.com**.

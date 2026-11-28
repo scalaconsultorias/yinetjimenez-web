@@ -1,34 +1,28 @@
 TITULO: Aviso legal
 CATEGORIA: Legal
-FECHA: Última actualización: 12 de abril de 2025
-DESC: Información de la titular, condiciones de uso y propiedad intelectual del sitio de Yinet Jiménez.
+FECHA: Última actualización: 28 de noviembre de 2026
+DESC: Datos de la titular de yinetjimenez.com, finalidad del sitio, propiedad intelectual, enlaces externos y legislación aplicable.
 VIEJA: /aviso-legal/
 ---
-## 1. Información de la titular
-En cumplimiento con lo dispuesto por la normativa vigente, se informa que el presente sitio web es operado por **Yinet Jiménez**, titular del sitio y de la marca personal **Yinet Jiménez**, con domicilio en **Montevideo, Uruguay**.
-Puedes ponerte en contacto de forma directa a través del correo electrónico: **contacto@scalaconsultorias.com**
-## 2. Finalidad del sitio web
-El objetivo principal de este sitio web es ofrecer servicios profesionales, compartir contenidos formativos y de valor, poner a disposición recursos gratuitos o descargables, y facilitar el contacto con potenciales clientes.
-Dependiendo de la sección, el sitio puede cumplir fines de **formación, venta de servicios o productos digitales, generación de comunidad y promoción de la marca personal de Yinet Jiménez**.
+## 1. Titular del sitio
+yinetjimenez.com es el sitio de la marca personal de **Yinet Jiménez**, consultora en ventas y marketing, especialista en publicidad integral, growth marketing y administración de empresas, y CEO de **Scala Consultorías** ([scalaconsultorias.com](https://scalaconsultorias.com/)).
+- **Titular:** Yinet Jiménez
+- **Actividad:** consultoría en ventas, marketing digital, publicidad e inteligencia artificial aplicada a negocios
+- **País:** México
+- **Correo de contacto:** contacto@scalaconsultorias.com
+## 2. Finalidad del sitio
+El sitio presenta mis servicios, comparte contenidos sobre ventas, marketing y administración de empresas, y permite solicitar un diagnóstico o suscribirse al newsletter.
 ## 3. Condiciones de uso
-El acceso a este sitio web implica la aceptación de las presentes condiciones. Como usuaria o usuario, te comprometes a hacer un uso adecuado del contenido, a no vulnerar derechos de propiedad intelectual y a respetar el funcionamiento del sitio.
-Este sitio está dirigido a personas adultas. Si bien no se exige una edad mínima de acceso, los contenidos, productos y servicios están pensados para un público con capacidad legal de obrar y comprender contenidos técnicos o profesionales.
-## 4. Propiedad intelectual
-Todo el contenido disponible en este sitio web (textos, imágenes, gráficos, logotipos, documentos descargables, videos, audios, diseños, entre otros) ha sido creado por **Yinet Jiménez** y se encuentra protegido por la legislación vigente en materia de propiedad intelectual.
-Queda expresamente prohibida su reproducción, distribución, modificación, transformación o cualquier forma de uso no autorizado sin el consentimiento previo y por escrito de la titular.
-El uso indebido podrá dar lugar a acciones legales.
+El uso del sitio y la contratación de servicios se rigen por los [términos y condiciones](terminos-y-condiciones.html). Al navegar por el sitio aceptas usarlo de forma lícita y respetuosa.
+## 4. Propiedad intelectual e industrial
+Los textos, fotografías de Yinet Jiménez, diseños, logotipos, gráficos, videos y demás contenidos de este sitio son propiedad de Yinet Jiménez o de sus respectivos titulares, y están protegidos por las leyes de derechos de autor y propiedad industrial.
+Puedes compartir enlaces a cualquier página. Queda prohibido reproducir, distribuir, modificar o usar los contenidos con fines comerciales sin autorización previa y por escrito.
+Las marcas de terceros que aparecen en el sitio (como Google, Meta, Shopify o WordPress) pertenecen a sus dueños y se mencionan solo para describir servicios. Las fotografías de los artículos del blog provienen de bancos de imágenes con licencia de uso.
 ## 5. Enlaces externos
-Este sitio web puede contener enlaces hacia sitios web de terceros con fines informativos o de referencia.
-**Yinet Jiménez no se responsabiliza por el contenido, disponibilidad, políticas de privacidad ni funcionamiento de dichos sitios externos**, ni por las consecuencias derivadas del acceso a los mismos.
-La inclusión de estos enlaces no implica relación comercial, recomendación ni aprobación por parte de la titular.
-## 6. Exención de responsabilidad
-No se garantiza que el sitio web funcione en todo momento sin interrupciones, errores o problemas técnicos. Se pondrán todos los medios razonables para mantenerlo en funcionamiento óptimo, pero no se asume responsabilidad por:
-- Fallos temporales del sistema o caídas del servidor.
-- Pérdida de datos o errores derivados del uso del sitio.
-- Decisiones que tomes a partir de la información publicada en este sitio.
-- Incompatibilidades técnicas con el dispositivo del usuario.
-## 7. Modificaciones
-Yinet Jiménez se reserva el derecho de modificar en cualquier momento los contenidos, diseño, estructura o condiciones legales de este sitio. Las modificaciones entrarán en vigor desde el momento en que se publiquen en esta misma sección.
+El sitio puede incluir enlaces a páginas de terceros. No controlo su contenido ni sus políticas de privacidad, y su inclusión no implica recomendación ni relación comercial.
+## 6. Responsabilidad
+Procuro que la información esté actualizada y que el sitio funcione sin interrupciones, pero no puedo garantizarlo en todo momento. No respondo por fallas técnicas temporales ni por decisiones tomadas solo a partir de los contenidos gratuitos del sitio.
+## 7. Datos personales y cookies
+Consulta el [aviso de privacidad](politica-de-privacidad.html) y la [política de cookies](politica-de-cookies.html).
 ## 8. Legislación aplicable
-Este aviso legal se rige por la legislación vigente en **Uruguay**, sin perjuicio de que los servicios o productos ofrecidos puedan estar dirigidos a una audiencia internacional.
-En caso de controversia, las partes se someterán a los **juzgados y tribunales de Montevideo**, salvo que la normativa aplicable disponga otra jurisdicción.
+Este aviso se rige por las leyes de los Estados Unidos Mexicanos. Cualquier controversia se someterá a los tribunales competentes de México, salvo que la ley disponga otra jurisdicción.

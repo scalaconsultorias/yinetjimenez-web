@@ -1,0 +1,41 @@
+TITULO: Términos y condiciones
+CATEGORIA: Legal
+FECHA: Última actualización: 28 de noviembre de 2026
+DESC: Condiciones de uso de yinetjimenez.com y reglas generales para solicitar un diagnóstico y contratar los servicios de Yinet Jiménez y Scala Consultorías.
+VIEJA: /terminos-y-condiciones/
+---
+Estos términos regulan el uso de yinetjimenez.com y la relación con quienes solicitan un diagnóstico o contratan mis servicios. Al navegar por el sitio o enviar un formulario, aceptas estas condiciones.
+## 1. Quién ofrece los servicios
+Los servicios son prestados por **Yinet Jiménez**, consultora en ventas y marketing, junto con el equipo de **Scala Consultorías** ([scalaconsultorias.com](https://scalaconsultorias.com/)). Contacto: **contacto@scalaconsultorias.com**.
+## 2. Uso del sitio
+- El contenido del sitio es informativo y educativo. No constituye asesoría legal, fiscal ni financiera personalizada.
+- Te comprometes a usar el sitio de forma lícita, a no intentar dañarlo, sobrecargarlo ni acceder a zonas restringidas, y a no enviar información falsa o de otra persona en los formularios.
+- Los ejemplos, cifras y casos publicados reflejan resultados de proyectos concretos. Cada negocio es distinto, por lo que **no son una promesa de resultados** para el tuyo.
+## 3. Diagnóstico
+- Enviar el formulario de diagnóstico no genera ninguna obligación de contratar ni costo para ti.
+- Reviso cada solicitud y respondo en un plazo aproximado de 48 horas hábiles. Puedo declinar proyectos que no encajen con mi forma de trabajo o con los servicios que ofrezco.
+## 4. Contratación de servicios
+- Cada proyecto se formaliza con una **propuesta o contrato por escrito** que detalla el alcance, los entregables, los tiempos, la inversión y la forma de pago. Ese documento prevalece sobre estos términos en lo que se refiere a ese proyecto.
+- El sitio no muestra precios porque cada propuesta se arma según el diagnóstico de tu negocio.
+- La inversión en publicidad (Google, Meta u otras plataformas) se paga directamente a esas plataformas y es independiente de mis honorarios, salvo que la propuesta indique otra cosa.
+## 5. Resultados y plataformas de terceros
+- Trabajo con método, datos y seguimiento constante, pero las ventas dependen también de factores fuera de mi control: el mercado, la competencia, el producto, el precio, la atención de tu equipo y las reglas de cada plataforma.
+- Google, Meta, Shopify, WordPress, herramientas de IA y demás plataformas pueden cambiar sus políticas, rechazar anuncios o suspender cuentas. No soy responsable de esas decisiones, aunque te acompaño para resolverlas.
+- Las cifras como "hasta 9,63x" de retorno muestran el mejor resultado obtenido y no un promedio garantizado.
+## 6. Tus responsabilidades como cliente
+- Darme información veraz y a tiempo, así como los accesos necesarios a tus cuentas.
+- Asegurarte de tener los derechos sobre las fotos, logotipos, textos y marcas que me entregues para usar en tus campañas o en tu web.
+- Revisar y aprobar los materiales antes de su publicación.
+## 7. Propiedad intelectual
+- Los textos, diseños, metodologías, plantillas y materiales de este sitio pertenecen a Yinet Jiménez o se usan con autorización. No puedes copiarlos ni distribuirlos sin permiso por escrito.
+- Lo que se produzca para tu negocio en un proyecto pagado se entrega según lo que establezca la propuesta. Me reservo las metodologías, herramientas y conocimientos generales que uso con todos mis clientes.
+## 8. Confidencialidad
+Toda la información de tu negocio que conozca con motivo del diagnóstico o del proyecto es confidencial. No la comparto con terceros ni uso nombres de clientes en mis métricas públicas sin autorización.
+## 9. Limitación de responsabilidad
+En la medida en que lo permita la ley, no respondo por daños indirectos, lucro cesante ni decisiones tomadas solo a partir del contenido gratuito de este sitio. Mi responsabilidad por un proyecto contratado se limita a lo pactado en su propuesta o contrato.
+## 10. Datos personales
+El tratamiento de tus datos se rige por el [aviso de privacidad](politica-de-privacidad.html).
+## 11. Cambios
+Puedo actualizar estos términos. La versión vigente es la publicada en esta página, con su fecha de actualización.
+## 12. Ley aplicable
+Estos términos se rigen por las leyes de los Estados Unidos Mexicanos. Cualquier controversia se resolverá ante los tribunales competentes de México, salvo que la propuesta o contrato de un proyecto establezca otra jurisdicción o que una ley de protección al consumidor disponga algo distinto.

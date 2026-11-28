@@ -8,7 +8,9 @@ if os.path.exists(DST):
 else: os.makedirs(DST)
 shutil.copytree(SRC+'/img', DST+'/img')
 NOINDEX={'mapa.html','gracias.html','newsletter-gracias.html','inicio.html'}
-pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html'))
+pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html')  # mapa.html = revisión interna viejo→nuevo, no se publica
+ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
+shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 def clean(slug): return '/' if slug=='index' else '/'+slug
 for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
@@ -20,6 +22,9 @@ for f in pages:
     extra=f'<link rel="canonical" href="{canon}">'
     if f in NOINDEX: extra+='<meta name="robots" content="noindex,follow">'
     h=h.replace('</head>', extra+'</head>',1)
+    h=h.replace('<p class="fine">Toma 2 minutos. Tus datos son confidenciales.</p>','<p class="fine">Toma 2 minutos. Tus datos son confidenciales: lee el <a href="/politica-de-privacidad" style="color:inherit;text-decoration:underline">aviso de privacidad</a>.</p>')
+    if '<form' in h:
+        k=h.rindex('</body>'); h=h[:k]+ENVIO_JS+h[k:]
     open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
 # sitemap
 hoy=datetime.date.today().isoformat()
