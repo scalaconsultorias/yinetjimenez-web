@@ -596,14 +596,14 @@ def e_casosweb(p, d):
 
 BLOG = 'https://yinetjimenez.com/analisis-de-casos/'
 CASOS = {
- 'viajes': ('trend', 'Agencia de viajes · Miami', '+50%', 'viajes por carretera en temporada alta', ['Más consultas y ventas en viajes por carretera y a Punta Cana', 'Líder en viajes por carretera en Florida'], None),
- 'plantas_g': ('cart', 'Tienda online de plantas · Montevideo', '+40%', 'conversiones con menor costo por clic', ['+60% de conversiones desde Google Ads', '+20% de ventas en temporadas fuertes'], None),
- 'plantas_e': ('cart', 'Tienda online de plantas · Montevideo', '+20%', 'ventas en Black Friday y Navidad', ['+10% en temporadas de baja demanda', '+60% de conversiones desde Google Ads'], None),
- 'floreria': ('spark', 'Florería de barrio · Montevideo', '51x', 'retorno en 5 días de campaña', ['75 ramos vendidos con US$ 55 de inversión', 'Audiencia ganadora en menos de 48 horas'], BLOG + 'campana-anuncios-meta-floreria/'),
- 'estetica_fl': ('users', 'Consultorio estético · Florida', '+85%', 'pacientes en 3 años', ['+200% de consultas en 6 meses', '+40% en la tasa de cierre de tratamientos', 'Agenda al límite de su capacidad'], None),
- 'clinica_uy': ('cal', 'Consultorio médico · Montevideo', '+75%', 'pacientes gracias a Meta Ads', ['Atención ampliada a 6 días por semana', 'Apertura de una segunda clínica'], None),
- 'clinica_est': ('dollar', 'Clínica estética · Montevideo', 'hasta 9,63x', 'retorno en publicidad', ['Costo por clic de US$ 80 a US$ 35', 'Menos inversión, mismos pacientes'], None),
- 'cierre': ('target', 'Consultorio estético · Florida', '+40%', 'en la tasa de cierre de tratamientos', ['Guion de atención y seguimiento', '+200% de consultas en 6 meses'], None),
+ 'viajes': ('trend', 'Agencia de viajes · Miami, EE. UU.', '+50%', 'viajes por carretera en temporada alta', ['Más consultas y ventas en viajes por carretera y a Punta Cana', 'Líder en viajes por carretera en Florida'], None),
+ 'plantas_g': ('cart', 'Tienda online de plantas · Montevideo, Uruguay', '+40%', 'conversiones con menor costo por clic', ['+60% de conversiones desde Google Ads', '+20% de ventas en temporadas fuertes'], None),
+ 'plantas_e': ('cart', 'Tienda online de plantas · Montevideo, Uruguay', '+20%', 'ventas en Black Friday y Navidad', ['+10% en temporadas de baja demanda', '+60% de conversiones desde Google Ads'], None),
+ 'floreria': ('spark', 'Florería de barrio · Montevideo, Uruguay', '51x', 'retorno en 5 días de campaña', ['75 ramos vendidos con US$ 55 de inversión', 'Audiencia ganadora en menos de 48 horas'], BLOG + 'campana-anuncios-meta-floreria/'),
+ 'estetica_fl': ('users', 'Clínica estética · Miami, EE. UU.', '+85%', 'pacientes en 3 años', ['+200% de consultas en 6 meses', '+40% en la tasa de cierre de tratamientos', 'Agenda al límite de su capacidad'], None),
+ 'clinica_uy': ('cal', 'Consultorio médico · Montevideo, Uruguay', '+75%', 'pacientes gracias a Meta Ads', ['Atención ampliada a 6 días por semana', 'Apertura de una segunda clínica'], None),
+ 'clinica_est': ('dollar', 'Clínica estética · Montevideo, Uruguay', 'hasta 9,63x', 'retorno en publicidad', ['Costo por clic de US$ 80 a US$ 35', 'Menos inversión, mismos pacientes'], None),
+ 'cierre': ('target', 'Clínica estética · Miami, EE. UU.', '+40%', 'en la tasa de cierre de tratamientos', ['Guion de atención y seguimiento', '+200% de consultas en 6 meses'], None),
 }
 
 def e_casos(p, d):
