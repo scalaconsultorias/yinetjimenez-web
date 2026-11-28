@@ -4,7 +4,7 @@
 
 CIUDADES_BAJIO = [
  dict(slug='celaya', nom='Celaya', edo='Guanajuato',
-  intro='Celaya es el cruce de caminos del Bajío: industria, campo y comercio en la misma ciudad. Aquí casi nadie busca una agencia más. Buscan a alguien que convierta la publicidad en ventas.',
+  intro='Celaya es el cruce de caminos del Bajío: clínicas, escuelas, inmobiliarias y comercios que crecen junto con la ciudad. Aquí casi nadie busca una agencia más. Buscan a alguien que convierta la publicidad en ventas.',
   rubros=[('flow', 'Industria y proveedores', 'Empresas que venden a otras empresas del corredor industrial y necesitan prospectos calificados, no likes.'),
           ('bag', 'Comercio local', 'Tiendas, distribuidoras y negocios de la ciudad que compiten por el mismo cliente cada día.'),
           ('trend', 'Agroindustria', 'Marcas del campo y de la cajeta que quieren vender fuera de Celaya y dentro de internet.')],
@@ -24,37 +24,37 @@ CIUDADES_BAJIO = [
        ('¿Haces CRM y automatización para empresas de Querétaro?', 'Sí. Ordeno el seguimiento de cada consulta en un CRM, con avisos y tareas, para que ningún cliente se enfríe.'),
        ('¿Usas inteligencia artificial en los negocios que diriges?', 'Sí, aplicada a la administración: tableros, reportes, respuestas y tareas que antes se hacían a mano.')]),
  dict(slug='leon', nom='León', edo='Guanajuato',
-  intro='León es la ciudad más grande de Guanajuato y la capital del calzado y la piel. Fabricantes, mayoristas y comercios que venden todos los días y que ya no pueden depender solo de las ferias.',
+  intro='León es la ciudad más grande de Guanajuato y la capital de la moda y el calzado. Tiendas, marcas, clínicas y despachos que venden todos los días y quieren vender más en línea.',
   rubros=[('bag', 'Calzado, piel y moda', 'Fábricas y marcas que quieren vender directo al cliente final y a mayoristas de todo el país.'),
           ('cart', 'Tiendas online', 'Catálogos que pasan del WhatsApp a una tienda en Shopify con Google y Meta trabajando.'),
           ('users', 'Servicios y salud', 'Consultorios, clínicas y despachos que necesitan la agenda llena.')],
   kws=['marketing digital en León', 'agencia de marketing León', 'agencia de publicidad León', 'páginas web León Guanajuato', 'diseño web León', 'ecommerce León', 'CRM León'],
-  faq=[('¿Trabajas con fabricantes de calzado de León?', 'Sí. Armo la venta en línea completa: tienda, anuncios, atención por WhatsApp y números de cada canal, para vender directo y a mayoristas.'),
+  faq=[('¿Trabajas con tiendas de moda y calzado de León?', 'Sí. Armo la venta en línea completa: tienda, anuncios, atención por WhatsApp y números de cada canal, para vender directo al cliente final.'),
        ('¿Me conviene una tienda online o vender por WhatsApp?', 'Las dos, conectadas. La tienda da confianza y cobra sola; WhatsApp cierra a quien tiene dudas. Te digo cuál priorizar según tu ticket.'),
        ('¿Cuánto tarda en verse resultados?', 'Las primeras consultas llegan en días si el negocio está listo para atenderlas. La optimización real se ve entre el primer y el tercer mes.'),
        ('¿Trabajas en línea o presencial?', 'En línea, con reuniones por videollamada y un tablero que ves cuando quieras.')]),
  dict(slug='irapuato', nom='Irapuato', edo='Guanajuato', title='Publicidad en Irapuato y marketing digital que vende | Yinet Jiménez',
-  intro='Irapuato es tierra de fresa, agroindustria y parques industriales. Empresas que producen bien, pero que todavía venden como hace diez años: por recomendación y con suerte.',
+  intro='Irapuato crece rápido: clínicas, escuelas, inmobiliarias y comercios que todavía venden como hace diez años, por recomendación y con suerte.',
   rubros=[('trend', 'Agroindustria y exportación', 'Productores y empacadoras que buscan compradores nuevos en México y fuera.'),
           ('flow', 'Proveedores industriales', 'Empresas que venden a plantas del corredor y necesitan prospección con criterio.'),
           ('bag', 'Comercio y servicios', 'Negocios de la ciudad que quieren aparecer primero cuando alguien los busca en Google.')],
   kws=['marketing digital Irapuato', 'agencia de marketing Irapuato', 'publicidad Irapuato', 'páginas web Irapuato'],
   faq=[('¿Trabajas con empresas de Irapuato?', 'Sí. Dirijo publicidad, ventas y números para empresas de todo el Bajío, Irapuato incluido. Todo en línea y medido.'),
-       ('¿El marketing digital sirve para vender a otras empresas?', 'Sí, si se hace con método: LinkedIn, Google y una página que filtre. El objetivo son reuniones con quien decide, no visitas.'),
+       ('¿El marketing digital sirve para una escuela o una clínica?', 'Sí, si se hace con método: Google, Meta y una página que filtre. El objetivo son inscripciones y citas, no likes.'),
        ('¿Qué necesito para empezar?', 'Un diagnóstico de 30 minutos. Reviso tus números y tus canales y te digo dónde se pierde la venta.'),
        ('¿Haces páginas web para negocios de Irapuato?', 'Sí. Rápidas, pensadas para el celular y hechas para que te escriban.')]),
  dict(slug='salamanca', nom='Salamanca', edo='Guanajuato',
-  intro='Salamanca vive de la industria: energía, petroquímica y automotriz. Alrededor hay cientos de proveedores y servicios que compiten por contratos y por clientes locales.',
+  intro='Salamanca tiene clínicas, escuelas, despachos y comercios que compiten por los mismos clientes locales. Gana quien aparece primero y responde rápido.',
   rubros=[('shield', 'Proveedores industriales', 'Mantenimiento, seguridad, logística y servicios técnicos que venden a plantas grandes.'),
           ('users', 'Servicios para familias', 'Escuelas, clínicas y comercios que atienden a quien trabaja en la industria.'),
           ('search', 'Negocios que quieren aparecer', 'Empresas que todavía no salen en Google cuando alguien de Salamanca las busca.')],
   kws=['marketing digital Salamanca', 'agencia de marketing Salamanca', 'publicidad Salamanca Guanajuato', 'páginas web Salamanca'],
   faq=[('¿Trabajas con empresas de Salamanca?', 'Sí. Trabajo en línea con empresas de todo el Bajío. Lo que importa es que tus números mejoren, no dónde estemos.'),
-       ('¿Cómo consigue clientes un proveedor industrial?', 'Con una página que explique qué resuelves, campañas que lleguen a quien compra y un seguimiento ordenado en un CRM. Cada contacto, medido.'),
+       ('¿Cómo consigue clientes un despacho o una clínica?', 'Con el mapa de Google bien hecho, una página que explique qué resuelves, campañas frente a quien ya te busca y un seguimiento ordenado en un CRM. Cada contacto, medido.'),
        ('¿Cuánto debería invertir en publicidad?', 'Depende de cuánto vale un cliente para ti. En el diagnóstico calculamos cuánto puedes pagar por cada uno sin perder dinero.'),
        ('¿También haces el perfil de Google de mi negocio?', 'Sí. Es lo primero que ve quien te busca en el mapa, y bien hecho trae llamadas sin pagar clics.')]),
  dict(slug='salvatierra', nom='Salvatierra', edo='Guanajuato',
-  intro='Salvatierra es Pueblo Mágico y una de las ciudades con más historia de Guanajuato, con título de ciudad desde 1644. Campo, comercio y turismo que pueden vender a todo el Bajío desde aquí.',
+  intro='Salvatierra es Pueblo Mágico y una de las ciudades con más historia de Guanajuato. Restaurantes, hospedaje, eventos y comercio que pueden vender a todo el Bajío desde aquí.',
   rubros=[('bag', 'Comercio regional', 'Negocios que atienden a Salvatierra y a los municipios vecinos y quieren que los encuentren primero.'),
           ('spark', 'Turismo y Pueblo Mágico', 'Hoteles, restaurantes y experiencias que necesitan reservas, no solo fotos bonitas.'),
           ('trend', 'Campo y productores', 'Productores que quieren vender directo, sin depender de intermediarios.')],
@@ -64,7 +64,7 @@ CIUDADES_BAJIO = [
        ('¿Cómo atraigo turistas a mi negocio?', 'Con tu perfil de Google bien hecho, reseñas, una página rápida y anuncios frente a quien planea su viaje al Bajío.'),
        ('¿Qué necesito para empezar?', 'Un diagnóstico sin compromiso. Te digo qué haría yo con tu negocio, tu presupuesto y tu ciudad.')]),
  dict(slug='san-juan-del-rio', nom='San Juan del Río', edo='Querétaro',
-  intro='San Juan del Río está en el corredor entre Querétaro y la Ciudad de México: manufactura, logística y comercio que atienden a dos mercados enormes a la vez.',
+  intro='San Juan del Río está entre Querétaro y la Ciudad de México: clínicas, escuelas, inmobiliarias y hoteles que pueden atender a dos mercados enormes a la vez.',
   rubros=[('flow', 'Manufactura y logística', 'Empresas que venden a otras empresas y necesitan prospectos con presupuesto.'),
           ('bag', 'Comercio y servicios', 'Negocios locales que compiten con las cadenas y necesitan que los elijan a ellos.'),
           ('spark', 'Turismo de fin de semana', 'Restaurantes, hoteles y experiencias para quien viene de Querétaro y de la capital.')],
@@ -84,7 +84,7 @@ CIUDADES_BAJIO = [
        ('¿Cómo vendo a turistas antes de que lleguen?', 'Con anuncios frente a quien ya planea su viaje, tu perfil de Google con reseñas y una página que cierre la reserva.'),
        ('¿Qué necesito para empezar?', 'Un diagnóstico sin compromiso. Reviso tus canales y te digo dónde se pierde la venta.')]),
  dict(slug='aguascalientes', nom='Aguascalientes', edo='Aguascalientes', title='Agencia de marketing y publicidad en Aguascalientes | Yinet Jiménez',
-  intro='Aguascalientes combina industria automotriz, comercio fuerte y una de las ferias más grandes del país. Empresas ordenadas que quieren crecer con números claros.',
+  intro='Aguascalientes tiene comercio fuerte, escuelas, clínicas y despachos, y una de las ferias más grandes del país. Negocios ordenados que quieren crecer con números claros.',
   rubros=[('zap', 'Industria y automotriz', 'Proveedores y empresas de servicios que venden a plantas y parques industriales.'),
           ('bag', 'Comercio y franquicias', 'Negocios con varias sucursales que necesitan medir qué vende cada una.'),
           ('users', 'Servicios profesionales', 'Clínicas, despachos y escuelas que necesitan citas e inscripciones cada mes.')],
@@ -96,7 +96,7 @@ CIUDADES_BAJIO = [
 ]
 
 
-EXTRA_C = {'celaya': ((20.52, -100.81), 'agencia de marketing celaya', [('factory', 'Industria'), ('truck', 'Proveedores'), ('store', 'Comercio'), ('sprout', 'Agroindustria'), ('steth', 'Clínicas'), ('monitor', 'Tiendas online')]), 'queretaro': ((20.59, -100.39), 'marketing digital querétaro', [('plane', 'Aeroespacial'), ('factory', 'Parques industriales'), ('steth', 'Salud'), ('home', 'Inmobiliarias'), ('briefcase', 'Despachos'), ('cart', 'Tiendas online')]), 'leon': ((21.12, -101.68), 'marketing digital en león', [('footprints', 'Calzado'), ('bag', 'Piel y moda'), ('truck', 'Mayoristas'), ('cart', 'Tiendas online'), ('steth', 'Clínicas'), ('store', 'Comercio')]), 'irapuato': ((20.68, -101.35), 'publicidad irapuato', [('sprout', 'Agroindustria'), ('truck', 'Exportación'), ('factory', 'Industria'), ('store', 'Comercio'), ('steth', 'Salud'), ('graduation', 'Escuelas')]), 'salamanca': ((20.57, -101.19), 'publicidad salamanca', [('fuel', 'Energía'), ('factory', 'Industria'), ('car', 'Automotriz'), ('wrench', 'Servicios técnicos'), ('graduation', 'Escuelas'), ('store', 'Comercio')]), 'salvatierra': ((20.21, -100.88), 'publicidad salvatierra', [('landmark', 'Pueblo Mágico'), ('utensils', 'Restaurantes'), ('bed', 'Hospedaje'), ('sprout', 'Campo'), ('store', 'Comercio'), ('steth', 'Salud')]), 'san-juan-del-rio': ((20.39, -99.99), 'publicidad san juan del río', [('factory', 'Manufactura'), ('truck', 'Logística'), ('store', 'Comercio'), ('utensils', 'Restaurantes'), ('bed', 'Hoteles'), ('steth', 'Salud')]), 'san-miguel-de-allende': ((20.91, -100.74), 'publicidad san miguel de allende', [('bed', 'Hoteles'), ('camera', 'Bodas y eventos'), ('utensils', 'Restaurantes'), ('home', 'Bienes raíces'), ('landmark', 'Turismo'), ('msg', 'Clientes bilingües')]), 'aguascalientes': ((21.88, -102.29), 'agencia de marketing aguascalientes', [('car', 'Automotriz'), ('factory', 'Industria'), ('store', 'Franquicias'), ('steth', 'Salud'), ('graduation', 'Escuelas'), ('briefcase', 'Despachos')])}
+EXTRA_C = {'celaya': ((20.52, -100.81), 'agencia de marketing celaya', [('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('home', 'Inmobiliarias'), ('briefcase', 'Despachos'), ('cart', 'Tiendas online'), ('utensils', 'Restaurantes')]), 'queretaro': ((20.59, -100.39), 'marketing digital querétaro', [('home', 'Inmobiliarias'), ('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('briefcase', 'Despachos'), ('cart', 'Tiendas online'), ('plane', 'Agencias de viajes')]), 'leon': ((21.12, -101.68), 'marketing digital en león', [('bag', 'Moda y calzado'), ('cart', 'Tiendas online'), ('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('home', 'Inmobiliarias'), ('briefcase', 'Despachos')]), 'irapuato': ((20.68, -101.35), 'publicidad irapuato', [('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('home', 'Inmobiliarias'), ('utensils', 'Restaurantes'), ('cart', 'Tiendas online'), ('briefcase', 'Despachos')]), 'salamanca': ((20.57, -101.19), 'publicidad salamanca', [('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('briefcase', 'Despachos'), ('home', 'Inmobiliarias'), ('utensils', 'Restaurantes'), ('store', 'Comercio')]), 'salvatierra': ((20.21, -100.88), 'publicidad salvatierra', [('utensils', 'Restaurantes'), ('bed', 'Hospedaje'), ('camera', 'Bodas y eventos'), ('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('store', 'Comercio')]), 'san-juan-del-rio': ((20.39, -99.99), 'publicidad san juan del río', [('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('home', 'Inmobiliarias'), ('briefcase', 'Despachos'), ('utensils', 'Restaurantes'), ('bed', 'Hoteles')]), 'san-miguel-de-allende': ((20.91, -100.74), 'publicidad san miguel de allende', [('bed', 'Hoteles'), ('camera', 'Bodas y eventos'), ('utensils', 'Restaurantes'), ('home', 'Bienes raíces'), ('plane', 'Agencias de viajes'), ('steth', 'Clínicas')]), 'aguascalientes': ((21.88, -102.29), 'agencia de marketing aguascalientes', [('steth', 'Clínicas'), ('graduation', 'Escuelas'), ('home', 'Inmobiliarias'), ('briefcase', 'Despachos'), ('cart', 'Tiendas online'), ('utensils', 'Restaurantes')])}
 for c in CIUDADES_BAJIO:
     c['geo'], c['busca'], c['negocios'] = EXTRA_C[c['slug']]
 
@@ -148,11 +148,21 @@ def mapa_bajio(actual):
     yo = f'<circle class="mh" cx="{ax}" cy="{ay}" r="16"/><circle class="mh m2" cx="{ax}" cy="{ay}" r="16"/><circle class="ma" cx="{ax}" cy="{ay}" r="8"/><text class="mt" x="{ax}" y="{ay-22}" text-anchor="middle">{actual["nom"]}</text>'
     return f'<svg class="mapa" viewBox="0 0 600 420" role="img" aria-label="Mapa del Bajío con {actual["nom"]} marcada"><defs><pattern id="mg" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#F1E2D8" stroke-width="1"/></pattern></defs><rect x="1" y="1" width="598" height="418" rx="28" class="mf"/><rect x="1" y="1" width="598" height="418" rx="28" fill="url(#mg)"/>{rutas}{pun}{yo}</svg>'
 
+EJ_BUSQ = {'celaya': ('dentista en celaya', 'Clínica dental en Celaya'),
+ 'queretaro': ('limpieza de oficinas querétaro', 'Limpieza de oficinas en Querétaro'),
+ 'leon': ('tienda de zapatos de piel león', 'Zapatos de piel en León'),
+ 'irapuato': ('escuela de inglés irapuato', 'Escuela de inglés en Irapuato'),
+ 'salamanca': ('despacho contable salamanca', 'Despacho contable en Salamanca'),
+ 'salvatierra': ('restaurante en salvatierra', 'Restaurante en el centro de Salvatierra'),
+ 'san-juan-del-rio': ('casas en venta san juan del río', 'Casas en venta en San Juan del Río'),
+ 'san-miguel-de-allende': ('salón para bodas san miguel de allende', 'Salón para bodas en San Miguel de Allende'),
+ 'aguascalientes': ('colegio privado aguascalientes', 'Colegio privado en Aguascalientes')}
+
 def busqueda(c):
-    q = c['busca']
+    q, t = EJ_BUSQ[c['slug']]
     return f'''<div class="gs rv" aria-hidden="true"><div class="gs-b">{svg("search","","2")}<span class="gs-t" style="--n:{len(q)}">{q}</span></div>
-<div class="gs-r"><small>Patrocinado · {DOMINIO}</small><b>Marketing digital en {c["nom"]} que vende</b><span>Publicidad, ventas y números bajo una sola dirección.</span></div>
-<div class="gs-r g2"><small>Mapa · {c["nom"]}, {c["edo"]}</small><b>Yinet Jiménez · Consultora en ventas</b><span>★★★★★ · Abierto</span></div></div>'''
+<div class="gs-r"><small>Patrocinado · tunegocio.mx</small><b>{t}</b><span>Cotiza hoy. Te respondemos el mismo día.</span></div>
+<div class="gs-r g2"><small>Mapa · {c["nom"]}, {c["edo"]}</small><b>Tu negocio · {t.split(' en ')[0]}</b><span>★★★★★ · Abierto</span></div></div>'''
 
 def pag_ciudad(c):
     n = c['nom']
@@ -161,7 +171,7 @@ def pag_ciudad(c):
     x = '<section class="top ct"><div class="halo" aria-hidden="true"></div><div class="ct-g">'
     x += f'<div><p class="crumb in d1"><i></i>Bajío · {c["edo"]}</p><h1 class="in d1">Marketing digital<br><span class="gt">en {n}.</span></h1><p class="sub in d2">{corto}</p>{btn}</div>'
     x += f'<div class="in d2">{mapa_bajio(c)}</div></div></section>'
-    x += f'<section class="blk"><div class="blk-w ct-2"><div><p class="tag">Google · {n}</p><h2>Cuando te buscan,<br><span class="gt">apareces tú.</span></h2></div>{busqueda(c)}</div></section>'
+    x += f'<section class="blk"><div class="blk-w ct-2"><div><p class="tag">Google · {n}</p><h2>Cuando buscan lo que vendes,<br><span class="gt">apareces tú.</span></h2><p class="sub" style="margin-top:14px">Así se ve tu negocio en Google cuando lo dirijo yo.</p></div>{busqueda(c)}</div></section>'
     x += b_numeros(c) + b_canales(c) + b_comparativa(c)
     x += f'<section class="blk alt tech"><div class="blk-w"><p class="tag">{n}</p><h2>Negocios que dirijo<br><span class="gt">en {n}.</span></h2><div class="ng">' + ''.join(
         f'<div class="ng-i rv" style="--i:{k}">{svg(i,"","1.6")}<b>{t}</b></div>' for k, (i, t) in enumerate(c['negocios'])) + '</div></div></section>'
@@ -227,7 +237,8 @@ CIU_CSS = r'''
 .bn{font:600 clamp(64px,11vw,140px)/1 "Inter Tight",sans-serif;letter-spacing:-.05em;margin:18px 0 0;color:var(--dark)}
 .bn b{background:linear-gradient(90deg,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (max-width:860px){.ct-g,.ct-2{grid-template-columns:minmax(0,1fr);gap:28px}.ng,.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.mt5{grid-template-columns:minmax(0,1fr);gap:14px}.mt5 li{flex-direction:row;text-align:left}.mt5:before{top:10%;bottom:10%;left:29px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--acc),var(--acc2));transform-origin:top}@keyframes mtl{from{transform:scaleY(0)}to{transform:scaleY(1)}}}
-@media (max-width:480px){.sv{grid-template-columns:minmax(0,1fr)}.ng-i{padding:20px 18px}.gs-b{font-size:15px}}
+@media (max-width:480px){.sv{grid-template-columns:minmax(0,1fr)}.ng-i{padding:20px 18px}.gs-b{font-size:14px;padding:13px 14px}.gs{padding:16px}}
+.gs-t{max-width:100%}
 @media (prefers-reduced-motion:reduce){.gs-t{width:auto;animation:none}.gs-r{opacity:1;transform:none;animation:none}.mapa .mh,.mapa .mr{animation:none}}
 '''
 CNT_JS = '''<script>(function(){var e=document.querySelectorAll('.cnt9,.cntp');if(!('IntersectionObserver'in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;o.unobserve(en.target);var t=en.target,to=parseFloat(t.dataset.to),s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1400,1),v=to*(1-Math.pow(1-p,3));t.textContent=p<1?(t.dataset.fin?v.toFixed(1).replace('.',','):Math.round(v).toLocaleString('es-MX').replace(/,/g,' ')):(t.dataset.fin||Math.round(to).toLocaleString('es-MX').replace(/,/g,' '));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5});e.forEach(function(x){o.observe(x)})})();</script>'''
