@@ -1,0 +1,6 @@
+Claude: precios de los planes|https://claude.com/pricing
+Ayuda de Claude: qué es el plan Pro|https://support.claude.com/en/articles/8325606-what-is-the-pro-plan
+Ayuda de Claude: qué es el plan Max|https://support.claude.com/en/articles/11049741-what-is-the-max-plan
+Ayuda de Claude: qué es el plan Team|https://support.claude.com/en/articles/9266767-what-is-the-team-plan
+Claude: plan Enterprise|https://claude.com/solutions/enterprise
+Ayuda de Claude: facturación del plan Team|https://support.claude.com/en/articles/12997503-team-plan-billing-faqs

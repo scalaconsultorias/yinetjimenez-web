@@ -18,6 +18,7 @@ En un hotel o una agencia, la IA trabaja en cinco frentes:
 1. **Seguimiento:** mensajes a quien cotizó y no reservó, y a quien ya viajó para pedir reseña o recomendar.
 Lo que **no** hace: saber tu disponibilidad o tus precios de hoy, ni confirmar requisitos migratorios. Eso lo pones tú y lo verificas en la fuente.
 ## ¿Por qué importa ahora? Los números del turismo y la IA
+Porque en 2025 llegaron a México 47.8 millones de turistas internacionales (INEGI) y el 74 % de los viajeros de Estados Unidos ya usó IA para planear un viaje (Amadeus, 2026). El que responde primero y bien, reserva.
 !cifras 47.8 M|de turistas internacionales llegaron a México en 2025 (INEGI)|31,715 MDD|gastaron esos turistas en 2025|74%|de los viajeros de EE. UU. ya usó IA para planear un viaje (Amadeus, 2026)|51%|prefiere una mezcla de IA y atención humana
 Según las Encuestas de Viajeros Internacionales del INEGI, publicadas en febrero de 2026, en 2025 llegaron a México 47,786,706 turistas internacionales, con un gasto de 31,715.4 millones de dólares (cifras preliminares).
 !captura cap-ia-turismo-1.jpg|Boletín de las Encuestas de Viajeros Internacionales del INEGI con el total anual preliminar de turistas internacionales y su gasto en 2025.
@@ -51,6 +52,7 @@ Reglas prácticas:
 ### Requisitos de viaje: siempre en la fuente oficial
 Pasaportes, visas, permisos para menores, requisitos de entrada: **la IA no está actualizada y puede equivocarse**. En una propuesta, la IA puede escribir "Verifica los requisitos de entrada en el sitio oficial de [país]" y tu asesora pone el enlace correcto.
 ## ¿Cuánto cuesta y qué herramientas necesitas?
+Con Claude Pro (20 USD al mes) y Kommo Básico (20 USD por usuario al mes) ya cubres cotizaciones, itinerarios y la bandeja de WhatsApp. Responder por WhatsApp dentro de las 24 horas es gratis.
 !tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Claude Pro|Cotizaciones, itinerarios y textos de una persona|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo con formatos compartidos, sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Kommo Básico|Bandeja de WhatsApp, Instagram y Facebook con IA básica|20 USD por usuario al mes, mínimo 6 meses||Kommo Avanzado|Salesbots ilimitados y hasta 3 agentes de IA|30 USD por usuario al mes, mínimo 6 meses||WhatsApp Business Platform|Plantillas para confirmaciones y seguimiento|Por mensaje; las respuestas dentro de 24 horas son gratis
 Sobre WhatsApp: desde el 1 de julio de 2025 Meta cobra por mensaje de plantilla. Responder dentro de las 24 horas desde el último mensaje del viajero es gratis, y las plantillas de utilidad (confirmación de reserva) también son gratis dentro de esa ventana. Si el viajero llegó desde un anuncio que abre WhatsApp, tienes 72 horas gratis.
 !captura cap-ia-turismo-5.jpg|Documentación oficial de precios de WhatsApp Business Platform: cobro por mensaje desde julio de 2025 y mensajes de servicio gratis dentro de la ventana de atención.

@@ -1,0 +1,3 @@
+Data México (Secretaría de Economía): consultorios dentales|https://www.economia.gob.mx/datamexico/es/profile/industry/offices-of-dentists
+Secretaría de Salud: resultados del SIVEPAB 2021 (salud bucal)|https://www.gob.mx/cms/uploads/attachment/file/848162/RESULTADOSDELSIVEPAB2021.pdf
+Rework: modelos de crecimiento para clínicas dentales|https://resources.rework.com/es/libraries/dental-clinic-growth/dental-practice-growth-model

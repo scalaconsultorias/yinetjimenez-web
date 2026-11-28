@@ -115,12 +115,13 @@ def aplicar(h, slug, canon, noindex):
                       'areaServed': {'@type': 'Place', 'name': ciudad + (', México' if 'Bajío' not in ciudad else '')},
                       'serviceType': ['Marketing digital', 'Google Ads', 'Meta Ads', 'Consultoría de ventas', 'Páginas web', 'IA aplicada a negocios']})
     if es_art:
-        meta = re.search(r'class="meta[^"]*"[^>]*>(.*?)</div>', h, re.S)
+        meta = re.search(r'class="(?:ed-)?meta[^"]*"[^>]*>(.*?)</(?:div|p)>', h, re.S)
+        mod = re.search(r'data-mod="(\d{4}-\d\d-\d\d)"', h)
         f = _fecha(re.sub('<[^>]+>', ' ', meta.group(1)) if meta else '')
         art = {'@type': 'BlogPosting', 'headline': crumbs[2][1][:110], 'description': d, 'url': canon, 'mainEntityOfPage': canon, 'image': [img], 'inLanguage': 'es',
                'author': {'@type': 'Person', '@id': PERSONA, 'name': 'Yinet Jiménez', 'url': BASE + '/quien-es-yinet-jimenez'},
                'publisher': {'@type': 'Person', '@id': PERSONA, 'name': 'Yinet Jiménez'}}
-        if f: art['datePublished'] = f; art['dateModified'] = f
+        if f: art['datePublished'] = f; art['dateModified'] = mod.group(1) if mod else f
         grafo.append(art)
     if crumbs and 'BreadcrumbList' not in previo:
         grafo.append({'@type': 'BreadcrumbList', 'itemListElement': [

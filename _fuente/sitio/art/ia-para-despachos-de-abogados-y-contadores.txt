@@ -52,6 +52,7 @@ Son criterios dirigidos a juzgadores, pero el mensaje sirve para cualquier despa
 !captura cap-ia-despachos-4.jpg|Centro de privacidad de Claude: los productos comerciales no usan por defecto las entradas ni las salidas para entrenar modelos.
 !lista Antes de usar IA en tu despacho|Revisaste la **privacidad del plan** que usas;Tienes reglas escritas de **qué datos no se suben**;Nadie pega **contraseñas, e.firma ni CIEC**;Cada cita legal o fiscal **se verifica** en la fuente oficial;Las instrucciones están **guardadas y compartidas** por área;Tu **aviso de privacidad** menciona proveedores tecnológicos;El cliente sabe que su información **se trata con confidencialidad**
 ## ¿Cuánto cuesta la IA para un despacho?
+Para un despacho pequeño, la IA cuesta desde 20 USD al mes por persona con Claude Pro, o 25 USD por usuario con Claude Team Standard, que no entrena con tus datos por defecto (precios publicados en noviembre de 2026).
 !tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Claude Pro|Un profesional que lee y redacta|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo con Proyectos compartidos, sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Claude Team Premium|Uso intensivo del equipo|125 USD por usuario al mes (100 USD anual)||Claude Enterprise|Despachos grandes con controles avanzados|20 USD por asiento al mes más uso, mínimo 20 asientos, pago anual||Kommo Básico|Bandeja de WhatsApp y correo para atender prospectos|20 USD por usuario al mes, mínimo 6 meses
 !captura cap-ia-despachos-5.jpg|Comparativa oficial de Claude Team y Enterprise: administración centralizada, registros de auditoría y controles de retención de datos por plan
 Supongamos un despacho contable en Celaya con tres contadores y una auxiliar. Claude Team Standard para los cuatro, en pago anual, son 80 USD al mes. Si cada persona recupera aunque sea dos horas a la semana de lectura y correos, son más de 30 horas al mes del equipo. La cuenta se hace sola.
@@ -104,6 +105,7 @@ Con transparencia y sin tecnicismos. Supongamos que un cliente pregunta si "su c
 > Usamos herramientas de IA para leer más rápido y no perder detalles. **La revisión y la firma son nuestras.**
 Puedes incluir un párrafo parecido en tu propuesta de servicios y en tu aviso de privacidad. Lo que el cliente quiere saber es que **alguien con cédula responde por su asunto** y que su información no anda suelta.
 ## ¿Qué no debe hacer la IA en un despacho?
+La IA no debe decidir estrategias, interpretar la ley como última palabra, enviar nada a una autoridad sin revisión, calcular impuestos definitivos, prometer resultados ni guardar contraseñas del cliente.
 - **Decidir la estrategia** de un juicio o de una planeación fiscal.
 - **Interpretar la ley** como si fuera la última palabra.
 - **Presentar o enviar** algo a una autoridad sin revisión.

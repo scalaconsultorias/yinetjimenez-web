@@ -62,6 +62,7 @@ Una clínica con página por cada tratamiento, blog, formulario de cita y medici
 ### Y el segundo año
 Aquí es donde muchos se llevan la sorpresa. El hosting que costaba 32.99 al mes **renueva a 149.99**: 1 799.88 pesos al año. El dominio deja de ser gratis. Por eso, antes de contratar, pregunta siempre: **“¿cuánto me va a costar el segundo año?”**.
 ## ¿De qué depende el precio?
+El precio de una página web depende de siete cosas: cuántas páginas lleva, si vende en línea, si es plantilla o a medida, si incluye textos y SEO, las integraciones, los idiomas y quién la hace.
 - **Cuántas páginas.** Una landing cuesta menos que un sitio con servicios, blog y portafolio.
 - **Si vende en línea.** Una tienda lleva pagos, envíos, inventario y comisiones. Lo explico en [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
 - **Plantilla o a medida.** Una plantilla adaptada es suficiente para la mayoría de los negocios de servicios.
@@ -70,6 +71,7 @@ Aquí es donde muchos se llevan la sorpresa. El hosting que costaba 32.99 al mes
 - **Idiomas.** Un sitio bilingüe para turismo en San Miguel de Allende cuesta más que uno en un solo idioma.
 - **Quién lo hace.** Tú, freelance o agencia. Cambia el precio y cambia el respaldo.
 ## ¿Qué tipo de página web necesitas?
+Si te anuncias con una sola oferta, te basta una **landing page**. Si quieres aparecer en Google, necesitas un **sitio de servicios**. Si el cliente compra sin hablar contigo, necesitas una **tienda online**.
 !tabla Tipo|Para quién|Qué incluye|Cuándo te conviene||Landing page|Negocios que se anuncian con una oferta clara|Una página con un objetivo: agendar, cotizar o comprar|Cuando inviertes en Meta o Google Ads||Sitio de servicios|Clínicas, despachos, escuelas, inmobiliarias|Inicio, una página por servicio, nosotros, contacto, blog|Cuando quieres aparecer en Google y anunciarte||Portafolio|Fotógrafos, bodas y eventos, arquitectura de interiores|Galerías, paquetes, testimonios, formulario de fecha|Cuando el trabajo se vende por cómo se ve||Sitio con reservas|Restaurantes, hoteles, consultorios|Calendario, confirmación, recordatorios|Cuando el siguiente paso es apartar un lugar||Tienda online|Comercio, moda, regalos|Catálogo, carrito, pagos, envíos|Cuando el cliente compra sin hablar contigo
 Un ejemplo de portafolio para bodas y XV años es el de [David Roche Photography](portafolio-david-roche-photography.html): galerías por tipo de evento y un camino claro para pedir fecha.
 ## Qué debe tener tu página web para traer clientes
@@ -132,6 +134,7 @@ Para empezar, sí. Un constructor gratis o tu Perfil de Empresa en Google te dan
 - Si vas a invertir en anuncios, cada visita que se pierde por una web lenta o confusa la pagas igual.
 La regla que uso: **si ya pagas publicidad, ya justificaste pagar una web que convierta.** Para saber cuánto necesitas vender para que tus anuncios sean rentables, usa la guía de [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
 ## ¿Cuánto tarda en estar lista?
+Una landing page tarda días, un sitio de servicios unas semanas y una tienda online depende del catálogo. Lo que más retrasa casi nunca es el diseño: son los textos, las fotos y las decisiones.
 - **Landing page:** días, si los textos y las fotos están listos.
 - **Sitio de servicios:** unas semanas.
 - **Tienda online:** depende del catálogo y las integraciones.

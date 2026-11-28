@@ -1,0 +1,6 @@
+Documentación de Claude: buenas prácticas para escribir instrucciones|https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+Documentación de Claude: cómo reducir errores e inventos|https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations
+Anthropic: documento oficial de Claude (PDF)|https://assets.claude.com/62df988c101af71291b06843b63d39bbd600bed8.pdf
+Ayuda de Claude: qué son las habilidades (skills)|https://support.claude.com/en/articles/12512176-what-are-skills
+Ayuda de Claude: crear y administrar Proyectos|https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
+Claude: precios de los planes|https://claude.com/pricing

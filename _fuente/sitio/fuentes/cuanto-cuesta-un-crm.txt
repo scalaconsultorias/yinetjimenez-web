@@ -1,0 +1,7 @@
+Kommo: comparar planes y precios|https://www.kommo.com/es/precios/comparar-planes/
+HubSpot: precios de Sales Hub|https://www.hubspot.com/pricing/sales
+Pipedrive: precios|https://www.pipedrive.com/es/pricing
+Salesforce: precios del CRM|https://www.salesforce.com/mx/crm/pricing/
+Zoho: precios del CRM|https://www.zoho.com/en-us/crm/zohocrm-pricing.html
+Meta: precios de WhatsApp Business Platform|https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
+KPMG México: la nueva Ley de Protección de Datos Personales (2025)|https://kpmg.com/mx/es/tendencias/2025/04/flash-nueva-ley-federal-de-proteccion-de-datos-personales-en-posesion-de-los-particulares.html

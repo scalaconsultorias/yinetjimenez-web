@@ -157,10 +157,21 @@ ED_CSS = '''
 .ed-pilar p{font-size:16.5px !important;line-height:1.6;margin:0 0 18px !important;color:#3a3a3e}
 .ed-pilar .btn{font-size:15px}
 .ed-pilar .lnk{margin-left:14px;font-size:15px}
-.ed-autor{display:flex;gap:20px;align-items:center;margin:40px 0 0;padding:24px 0 0;border-top:1px solid var(--rule)}
-.ed-autor img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
-.ed-autor p{margin:0 !important;font-size:15px !important;line-height:1.55;color:var(--gray)}
-.ed-autor b{display:block;font-size:16px;color:var(--ink)}
+.ed-autor{display:flex;gap:22px;align-items:flex-start;margin:40px 0 0;padding:26px;border:1px solid var(--rule);border-radius:18px;background:#fbf7f4}
+.ed-autor img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+.ed-autor small{display:block;font:500 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#a0623f}
+.ed-autor>div>b{display:block;font-size:18px;color:var(--ink);margin:2px 0 6px}
+.ed-autor p{margin:0 0 10px !important;font-size:15px !important;line-height:1.55;color:var(--gray)}
+.ed-cred{display:flex !important;flex-direction:row !important;flex-wrap:wrap;gap:8px;list-style:none;margin:4px 0 12px !important;padding:0 !important}
+.ed-cred li{display:inline-block !important;margin:0 !important;padding:5px 12px;border-radius:99px;background:#fff;border:1px solid #ecd9cc;font-size:13px;color:var(--ink)}
+.ed-cred li::before{display:none !important}.ed-cred b{display:inline;font-size:13px;color:#a0623f}
+.ed-met{font-size:14px !important}.ed-met b{display:inline;font-size:14px}
+.ed-red{display:flex;flex-wrap:wrap;gap:16px;font-size:14px !important;margin:0 !important}
+.ed-fue{margin:44px 0 0}.ed-fue h2{font-size:22px !important;margin:0 0 8px !important}.ed-fue h2::before{display:none !important}
+.ed-fue>p{font-size:14px !important;color:var(--gray)}
+.ed-fue ol{margin:10px 0 0 !important;padding-left:22px !important;font-size:14px;line-height:1.5}
+.ed-fue li{margin:0 0 6px !important}.ed-fue a{color:var(--ink);text-decoration:underline;text-decoration-color:#d9b9a5;text-underline-offset:3px;word-break:break-word}
+@media(max-width:600px){.ed-autor{flex-direction:column;gap:14px;padding:20px}}
 .ed-rel{background:#FCF8F5;padding:80px 20px}
 .ed-rel-w{max-width:1120px;margin:0 auto}
 .ap .ed-rel h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(30px,3.6vw,46px);letter-spacing:-0.035em;margin:0 0 30px}
@@ -372,7 +383,23 @@ def con_banners(h, c0, href, nom):
     i1, i2 = pos[round(len(pos) * .33)], pos[round(len(pos) * .7)]
     return h[:i1] + banner_a(c0, href, nom) + h[i1:i2] + banner_b() + h[i2:]
 
-AUTORA = '''<div class="ed-autor"><img src="img/yinet-retrato.jpg" alt="Yinet Jiménez, consultora en ventas y marketing" width="76" height="76" decoding="async"><p><b>Yinet Jiménez</b>Consultora integral en ventas y CEO de Scala Consultorías. Ordeno publicidad, ventas y números de negocios en México, Estados Unidos, Canadá, España y Uruguay. <a href="quien-es-yinet-jimenez.html">Conóceme</a></p></div>'''
+AUTORA = ('<div class="ed-autor"><img src="img/yinet-retrato.jpg" alt="Yinet Jiménez, consultora en ventas y marketing" width="76" height="76" decoding="async">'
+  '<div><small>Escrito y revisado por</small><b>Yinet Jiménez</b><p>Consultora integral en ventas y CEO de Scala Consultorías. Empecé en marketing con SEO en la universidad y llevo más de 10 años '
+  'ordenando publicidad, ventas y números de negocios en 6 países. Estudié Lingüística aplicada al marketing en la Universidad Central Marta Abreu de Las Villas '
+  'y tengo la Certificación IAN de la Universidad de Vilma Núñez.</p>'
+  '<ul class="ed-cred"><li><b>+10</b> años</li><li><b>6</b> países</li><li>hasta <b>12,3x</b> de retorno</li></ul>'
+  '<p class="ed-met"><b>Cómo hago estas guías:</b> pruebo cada herramienta con capturas reales, reviso cada dato en su fuente oficial y uso lo que veo en los negocios que acompaño.</p>'
+  '<p class="ed-red"><a href="quien-es-yinet-jimenez.html">Conóceme</a><a href="https://www.linkedin.com/in/yinetjimenezconsultora" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/yinetjimenezh" rel="noopener" target="_blank">Instagram</a></p></div></div>')
+REVISADO = ('2026-11-28', '28 de noviembre de 2026')
+def fuentes_h(slug):
+    import os
+    p = next((q for q in ('../sitio/fuentes/' + slug + '.txt', 'sitio/fuentes/' + slug + '.txt', 'fuentes/' + slug + '.txt') if os.path.exists(q)), None)
+    if not p: return ''
+    fs = [l.strip().rsplit('|', 1) for l in open(p) if '|' in l]
+    if not fs: return ''
+    li = ''.join(f'<li><a href="{u}" rel="noopener" target="_blank">{l}</a></li>' for l, u in fs)
+    return (f'<section class="ed-fue" id="fuentes"><h2>Fuentes consultadas</h2><p>Revisé cada dato en su fuente el {REVISADO[1]}. '
+            f'Los precios y las reglas cambian: vuelvo a revisar esta guía cada vez que una plataforma los actualiza.</p><ol>{li}</ol></section>')
 
 _CIU = re.compile(r'celaya|leon|queretaro|salamanca|irapuato|salvatierra|aguascalientes|san-miguel|san-juan|bajio|guanajuato', re.I)
 _STOP = set('para como cuanto cuesta tu tus que con del los las una por sin mas qué cómo cuánto guía 2026 en de la el y a mi un es al'.split())
@@ -393,7 +420,7 @@ def articulo_ed(a):
     f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
     top_h = (f'<div class="ed-prog" aria-hidden="true"></div><header class="ed-top"><a class="ed-k" href="blog.html?cat={c0}">{" · ".join(cats(a))}</a>'
              f'<h1>{a["TITULO"]}</h1><p class="ed-sub">{a["DESC"]}</p>'
-             f'<p class="ed-meta"><span>Por <a href="quien-es-yinet-jimenez.html">Yinet Jiménez</a></span><span>{a["FECHA"]}</span><span>{a["min"]} min de lectura</span></p></header>'
+             f'<p class="ed-meta"><span>Por <a href="quien-es-yinet-jimenez.html">Yinet Jiménez</a></span><span>{a["FECHA"]}</span><span data-mod="{REVISADO[0]}">Revisado: {REVISADO[1]}</span><span>{a["min"]} min de lectura</span></p></header>'
              f'<div class="ed-hero"><figure><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" fetchpriority="high"></figure></div>')
     resp = f'<div class="ed-resp"><b>En pocas palabras</b><p>{inl(a["RESP"])}</p></div>' if a.get('RESP') else ''
     ind = ''
@@ -405,7 +432,7 @@ def articulo_ed(a):
             f'<details><summary>{q}<i aria-hidden="true">+</i></summary><div>{md(r)}</div></details>' for q, r in faqs) + '</section>'
     pilar = (f'<aside class="ed-pilar"><small>¿Lo vemos en tu negocio?</small><p>Te digo qué haría yo con tus números, tu ciudad y tu presupuesto. '
              f'Sin compromiso y con respuesta en 48 horas.</p><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="{href}">Ver {nom}</a></aside>')
-    cuerpo = top_h + f'<article class="ed-art"><div class="ed-w">{caja_recursos(rec)}{resp}{ind}<div class="ed-body">{cuerpo_h}</div>{faq_h}{pilar}{AUTORA}</div></article>'
+    cuerpo = top_h + f'<article class="ed-art"><div class="ed-w">{caja_recursos(rec)}{resp}{ind}<div class="ed-body">{cuerpo_h}</div>{faq_h}{pilar}{fuentes_h(a['slug'])}{AUTORA}</div></article>'
     cuerpo += f'<section class="ed-rel"><div class="ed-rel-w"><h2>Sigue leyendo</h2><div class="cards">{"".join(card(b) for b in rel)}</div></div></section>'
     t = pagina2(a['slug'], a['TITULO'] + ' | Yinet Jiménez', a['DESC'], cuerpo, 'blog.html')
     t = t.replace('</style>', ED_CSS + '</style>', 1)

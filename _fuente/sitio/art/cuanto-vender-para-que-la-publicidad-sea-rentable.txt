@@ -26,6 +26,7 @@ El problema es que el ROAS mide **ventas, no ganancia**. Un ROAS de 4x puede ser
 - **CPA o costo por adquisición**: inversión ÷ número de ventas. Te dice cuánto pagas por cada cliente.
 Los tres sirven, pero solo si los comparas con tu margen. Si no, son números bonitos en un reporte.
 ## ¿Qué ROAS necesitas según tu margen?
+El ROAS mínimo para no perder es 1 dividido entre tu margen. Si te queda el 20 % de cada venta, necesitas vender 5 pesos por cada peso de publicidad; si te queda el 50 %, te bastan 2.
 !tabla Te queda de cada venta|ROAS mínimo para no perder|Rubros donde suele pasar||10 %|10x|Agencias de viajes con paquetes de terceros, comercio con márgenes cortos||15 %|6,7x|Agencias de viajes, comercio de alto volumen||20 %|5x|Tiendas de electrónica, restaurantes con delivery por plataforma||25 %|4x|Tiendas online con envío incluido||30 %|3,3x|Hoteles con comisiones de agencias en línea||40 %|2,5x|Tiendas de ropa y accesorios con marca propia||50 %|2x|Escuelas y cursos, despachos||60 %|1,7x|Servicios profesionales, clínicas de estética
 Los rubros son orientativos: tu margen puede estar en otra fila. Lo que importa es tu número, que sale de restar al precio todo lo que gastas para entregar esa venta.
 ### Cómo calcular lo que te deja cada venta

@@ -24,6 +24,8 @@ Esto tiene una consecuencia que casi nadie aprovecha: **un anuncio más relevant
 ### ¿Me cobran por clic o por vista?
 Normalmente, **por impresiones** (cada vez que tu anuncio aparece en pantalla), salvo que elijas otra forma de cobro al crear el anuncio. Pero Meta optimiza para el resultado que le pidas. Si le pides mensajes, buscará a la gente con más probabilidad de escribirte, aunque te cobre por impresión.
 Lo que te importa no es el costo por impresión, sino el **costo por resultado**: cuánto pagaste por cada mensaje, cada formulario o cada compra. Ese número lo ves en la columna “Costo por resultado” del Administrador de anuncios.
+Así lo leo yo cada mes. Este es el informe de octubre de 2026 de Gallo Travel, una agencia de viajes que acompaño: con 1,548 dólares de publicidad llegaron **1,141 mensajes, a 1.36 dólares cada uno**. Mil impresiones costaron 17.15 dólares, pero eso casi no importa. Lo que decide es el costo por mensaje.
+!captura cap-informe-gallo-resumen.jpg|Informe mensual real de Meta Ads de Gallo Travel (octubre de 2026): inversión, mensajes, costo por mensaje, costo por mil impresiones e impresiones del mes
 ## ¿Cuánto cuestan mil impresiones en México?
 Aquí casi todas las guías en español fallan: te dan cifras de Estados Unidos o de España. México es mucho más barato, pero las fuentes no coinciden entre sí, y te explico por qué.
 !tabla Fuente|Qué mide|CPM México (USD)|En pesos||Tracker de Gupta Media (citado por Novoads, oct. 2026)|Mezcla de campañas de todo tipo, 2026|US$0.82|≈ $16||Gupta Media (mismo tracker)|Promedio 2025|US$0.85|≈ $17||Lebesgue, “Facebook CPM by country” (jul. 2026)|Tiendas en línea|US$3.92|≈ $77||Lebesgue, mismo estudio|Estados Unidos, tiendas en línea|US$16.08|≈ $316
@@ -73,6 +75,8 @@ Un “me gusta” cuesta menos que un mensaje. Un mensaje, menos que un formular
 Una audiencia muy pequeña y muy buscada se encarece. Meta recomienda en su página de precios audiencias de **al menos 2 millones de personas** para dar margen al sistema. Para un negocio local eso no siempre se puede, y está bien: una clínica en Irapuato no necesita a todo el país. Pero no la achiques con diez intereses encimados.
 ### 3. Tu anuncio
 Es la palanca que más controlas. Un video donde se ve tu trabajo real, tu equipo o tu cliente contento rinde mejor que una imagen de banco con mucho texto. Si la gente se detiene, ve y responde, Meta te cobra menos por resultado.
+En la misma cuenta de Gallo Travel se ve clarísimo. En el mismo mes y con el mismo público, un reel de Navidad trajo mensajes a **0.88 dólares** y otro reel, a **2.08**. Es más del doble de costo y la única diferencia era el anuncio.
+!captura cap-informe-gallo-contenidos.jpg|Informe real de Gallo Travel: costo por mensaje de cada reel en octubre de 2026, de 0.88 a 2.08 dólares según el contenido
 ### 4. Dónde aparece
 Activar las **ubicaciones Advantage+** (Facebook, Instagram, Stories, Reels, Messenger) le da al sistema más espacios donde encontrar barato a tu cliente. Limitarlo a “solo el feed de Instagram” suele encarecer.
 ### 5. La temporada

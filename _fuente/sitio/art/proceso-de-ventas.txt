@@ -19,6 +19,7 @@ Se confunden mucho. Son tres miradas de lo mismo:
 El proceso es la causa. El embudo es el resultado. Si quieres mover los números del embudo, cambias el proceso.
 !tabla Concepto|Pregunta que responde|Ejemplo||Proceso de ventas|¿Qué hacemos con cada contacto?|Respondemos en 15 minutos y hacemos 3 preguntas antes de dar precio||Embudo de ventas|¿Cuántos avanzan en cada etapa?|De 100 contactos, 40 agendan||Ciclo de ventas|¿Cuánto tarda en cerrarse?|12 días promedio del primer mensaje al anticipo
 ## ¿Por qué tu negocio necesita uno escrito?
+Porque un proceso escrito hace que la venta no dependa de una sola persona, entrena más rápido al equipo nuevo, te dice qué paso falla y deja de improvisar cuándo y cómo se da el precio.
 - **Para que la venta no dependa de una persona.** Si tu mejor vendedora se va, su método se queda.
 - **Para entrenar más rápido.** Una persona nueva aprende en días lo que a otros les tomó años.
 - **Para saber qué arreglar.** Si cada paso se mide, sabes cuál falla.

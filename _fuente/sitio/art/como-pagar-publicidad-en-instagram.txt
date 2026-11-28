@@ -68,6 +68,7 @@ Aquí hay tres números que se confunden. Según la ayuda de Meta:
 !captura cap-pagar-ig-6.jpg|Ayuda de Meta que explica la diferencia entre presupuesto, límite de gasto diario, límite de gasto de la cuenta y umbral de pago.
 Un ejemplo para que no te asustes con el estado de cuenta: supongamos que promocionas un reel con **150 pesos diarios por 7 días**. Esperas un gasto de 1,050 pesos. Puede que un día veas 260 pesos gastados y otro 90; al final de la semana no pasará de 1,050. A eso súmale el **16 % de IVA**: el cargo total ronda los 1,218 pesos.
 ## ¿Qué objetivo elegir al promocionar en Instagram?
+Elige **más mensajes** si vendes servicios y alguien contesta rápido, **más visitas al sitio web** si vendes en una tienda online, y **más visitas al perfil** solo si buscas que te conozcan, no vender este mes.
 !tabla Si quieres…|Elige|Funciona bien para||Que te escriban para cotizar o agendar|Más mensajes|Clínicas, despachos, escuelas, bodas, agencias de viajes||Que compren en tu tienda|Más visitas al sitio web|Tiendas online, hoteles con reservación directa||Que te conozcan en tu ciudad|Más visitas al perfil|Restaurantes nuevos, comercios que abren sucursal
 Para la mayoría de los negocios de servicios que acompaño, **mensajes** es el objetivo que más vende. Pero solo si alguien contesta rápido. Pagar por un mensaje que contestas al día siguiente es pagar por un cliente que ya le escribió a otro.
 Y sobre “más visitas al perfil”: sirve para que te conozcan, no para vender. Si tu meta es vender este mes, no lo elijas.
@@ -102,6 +103,7 @@ Meta le cobra a los anunciantes en México el **16 % de IVA**. Para que tu compr
 !captura cap-pagar-ig-7.jpg|Sección de Facturación y pagos en Meta Business Suite, donde se captura la información del negocio y se descargan los recibos.
 Paga con una tarjeta o cuenta **a nombre de quien factura**. Si pagas con la tarjeta personal de un socio, tu contador tendrá problemas para deducirlo. La forma exacta de acreditar el IVA depende de tu régimen; confírmalo con tu contador.
 ## ¿Qué hago si rechazan mi pago?
+Casi siempre es una de cinco causas: la tarjeta de débito no tiene activadas las compras en línea, la dirección no coincide, hay un saldo pendiente, la cuenta no está en pesos o está conectada otra cuenta publicitaria.
 - **Tarjeta de débito rechazada:** pide a tu banco que active compras en línea y cargos internacionales o recurrentes. Muchas tarjetas de débito vienen bloqueadas para eso.
 - **Dirección no verificada:** la dirección que capturas debe coincidir con la de tu estado de cuenta.
 - **Saldo pendiente:** si un cobro falló, Meta pausa tus anuncios hasta que pagues el saldo. Ve a Facturación y pagos y toca “Pagar ahora”.

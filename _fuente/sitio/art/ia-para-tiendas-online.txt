@@ -19,6 +19,7 @@ En una tienda online eso se traduce en seis tareas:
 1. **Análisis:** qué producto se vende, cuál no se mueve, qué canal trae clientes que regresan.
 Lo que **no** decide: tu precio, tu inventario, tus promociones ni tus políticas. Eso es tuyo.
 ## ¿Cómo está el comercio electrónico en México?
+Creciendo rápido: según la AMVO, el comercio electrónico minorista vendió 941 mil millones de pesos en 2025, un 19.2 % más que el año anterior, y ya es el 17.7 % de las ventas minoristas.
 !cifras $941 mil millones|vendió el comercio electrónico minorista en México en 2025 (AMVO)|19.2%|creció contra el año anterior|17.7%|de las ventas minoristas ya son en línea|77.2 M|de personas compraron en línea en 2025
 El Estudio de Venta Online 2026 de la Asociación Mexicana de Venta Online (AMVO) reporta que el comercio electrónico minorista llegó a **941 mil millones de pesos en 2025**, con un crecimiento de 19.2%. De cada 100 pesos que se venden en el comercio minorista, 17.7 ya se venden en línea. Y 77.2 millones de personas compraron un producto o servicio por internet.
 !captura cap-ia-tiendas-1.jpg|Estudio de Venta Online 2026 de la AMVO: valor del comercio electrónico minorista en México en 2025, crecimiento anual y participación en las ventas minoristas.
@@ -28,6 +29,7 @@ Dos datos más que importan:
 - La AMVO reporta que las redes sociales son la fuente de información más influyente para comprar, por encima de los buscadores, y que la tarjeta de débito (69%) y la de crédito (54%) son los medios de pago más usados en línea.
 Del lado de las empresas, el estudio de AWS sobre IA en México 2026 reporta que 48% ya usa IA, aunque 63% en un nivel básico. Y Banxico midió que 24.2% de las empresas de comercio con más de 100 trabajadores usa o planea usar IA en los próximos 12 meses. Si tu tienda la usa bien, todavía estás adelante.
 ## ¿Dónde ayuda la IA en cada momento de la compra?
+La IA ayuda en seis momentos: antes de comprar (fichas y dudas), al comprar, en el carrito abandonado, después de la compra, para que vuelvan y para decidir con tus números. Las decisiones de precio y descuento siguen siendo tuyas.
 !tabla Momento|Qué hace la IA|Qué decides tú||Antes de comprar|Fichas de producto, guía de tallas, respuestas a dudas frecuentes|Qué productos, precios y fotos||Al comprar|Mensajes de confirmación claros, respuestas sobre pagos y envíos|Formas de pago y costos de envío||Carrito abandonado|Correos y mensajes que resuelven la duda|Si hay descuento y de cuánto||Después de comprar|Seguimiento de envío, instrucciones de uso, petición de reseña|Política de cambios y devoluciones||Para volver|Recomendaciones según lo que compró|Qué productos promover||Para decidir|Análisis de ventas por producto, canal y cliente|Qué comprar, qué liquidar, dónde invertir
 ## Fichas de producto que venden (y no generan devoluciones)
 La ficha es tu vendedora que nunca descansa. La mayoría de las que veo fallan por lo mismo: dicen "hermoso vestido, ideal para cualquier ocasión" y no dicen **cuánto mide, de qué está hecho ni cómo se lava**.
@@ -109,6 +111,7 @@ Reglas prácticas:
 - **Trabaja con un plan comercial.** Claude Team y Enterprise no entrenan sus modelos con lo que escribes por defecto, así que los datos de tus clientas no alimentan a nadie más.
 - **Pon tu aviso de privacidad** en el pie de la tienda y en el checkout.
 ## ¿Cuánto cuesta usar IA en una tienda online?
+Shopify Basic ya incluye su asistente de IA, Sidekick, por 399 MXN al mes. Si sumas Claude Pro (20 USD) para fichas y análisis, tienes lo esencial por menos de 800 pesos al mes.
 !tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Shopify Basic|Tienda en línea con Sidekick incluido|399 MXN al mes (299 MXN en pago anual)||Shopify Grow|Más funciones y menor comisión por tarjeta|949 MXN al mes (829 MXN en pago anual)||Claude Pro|Fichas, correos y análisis de una persona|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo con instrucciones compartidas, sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Kommo Básico|Bandeja de WhatsApp, Instagram y Facebook con IA básica|20 USD por usuario al mes, mínimo 6 meses||Kommo Avanzado|Salesbots ilimitados y hasta 3 agentes de IA|30 USD por usuario al mes, mínimo 6 meses
 !captura cap-ia-tiendas-6.jpg|Página de precios de Shopify México: planes Basic, Grow y Advanced en pesos, con la diferencia entre pago mensual y anual.
 Con Shopify Payments, la comisión por tarjeta estándar en México es de 3.5% + 3 pesos en Basic y 3.4% + 3 pesos en Grow. Si usas otra pasarela, Shopify cobra un cargo extra por transacción (2% en Basic).

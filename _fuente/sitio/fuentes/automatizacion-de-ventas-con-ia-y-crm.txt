@@ -1,0 +1,5 @@
+Ayuda de Kommo: nuevas tarifas de WhatsApp Business|https://support.kommo.com/docs/updated-pricing-rules-for-whatsapp-business
+Kommo: comparar planes y precios|https://www.kommo.com/es/precios/comparar-planes/
+Ayuda de Kommo: configurar el agente de IA|https://support.kommo.com/docs/ai-agent-manual-setup
+Ayuda de Kommo: fuentes de conocimiento del agente de IA|https://support.kommo.com/docs/add-and-manage-ai-knowledge-sources
+Ayuda de Kommo: modo analista|https://support.kommo.com/docs/analyst-mode-overview

@@ -105,6 +105,7 @@ Una agencia de viajes arma itinerarios día por día con los datos de cada prove
 ### Bodas y eventos
 Un salón de eventos o un fotógrafo de bodas manda contratos, cotizaciones y listas de pendientes a cada pareja. Claude convierte las notas de la primera cita en una propuesta clara, con lo que incluye cada paquete, los pagos y las fechas límite.
 ## ¿Cuánto tiempo le regresa Claude a tu equipo?
+Con un ejemplo típico de 18 horas semanales en correos, cotizaciones, hojas y textos, Claude regresa unas 31 horas al mes, cerca de 3,700 pesos de trabajo.
 Esta calculadora usa tus propias horas. Viene con un ejemplo cargado: 6 horas semanales en correos, 5 en cotizaciones, 4 en hojas de cálculo y 3 en textos, una hora de trabajo de 120 pesos y un 40% que la IA deja listo después de revisar. Con esos datos salen unas **31 horas al mes**, que valen cerca de **3,700 pesos al mes** y suman unos **46 días de trabajo al año**.
 !widget ahorro-ia
 !captura cap-que-es-claude-7.jpg|Calculadora de tiempo del sitio con el ejemplo cargado: 18 horas semanales y 40% listo para revisar
