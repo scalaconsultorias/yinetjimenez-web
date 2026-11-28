@@ -28,15 +28,17 @@ open(DST+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<url
 open(DST+'/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 # .htaccess
 red=json.load(open(SRC+'/_redir.json'))
-L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
+L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','DirectoryIndex index.html','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
    '# https y sin www','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} ^www\\. [NC]','RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]','',
    '# URLs viejas de WordPress -> paginas nuevas (301)']
 for vieja,dest in red:
+    if dest.strip('/')==vieja.strip('/'): continue  # misma URL: la cubre la regla de barra final
     pat='^'+re.escape(vieja.strip('/')).replace('\\-','-')+'/?$'
     if '?' in dest:
         path,q=dest.split('?',1); L.append(f'RewriteRule {pat} {path}?{q} [L,R=301]')
     else: L.append(f'RewriteRule {pat} {dest} [L,R=301,QSD]')
 L+=['RewriteRule ^masterclass/?$ / [L,R=301]','RewriteRule ^styles/?$ / [L,R=301]','RewriteRule ^feed/?$ /blog [L,R=301]','',
+    '# Barra final -> sin barra (URLs viejas de WordPress con la misma ruta)','RewriteCond %{REQUEST_FILENAME} !-d','RewriteRule ^(.+)/$ /$1 [L,R=301]','',
     '# /pagina.html -> /pagina','RewriteCond %{THE_REQUEST} \\s/([^.\\s?]+)\\.html[\\s?]','RewriteRule ^ /%1 [L,R=301]','RewriteRule ^index$ / [L,R=301]','',
     '# /pagina -> pagina.html','RewriteCond %{REQUEST_FILENAME} !-f','RewriteCond %{REQUEST_FILENAME} !-d','RewriteCond %{DOCUMENT_ROOT}/$1.html -f','RewriteRule ^([a-z0-9\\-]+)/?$ $1.html [L]','',
     'ErrorDocument 404 /404.html','',
@@ -45,8 +47,9 @@ L+=['RewriteRule ^masterclass/?$ / [L,R=301]','RewriteRule ^styles/?$ / [L,R=301
 open(DST+'/.htaccess','w').write('\n'.join(L)+'\n')
 # 404
 idx=open(DST+'/index.html',encoding='utf-8').read()
-m=re.search(r'<body[^>]*>',idx)
-p404=idx[:m.end()]+'<main style="min-height:70vh;display:grid;place-items:center;text-align:center;padding:120px 24px"><div><h1 style="font:600 clamp(40px,6vw,72px)/1 \'Inter Tight\',sans-serif;letter-spacing:-.04em">Esta página no existe.</h1><p style="font:18px/1.5 Inter,sans-serif;color:#5b5550">Pero tu negocio sí. <a href="/" style="color:#B5532B">Vuelve al inicio</a>.</p></div></main></body></html>'
+n0=idx.index('<nav'); n1=idx.index('</nav>')+6; s0=idx.rindex('<section',0,n0); f0=idx.index('<footer')
+caja='<div style="min-height:60vh;display:grid;place-items:center;text-align:center;padding:80px 24px"><div><h1 style="font:600 clamp(40px,6vw,72px)/1 \'Inter Tight\',sans-serif;letter-spacing:-.04em;margin:0 0 16px">Esta página no existe.</h1><p style="font:18px/1.5 Inter,sans-serif;color:#5b5550">Pero tu negocio sí. <a href="/" style="color:#B5532B">Vuelve al inicio</a>.</p></div></div>'
+p404=idx[:s0]+'<section class="scr">'+idx[n0:n1]+caja+'</section>\n'+idx[f0:]
 p404=p404.replace('</head>','<meta name="robots" content="noindex"></head>',1)
 open(DST+'/404.html','w',encoding='utf-8').write(p404)
 print(len(pages),'paginas',len(urls),'en sitemap',len(red),'redirecciones')

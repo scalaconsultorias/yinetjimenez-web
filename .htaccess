@@ -1,5 +1,6 @@
 # Web nueva de yinetjimenez.com (generada; no editar a mano)
 Options -MultiViews
+DirectoryIndex index.html
 RewriteEngine On
 
 # Carpetas internas que no deben verse
@@ -12,20 +13,16 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]
 
 # URLs viejas de WordPress -> paginas nuevas (301)
-RewriteRule ^servicios/?$ /servicios [L,R=301,QSD]
 RewriteRule ^experto-google-ads/?$ /experta-google-ads [L,R=301,QSD]
 RewriteRule ^experto-meta-ads/?$ /experta-meta-ads [L,R=301,QSD]
-RewriteRule ^marketing-medico/?$ /marketing-medico [L,R=301,QSD]
 RewriteRule ^publicidad-para-tiendas-online/?$ /gestion-ecommerce [L,R=301,QSD]
 RewriteRule ^precios/?$ /planes [L,R=301,QSD]
-RewriteRule ^contacto/?$ /contacto [L,R=301,QSD]
 RewriteRule ^blog-marketing-para-ventas/?$ /blog [L,R=301,QSD]
 RewriteRule ^category/analisis-de-casos/?$ /blog?cat=analisis-de-casos [L,R=301]
 RewriteRule ^category/google-ads/?$ /blog?cat=google-ads [L,R=301]
 RewriteRule ^category/meta-ads/?$ /blog?cat=meta-ads [L,R=301]
 RewriteRule ^category/estrategias/?$ /blog?cat=estrategias [L,R=301]
 RewriteRule ^category/marketing-b2b/?$ /blog?cat=marketing-b2b [L,R=301]
-RewriteRule ^newsletter/?$ /newsletter [L,R=301,QSD]
 RewriteRule ^ventas-por-whatsapp-para-negocios/?$ /comunidad [L,R=301,QSD]
 RewriteRule ^google-ads/evaluar-agencias-google-ads/?$ /evaluar-agencias-google-ads [L,R=301,QSD]
 RewriteRule ^google-ads/cuanto-cuesta-google-ads/?$ /cuanto-cuesta-google-ads [L,R=301,QSD]
@@ -39,13 +36,13 @@ RewriteRule ^estrategias/5-preguntas-clave-para-adquirir-nuevos-clientes-cada-me
 RewriteRule ^marketing-b2b/marketing-de-atraccion-b2b-como-lograr-nuevos-clientes-de-manera-recurrente-y-predecible/?$ /marketing-de-atraccion-b2b [L,R=301,QSD]
 RewriteRule ^analisis-de-casos/caso-medica-impaciente/?$ /caso-medica-impaciente [L,R=301,QSD]
 RewriteRule ^gracias-form/?$ /gracias [L,R=301,QSD]
-RewriteRule ^newsletter-gracias/?$ /newsletter-gracias [L,R=301,QSD]
-RewriteRule ^aviso-legal/?$ /aviso-legal [L,R=301,QSD]
-RewriteRule ^politica-de-privacidad/?$ /politica-de-privacidad [L,R=301,QSD]
-RewriteRule ^politica-de-cookies/?$ /politica-de-cookies [L,R=301,QSD]
 RewriteRule ^masterclass/?$ / [L,R=301]
 RewriteRule ^styles/?$ / [L,R=301]
 RewriteRule ^feed/?$ /blog [L,R=301]
+
+# Barra final -> sin barra (URLs viejas de WordPress con la misma ruta)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [L,R=301]
 
 # /pagina.html -> /pagina
 RewriteCond %{THE_REQUEST} \s/([^.\s?]+)\.html[\s?]
