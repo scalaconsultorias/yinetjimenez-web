@@ -12,6 +12,7 @@ pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
+shutil.copy('sitio/google03cc6525c56789e5.html', DST+'/google03cc6525c56789e5.html')  # verificación de Search Console: no borrar
 for _n in ('32','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
 FAV='<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/img/favicon-180.png"><meta name="theme-color" content="#14110F">'
 def clean(slug): return '/' if slug=='index' else '/'+slug
@@ -47,7 +48,7 @@ for vieja,dest in red:
     else: L.append(f'RewriteRule {pat} {dest} [L,R=301,QSD]')
 L+=['RewriteRule ^masterclass/?$ / [L,R=301]','RewriteRule ^styles/?$ / [L,R=301]','RewriteRule ^feed/?$ /blog [L,R=301]','',
     '# Barra final -> sin barra (URLs viejas de WordPress con la misma ruta)','RewriteCond %{REQUEST_FILENAME} !-d','RewriteRule ^(.+)/$ /$1 [L,R=301]','',
-    '# /pagina.html -> /pagina','RewriteCond %{THE_REQUEST} \\s/([^.\\s?]+)\\.html[\\s?]','RewriteRule ^ /%1 [L,R=301]','RewriteRule ^index$ / [L,R=301]','',
+    '# /pagina.html -> /pagina','RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\\.html$','RewriteCond %{THE_REQUEST} \\s/([^.\\s?]+)\\.html[\\s?]','RewriteRule ^ /%1 [L,R=301]','RewriteRule ^index$ / [L,R=301]','',
     '# /pagina -> pagina.html','RewriteCond %{REQUEST_FILENAME} !-f','RewriteCond %{REQUEST_FILENAME} !-d','RewriteCond %{DOCUMENT_ROOT}/$1.html -f','RewriteRule ^([a-z0-9\\-]+)/?$ $1.html [L]','',
     'ErrorDocument 404 /404.html','',
     '<IfModule mod_expires.c>','ExpiresActive On','ExpiresByType image/jpeg "access plus 1 year"','ExpiresByType image/png "access plus 1 year"','ExpiresByType image/webp "access plus 1 year"','ExpiresByType text/html "access plus 0 seconds"','</IfModule>',

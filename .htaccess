@@ -45,6 +45,7 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)/$ /$1 [L,R=301]
 
 # /pagina.html -> /pagina
+RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\.html$
 RewriteCond %{THE_REQUEST} \s/([^.\s?]+)\.html[\s?]
 RewriteRule ^ /%1 [L,R=301]
 RewriteRule ^index$ / [L,R=301]
