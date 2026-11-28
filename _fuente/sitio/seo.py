@@ -820,3 +820,31 @@ EXTRA += '''
 EXTRA += '''
 @media (max-width:734px){.sx-fl{flex-direction:column !important;align-items:stretch !important;flex-wrap:nowrap !important;gap:6px !important}.sx-fl span{width:auto !important;text-align:center}.sx-fl em{align-self:center;line-height:1;margin:0}}
 '''
+
+# Caso real de ecommerce: tienda de moda de Sarah Guilhem (Uruguay). Sin cifras de ventas de la clienta.
+def e_casotienda(p, d):
+    flujo = [('mega', 'Instagram'), ('search', 'Google'), ('bag', 'Tienda'), ('cart', 'Carrito'), ('dollar', '−15 % transferencia'), ('repeat', 'Correo si no compra')]
+    fl = ''.join(f'<span class="rv" style="--i:{i}">{S(ic)}<b>{t}</b></span>' for i, (ic, t) in enumerate(flujo))
+    hechos = [('search', 'Anuncios por estilo: midi, boho, de playa.'),
+              ('mega', 'Solo prendas con talles disponibles.'),
+              ('layout', 'Filtro por talle y compra fácil en el celular.'),
+              ('repeat', 'El correo muestra las prendas exactas que dejaron.')]
+    li = ''.join(f'<li>{S(i)}<span>{t}</span></li>' for i, t in hechos)
+    return f'''<section class="scr"><p class="eye rv">Caso real</p><h2 class="rv">Moda en Uruguay.<br><span class="gt">De punta a punta.</span></h2>
+<div class="x-cs2"><figure class="rv"><img src="img/caso-tienda-moda.jpg" alt="Colección de vestidos de la tienda online Sarah Guilhem" width="1280" height="512" loading="lazy" decoding="async"></figure>
+<div class="rv"><span class="tg">Sarah Guilhem · moda femenina</span><h3>Publicidad, tienda y recompra bajo una sola dirección.</h3><ul>{li}</ul>
+<a href="https://sarahguilhem.com" target="_blank" rel="noopener">Ver sarahguilhem.com →</a></div></div>
+<div class="x-fl6">{fl}</div></section>'''
+
+EXTRA += '''
+.x-fl6{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;width:min(1080px,100%);margin:40px auto 0;position:relative}
+.x-fl6 span{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;background:#fff;border:1px solid var(--rule);font-size:15px;position:relative;animation:fl6 4.8s ease-in-out infinite;animation-delay:calc(var(--i)*.8s)}
+.x-fl6 span svg{width:18px;height:18px;color:var(--acc2)}
+.x-fl6 span b{font-weight:600}
+.x-fl6 span:not(:last-child)::after{content:"→";margin-left:6px;color:var(--acc2);opacity:.6}
+@keyframes fl6{0%,70%,100%{box-shadow:0 0 0 0 rgba(180,100,60,0);transform:none}12%{box-shadow:0 0 0 6px rgba(180,100,60,.14);transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.x-fl6 span{animation:none}}
+@media (max-width:734px){.x-fl6{gap:8px}.x-fl6 span{font-size:13.5px;padding:9px 12px}}
+'''
+ESP['casotienda'] = e_casotienda
+DISENO['gestion-ecommerce']['orden'] = ['tienda', 'casotienda', 'incluye', 'pasos', 'casos', 'faq', 'cierre']
