@@ -15,12 +15,12 @@ IC.update({
 })
 
 # Filtros: clave → etiqueta
-PF_FILTROS = [('', 'Todas'), ('publicidad', 'Publicidad'), ('ecommerce', 'Tiendas online'), ('crm', 'CRM y ventas'), ('web', 'Webs'), ('ia', 'IA y tableros'), ('salud', 'Salud')]
+PF_FILTROS = [('', 'Todas'), ('publicidad', 'Publicidad'), ('ecommerce', 'Tiendas online'), ('crm', 'CRM y ventas'), ('web', 'Webs'), ('ia', 'IA y tableros'), ('salud', 'Salud'), ('|', ''), ('mx', 'México'), ('us', 'EE. UU.'), ('ca', 'Canadá'), ('uy', 'Uruguay')]
 
 PORTAFOLIO = [
  dict(slug='clinica-estetica-miami', nombre='Clínica de medicina estética', lugar='Miami, EE. UU.', icon='steth', anonima=True,
   img='blog-clienta-satisfecha-retencion.jpg', alt='Paciente sonriendo en la recepción de una clínica', tinte='#B5532B',
-  filtros=['publicidad', 'crm', 'salud', 'ia'],
+  filtros=['publicidad', 'crm', 'salud', 'ia', 'us'],
   corto='Publicidad, CRM y retención de pacientes con cada dólar medido.',
   reto='Muchos mensajes, pocas citas cumplidas y ningún dato de cuánto dejaba cada anuncio.',
   solucion='Un sistema completo: anuncios, bots, agenda cruzada con el CRM e informe de retorno cada mes.',
@@ -35,26 +35,9 @@ PORTAFOLIO = [
   flujo=[('mega', 'Anuncio'), ('msg', 'Mensaje'), ('bot', 'Bot'), ('cal', 'Cita'), ('steth', 'Paciente'), ('repeat', 'Vuelve')],
   tools=['Meta Ads', 'Kommo', 'Salesbots', 'Boulevard', 'API de conversiones', 'Google Sheets', 'Informes PDF']),
 
- dict(slug='sarah-guilhem', nombre='Sarah Guilhem', lugar='Uruguay', icon='bag', anonima=False,
-  img='caso-tienda-moda.jpg', alt='Vestidos de la tienda online Sarah Guilhem', tinte='#D9785A', url='https://sarahguilhem.com',
-  filtros=['publicidad', 'ecommerce', 'web'],
-  rubro='Moda femenina',
-  corto='Publicidad, tienda y recompra bajo una sola dirección.',
-  reto='Clientas que llegan desde Instagram, miran en el celular y se van sin comprar.',
-  solucion='Ver qué tocan, arreglar la tienda y anunciar solo lo que hay en su talle.',
-  hechos=[('eye', 'Mapas de calor', 'Revisamos dónde tocan y dónde abandonan con Clarity.'),
-          ('layout', 'Tienda pensada para el celular', 'Filtro por talle primero, barra inferior y carga continua.'),
-          ('search', 'Google por estilo', 'Midi, boho, de playa, broderie: cada búsqueda con su vestido.'),
-          ('cart', 'Shopping según stock', 'Se puja más por los modelos con todos los talles.'),
-          ('dollar', '15% por transferencia', 'Descuento automático en el carrito, sin trámites.'),
-          ('mail', 'Carrito abandonado', 'El correo muestra las prendas exactas que dejaron.')],
-  flujo=[('mega', 'Instagram'), ('search', 'Google'), ('bag', 'Tienda'), ('cart', 'Carrito'), ('dollar', '−15%'), ('mail', 'Correo')],
-  tools=['Shopify', 'Google Ads', 'Shopping', 'Meta Ads', 'Microsoft Clarity', 'Shopify Messaging']),
-
  dict(slug='david-roche-photography', nombre='David Roche Photography', lugar='Bajío, México', icon='camera', anonima=False,
-  img='eventia-panel.jpg', alt='Panel de Eventia: el negocio de fotografía en una pantalla', tinte='#8C4A2F', url='https://davidrochephotography.mx',
-  img2='web-drp.jpg', alt2='Página web de David Roche Photography',
-  filtros=['web', 'ia', 'crm', 'publicidad'],
+  img='web-drp.jpg', alt='Página web de David Roche Photography', tinte='#8C4A2F', url='https://davidrochephotography.mx',
+  filtros=['web', 'ia', 'crm', 'publicidad', 'mx'],
   rubro='Fotografía y video',
   corto='La web, el CRM y Eventia: todo el negocio en una pantalla.',
   reto='Un estudio con mucha demanda y el control del negocio repartido en libretas, chats y hojas sueltas.',
@@ -67,11 +50,56 @@ PORTAFOLIO = [
           ('video', 'YouTube y blog', 'Videos y artículos pensados para salir en Google.')],
   flujo=[('search', 'Google'), ('monitor', 'Web'), ('msg', 'Kommo'), ('cal', 'Evento'), ('dollar', 'Cobro'), ('chart', 'Eventia')],
   tools=['Google Sheets', 'Apps Script', 'Kommo', 'OneSignal', 'YouTube', 'Netlify', 'IA aplicada'],
+  extra_link=('portafolio-eventia.html', 'Ver la ficha de Eventia →')),
+
+ dict(slug='eventia', nombre='Eventia', lugar='Bajío, México', icon='chart', anonima=False,
+  img='eventia-panel.jpg', alt='Panel de Eventia con flujo de caja, cobros y eventos', tinte='#8C4A2F',
+  filtros=['ia', 'crm', 'mx'],
+  rubro='Sistema de gestión',
+  corto='El control total de un negocio de eventos en una sola pantalla.',
+  reto='Eventos, cobros, gastos y entregas anotados en libretas, chats y hojas sueltas.',
+  solucion='Un sistema propio, hecho a la medida, que muestra cuánto entra, cuánto sale y qué falta.',
+  hechos=[('dollar', 'Flujo de caja', 'Lo que entra y lo que sale, mes a mes, sin calculadora.'),
+          ('cal', 'Eventos y cobros', 'Cada evento con su anticipo, su saldo y su fecha.'),
+          ('chart', 'Gastos por evento', 'Cuánto deja de verdad cada boda, cada XV y cada sesión.'),
+          ('kanban', 'Entregas del equipo', 'Edición y entregas con su etapa y su responsable.'),
+          ('target', 'Metas del año', 'La meta de ventas a la vista, con avance en tiempo real.'),
+          ('spark', 'IA aplicada', 'Resúmenes y alertas para decidir con números, no a ojo.')],
+  flujo=[('msg', 'Consulta'), ('cal', 'Evento'), ('dollar', 'Anticipo'), ('kanban', 'Entrega'), ('chart', 'Ganancia')],
+  tools=['Google Sheets', 'Apps Script', 'HTML a medida', 'IA aplicada'],
   extra_link=('eventia.html', 'Ver Eventia con datos de muestra →')),
 
+ dict(slug='auto-gatineau', nombre='Auto Gatineau', lugar='Gatineau, Canadá', icon='car', anonima=False,
+  img='caso-auto-gatineau.jpg', alt='Anuncio de Auto Gatineau con un Mazda3 de su inventario', tinte='#2F4A6B',
+  filtros=['publicidad', 'crm', 'ca'],
+  rubro='Concesionario de autos',
+  corto='Cada auto del inventario convertido en un anuncio que trae conversaciones.',
+  reto='Un inventario que cambia cada semana y anuncios que no seguían el ritmo.',
+  solucion='Un catálogo conectado al inventario, campañas de mensajes y reels en francés.',
+  hechos=[('car', 'Catálogo automático', 'El inventario alimenta a Meta: cada auto con foto, precio y kilometraje.'),
+          ('mega', 'Meta Ads de mensajes', 'Anuncios que abren la conversación con el vendedor.'),
+          ('video', 'Reels en francés', 'Guiones con gancho sobre financiamiento y autos del día.'),
+          ('dollar', 'Financiamiento claro', 'Pagos semanales visibles para quitar el miedo al precio.')],
+  flujo=[('car', 'Inventario'), ('mega', 'Anuncio'), ('msg', 'Mensaje'), ('users', 'Vendedor'), ('car', 'Venta')],
+  tools=['Meta Ads', 'Catálogo de Meta', 'Google Sheets', 'Guiones de video']),
+
+ dict(slug='shines-king', nombre="Shine's King Floor Polisher", lugar='Tampa, EE. UU.', icon='wrench', anonima=False,
+  img='caso-shines-king.jpg', alt="Equipo de Shine's King junto a su camioneta de trabajo", tinte='#3E5F8A',
+  filtros=['publicidad', 'us'],
+  rubro='Pulido de pisos',
+  corto='Anuncios y reels que llenan la agenda de un equipo de pulido de pisos.',
+  reto='Un servicio que se entiende mejor viéndolo que leyéndolo.',
+  solucion='Videos del antes y el después, precios claros y campañas de mensajes.',
+  hechos=[('mega', 'Meta Ads de mensajes', 'Cada anuncio abre una conversación para cotizar.'),
+          ('video', 'Tres versiones de reel', 'Probamos ganchos distintos y escalamos el que mejor vende.'),
+          ('dollar', 'Reel de precios', 'Precios claros desde el primer segundo, sin vueltas.'),
+          ('users', 'El equipo en cámara', 'Gente real trabajando: confianza antes de la visita.')],
+  flujo=[('video', 'Reel'), ('mega', 'Anuncio'), ('msg', 'Cotización'), ('cal', 'Visita'), ('spark', 'Piso nuevo')],
+  tools=['Meta Ads', 'Guiones de video', 'Instagram', 'Facebook']),
+
  dict(slug='veta-productora', nombre='Veta Productora', lugar='México', icon='qr', anonima=False,
-  img='web-ejemplo-invitaciones-digitales.jpg', alt='Invitaciones digitales de Veta Productora', tinte='#C9963F',
-  filtros=['web', 'ia'],
+  img='web-ejemplo-invitaciones-digitales.jpg', alt='Invitaciones digitales de Veta Productora', tinte='#C9963F', url='https://davidrochephotography.mx',
+  filtros=['web', 'ia', 'mx'],
   rubro='Invitaciones digitales',
   corto='Invitaciones con registro, pase QR y control de puerta.',
   reto='Graduaciones y fiestas con cientos de invitados, listas en papel y filas en la entrada.',
@@ -86,8 +114,8 @@ PORTAFOLIO = [
   tools=['HTML a medida', 'Netlify', 'Google Sheets', 'Apps Script', 'Correo automático']),
 
  dict(slug='gallo-travel', nombre='Gallo Travel', lugar='Miami, EE. UU.', icon='plane', anonima=False,
-  img='caso-agencia-viajes-logo.jpg', alt='Bus de Gallo Travel con su logo', tinte='#5E4636',
-  filtros=['publicidad'],
+  img='caso-gallo-travel.jpg', alt='Viajeros de Gallo Travel en San Agustín, Florida', tinte='#5E4636',
+  filtros=['publicidad', 'us'],
   rubro='Agencia de viajes',
   corto='Publicidad y contenido para vender viajes que la CEO vive primero.',
   reto='Vender viajes por carretera y al Caribe en un mercado lleno de agencias.',
@@ -100,9 +128,93 @@ PORTAFOLIO = [
   tools=['Meta Ads', 'Google Ads', 'Guiones de video', 'Instagram'],
   logro='Líder en viajes por carretera en Florida'),
 
+ dict(slug='gallo-multiservices', nombre='Gallo Multiservices', lugar='Miami, EE. UU.', icon='truck', anonima=False,
+  img='caso-gallo-multiservices.jpg', alt='Anuncio del Mercadito de Gallo Multiservices para envíos a Cuba', tinte='#5E7F3A',
+  filtros=['publicidad', 'us'],
+  rubro='Envíos y trámites',
+  corto='Envíos a Cuba, vuelos, paquetería y trámites, cada servicio con su campaña.',
+  reto='Muchos servicios distintos bajo una misma marca y un público que pregunta por todo.',
+  solucion='Una campaña por servicio, con su mensaje y su público, para que cada consulta llegue clara.',
+  hechos=[('store', 'Mercadito', 'Comida, aseo y miscelánea para enviar a Cuba desde casa.'),
+          ('plane', 'Vuelos', 'Pasajes con su propia campaña y su propio público.'),
+          ('truck', 'Paquetería', 'Envíos con fechas y precios a la vista.'),
+          ('briefcase', 'Trámites', 'Pasaportes y gestiones explicados sin letra chica.')],
+  flujo=[('mega', 'Anuncio'), ('msg', 'Consulta'), ('store', 'Servicio'), ('truck', 'Envío')],
+  tools=['Meta Ads', 'Facebook', 'Instagram', 'Diseño de anuncios']),
+
+ dict(slug='luisana-afrodit', nombre='Luisana Afrodit Beauty Studio', lugar='México', icon='spark', anonima=False,
+  img='caso-afrodit.jpg', alt='Anuncio de micropigmentación de cejas y labios de Luisana Afrodit', tinte='#9C3B4A',
+  filtros=['publicidad', 'mx'],
+  rubro='Estudio de belleza',
+  corto='Promociones de micropigmentación que se convierten en citas.',
+  reto='Un servicio de alto valor que la gente compara mucho antes de animarse.',
+  solucion='Promos con fecha límite, el ahorro bien visible y un botón para apartar lugar.',
+  hechos=[('mega', 'Meta Ads de mensajes', 'Cada anuncio abre una conversación para apartar.'),
+          ('dollar', 'Antes y ahora', 'El ahorro grande y claro, sin letra chica.'),
+          ('clock', 'Fecha límite', 'Promos con cierre real para decidir hoy.'),
+          ('cal', 'Apartar lugar', 'Del anuncio a la cita en un par de mensajes.')],
+  flujo=[('mega', 'Anuncio'), ('msg', 'Mensaje'), ('cal', 'Cita'), ('spark', 'Resultado')],
+  tools=['Meta Ads', 'Instagram', 'Diseño de anuncios']),
+
+ dict(slug='sarah-guilhem', nombre='Sarah Guilhem', lugar='Uruguay', icon='bag', anonima=False,
+  img='caso-tienda-moda.jpg', alt='Vestidos de la tienda online Sarah Guilhem', tinte='#D9785A', url='https://sarahguilhem.com',
+  filtros=['publicidad', 'ecommerce', 'web', 'uy'],
+  rubro='Moda femenina',
+  corto='Publicidad, tienda y recompra bajo una sola dirección.',
+  reto='Clientas que llegan desde Instagram, miran en el celular y se van sin comprar.',
+  solucion='Ver qué tocan, arreglar la tienda y anunciar solo lo que hay en su talle.',
+  hechos=[('eye', 'Mapas de calor', 'Revisamos dónde tocan y dónde abandonan con Clarity.'),
+          ('layout', 'Tienda pensada para el celular', 'Filtro por talle primero, barra inferior y carga continua.'),
+          ('search', 'Google por estilo', 'Midi, boho, de playa, broderie: cada búsqueda con su vestido.'),
+          ('cart', 'Shopping según stock', 'Se puja más por los modelos con todos los talles.'),
+          ('dollar', '15% por transferencia', 'Descuento automático en el carrito, sin trámites.'),
+          ('mail', 'Carrito abandonado', 'El correo muestra las prendas exactas que dejaron.')],
+  flujo=[('mega', 'Instagram'), ('search', 'Google'), ('bag', 'Tienda'), ('cart', 'Carrito'), ('dollar', '−15%'), ('mail', 'Correo')],
+  tools=['Shopify', 'Google Ads', 'Shopping', 'Meta Ads', 'Microsoft Clarity', 'Shopify Messaging']),
+
+ dict(slug='el-mirador-motul', nombre='El Mirador', lugar='Motul, México', icon='utensils', anonima=False,
+  img='web-mirador.jpg', alt='Página web del restaurante El Mirador en Motul', tinte='#7A5A2E', url='https://elmiradormotul.mx',
+  filtros=['web', 'mx'],
+  rubro='Restaurante',
+  corto='Una web para un restaurante de cocina yucateca que se encuentra en Google.',
+  reto='Turistas y vecinos que buscan dónde comer y no lo encontraban.',
+  solucion='Una web rápida, con menú, fotos y ubicación, pensada para el celular.',
+  hechos=[('monitor', 'Web a medida', 'Menú, fotos del lugar y cómo llegar.'),
+          ('search', 'Lista para Google', 'Datos estructurados y textos para búsquedas locales.'),
+          ('phone', 'Hecha para el celular', 'Carga rápida para quien decide en la calle.')],
+  flujo=[('search', 'Google'), ('monitor', 'Web'), ('pin', 'Cómo llegar'), ('utensils', 'Mesa')],
+  tools=['HTML a medida', 'SEO local', 'Google Business']),
+
+ dict(slug='yova-salon', nombre='Yova Salón', lugar='Montevideo, Uruguay', icon='spark', anonima=False,
+  img='caso-yova.jpg', alt='Anuncio de extensiones de pestañas de Yova Salón', tinte='#A0566B',
+  filtros=['publicidad', 'uy'],
+  rubro='Uñas y pestañas',
+  corto='Anuncios por servicio para un salón de uñas y pestañas.',
+  reto='Agenda despareja: días llenos y días vacíos.',
+  solucion='Campañas por servicio y promos para los días con más huecos.',
+  hechos=[('mega', 'Meta Ads por servicio', 'Uñas y pestañas, cada uno con su anuncio.'),
+          ('pin', 'Público de la zona', 'Solo mujeres cerca del salón, en Montevideo.'),
+          ('cal', 'Agenda más pareja', 'Promos pensadas para los días flojos.')],
+  flujo=[('mega', 'Anuncio'), ('msg', 'Mensaje'), ('cal', 'Turno'), ('repeat', 'Vuelve')],
+  tools=['Meta Ads', 'Instagram', 'Diseño de anuncios']),
+
+ dict(slug='mudanzas-dlujo', nombre="Mudanzas D'Lujo", lugar='Montevideo, Uruguay', icon='truck', anonima=False,
+  img='caso-mudanzas-dlujo.jpg', alt="Anuncio de Mudanzas D'Lujo: de tu depa viejo al nuevo", tinte='#1F3A7A',
+  filtros=['publicidad', 'uy'],
+  rubro='Mudanzas',
+  corto='Paquetes de mudanza con precio claro y anuncios que piden presupuesto.',
+  reto='Clientes que piden cinco presupuestos y eligen solo por precio.',
+  solucion='Paquetes cerrados con todo incluido y un guion de video que explica por qué valen más.',
+  hechos=[('truck', 'Paquetes cerrados', 'Ayudantes, chofer y servicios extra en un solo precio.'),
+          ('mega', 'Meta Ads de mensajes', 'Cada anuncio abre una conversación para cotizar.'),
+          ('video', 'Guion de video', 'La mudanza contada en segundos, con gancho.'),
+          ('shield', 'Seguro de carga', 'La tranquilidad como argumento de venta.')],
+  flujo=[('mega', 'Anuncio'), ('msg', 'Presupuesto'), ('cal', 'Fecha'), ('truck', 'Mudanza')],
+  tools=['Meta Ads', 'Guiones de video', 'Diseño de anuncios']),
+
  dict(slug='brote', nombre='Brote', lugar='Montevideo, Uruguay', icon='leaf', anonima=False,
-  img='caso-tienda-plantas-logo.jpg', alt='Tienda de plantas Brote por dentro, con su logo', tinte='#6F7F4E',
-  filtros=['publicidad', 'ecommerce'],
+  img='caso-brote-web.jpg', alt='Tienda online de Brote', tinte='#6F7F4E',
+  filtros=['publicidad', 'ecommerce', 'uy'],
   rubro='Tienda de plantas',
   corto='Google y Meta trabajando para una tienda de plantas.',
   reto='Vender todo el año, no solo en las fechas fuertes.',
@@ -113,9 +225,9 @@ PORTAFOLIO = [
   flujo=[('search', 'Google'), ('leaf', 'Tienda'), ('cart', 'Compra'), ('repeat', 'Recompra')],
   tools=['Google Ads', 'Shopping', 'Meta Ads']),
 
- dict(slug='clinicas-dentales-montevideo', nombre='Clínicas dentales', lugar='Montevideo, Uruguay', icon='tooth', anonima=True,
+ dict(slug='clinicas-dentales-montevideo', nombre='Red de 11 clínicas dentales', lugar='Uruguay', icon='tooth', anonima=True,
   img='consultorio-dental.jpg', alt='Dentista atendiendo a un paciente', tinte='#B5532B',
-  filtros=['publicidad', 'salud', 'ia'],
+  filtros=['publicidad', 'salud', 'ia', 'uy'],
   corto='De la base de pacientes a anuncios que llenan la agenda.',
   reto='Pagar mucho por cada clic sin saber qué pacientes dejaban más.',
   solucion='Leer la base de pacientes, encontrar a los que más invierten y anunciar para atraer a otros como ellos.',
@@ -164,9 +276,8 @@ PF_CSS = '''
 .pf-tg{display:flex;flex-wrap:wrap;gap:6px}
 .pf-tg span{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
 .pf-c[hidden]{display:none}
-@media (min-width:621px){.pf-g.idx .pf-c:first-child figure{position:relative;min-height:320px}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;object-fit:cover}}
-@media (min-width:901px){.pf-g.idx .pf-c:last-child figure{position:relative;min-height:320px}.pf-g.idx .pf-c:last-child figure img{position:absolute;inset:0;object-fit:cover;object-position:center 30%}}
-.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}@media (min-width:901px){.pf-g.idx .pf-c:last-child:not([hidden]){grid-column:span 2;flex-direction:row-reverse}.pf-g.idx .pf-c:last-child figure{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-left:1px solid var(--rule)}.pf-g.idx .pf-c:last-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:last-child h3{font-size:30px}}.pf-g.idx .pf-c:first-child figure{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}.pf-g.idx .pf-c:first-child figure img{object-fit:cover}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:30px}.pf-g.idx .pf-c:first-child em{margin-top:8px}
+@media (min-width:621px) and (max-width:900px){.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}.pf-g.idx .pf-c:first-child figure{position:relative;min-height:300px;flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;object-fit:cover}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:28px}}
+.pf-ch .pf-sep{flex-basis:100%;height:0}
 /* ficha */
 .pf-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
 .pf-hero figure{margin:0;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,#fff,color-mix(in srgb,var(--t) 16%,#fff));border:1px solid var(--rule);aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px -36px rgba(60,30,15,.4)}
@@ -183,6 +294,7 @@ PF_CSS = '''
 .pf-num em{display:block;font-style:normal;font-size:13.5px;color:var(--gray);margin-top:4px}
 .pf-nota{margin:18px 0 0;font-size:13.5px;color:var(--gray);text-wrap:pretty}
 .pf-h{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:h}
+.pf-h.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-hero figure.pt{aspect-ratio:1/1}
 .pf-h .it{position:relative;counter-increment:h}
 .pf-h .it::after{content:counter(h,decimal-leading-zero);position:absolute;top:22px;right:24px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--gray);opacity:.7}
 .pf-h .it h3{margin-top:14px}
@@ -202,7 +314,7 @@ PF_CSS = '''
 .pf-logro svg{width:18px;height:18px;color:#E7A27D}
 @media (prefers-reduced-motion:reduce){.pf-fl span{animation:none}.pf-c,.pf-c figure img{transition:none}}
 @media (max-width:900px){.pf-g,.pf-h{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-hero{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:620px){.pf-g,.pf-h{grid-template-columns:minmax(0,1fr)}.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:auto;flex-direction:column}.pf-g.idx .pf-c:first-child figure{aspect-ratio:3/2;border-right:0;border-bottom:1px solid var(--rule)}.pf-g.idx .pf-c:first-child h3{font-size:23px}.pf-h .it{padding:22px}.pf-fl{gap:8px}.pf-fl span{font-size:14px;padding:10px 14px}}
+@media (max-width:620px){.pf-g,.pf-h,.pf-h.c2{grid-template-columns:minmax(0,1fr)}.pf-h .it{padding:22px}.pf-fl{gap:8px}.pf-fl span{font-size:14px;padding:10px 14px}}
 '''
 
 PF_JS = '''<script>(function(){
@@ -227,7 +339,7 @@ def pag_ficha(p, k):
     chips = '<div class="pf-tg in d3" style="margin-top:22px">' + ''.join(f'<span>{t}</span>' for t in p['tools']) + '</div>'
     x = top(f'{_pf_rubro(p) or "Portafolio"} · {p["lugar"].split(",")[0]}', tit, '', sub, extra=chips)
     # imagen + reto/solución
-    x += f'<section class="blk" style="padding-top:40px;--t:{p["tinte"]}"><div class="blk-w"><div class="pf-hero"><figure class="rv">{_pf_img(p, lazy=False)}</figure><div class="pf-rs"><div class="bx rv"><small>El reto</small><p>{p["reto"]}</p></div><div class="bx rv"><small>Lo que hicimos</small><p>{p["solucion"]}</p></div>'
+    x += f'<section class="blk" style="padding-top:40px;--t:{p["tinte"]}"><div class="blk-w"><div class="pf-hero"><figure class="rv{" pt" if _pf_dim(p["img"])[1] > _pf_dim(p["img"])[0] else ""}">{_pf_img(p, lazy=False)}</figure><div class="pf-rs"><div class="bx rv"><small>El reto</small><p>{p["reto"]}</p></div><div class="bx rv"><small>Lo que hicimos</small><p>{p["solucion"]}</p></div>'
     if p.get('logro'): x += f'<span class="pf-logro rv">{svg("trend", "", "2")}{p["logro"]}</span>'
     lk = []
     if p.get('url'): lk.append(f'<a href="{p["url"]}" target="_blank" rel="noopener">Ver {p["url"].split("//")[1]} →</a>')
@@ -239,7 +351,7 @@ def pag_ficha(p, k):
         x += '<section class="blk alt tech"><div class="blk-w"><p class="tag">Resultados reales</p><h2>Los números<br><span class="gt">hablan solos.</span></h2><div class="pf-num">' + ''.join(
             f'<div class="rv">{_pf_num(v)}<span>{t}</span><em>{e}</em></div>' for v, t, e in p['res']) + f'</div><p class="pf-nota">{p["res_nota"]}</p></div></section>'
     # lo que hicimos
-    x += f'<section class="blk"><div class="blk-w"><p class="tag">Paso a paso</p><h2>Todo lo que hicimos<br><span class="gt">en esta cuenta.</span></h2><div class="pf-h">' + ''.join(
+    x += f'<section class="blk"><div class="blk-w"><p class="tag">Paso a paso</p><h2>Todo lo que hicimos<br><span class="gt">en esta cuenta.</span></h2><div class="pf-h{" c2" if len(p["hechos"]) in (2, 4) else ""}">' + ''.join(
         f'<div class="it rv">{ic(i)}<h3>{t}</h3><p>{d}</p></div>' for i, t, d in p['hechos']) + '</div>'
     if p.get('img2'):
         w, h = _pf_dim(p['img2']); x += f'<figure class="pf-im2 rv"><img src="img/{p["img2"]}" alt="{p["alt2"]}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
@@ -261,7 +373,7 @@ for k, p in enumerate(PORTAFOLIO):
 # página índice
 _pi = top('Portafolio', 'Empresas que dirijo.', 'Una ficha por cuenta.', 'Lo que hicimos en cada una, paso a paso. <b class="sb">Sin ventas no hay negocio.</b>', centro=True)
 _pi += '<section class="blk" style="padding-top:24px"><div class="blk-w"><div class="pf-ch chips">' + ''.join(
-    f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>' for k, t in PF_FILTROS) + '</div><div class="pf-g idx">' + ''.join(pf_card(p, i) for i, p in enumerate(PORTAFOLIO)) + '</div></div></section>'
+    ('<i class="pf-sep"></i>' if k == '|' else f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>') for k, t in PF_FILTROS) + '</div><div class="pf-g idx">' + ''.join(pf_card(p, i) for i, p in enumerate(PORTAFOLIO)) + '</div></div></section>'
 _pi += '<section class="blk alt tech"><div class="blk-w"><div class="pf-num">' + ''.join(f'<div class="rv">{_pf_num(v)}<span>{t}</span><em>{e}</em></div>' for v, t, e in [
     ('12,3x', 'retorno en un mes', 'clínica estética en Miami'), ('6', 'países con empresas que dirijo', 'Canadá, EE. UU., España, México, Uruguay y Cuba'), ('+10', 'años en publicidad y ventas', 'agencias y consultora propia')]) + '</div></div></section>'
 _pi += b_cierre(None, None)
