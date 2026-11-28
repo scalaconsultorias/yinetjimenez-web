@@ -33,7 +33,7 @@ CIUDADES_BAJIO = [
        ('¿Me conviene una tienda online o vender por WhatsApp?', 'Las dos, conectadas. La tienda da confianza y cobra sola; WhatsApp cierra a quien tiene dudas. Te digo cuál priorizar según tu ticket.'),
        ('¿Cuánto tarda en verse resultados?', 'Las primeras consultas llegan en días si el negocio está listo para atenderlas. La optimización real se ve entre el primer y el tercer mes.'),
        ('¿Trabajas en línea o presencial?', 'En línea, con reuniones por videollamada y un tablero que ves cuando quieras.')]),
- dict(slug='irapuato', nom='Irapuato', edo='Guanajuato',
+ dict(slug='irapuato', nom='Irapuato', edo='Guanajuato', title='Publicidad en Irapuato y marketing digital que vende | Yinet Jiménez',
   intro='Irapuato es tierra de fresa, agroindustria y parques industriales. Empresas que producen bien, pero que todavía venden como hace diez años: por recomendación y con suerte.',
   rubros=[('trend', 'Agroindustria y exportación', 'Productores y empacadoras que buscan compradores nuevos en México y fuera.'),
           ('flow', 'Proveedores industriales', 'Empresas que venden a plantas del corredor y necesitan prospección con criterio.'),
@@ -73,7 +73,7 @@ CIUDADES_BAJIO = [
        ('¿Puedo anunciarme en Querétaro y en la Ciudad de México a la vez?', 'Sí. Se separa una campaña por ciudad para controlar cuánto cuesta cada cliente en cada mercado.'),
        ('¿Qué incluye tu servicio?', 'Publicidad, atención y seguimiento de cada consulta, entrenamiento del equipo de ventas y un tablero con tus números.'),
        ('¿Cuánto tarda en verse resultados?', 'Las primeras consultas llegan en días. La optimización real se ve entre el primer y el tercer mes.')]),
- dict(slug='san-miguel-de-allende', nom='San Miguel de Allende', edo='Guanajuato',
+ dict(slug='san-miguel-de-allende', nom='San Miguel de Allende', edo='Guanajuato', title='Publicidad en San Miguel de Allende y marketing digital | Yinet Jiménez',
   intro='San Miguel de Allende recibe visitantes de todo el mundo: hoteles, restaurantes, bodas y bienes raíces que venden a clientes mexicanos y extranjeros, muchas veces en dos idiomas.',
   rubros=[('cal', 'Hoteles y bodas', 'Venues, planners y hoteles que necesitan reservas y cotizaciones, no solo seguidores.'),
           ('msg', 'Clientes en dos idiomas', 'Páginas y anuncios en español e inglés para quien llega de Estados Unidos y Canadá.'),
@@ -83,7 +83,7 @@ CIUDADES_BAJIO = [
        ('¿Haces páginas bilingües?', 'Sí. Páginas en español e inglés, rápidas y pensadas para que el visitante reserve o cotice desde el celular.'),
        ('¿Cómo vendo a turistas antes de que lleguen?', 'Con anuncios frente a quien ya planea su viaje, tu perfil de Google con reseñas y una página que cierre la reserva.'),
        ('¿Qué necesito para empezar?', 'Un diagnóstico sin compromiso. Reviso tus canales y te digo dónde se pierde la venta.')]),
- dict(slug='aguascalientes', nom='Aguascalientes', edo='Aguascalientes',
+ dict(slug='aguascalientes', nom='Aguascalientes', edo='Aguascalientes', title='Agencia de marketing y publicidad en Aguascalientes | Yinet Jiménez',
   intro='Aguascalientes combina industria automotriz, comercio fuerte y una de las ferias más grandes del país. Empresas ordenadas que quieren crecer con números claros.',
   rubros=[('zap', 'Industria y automotriz', 'Proveedores y empresas de servicios que venden a plantas y parques industriales.'),
           ('bag', 'Comercio y franquicias', 'Negocios con varias sucursales que necesitan medir qué vende cada una.'),
@@ -127,7 +127,7 @@ def pag_ciudad(c):
         if a: x += f'<p class="tag">Del blog</p><div class="cards" style="margin-bottom:56px">{card(a)}</div>'
     x += f'<p class="tag">También trabajo en</p><div class="ciu">{otras}<a href="marketing-digital-bajio.html">Todo el Bajío →</a></div></div></section>'
     x += b_cierre(None, None)
-    title = f'Marketing digital en {n}: publicidad y ventas | Yinet Jiménez'
+    title = c.get('title') or f'Marketing digital en {n}: publicidad y ventas | Yinet Jiménez'
     desc = f'Marketing digital en {n}, {c["edo"]}: Google Ads, Meta Ads, ventas, páginas web e IA aplicada a negocios, dirigidos para que tu empresa venda más. Solicita tu diagnóstico.'
     return pagina2('marketing-digital-' + c['slug'], title, desc, x).replace('</style>', CIU_CSS + '</style>', 1)
 
