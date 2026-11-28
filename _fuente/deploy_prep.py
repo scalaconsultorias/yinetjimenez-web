@@ -11,6 +11,9 @@ NOINDEX={'mapa.html','gracias.html','newsletter-gracias.html','inicio.html'}
 pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html')  # mapa.html = revisión interna viejo→nuevo, no se publica
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
+shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
+for _n in ('32','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
+FAV='<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/img/favicon-180.png"><meta name="theme-color" content="#14110F">'
 def clean(slug): return '/' if slug=='index' else '/'+slug
 for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
@@ -19,7 +22,7 @@ for f in pages:
     h=re.sub(r'href="(?!https?:|#|mailto:|tel:|/)([a-z0-9\-]+)\.html([?#][^"]*)?"', lambda m: f'href="{clean(m.group(1))}{m.group(2) or ""}"', h)
     h=re.sub(r'(src|href)="img/', r'\1="/img/', h)
     canon = BASE+'/' if slug in ('index','inicio') else BASE+clean(slug)
-    extra=f'<link rel="canonical" href="{canon}">'
+    extra=FAV+f'<link rel="canonical" href="{canon}">'
     if f in NOINDEX: extra+='<meta name="robots" content="noindex,follow">'
     h=h.replace('</head>', extra+'</head>',1)
     h=h.replace('<p class="fine">Toma 2 minutos. Tus datos son confidenciales.</p>','<p class="fine">Toma 2 minutos. Tus datos son confidenciales: lee el <a href="/politica-de-privacidad" style="color:inherit;text-decoration:underline">aviso de privacidad</a>.</p>')
