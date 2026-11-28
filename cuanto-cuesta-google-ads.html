@@ -1732,7 +1732,7 @@ new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecti
 function datos(f,tipo){var o={},q=new URLSearchParams(location.search),u=[];
 new FormData(f).forEach(function(v,k){if(typeof v!=='string')return;o[k]=o[k]?o[k]+', '+v:v});
 ['utm_source','utm_medium','utm_campaign','utm_term','gclid'].forEach(function(k){if(q.get(k))u.push(k+'='+q.get(k))});if(u.length)o.utm=u.join(' · ');o.tipo=tipo;o.pagina=location.pathname;return o}
-function trampa(f){if(f.querySelector('[name=web]'))return;var i=document.createElement('input');i.name='web';i.tabIndex=-1;i.autocomplete='off';i.setAttribute('aria-hidden','true');i.style.cssText='position:absolute;left:-9999px;width:1px;height:1px;opacity:0';f.appendChild(i)}
+function trampa(f){if(f.querySelector('[name=web]'))return;var i=document.createElement('input');i.name='web';i.tabIndex=-1;i.autocomplete='off';i.setAttribute('aria-hidden','true');i.setAttribute('aria-label','No llenar');i.style.cssText='position:absolute;left:-9999px;width:1px;height:1px;opacity:0';f.appendChild(i)}
 document.querySelectorAll('form').forEach(trampa);
 document.addEventListener('submit',function(e){var f=e.target;var esSol=f.id==='solicitud-form',esFm=f.classList.contains('fm');if(!esSol&&!esFm)return;
 e.preventDefault();e.stopImmediatePropagation();
