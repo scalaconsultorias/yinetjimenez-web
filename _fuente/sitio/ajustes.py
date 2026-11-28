@@ -44,7 +44,7 @@ def nav_sitio(actual=''):
     def a(h, t): return f'<a class="mi" href="{h}"{" aria-current=\"page\"" if h == actual + ".html" else ""}>{t}</a>'
     return f'''<nav class="nav sn" aria-label="Principal"><a href="index.html" class="logo" aria-label="Yinet Jiménez, consultora en ventas y marketing"><span class="lw2">yinet jiménez<i>.</i></span><small class="lt">Consultora en ventas y marketing</small></a>
 <button class="hb" type="button" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
-<div class="menu"><div class="dd"><button class="mi dd-b" type="button" aria-expanded="false">Servicios {CHEV}</button><div class="dd-p"><div class="dd-g">{srv}</div><div class="dd-f"><a href="servicios.html">Ver todos los servicios →</a><a href="planes.html">Planes</a></div></div></div>{a("blog.html", "Blog")}{a("newsletter.html", "Newsletter")}{a("contacto.html", "Contacto")}</div></nav>'''
+<div class="menu"><div class="dd"><button class="mi dd-b" type="button" aria-expanded="false">Servicios {CHEV}</button><div class="dd-p"><div class="dd-g">{srv}</div><div class="dd-f"><a href="servicios.html">Ver todos los servicios →</a><a href="planes.html">Planes</a></div></div></div>{a("portafolio.html", "Portafolio")}{a("blog.html", "Blog")}{a("newsletter.html", "Newsletter")}{a("contacto.html", "Contacto")}</div></nav>'''
 nav = nav_sitio()
 MENU_CSS = '''
 /* menú */

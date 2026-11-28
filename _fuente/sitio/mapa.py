@@ -87,6 +87,8 @@ MIGAS.update({'servicios': [INI, (None, 'Servicios')], 'planes': [INI, SRV, (Non
     'eventia': [INI, SRV, ('consultora-ia-empresas.html', 'IA y administración'), (None, 'Tablero Eventia de muestra')]})
 MIGAS['marketing-digital-bajio'] = [INI, (None, 'Marketing digital en el Bajío')]
 for c in CIUDADES_BAJIO: MIGAS['marketing-digital-' + c['slug']] = [INI, ('marketing-digital-bajio.html', 'Bajío'), (None, 'Marketing digital en ' + c['nom'])]
+MIGAS['portafolio'] = [INI, (None, 'Portafolio')]
+for p in PORTAFOLIO: MIGAS['portafolio-' + p['slug']] = [INI, ('portafolio.html', 'Portafolio'), (None, _pf_titulo(p))]
 n_m = 0
 for slug, items in MIGAS.items():
     f = OUT + slug + '.html'
