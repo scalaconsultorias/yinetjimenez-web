@@ -15,6 +15,9 @@ shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
 shutil.copy('sitio/google03cc6525c56789e5.html', DST+'/google03cc6525c56789e5.html')  # verificación de Search Console: no borrar
 for _n in ('32','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
+# Avisos push (OneSignal, app "Yinet Jiménez"). El SDK se carga después de "load" para no frenar la página.
+open(DST+'/OneSignalSDKWorker.js','w').write('importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");\n')
+PUSH='<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"9c6f9a02-9481-4119-ba5f-86aea4116b60"});try{OneSignal.User.addTag("origen",location.pathname)}catch(e){}});addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=1;document.head.appendChild(s)},1500)});</script>'
 FAV='<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/img/favicon-180.png"><meta name="theme-color" content="#14110F">'
 def clean(slug): return '/' if slug=='index' else '/'+slug
 for f in pages:
@@ -38,6 +41,7 @@ for f in pages:
     h=h.replace('<p class="fine">Toma 2 minutos. Tus datos son confidenciales.</p>','<p class="fine">Toma 2 minutos. Tus datos son confidenciales: lee el <a href="/politica-de-privacidad" style="color:inherit;text-decoration:underline">aviso de privacidad</a>.</p>')
     if '<form' in h:
         k=h.rindex('</body>'); h=h[:k]+ENVIO_JS+h[k:]
+    k=h.rfind('</body>'); h=h+PUSH if k==-1 else h[:k]+PUSH+h[k:]
     h=seo_pass.aplicar(h, slug, canon, f in NOINDEX)
     open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
 # sitemap

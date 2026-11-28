@@ -1561,7 +1561,7 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 <p>No vendo, alquilo ni cedo tus datos personales. Solo pueden acceder a ellos:</p>
 <ul>
 <li><b>Scala Consultorías</b> y su equipo, que trabajan bajo mi dirección y con deber de confidencialidad, para atender tu solicitud.</li>
-<li><b>Proveedores tecnológicos</b> que me prestan servicios de alojamiento web, correo electrónico, gestión de clientes (CRM) y envío de newsletter, quienes actúan como encargados y solo pueden usar tus datos para prestarme ese servicio.</li>
+<li><b>Proveedores tecnológicos</b> que me prestan servicios de alojamiento web, correo electrónico, gestión de clientes (CRM), envío de newsletter y avisos push (OneSignal), quienes actúan como encargados y solo pueden usar tus datos para prestarme ese servicio.</li>
 <li><b>Autoridades competentes</b>, únicamente cuando una ley o un mandato judicial lo exija.</li>
 </ul>
 <p>Estas comunicaciones no requieren tu consentimiento conforme a la ley. Algunos proveedores pueden almacenar información en servidores fuera de México con medidas de seguridad equivalentes.</p>
@@ -1747,5 +1747,5 @@ if(tipo==='diagnostico'){location.hash='enviado';f.reset()}else if(tipo==='newsl
 },true);
 })();
 </script>
-</body>
+<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"9c6f9a02-9481-4119-ba5f-86aea4116b60"});try{OneSignal.User.addTag("origen",location.pathname)}catch(e){}});addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=1;document.head.appendChild(s)},1500)});</script></body>
 </html>

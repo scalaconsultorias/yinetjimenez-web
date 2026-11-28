@@ -29,7 +29,7 @@ Si no quieres que use tus datos para las finalidades adicionales, escríbeme a *
 ## 4. Con quién comparto tus datos
 No vendo, alquilo ni cedo tus datos personales. Solo pueden acceder a ellos:
 - **Scala Consultorías** y su equipo, que trabajan bajo mi dirección y con deber de confidencialidad, para atender tu solicitud.
-- **Proveedores tecnológicos** que me prestan servicios de alojamiento web, correo electrónico, gestión de clientes (CRM) y envío de newsletter, quienes actúan como encargados y solo pueden usar tus datos para prestarme ese servicio.
+- **Proveedores tecnológicos** que me prestan servicios de alojamiento web, correo electrónico, gestión de clientes (CRM), envío de newsletter y avisos push (OneSignal), quienes actúan como encargados y solo pueden usar tus datos para prestarme ese servicio.
 - **Autoridades competentes**, únicamente cuando una ley o un mandato judicial lo exija.
 Estas comunicaciones no requieren tu consentimiento conforme a la ley. Algunos proveedores pueden almacenar información en servidores fuera de México con medidas de seguridad equivalentes.
 ## 5. Tus derechos ARCO
