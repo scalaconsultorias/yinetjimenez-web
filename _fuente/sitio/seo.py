@@ -849,7 +849,7 @@ def e_casos(p, d):
         cards += f'<article class="x-c1 ph rv">{fig}<div class="bd"><small>{S(ic)}{rub}</small><b>{num}</b><h3>{t}</h3><ul>{lis}</ul>{a}</div></article>'
     tit = d.get('casos_t', ('Casos reales.', 'Resultados medibles.'))
     n = len(d['casos'])
-    return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs k{n}">{cards}</div><a class="x-pf rv" href="portafolio.html">Ver todos los casos en el portafolio →</a><p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'
+    return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs k{n}">{cards}</div><a class="x-pf rv" href="portafolio.html">Ver todos los casos en el portafolio →</a><p class="src">Resultados reales de negocios que acompaño. Cada negocio es distinto.</p></section>'
 ESP['casos'] = e_casos
 EXTRA += '''
 .x-dark .x-pic img{aspect-ratio:auto !important;object-fit:fill !important;height:auto !important;-webkit-mask-image:none !important;mask-image:none !important;border-radius:22px 22px 0 0}
@@ -921,7 +921,7 @@ def e_carrusel(p, d):
     return f'''<section class="scr light"><p class="eye rv">Ejemplos</p><h2 class="rv">Tiendas que venden<br><span class="gt">con Google Ads.</span></h2>
 <p class="sub rv">Lo que la gente escribe en Google y lo que una tienda puede lograr con eso.</p>
 <div class="x-car rv" aria-label="Ejemplos de tiendas"><div>{cards}{cards.replace('<article', '<article aria-hidden="true"')}</div></div>
-<p class="x-car-n rv">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'''
+<p class="x-car-n rv">Resultados reales de negocios que acompaño. Cada negocio es distinto.</p></section>'''
 
 EXTRA += '''
 .x-car{overflow:hidden;width:100%;margin:40px auto 0;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -990,7 +990,7 @@ def e_casosmeta(p, d):
     cols = ''.join(f'<div class="rv"><small>{S(ic)}{r} · {c}</small><em>Campaña de {o.lower()}</em><b>{n}</b><p>{t}</p></div>' for ic, r, c, o, n, t in res)
     return f'''<section class="scr light"><p class="eye rv">Casos reales</p><h2 class="rv">Lo que hacemos en Meta.<br><span class="gt">Y lo que da.</span></h2>
 <div class="x-cm rv"><div class="x-cm-h">{ch}</div><div class="x-cm-r">{cols}</div></div>
-<p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'''
+<p class="src">Resultados reales de negocios que acompaño. Cada negocio es distinto.</p></section>'''
 EXTRA += '''
 .x-cm{width:min(1080px,100%);margin:40px auto 0;background:#fff;border:1px solid var(--rule);border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(20,17,15,.4);text-align:left}
 .x-cm-h{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:26px 24px;background:var(--ink);}

@@ -444,7 +444,7 @@ def b_pasos(p, d):
 
 def b_resultados(p, d):
     estilo = d.get('resultados', 'pz')
-    nota = f'<p class="src">{p["nota"]}</p>' if p.get('nota') else ('<p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p>' if d.get('reales', True) else '')
+    nota = f'<p class="src">{p["nota"]}</p>' if p.get('nota') else ('<p class="src">Resultados reales de negocios que acompaño. Cada negocio es distinto.</p>' if d.get('reales', True) else '')
     tit = d.get('res_t', ('Números,', 'no promesas.'))
     if estilo == 'grande':
         (ic, n, t), *rest = p['prueba']
@@ -614,7 +614,7 @@ def e_casos(p, d):
         a = f'<a href="{url}" target="_blank" rel="noopener">Leer el caso completo →</a>' if url else ''
         cards += f'<article class="x-c1 rv"><small>{S(ic)}{rub}</small><b>{num}</b><h3>{t}</h3><ul>{lis}</ul>{a}</article>'
     tit = d.get('casos_t', ('Casos reales.', 'Resultados medibles.'))
-    return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs">{cards}</div><p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'
+    return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs">{cards}</div><p class="src">Resultados reales de negocios que acompaño. Cada negocio es distinto.</p></section>'
 
 ESP = dict(casos=e_casos, eventia=e_eventia, casosweb=e_casosweb, comparacion=e_comparacion, paises=e_paises, serp=e_serp, meta=e_meta, formula=e_formula, resenas=e_resenas, kanban=e_kanban, orden=e_orden, tienda=e_tienda, web=e_web, agenda=e_agenda)
 BLQ = dict(dolor=b_dolor, incluye=b_incluye, pasos=b_pasos, resultados=b_resultados, faq=b_faq, cierre=b_cierre)

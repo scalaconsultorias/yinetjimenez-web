@@ -173,13 +173,13 @@ def pag_ciudad(c):
     x += f'<div class="in d2">{mapa_bajio(c)}</div></div></section>'
     x += f'<section class="blk"><div class="blk-w ct-2"><div><p class="tag">Google · {n}</p><h2>Cuando buscan lo que vendes,<br><span class="gt">apareces tú.</span></h2><p class="sub" style="margin-top:14px">Así se ve tu negocio en Google cuando lo dirijo yo.</p></div>{busqueda(c)}</div></section>'
     x += b_numeros(c) + b_canales(c) + b_comparativa(c)
-    x += f'<section class="blk alt tech"><div class="blk-w"><p class="tag">{n}</p><h2>Negocios que dirijo<br><span class="gt">en {n}.</span></h2><div class="ng">' + ''.join(
+    x += f'<section class="blk alt tech"><div class="blk-w"><p class="tag">{n}</p><h2>Negocios que acompaño<br><span class="gt">en {n}.</span></h2><div class="ng">' + ''.join(
         f'<div class="ng-i rv" style="--i:{k}">{svg(i,"","1.6")}<b>{t}</b></div>' for k, (i, t) in enumerate(c['negocios'])) + '</div></div></section>'
     x += '<section class="blk"><div class="blk-w"><p class="tag">Lo que dirijo</p><h2>Una consultora,<br><span class="gt">no cinco proveedores.</span></h2><div class="sv">' + ''.join(
         f'<a class="sv-i rv" href="{s}.html">{svg(i,"","1.6")}<b>{k}</b><span aria-hidden="true">→</span></a>' for i, k, d, s in SRV_LOCAL) + '</div></div></section>'
     x += '<section class="blk alt tech"><div class="blk-w"><p class="tag">Mi método</p><h2>Cinco pasos.<br><span class="gt">Siempre en orden.</span></h2><ol class="mt5">' + ''.join(
         f'<li class="rv" style="--i:{k}"><i>{k+1}</i><b>{t}</b></li>' for k, (t, d) in enumerate(METODO)) + '</ol></div></section>'
-    x += '<section class="blk big-n"><div class="blk-w" style="text-align:center"><p class="tag">Resultados</p><p class="bn">hasta <b class="cnt9" data-to="12.3" data-fin="12,3">12,3</b>x</p><p class="sub" style="margin:8px auto 0">de retorno en publicidad en cuentas que dirijo.</p></div></section>'
+    x += '<section class="blk big-n"><div class="blk-w" style="text-align:center"><p class="tag">Resultados</p><p class="bn">hasta <b class="cnt9" data-to="12.3" data-fin="12,3">12,3</b>x</p><p class="sub" style="margin:8px auto 0">de retorno en publicidad en negocios que acompaño.</p></div></section>'
     x += f'<section class="blk"><div class="blk-w"><p class="tag">Preguntas frecuentes</p><h2>Lo que me preguntan<br><span class="gt">en {n}.</span></h2>' + faq_html(c['faq'][:3]) + '</div></section>'
     post = POST_CIUDAD.get(c['slug'])
     otras = ''.join(f'<a href="{_url_c(o)}">{o["nom"]}</a>' for o in CIUDADES_BAJIO if o is not c)

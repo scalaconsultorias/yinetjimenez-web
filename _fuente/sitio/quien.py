@@ -236,7 +236,7 @@ MAPA_SVG = (f'<svg class="qy-map" viewBox="20 30 560 560" role="img" aria-label=
             f'<path class="base" d="{_M["base"]}"/>{_hl}{_sg}{_amor}{_pins}{_lbl}<g class="veh" aria-hidden="true"><circle r="17"/><text y="7" text-anchor="middle">✈️</text></g></svg>')
 PARADAS = [('cu', 'Donde nací', 'Cuba', 'Fui periodista y, a la par, llevaba el marketing. Aquí nació Scala, con otro nombre. A 3 años de graduarme, con 27, decidí emigrar.'),
            ('uy', '4 años', 'Uruguay', 'El país que me dio la oportunidad de conocer la libertad. Siempre le agradeceré a Uruguay.'),
-           ('mx', 'En avión, por amor ❤️ · hoy', 'México', 'Por amor, a reencontrarme con mi novio, hoy mi esposo. Desde aquí dirijo clientes en 6 países.')]
+           ('mx', 'En avión, por amor ❤️ · hoy', 'México', 'Por amor, a reencontrarme con mi novio, hoy mi esposo. Desde aquí acompaño a clientes en 6 países.')]
 _par = ''.join(f'<li class="pa pa-{k}"><span class="qy-fl">{FLAG[k]}</span><div><small>{t}</small><b>{n}</b><p>{x}</p></div></li>' for k, t, n, x in PARADAS)
 RUTA_HTML = (f'<section class="qy-sec qy-viaje"><h2 class="rv">Crucé fronteras <span class="gt">para llegar aquí.</span></h2>'
              f'<p class="qy-sub">De Cuba a Uruguay, en busca de libertad. Y a México, por amor.</p>'
