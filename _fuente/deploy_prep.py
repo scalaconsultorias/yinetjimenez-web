@@ -21,6 +21,13 @@ for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
     slug=f[:-5]
     if '</head>' not in h: h=h.replace('</title>','</title></head>',1)  # p. ej. eventia.html no cierra <head>
+    # título, descripción y demás metadatos que quedaron dentro de <body> (portada) -> a <head>
+    _he=h.find('</head>'); _ti=h.find('<title>')
+    if _he!=-1 and _ti>_he:
+        _st=h.find('<style',_ti); _st=_st if _st!=-1 else len(h)
+        _blk=h[_he:_st]; _tags=re.findall(r'<title>.*?</title>|<meta [^>]*>|<link [^>]*>',_blk,re.S)
+        for _t in _tags: _blk=_blk.replace(_t,'',1)
+        h=h[:_he]+''.join(_tags)+_blk+h[_st:]
     # enlaces internos a URLs limpias
     h=re.sub(r'href="(?!https?:|#|mailto:|tel:|/)([a-z0-9\-]+)\.html([?#][^"]*)?"', lambda m: f'href="{clean(m.group(1))}{m.group(2) or ""}"', h)
     h=re.sub(r'(src|href)="img/', r'\1="/img/', h)
