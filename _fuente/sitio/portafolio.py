@@ -1,0 +1,270 @@
+# Portafolio: una ficha por cuenta (nov 2026).
+# Regla de Yinet: marcas con su nombre y sin cifras de ventas; clínicas sin nombre (por rubro y ciudad), con resultados reales.
+# Se ejecuta después de ciudades.py y antes de mapa.py (usa top, pagina2, ic, b_cierre, svg, IC).
+from PIL import Image as _ImP
+
+IC.update({
+ 'mail': '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
+ 'qr': '<rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/>',
+ 'plane': '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+ 'camera': '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',
+ 'video': '<path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/>',
+ 'bell': '<path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/>',
+ 'tooth': '<path d="M7 3c-2.5 0-4 2-4 4.5 0 2 1 3.5 1.5 5.5S5 18 6 20c.5 1 1.5 1 2 0 .7-1.5 1-4 2-5 .5-.5 1.5-.5 2 0 1 1 1.3 3.5 2 5 .5 1 1.5 1 2 0 1-2 1-5 1.5-7S21 9.5 21 7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/>',
+ 'leaf': '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+})
+
+# Filtros: clave → etiqueta
+PF_FILTROS = [('', 'Todas'), ('publicidad', 'Publicidad'), ('ecommerce', 'Tiendas online'), ('crm', 'CRM y ventas'), ('web', 'Webs'), ('ia', 'IA y tableros'), ('salud', 'Salud')]
+
+PORTAFOLIO = [
+ dict(slug='clinica-estetica-miami', nombre='Clínica de medicina estética', lugar='Miami, EE. UU.', icon='steth', anonima=True,
+  img='blog-clienta-satisfecha-retencion.jpg', alt='Paciente sonriendo en la recepción de una clínica', tinte='#B5532B',
+  filtros=['publicidad', 'crm', 'salud', 'ia'],
+  corto='Publicidad, CRM y retención de pacientes con cada dólar medido.',
+  reto='Muchos mensajes, pocas citas cumplidas y ningún dato de cuánto dejaba cada anuncio.',
+  solucion='Un sistema completo: anuncios, bots, agenda cruzada con el CRM e informe de retorno cada mes.',
+  res=[('12,3x', 'retorno en publicidad', 'septiembre 2026'), ('US$ 66', 'costo por paciente atendido', 'septiembre 2026'), ('88%', 'de asistencia a la cita', 'pacientes de publicidad'), ('+200%', 'consultas en 6 meses', 'desde que dirijo la cuenta')],
+  res_nota='Datos reales de la agenda de la clínica. Septiembre 2026: US$ 1.837 invertidos y US$ 22.585 facturados a pacientes nuevos de publicidad.',
+  hechos=[('mega', 'Meta Ads por tratamiento', 'Botox, fillers, papada y pérdida de peso, cada uno con su promo.'),
+          ('bot', 'Bots que responden 24/7', 'Bienvenida según el tratamiento y seguimiento en horario.'),
+          ('kanban', 'CRM en 4 embudos', 'Consultas, pacientes, recurrentes y VIP en Kommo.'),
+          ('repeat', 'Cruce diario agenda–CRM', 'Quién agendó, vino, faltó o canceló, sin pasos manuales.'),
+          ('users', 'Retención de pacientes', 'Aviso cuando a cada paciente le toca volver.'),
+          ('chart', 'Informe de retorno', 'Inversión, citas, asistencia y dinero generado, cada mes.')],
+  flujo=[('mega', 'Anuncio'), ('msg', 'Mensaje'), ('bot', 'Bot'), ('cal', 'Cita'), ('steth', 'Paciente'), ('repeat', 'Vuelve')],
+  tools=['Meta Ads', 'Kommo', 'Salesbots', 'Boulevard', 'API de conversiones', 'Google Sheets', 'Informes PDF']),
+
+ dict(slug='sarah-guilhem', nombre='Sarah Guilhem', lugar='Uruguay', icon='bag', anonima=False,
+  img='caso-tienda-moda.jpg', alt='Vestidos de la tienda online Sarah Guilhem', tinte='#D9785A', url='https://sarahguilhem.com',
+  filtros=['publicidad', 'ecommerce', 'web'],
+  rubro='Moda femenina',
+  corto='Publicidad, tienda y recompra bajo una sola dirección.',
+  reto='Clientas que llegan desde Instagram, miran en el celular y se van sin comprar.',
+  solucion='Ver qué tocan, arreglar la tienda y anunciar solo lo que hay en su talle.',
+  hechos=[('eye', 'Mapas de calor', 'Revisamos dónde tocan y dónde abandonan con Clarity.'),
+          ('layout', 'Tienda pensada para el celular', 'Filtro por talle primero, barra inferior y carga continua.'),
+          ('search', 'Google por estilo', 'Midi, boho, de playa, broderie: cada búsqueda con su vestido.'),
+          ('cart', 'Shopping según stock', 'Se puja más por los modelos con todos los talles.'),
+          ('dollar', '15% por transferencia', 'Descuento automático en el carrito, sin trámites.'),
+          ('mail', 'Carrito abandonado', 'El correo muestra las prendas exactas que dejaron.')],
+  flujo=[('mega', 'Instagram'), ('search', 'Google'), ('bag', 'Tienda'), ('cart', 'Carrito'), ('dollar', '−15%'), ('mail', 'Correo')],
+  tools=['Shopify', 'Google Ads', 'Shopping', 'Meta Ads', 'Microsoft Clarity', 'Shopify Messaging']),
+
+ dict(slug='david-roche-photography', nombre='David Roche Photography', lugar='Bajío, México', icon='camera', anonima=False,
+  img='eventia-panel.jpg', alt='Panel de Eventia: el negocio de fotografía en una pantalla', tinte='#8C4A2F', url='https://davidrochephotography.mx',
+  img2='web-drp.jpg', alt2='Página web de David Roche Photography',
+  filtros=['web', 'ia', 'crm', 'publicidad'],
+  rubro='Fotografía y video',
+  corto='La web, el CRM y Eventia: todo el negocio en una pantalla.',
+  reto='Un estudio con mucha demanda y el control del negocio repartido en libretas, chats y hojas sueltas.',
+  solucion='Eventia: un sistema propio que une eventos, cobros, gastos, entregas y marketing.',
+  hechos=[('chart', 'Eventia', 'Flujo de caja, cobros, gastos por evento y metas en un panel.'),
+          ('kanban', 'Tablero del equipo', 'Cada entrega y cada cobro con su etapa y su responsable.'),
+          ('monitor', 'Web que vende', 'Catálogos por temporada, páginas por ciudad y cotización.'),
+          ('bot', 'Kommo y bots', 'Cada consulta con respuesta, seguimiento y cierre.'),
+          ('bell', 'Avisos push', 'Promociones directo al celular de quien visitó la web.'),
+          ('video', 'YouTube y blog', 'Videos y artículos pensados para salir en Google.')],
+  flujo=[('search', 'Google'), ('monitor', 'Web'), ('msg', 'Kommo'), ('cal', 'Evento'), ('dollar', 'Cobro'), ('chart', 'Eventia')],
+  tools=['Google Sheets', 'Apps Script', 'Kommo', 'OneSignal', 'YouTube', 'Netlify', 'IA aplicada'],
+  extra_link=('eventia.html', 'Ver Eventia con datos de muestra →')),
+
+ dict(slug='veta-productora', nombre='Veta Productora', lugar='México', icon='qr', anonima=False,
+  img='web-ejemplo-invitaciones-digitales.jpg', alt='Invitaciones digitales de Veta Productora', tinte='#C9963F',
+  filtros=['web', 'ia'],
+  rubro='Invitaciones digitales',
+  corto='Invitaciones con registro, pase QR y control de puerta.',
+  reto='Graduaciones y fiestas con cientos de invitados, listas en papel y filas en la entrada.',
+  solucion='Una web por evento: invitación, registro, pase con QR y puerta con control en vivo.',
+  hechos=[('spark', 'Invitación que se abre', 'Sello, música, cuenta regresiva e itinerario animado.'),
+          ('users', 'Registro único', 'Cada invitado se registra una vez y elige con quién va.'),
+          ('qr', 'Pase con QR', 'Mesa, croquis y álbum de fotos en el mismo pase.'),
+          ('mail', 'Correo y recordatorios', 'El pase en PDF y avisos un día antes y el mismo día.'),
+          ('shield', 'Puerta con PIN', 'El personal escanea, suma entradas y respeta el cupo.'),
+          ('chart', 'Hoja de control', 'Quién confirmó y quién llegó, en vivo.')],
+  flujo=[('mail', 'Invitación'), ('users', 'Registro'), ('qr', 'Pase QR'), ('bell', 'Recordatorio'), ('shield', 'Puerta')],
+  tools=['HTML a medida', 'Netlify', 'Google Sheets', 'Apps Script', 'Correo automático']),
+
+ dict(slug='gallo-travel', nombre='Gallo Travel', lugar='Miami, EE. UU.', icon='plane', anonima=False,
+  img='caso-agencia-viajes-logo.jpg', alt='Bus de Gallo Travel con su logo', tinte='#5E4636',
+  filtros=['publicidad'],
+  rubro='Agencia de viajes',
+  corto='Publicidad y contenido para vender viajes que la CEO vive primero.',
+  reto='Vender viajes por carretera y al Caribe en un mercado lleno de agencias.',
+  solucion='Anuncios por destino y contenido donde la dueña cuenta cada viaje día por día.',
+  hechos=[('mega', 'Meta Ads por destino', 'Viajes por carretera y Punta Cana, cada uno con su campaña.'),
+          ('search', 'Google Ads', 'Frente a quien ya busca su próximo viaje.'),
+          ('video', 'Vlogs y reels por día', 'Guiones con gancho para cada día del viaje.'),
+          ('mic', 'Voz de la CEO', 'Ella vive el viaje antes de venderlo, y se nota.')],
+  flujo=[('video', 'Reel'), ('mega', 'Anuncio'), ('msg', 'Consulta'), ('plane', 'Viaje')],
+  tools=['Meta Ads', 'Google Ads', 'Guiones de video', 'Instagram'],
+  logro='Líder en viajes por carretera en Florida'),
+
+ dict(slug='brote', nombre='Brote', lugar='Montevideo, Uruguay', icon='leaf', anonima=False,
+  img='caso-tienda-plantas-logo.jpg', alt='Tienda de plantas Brote por dentro, con su logo', tinte='#6F7F4E',
+  filtros=['publicidad', 'ecommerce'],
+  rubro='Tienda de plantas',
+  corto='Google y Meta trabajando para una tienda de plantas.',
+  reto='Vender todo el año, no solo en las fechas fuertes.',
+  solucion='Campañas por temporada y un costo por clic cada vez más bajo.',
+  hechos=[('search', 'Google Ads', 'Búsqueda y Shopping para quien busca plantas a domicilio.'),
+          ('mega', 'Meta Ads', 'Campañas por temporada: Black Friday, Navidad y fechas bajas.'),
+          ('target', 'Costo por clic a la baja', 'Más conversiones pagando menos por cada visita.')],
+  flujo=[('search', 'Google'), ('leaf', 'Tienda'), ('cart', 'Compra'), ('repeat', 'Recompra')],
+  tools=['Google Ads', 'Shopping', 'Meta Ads']),
+
+ dict(slug='clinicas-dentales-montevideo', nombre='Clínicas dentales', lugar='Montevideo, Uruguay', icon='tooth', anonima=True,
+  img='consultorio-dental.jpg', alt='Dentista atendiendo a un paciente', tinte='#B5532B',
+  filtros=['publicidad', 'salud', 'ia'],
+  corto='De la base de pacientes a anuncios que llenan la agenda.',
+  reto='Pagar mucho por cada clic sin saber qué pacientes dejaban más.',
+  solucion='Leer la base de pacientes, encontrar a los que más invierten y anunciar para atraer a otros como ellos.',
+  res=[('hasta 9,63x', 'retorno en publicidad', 'clínica de estética dental'), ('US$ 80 → 35', 'costo por clic', 'misma cantidad de pacientes'), ('+75%', 'pacientes con Meta Ads', 'clínica dental'), ('2.ª', 'clínica abierta', 'y atención 6 días por semana')],
+  res_nota='Resultados reales de dos clínicas que dirijo en Montevideo.',
+  hechos=[('users', 'Perfil por tratamiento', 'Edad, zona y gasto de quien hace prótesis, implantes o estética.'),
+          ('dollar', 'Pacientes por valor', 'Listas de alto valor para Meta, sin datos de salud.'),
+          ('mega', 'Meta Ads', 'Públicos parecidos a los mejores pacientes.'),
+          ('search', 'Google Ads', 'Frente a quien busca un dentista ahora.')],
+  flujo=[('users', 'Base'), ('dollar', 'Valor'), ('mega', 'Anuncio'), ('cal', 'Cita'), ('tooth', 'Tratamiento')],
+  tools=['Doctocliq', 'Excel', 'Meta Ads', 'Google Ads']),
+]
+
+def _pf_url(p): return 'portafolio-' + p['slug'] + '.html'
+_PFD = {}
+def _pf_dim(f):
+    if f not in _PFD: _PFD[f] = _ImP.open(OUT + 'img/' + f).size
+    return _PFD[f]
+def _pf_titulo(p): return p['nombre'] if not p['anonima'] else f'{p["nombre"]} en {p["lugar"].split(",")[0]}'
+def _pf_rubro(p): return p.get('rubro') or ('Salud' if 'salud' in p['filtros'] else '')
+
+def _pf_img(p, key='img', alt='alt', lazy=True):
+    f = p[key]; w, h = _pf_dim(f)
+    return f'<img src="img/{f}" alt="{p[alt]}" width="{w}" height="{h}"{" loading=\"lazy\"" if lazy else ""} decoding="async">'
+
+def pf_card(p, i=0):
+    tags = ''.join(f'<span>{t}</span>' for t in p['tools'][:3])
+    return (f'<a class="pf-c rv" href="{_pf_url(p)}" data-f="{" ".join(p["filtros"])}" style="--t:{p["tinte"]};--i:{i}">'
+            f'<figure>{_pf_img(p)}</figure><div class="bd"><small>{svg(p["icon"], "", "1.8")}{p["lugar"]}</small>'
+            f'<h3>{_pf_titulo(p)}</h3><p>{p["corto"]}</p><div class="pf-tg">{tags}</div><em>Ver ficha →</em></div></a>')
+
+PF_CSS = '''
+.pf-ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 auto 34px}
+.pf-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pf-c{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--rule);border-radius:26px;overflow:hidden;transition:translate .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.pf-c:hover{translate:0 -6px;box-shadow:0 24px 50px -24px rgba(60,30,15,.35)}
+.pf-c figure{margin:0;aspect-ratio:3/2;background:linear-gradient(160deg,#fff,color-mix(in srgb,var(--t) 16%,#fff));display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--rule)}
+.pf-c figure img{width:100%;height:100%;object-fit:contain;transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+.pf-c:hover figure img{scale:1.04}
+.pf-c .bd{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pf-c small{display:inline-flex;align-items:center;gap:7px;font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2)}
+.pf-c small svg{width:15px;height:15px}
+.pf-c h3{font-family:"Inter Tight",sans-serif;font-size:23px;letter-spacing:-.03em;line-height:1.15;margin:0;text-wrap:balance}
+.pf-c p{margin:0;color:var(--gray);font-size:15.5px;line-height:1.45;text-wrap:pretty}
+.pf-c em{margin-top:auto;padding-top:6px;font-style:normal;font-weight:600;color:var(--acc2);font-size:15px}
+.pf-tg{display:flex;flex-wrap:wrap;gap:6px}
+.pf-tg span{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.pf-c[hidden]{display:none}
+@media (min-width:621px){.pf-g.idx .pf-c:first-child figure{position:relative;min-height:320px}.pf-g.idx .pf-c:first-child figure img{position:absolute;inset:0;object-fit:cover}}
+@media (min-width:901px){.pf-g.idx .pf-c:last-child figure{position:relative;min-height:320px}.pf-g.idx .pf-c:last-child figure img{position:absolute;inset:0;object-fit:cover;object-position:center 30%}}
+.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:span 2;flex-direction:row}@media (min-width:901px){.pf-g.idx .pf-c:last-child:not([hidden]){grid-column:span 2;flex-direction:row-reverse}.pf-g.idx .pf-c:last-child figure{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-left:1px solid var(--rule)}.pf-g.idx .pf-c:last-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:last-child h3{font-size:30px}}.pf-g.idx .pf-c:first-child figure{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}.pf-g.idx .pf-c:first-child figure img{object-fit:cover}.pf-g.idx .pf-c:first-child .bd{padding:30px 28px;justify-content:center}.pf-g.idx .pf-c:first-child h3{font-size:30px}.pf-g.idx .pf-c:first-child em{margin-top:8px}
+/* ficha */
+.pf-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
+.pf-hero figure{margin:0;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,#fff,color-mix(in srgb,var(--t) 16%,#fff));border:1px solid var(--rule);aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px -36px rgba(60,30,15,.4)}
+.pf-hero figure img{width:100%;height:100%;object-fit:contain}
+.pf-rs{display:flex;flex-direction:column;gap:14px}
+.pf-rs .bx{background:var(--soft);border-radius:22px;padding:22px 24px}
+.pf-rs small{display:block;font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);margin-bottom:6px}
+.pf-rs p{margin:0;font-family:"Inter Tight",sans-serif;font-size:clamp(19px,2vw,23px);font-weight:600;letter-spacing:-.02em;line-height:1.3;color:var(--ink);text-wrap:balance}
+.pf-num{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.pf-num div{background:#fff;border:1px solid var(--rule);border-radius:24px;padding:24px}
+.pf-num b{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(36px,4.4vw,52px);font-weight:600;letter-spacing:-.045em;line-height:1;color:var(--ink);margin-bottom:12px;font-variant-numeric:tabular-nums}
+.pf-num b i{font-style:normal;color:var(--acc2)}
+.pf-num span{display:block;font-size:15.5px;color:var(--ink);font-weight:600;line-height:1.35}
+.pf-num em{display:block;font-style:normal;font-size:13.5px;color:var(--gray);margin-top:4px}
+.pf-nota{margin:18px 0 0;font-size:13.5px;color:var(--gray);text-wrap:pretty}
+.pf-h{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:h}
+.pf-h .it{position:relative;counter-increment:h}
+.pf-h .it::after{content:counter(h,decimal-leading-zero);position:absolute;top:22px;right:24px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--gray);opacity:.7}
+.pf-h .it h3{margin-top:14px}
+.pf-fl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:8px auto 0}
+.pf-fl span{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#fff;border:1px solid var(--rule);font-size:15.5px;font-weight:600;color:var(--ink);animation:pfl 5s ease-in-out infinite;animation-delay:calc(var(--i)*.75s)}
+.pf-fl span svg{width:18px;height:18px;color:var(--acc2)}
+.pf-fl span:not(:last-child)::after{content:"→";margin-left:4px;color:var(--acc2);opacity:.55;font-weight:400}
+@keyframes pfl{0%,64%,100%{box-shadow:0 0 0 0 rgba(181,83,43,0);translate:0 0;border-color:var(--rule)}10%{box-shadow:0 0 0 7px rgba(181,83,43,.13);translate:0 -3px;border-color:var(--acc2)}}
+.pf-tl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:30px}
+.pf-tl span{font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:.02em;padding:8px 14px;border-radius:999px;border:1px dashed color-mix(in srgb,var(--acc2) 45%,transparent);color:var(--ink)}
+.pf-lk{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.pf-lk a{font-weight:600;color:var(--acc2);text-decoration:none}
+.pf-lk a:hover{text-decoration:underline}
+.pf-im2{margin:40px 0 0;border-radius:22px;overflow:hidden;border:1px solid var(--rule)}
+.pf-im2 img{width:100%;height:auto;display:block}
+.pf-logro{display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:15.5px}
+.pf-logro svg{width:18px;height:18px;color:#E7A27D}
+@media (prefers-reduced-motion:reduce){.pf-fl span{animation:none}.pf-c,.pf-c figure img{transition:none}}
+@media (max-width:900px){.pf-g,.pf-h{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.pf-g,.pf-h{grid-template-columns:minmax(0,1fr)}.pf-g.idx .pf-c:first-child:not([hidden]){grid-column:auto;flex-direction:column}.pf-g.idx .pf-c:first-child figure{aspect-ratio:3/2;border-right:0;border-bottom:1px solid var(--rule)}.pf-g.idx .pf-c:first-child h3{font-size:23px}.pf-h .it{padding:22px}.pf-fl{gap:8px}.pf-fl span{font-size:14px;padding:10px 14px}}
+'''
+
+PF_JS = '''<script>(function(){
+var bs=document.querySelectorAll('.pf-ch button'),cs=document.querySelectorAll('.pf-c[data-f]');
+function f(v){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===v)});cs.forEach(function(c){c.hidden=!!v&&c.dataset.f.split(' ').indexOf(v)<0})}
+bs.forEach(function(b){b.onclick=function(){f(b.dataset.f)}});
+var ns=document.querySelectorAll('.pf-num b[data-n]');if(!ns.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,n=parseFloat(el.dataset.n),d=+el.dataset.d||0,pre=el.dataset.p||'',suf=el.dataset.s||'',t0=null;
+function st(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1300),v=n*(1-Math.pow(1-k,3));el.innerHTML=pre+v.toFixed(d).replace('.',',')+'<i>'+suf+'</i>';if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)})},{threshold:.5});
+ns.forEach(function(n){io.observe(n)})})();</script>'''
+
+def _pf_num(v):
+    # "12,3x" → contador animado; lo demás se muestra tal cual
+    m = re.fullmatch(r'([+]?)(\d+(?:,\d+)?)(x|%)', v)
+    if not m: return f'<b>{v}</b>'
+    pre, n, suf = m.groups(); d = len(n.split(',')[1]) if ',' in n else 0
+    return f'<b data-n="{n.replace(",", ".")}" data-d="{d}" data-p="{pre}" data-s="{suf}">{pre}{n}<i>{suf}</i></b>'
+
+def pag_ficha(p, k):
+    tit = _pf_titulo(p)
+    sub = p['corto']
+    chips = '<div class="pf-tg in d3" style="margin-top:22px">' + ''.join(f'<span>{t}</span>' for t in p['tools']) + '</div>'
+    x = top(f'{_pf_rubro(p) or "Portafolio"} · {p["lugar"].split(",")[0]}', tit, '', sub, extra=chips)
+    # imagen + reto/solución
+    x += f'<section class="blk" style="padding-top:40px;--t:{p["tinte"]}"><div class="blk-w"><div class="pf-hero"><figure class="rv">{_pf_img(p, lazy=False)}</figure><div class="pf-rs"><div class="bx rv"><small>El reto</small><p>{p["reto"]}</p></div><div class="bx rv"><small>Lo que hicimos</small><p>{p["solucion"]}</p></div>'
+    if p.get('logro'): x += f'<span class="pf-logro rv">{svg("trend", "", "2")}{p["logro"]}</span>'
+    lk = []
+    if p.get('url'): lk.append(f'<a href="{p["url"]}" target="_blank" rel="noopener">Ver {p["url"].split("//")[1]} →</a>')
+    if p.get('extra_link'): lk.append(f'<a href="{p["extra_link"][0]}">{p["extra_link"][1]}</a>')
+    if lk: x += '<div class="pf-lk rv">' + ''.join(lk) + '</div>'
+    x += '</div></div></div></section>'
+    # resultados (solo cuentas sin nombre)
+    if p.get('res'):
+        x += '<section class="blk alt tech"><div class="blk-w"><p class="tag">Resultados reales</p><h2>Los números<br><span class="gt">hablan solos.</span></h2><div class="pf-num">' + ''.join(
+            f'<div class="rv">{_pf_num(v)}<span>{t}</span><em>{e}</em></div>' for v, t, e in p['res']) + f'</div><p class="pf-nota">{p["res_nota"]}</p></div></section>'
+    # lo que hicimos
+    x += f'<section class="blk"><div class="blk-w"><p class="tag">Paso a paso</p><h2>Todo lo que hicimos<br><span class="gt">en esta cuenta.</span></h2><div class="pf-h">' + ''.join(
+        f'<div class="it rv">{ic(i)}<h3>{t}</h3><p>{d}</p></div>' for i, t, d in p['hechos']) + '</div>'
+    if p.get('img2'):
+        w, h = _pf_dim(p['img2']); x += f'<figure class="pf-im2 rv"><img src="img/{p["img2"]}" alt="{p["alt2"]}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
+    x += '</div></section>'
+    # recorrido animado + herramientas
+    x += '<section class="blk alt tech" style="text-align:center"><div class="blk-w"><p class="tag">El recorrido del cliente</p><h2>Así llega<br><span class="gt">cada venta.</span></h2><div class="pf-fl">' + ''.join(
+        f'<span style="--i:{i}">{svg(ic_, "", "1.8")}{t}</span>' for i, (ic_, t) in enumerate(p['flujo'])) + '</div><div class="pf-tl">' + ''.join(f'<span>{t}</span>' for t in p['tools']) + '</div></div></section>'
+    # otras fichas
+    otras = [PORTAFOLIO[(k + j) % len(PORTAFOLIO)] for j in (1, 2, 3)]
+    x += '<section class="blk"><div class="blk-w"><p class="tag">Más cuentas</p><h2>Otras empresas<br><span class="gt">que dirijo.</span></h2><div class="pf-g">' + ''.join(pf_card(o, j) for j, o in enumerate(otras)) + '</div><p style="margin-top:28px;text-align:center"><a class="lnk" href="portafolio.html">Ver todo el portafolio</a></p></div></section>'
+    x += b_cierre(None, None)
+    title = f'{tit}: caso de éxito | Yinet Jiménez'
+    desc = f'{tit} ({p["lugar"]}): {p["corto"]} Todo lo que hicimos en la cuenta, paso a paso.'
+    return pagina2(_pf_url(p)[:-5], title, desc, x).replace('</style>', PF_CSS + '</style>', 1).replace('</body>', PF_JS + '</body>', 1)
+
+for k, p in enumerate(PORTAFOLIO):
+    open(OUT + _pf_url(p), 'w').write(pag_ficha(p, k))
+
+# página índice
+_pi = top('Portafolio', 'Empresas que dirijo.', 'Una ficha por cuenta.', 'Lo que hicimos en cada una, paso a paso. <b class="sb">Sin ventas no hay negocio.</b>', centro=True)
+_pi += '<section class="blk" style="padding-top:24px"><div class="blk-w"><div class="pf-ch chips">' + ''.join(
+    f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>' for k, t in PF_FILTROS) + '</div><div class="pf-g idx">' + ''.join(pf_card(p, i) for i, p in enumerate(PORTAFOLIO)) + '</div></div></section>'
+_pi += '<section class="blk alt tech"><div class="blk-w"><div class="pf-num">' + ''.join(f'<div class="rv">{_pf_num(v)}<span>{t}</span><em>{e}</em></div>' for v, t, e in [
+    ('12,3x', 'retorno en un mes', 'clínica estética en Miami'), ('6', 'países con empresas que dirijo', 'Canadá, EE. UU., España, México, Uruguay y Cuba'), ('+10', 'años en publicidad y ventas', 'agencias y consultora propia')]) + '</div></div></section>'
+_pi += b_cierre(None, None)
+open(OUT + 'portafolio.html', 'w').write(pagina2('portafolio', 'Portafolio: empresas que dirijo | Yinet Jiménez',
+    'Casos reales de Yinet Jiménez: clínicas, tiendas online, fotografía, viajes y eventos. Lo que hicimos en cada cuenta: publicidad, CRM, webs e IA aplicada a negocios.', _pi).replace('</style>', PF_CSS + '</style>', 1).replace('</body>', PF_JS + '</body>', 1))
+print('portafolio ok', len(PORTAFOLIO))
