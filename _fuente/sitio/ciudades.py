@@ -117,7 +117,7 @@ def pag_ciudad(c):
         f'<a class="card rv" href="{s}.html"><small>Servicio</small><h3>{k}</h3><p>{d}</p><em>Ver servicio →</em></a>' for i, k, d, s in SRV_LOCAL) + '</div></div></section>'
     x += '<section class="blk"><div class="blk-w"><p class="tag">Mi método</p><h2>Cinco pasos.<br><span class="gt">Siempre en este orden.</span></h2><div class="g3">' + ''.join(
         f'<div class="it rv"><span class="tag">{k + 1}</span><h3 style="margin-top:0">{t}</h3><p>{d}</p></div>' for k, (t, d) in enumerate(METODO)) + '</div>'
-    x += '<div class="a-num" style="margin-top:40px"><div><b>hasta 9,63x</b><span>retorno en publicidad en cuentas que dirijo</span></div><div><b>6</b><span>países con empresas que dirijo</span></div><div><b>+10</b><span>años en publicidad y ventas</span></div></div></div></section>'
+    x += '<div class="a-num" style="margin-top:40px"><div><b>hasta 12,3x</b><span>retorno en publicidad en cuentas que dirijo</span></div><div><b>6</b><span>países con empresas que dirijo</span></div><div><b>+10</b><span>años en publicidad y ventas</span></div></div></div></section>'
     x += f'<section class="blk alt"><div class="blk-w"><p class="tag">Preguntas frecuentes</p><h2>Lo que me preguntan<br><span class="gt">en {n}.</span></h2>' + faq_html(c['faq']) + '</div></section>'
     post = POST_CIUDAD.get(c['slug'])
     otras = ''.join(f'<a href="{_url_c(o)}">{o["nom"]}</a>' for o in CIUDADES_BAJIO if o is not c)
