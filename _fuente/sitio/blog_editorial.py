@@ -51,6 +51,62 @@ ED_CSS = '''
 .ed-w .a-tab td{padding:14px 14px 14px 0;border-top:0;border-bottom:1px solid var(--rule)}
 .ed-w .a-tab td:last-child{white-space:normal}
 .ed-w figure.cap{margin:30px 0 36px}
+.ed-body{counter-reset:sec}
+.ap .ed-body>h2{counter-increment:sec}
+.ap .ed-body>h2::before{content:counter(sec,decimal-leading-zero);display:block;width:max-content;font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;color:#B5532B;background:#FBF2EC;border:1px solid #F0D9CB;padding:6px 9px;border-radius:999px;margin-bottom:14px}
+.ap .ed-body>h2[data-s=mal]::before{color:#C2410C;background:#FFF1EC;border-color:#FBCFBF}
+.ap .ed-body>h2[data-s=bien]::before{color:#15803D;background:#ECFDF3;border-color:#BBF0CF}
+.ed-resp{border:0 !important;border-radius:22px;padding:24px 26px 26px !important;background:linear-gradient(135deg,#FBF2EC,#FFF8F3);box-shadow:inset 0 0 0 1px #F0D9CB}
+.ed-resp b{display:flex !important;align-items:center;gap:8px;color:#B5532B !important}
+.ed-resp b::before{content:"";width:16px;height:16px;background:#B5532B;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linejoin='round'%3E%3Cpath d='M13 2 3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linejoin='round'%3E%3Cpath d='M13 2 3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E") center/contain no-repeat}
+.ed-w blockquote{background:#FBF2EC;border-radius:0 18px 18px 0;padding:22px 26px !important}
+.ed-w .a-tab thead th,.ed-w .a-tab tr:first-child th{color:#B5532B !important;border-bottom:2px solid #B5532B !important}
+.ed-w .a-tab tbody tr:nth-child(even){background:#FCF8F5}
+.ed-w ul.ed-mal li::before,.ed-w ol.ed-mal li::before,.ed-w ul.ed-bien li::before,.ed-w ol.ed-bien li::before,.ed-vs li::before{content:"" !important;position:absolute;left:0 !important;top:.2em !important;width:22px !important;height:22px !important;border-radius:50% !important;border:0 !important;background-repeat:no-repeat;background-position:center;background-size:13px}
+.ed-w .ed-mal li,.ed-w .ed-bien li,.ed-vs li{padding-left:34px !important}
+.ed-w .ed-mal li::before,.ed-vs-no li::before{background-color:#FDE7E1 !important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C2410C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") !important}
+.ed-w .ed-bien li::before,.ed-vs-si li::before{background-color:#DCF5E6 !important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315803D' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") !important}
+.ed-w ul.ed-mal,.ed-w ol.ed-mal{background:#FFF7F4;border:1px solid #FBDDD2;border-radius:20px;padding:20px 20px 20px 18px !important;gap:14px !important}
+.ed-w ul.ed-bien,.ed-w ol.ed-bien{background:#F3FCF6;border:1px solid #CDEFD9;border-radius:20px;padding:20px 20px 20px 18px !important;gap:14px !important}
+.ed-vs{margin:48px 0;padding:0}
+.ap .ed-w .ed-vs-t{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,26px);letter-spacing:-.025em;color:var(--ink);margin:0 0 14px}
+.ed-vs-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ed-vs-g>div{border-radius:20px;padding:20px 20px 8px}
+.ed-vs-no{background:#FFF7F4;border:1px solid #FBDDD2}
+.ed-vs-si{background:#F3FCF6;border:1px solid #CDEFD9}
+.ed-vs-g b{display:inline-block;font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;border-radius:999px;margin-bottom:14px}
+.ed-vs-no b{color:#C2410C;background:#FDE7E1}
+.ed-vs-si b{color:#15803D;background:#DCF5E6}
+.ed-w .ed-vs ul{gap:12px !important;font-size:16px;line-height:1.5}
+@media(max-width:620px){.ed-vs-g{grid-template-columns:1fr}}
+
+.ed-ind{border:1px solid var(--rule);border-radius:16px;padding:0 18px}
+.ed-ind summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:15px 0}
+.ed-ind summary::-webkit-details-marker{display:none}
+.ed-ind summary b{margin:0 !important}
+.ed-ind summary span{font-size:13.5px;color:#9a918a}
+.ed-ind[open] summary span{visibility:hidden}
+.ed-ind ol{padding-bottom:10px !important}
+.ed-ind li:last-child{border-bottom:0}
+.ed-ban{position:relative;margin:56px 0;padding:34px 30px 30px;border-radius:24px;color:#fff;overflow:hidden;background:#141416;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),radial-gradient(120% 90% at 100% 0%,rgba(181,83,43,.55),transparent 60%);background-size:28px 28px,28px 28px,auto}
+.ed-ban small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#E8A27F;margin-bottom:12px}
+.ap .ed-w .ed-ban p{color:rgba(255,255,255,.78);font-size:16.5px;line-height:1.55;margin:0 0 18px;max-width:52ch}
+.ap .ed-w .ed-ban .ed-ban-t,.ap .ed-w .ed-ban2 .ed-ban-t{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(24px,3vw,31px);line-height:1.15;letter-spacing:-.03em;color:#fff;margin:0 0 12px;text-wrap:balance}
+.ed-w .ed-ban-n{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px !important;margin:0 0 22px !important}
+.ed-w .ed-ban-n li{padding:12px 14px !important;border:1px solid rgba(255,255,255,.14);border-radius:14px;font-size:12.5px;line-height:1.3;color:rgba(255,255,255,.7)}
+.ed-w .ed-ban-n li::before{display:none}
+.ed-w .ed-ban-n b{display:block;color:#E8A27F;font:600 22px/1.1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin-bottom:4px}
+.ed-ban-b{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.ed-w .ed-ban .lnk{color:#fff;border-bottom:1px solid rgba(255,255,255,.4);font-size:15px}
+.ap .ed-w .ed-ban .btn{border-bottom:0;background:#E8A27F;color:#1D1D1F !important}.ap .ed-w .ed-ban .btn:hover{background:#fff}.ap .ed-w .ed-ban2 .btn{border-bottom:0;background:#1D1D1F;color:#fff !important}
+.ed-w .ed-ban2 ul.ed-bien{background:#fff}
+.ed-w .ed-ban-n b{white-space:nowrap}
+.ed-ban2{margin:56px 0;padding:30px;border-radius:24px;background:#FBF2EC;border:1px solid #F0D9CB}
+.ap .ed-w .ed-ban2 .ed-ban-t{color:var(--ink)}
+.ed-ban2>p{margin:0 0 10px !important;font-size:16.5px}
+.ed-ban2 ul{margin:0 0 22px !important}
+@media(max-width:620px){.ed-ban,.ed-ban2{padding:26px 20px;margin:44px 0}.ed-w .ed-ban-n{gap:8px !important}.ed-w .ed-ban-n li{padding:10px !important;font-size:11.5px}.ed-w .ed-ban-n b{font-size:15.5px}}
+
 .ed-w figure.cap a{display:block;border:1px solid #E8DED7;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(60,30,15,.35);background:#fff;border-bottom:1px solid #E8DED7}
 .ed-w figure.cap img{display:block;width:100%;height:auto}
 .ed-w figure.cap figcaption{font-size:13.5px;line-height:1.5;color:#6b625d;margin-top:10px;padding-left:12px;border-left:2px solid #B5532B}
@@ -152,7 +208,17 @@ def _caso(bloque):
     et, ti = (cab.split('|') + [''])[:2]
     return f'<div class="ed-caso"><small>{et}</small><h3>{inl(ti)}</h3>{md(cuerpo)}</div>'
 
+_VS = []
+def _vs(m):
+    tit, cuerpo = m.group(1), m.group(2)
+    mal = [l[2:] for l in cuerpo.split('\n') if l.startswith('x ')]
+    bien = [l[2:] for l in cuerpo.split('\n') if l.startswith('v ')]
+    li = lambda xs: ''.join(f'<li>{inl(x)}</li>' for x in xs)
+    return ('\n<div class="ed-vs"><p class="ed-vs-t">' + inl(tit) + '</p><div class="ed-vs-g">'
+            f'<div class="ed-vs-no"><b>Así no</b><ul>{li(mal)}</ul></div><div class="ed-vs-si"><b>Así sí</b><ul>{li(bien)}</ul></div></div></div>\n')
+
 def md_ed(body):
+    body = re.sub(r'^!vs (.*?)\n(.*?)^!fin\s*$', lambda m: '!!HTML' + str(len(_VS) - 1) + '!!\n' if _VS.append(_vs(m)) is None else '', body, flags=re.S | re.M)
     # casos prácticos (bloques)
     partes = re.split(r'^!caso (.*?)\n(.*?)^!fin\s*$', body, flags=re.S | re.M)
     out = []
@@ -161,6 +227,8 @@ def md_ed(body):
         elif i % 3 == 1: cab = p
         else: out.append(_caso(cab + '\n' + p))
     h = '\n'.join(out)
+    for i, v in enumerate(_VS): h = re.sub(r'(<p>)?!!HTML' + str(i) + r'!!(</p>)?', lambda _: v, h)
+    _VS.clear()
     idx = []
     def _h2(m):
         t = m.group(1); s = _slug_h(t)
@@ -175,6 +243,69 @@ def faq_de(body):
     qs = re.findall(r'^### (.+?)\n(.*?)(?=^### |\Z)', faq, flags=re.S | re.M)
     return pre, [(q.strip(), a.strip()) for q, a in qs]
 
+GANCHO = {'ia-aplicada': '¿Quieres que la IA trabaje en tu negocio este mes, no dentro de un año?',
+  'herramientas': '¿Quieres estas cuentas hechas con los números reales de tu negocio?',
+  'google-ads': '¿Tu publicidad en Google vende o solo gasta?',
+  'meta-ads': '¿Tus anuncios en Facebook e Instagram traen clientes o solo likes?',
+  'estrategias': '¿Cuántas ventas se te quedan en el camino cada mes?',
+  'marketing-b2b': '¿Tu marketing te trae reuniones con clientes que sí compran?',
+  'analisis-de-casos': '¿Quieres un caso así en tu negocio?'}
+
+MAL_RE = re.compile(r'error|evit|riesg|trampa|cuidado|no hag|equivoc|qué no|lo que no|señales de alerta|mitos', re.I)
+BIEN_RE = re.compile(r'qué sí|sí funciona|buenas prácticas|debe incluir|claves|cómo evitar|checklist|lista de revisión|ventajas|beneficios', re.I)
+AVISO = ('Atención', 'Importante', 'Ojo', 'Cuidado', 'Aviso', 'Advertencia')
+TIP = ('Regla de oro', 'Consejo', 'Tip', 'Truco', 'Dato', 'Clave')
+
+def semaforo(h):
+    partes = re.split(r'(<h[23][^>]*>.*?</h[23]>)', h, flags=re.S)
+    modo2 = modo = ''
+    for i, p in enumerate(partes):
+        m = re.match(r'<h([23])[^>]*>(.*?)</h[23]>', p, flags=re.S)
+        if m:
+            t = re.sub(r'<[^>]+>', '', m.group(2))
+            mm = 'mal' if MAL_RE.search(t) else 'bien' if BIEN_RE.search(t) else ''
+            if m.group(1) == '2': modo2 = modo = mm
+            else: modo = mm or modo2
+            if mm: partes[i] = p.replace('<h' + m.group(1), f'<h{m.group(1)} data-s="{mm}"', 1)
+            continue
+        if modo:
+            p = re.sub(r'<(ul|ol)>', lambda x: f'<{x.group(1)} class="ed-{modo}">', p)
+        def _call(x):
+            et = x.group(1).rstrip(':.').strip()
+            k = 'aviso' if et in AVISO else 'tip' if et in TIP else ''
+            return f'<p class="ed-{k}">' if k else x.group(0)
+        p = re.sub(r'<p>(?=<b>([^<]{2,20})</b>)', lambda x: _call(x), p)
+        partes[i] = p
+    return ''.join(partes)
+
+def banner_a(c0, href, nom):
+    return (f'<aside class="ed-ban"><small>Sin ventas no hay negocio</small><p class="ed-ban-t">{GANCHO.get(c0, GANCHO["estrategias"])}</p>'
+            f'<p>Reviso tu caso y te digo qué haría yo con tus números, tu ciudad y tu presupuesto. Respuesta en 48 horas.</p>'
+            f'<ul class="ed-ban-n"><li><b>hasta 12,3x</b>retorno en negocios que acompaño</li><li><b>6</b>países</li><li><b>+10</b>años vendiendo</li></ul>'
+            f'<div class="ed-ban-b"><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="{href}">Ver {nom}</a></div></aside>')
+
+def banner_b():
+    return ('<aside class="ed-ban2"><p class="ed-ban-t">Esto, aplicado a tu negocio.</p><p>En un diagnóstico revisamos contigo:</p>'
+            '<ul class="ed-bien"><li>Cuánto te cuesta hoy cada cliente</li><li>En qué paso se pierden tus ventas</li><li>Qué conviene automatizar primero</li></ul>'
+            '<a href="#solicitud" class="btn btn-a">Quiero mi diagnóstico</a></aside>')
+
+def partir_parrafos(h):
+    def _p(m):
+        t = m.group(1)
+        if len(re.sub(r'<[^>]+>', '', t).split()) < 70: return m.group(0)
+        cortes = [x.end() for x in re.finditer(r'(?<=[a-záéíóúñ0-9\)”"%])\. (?=[A-ZÁÉÍÓÚÑ¿¡])', t)]
+        cortes = [c for c in cortes if t[:c].count('<') == t[:c].count('>') and not re.search(r'<(b|a|em|i|strong)[^>]*>[^<]*$', t[:c])]
+        if not cortes: return m.group(0)
+        mid = min(cortes, key=lambda c: abs(c - len(t) / 2))
+        return f'<p>{t[:mid].rstrip()}</p><p>{t[mid:].lstrip()}</p>'
+    return re.sub(r'<p>(.*?)</p>', _p, h, flags=re.S)
+
+def con_banners(h, c0, href, nom):
+    pos = [m.start() for m in re.finditer(r'<h2 id=', h)]
+    if len(pos) < 4: return h
+    i1, i2 = pos[round(len(pos) * .33)], pos[round(len(pos) * .7)]
+    return h[:i1] + banner_a(c0, href, nom) + h[i1:i2] + banner_b() + h[i2:]
+
 AUTORA = '''<div class="ed-autor"><img src="img/yinet-retrato.jpg" alt="Yinet Jiménez, consultora en ventas y marketing" width="76" height="76" decoding="async"><p><b>Yinet Jiménez</b>Consultora integral en ventas y CEO de Scala Consultorías. Ordeno publicidad, ventas y números de negocios en México, Estados Unidos, Canadá, España y Uruguay. <a href="quien-es-yinet-jimenez.html">Conóceme</a></p></div>'''
 
 def articulo_ed(a):
@@ -184,6 +315,7 @@ def articulo_ed(a):
     rel += [b for b in arts if b is not a and b not in rel][:3 - len(rel)]
     pre, faqs = faq_de(a['body'])
     cuerpo_h, idx = md_ed(pre)
+    cuerpo_h = con_banners(semaforo(partir_parrafos(cuerpo_h)), c0 if c0 in GANCHO else 'estrategias', href, nom)
     f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
     top_h = (f'<div class="ed-prog" aria-hidden="true"></div><header class="ed-top"><a class="ed-k" href="blog.html?cat={c0}">{" · ".join(cats(a))}</a>'
              f'<h1>{a["TITULO"]}</h1><p class="ed-sub">{a["DESC"]}</p>'
@@ -192,7 +324,7 @@ def articulo_ed(a):
     resp = f'<div class="ed-resp"><b>En pocas palabras</b><p>{inl(a["RESP"])}</p></div>' if a.get('RESP') else ''
     ind = ''
     if len(idx) >= 3:
-        ind = '<nav class="ed-ind" aria-label="Índice"><b>Índice</b><ol>' + ''.join(f'<li><a href="#{s}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for s, t in idx) + '</ol></nav>'
+        ind = f'<details class="ed-ind"><summary><b>Índice</b><span>{len(idx)} temas · toca para abrir</span></summary><ol>' + ''.join(f'<li><a href="#{s}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for s, t in idx) + '</ol></details>'
     faq_h = ''
     if faqs:
         faq_h = '<section class="ed-faq" id="preguntas-frecuentes"><h2>Preguntas frecuentes</h2>' + ''.join(

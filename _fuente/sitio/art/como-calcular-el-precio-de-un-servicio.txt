@@ -105,6 +105,14 @@ Elige **El precio de un servicio** y contesta una pregunta a la vez: cuánto nec
 !herramienta calculadora-de-precios|1250
 !captura cap-precio-servicio-5.jpg|Pantalla de inicio de la calculadora de precios con las cinco opciones: precio de un servicio, sueldo propio, producto, contratación y descuento
 !captura cap-precio-servicio-6.jpg|Primer paso de la calculadora al elegir “El precio de un servicio”: cuánto necesitas para vivir cada mes
+!vs Tu precio, de un vistazo
+x Copias el precio de la competencia sin saber sus costos.
+x Divides tus gastos entre todas las horas del mes.
+x Dejas tu sueldo fuera de la cuenta.
+v Partes de tus costos reales y de tus horas que sí se cobran.
+v Pones tu sueldo como un costo más del negocio.
+v Revisas el precio cada año, cuando suben la renta y los sueldos.
+!fin
 ## Errores comunes al calcular el precio de un servicio
 1. **Copiar a la competencia.** Su precio puede salir de otra estructura, de otra ciudad o de un error.
 1. **No contarte como costo.** Si tu sueldo no está en el precio, lo que sobra no es ganancia: es tu sueldo mal pagado.

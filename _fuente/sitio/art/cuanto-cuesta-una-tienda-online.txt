@@ -142,6 +142,14 @@ EVENTIA no es una tienda online. Es el sistema de control que armamos para David
 - Suma flujo de caja, suscripciones, inventario, calendario, registro de clientes, entregas y avisos push.
 En una tienda online la lógica es igual: los cobros de la pasarela, el costo de cada producto, los envíos, las apps y la publicidad en una sola vista. Puedes ver el ejemplo en [EVENTIA](eventia.html) y el negocio en el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
 !fin
+!vs Tu tienda online, de un vistazo
+x Comparas solo la mensualidad de la plataforma.
+x Olvidas comisiones por cobro, envíos y apps.
+x Abres la tienda sin plan para traer visitas.
+v Sumas plataforma, comisiones, envíos, apps y publicidad.
+v Calculas cuánto te queda de cada pedido.
+v Planeas desde el inicio de dónde vendrán los compradores.
+!fin
 ## Errores comunes al abrir una tienda online
 1. **Elegir plataforma por la mensualidad.** La comisión por pedido pesa más que la mensualidad cuando vendes.
 1. **No calcular el punto de equilibrio** antes de invertir en anuncios.

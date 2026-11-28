@@ -150,6 +150,14 @@ En un negocio de servicios que recibía prospectos por anuncios y por WhatsApp, 
 - **Exportación mensual** de ese reporte para analizarlo con Claude junto con las ventas cobradas.
 La conversación del lunes dejó de ser “¿cómo vamos?” y pasó a ser “¿qué hacemos con los que se pierden por fecha?”.
 !fin
+!vs Analizar ventas con IA, de un vistazo
+x Subes el archivo y preguntas "¿cómo voy?".
+x Crees cualquier número sin revisarlo.
+x Analizas una vez y no decides nada.
+v Haces preguntas concretas sobre productos, meses y vendedores.
+v Pides que te muestre de dónde sale cada número.
+v Cierras cada análisis con una decisión.
+!fin
 ## Errores que te dan conclusiones falsas
 ### Pocos datos
 Con 20 ventas no hay tendencia, hay casualidad. Como regla práctica, no saques conclusiones de un grupo con menos de 30 casos. Si eres un negocio con pocas ventas de ticket alto, analiza trimestres, no meses.

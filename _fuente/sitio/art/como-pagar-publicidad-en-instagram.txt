@@ -126,6 +126,14 @@ El botón Promocionar sirve para empezar y para dar empuje a un buen reel. Pero 
 - Medir **ventas** con el píxel o la API de conversiones, no solo mensajes.
 Lo explico en [retargeting en Meta](retargeting-en-meta.html). Y si prefieres que lo armemos en equipo, te cuento cómo trabajo en [experta en Meta Ads](experta-meta-ads.html).
 > **Sin ventas no hay negocio.** Un “me gusta” no paga la renta.
+!vs Pagar publicidad en Instagram, de un vistazo
+x Pagas desde la app de iPhone con saldo.
+x Promocionas sin elegir objetivo ni público.
+x Dejas el anuncio corriendo sin revisar.
+v Pagas desde instagram.com o el Administrador de anuncios.
+v Defines objetivo, público, presupuesto y duración.
+v Revisas resultados cada semana y ajustas.
+!fin
 ## Preguntas frecuentes
 ### ¿Puedo pagar publicidad de Instagram en OXXO?
 Sí, si tu cuenta publicitaria está configurada en México y en pesos. Meta lo acepta como método de fondos disponibles: generas la referencia, pagas en tienda y el saldo se acredita para tus anuncios. Si tu cuenta está en dólares, no te aparece.

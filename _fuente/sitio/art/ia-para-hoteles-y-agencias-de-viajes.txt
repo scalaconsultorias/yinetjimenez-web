@@ -119,6 +119,14 @@ Si 74% de los viajeros de Estados Unidos ya usa IA para planear, conviene pregun
 1. **Semana 3 · Seguimiento.** Configura la tarea a los dos días de cada cotización y el mensaje antes de la llegada.
 1. **Semana 4 · Números.** Mide consultas, cotizaciones enviadas, tiempo de respuesta y reservas. Pide a la IA que te diga dónde se pierden más ventas. Te explico cómo en [analizar ventas con IA](analizar-ventas-con-ia.html).
 !lista Lo que siempre se revisa|**Precios, fechas y disponibilidad**: los pone una persona desde la fuente;**Costo total** con impuestos y cargos, como pide la ley;**Políticas de cancelación** copiadas tal cual, no resumidas;**Requisitos de viaje** verificados en el sitio oficial;Ninguna respuesta incluye **datos de la reserva** en público;Las reseñas se piden **a todos**, sin incentivos;Tu negocio está inscrito en el **Registro Nacional de Turismo**
+!vs IA en tu hotel o agencia, de un vistazo
+x Das requisitos de viaje de memoria.
+x Respondes reseñas con un texto copiado.
+x Contestas en un solo idioma.
+v Confirmas requisitos en la fuente oficial.
+v Respondes cada reseña con algo de lo que dijo el huésped.
+v Atiendes en el idioma del cliente.
+!fin
 ## Errores comunes que veo en turismo
 - **Dejar que la IA invente precios o disponibilidad.** No los conoce. Los pones tú.
 - **Resumir la política de cancelación.** Un resumen mal hecho es una queja segura.

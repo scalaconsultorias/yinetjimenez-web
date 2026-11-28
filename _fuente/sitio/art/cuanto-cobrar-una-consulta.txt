@@ -108,6 +108,14 @@ En consultorios que acompaño, antes de tocar el precio revisamos qué pasa entr
 - Los que no asistieron pasan a una etapa propia con un mensaje de reagenda, en vez de perderse.
 Cada hora que se recupera así baja el costo de todas las demás. Eso permite un precio más competitivo sin sacrificar ganancia.
 !fin
+!vs El precio de tu consulta, de un vistazo
+x Cobras lo mismo que el consultorio de enfrente.
+x Calculas sin contar la renta, la asistente ni las citas que se cancelan.
+x Bajas el precio cuando hay pocos pacientes.
+v Calculas el costo real de cada hora de consultorio.
+v Cuentas las cancelaciones y los huecos de la agenda.
+v Llenas la agenda con mejor seguimiento, no con descuentos.
+!fin
 ## Errores comunes al fijar el precio de una consulta
 1. **Copiar el precio del colega.** No conoces su renta, su agenda ni si está ganando.
 1. **Dividir entre las horas que abres.** Los gastos se reparten entre las horas que vendes.

@@ -131,6 +131,14 @@ Se manda a todos los que llegaron a esa etapa, sin elegir, sin ofrecer nada a ca
 Estos son ejemplos hipotéticos para que veas cómo cambia la configuración según el negocio:
 !tabla Negocio|Tipo de perfil|Categoría principal|Lo que más le suma||Despacho contable en Celaya que va a las oficinas de sus clientes|Área de servicio, dirección oculta|Contador|Servicios escritos uno por uno: declaraciones, nómina, contabilidad electrónica||Clínica dental en León|Local|Dentista (y Ortodoncista de secundaria)|Fotos del consultorio y del equipo; respuesta a cada reseña||Restaurante en Querétaro|Local|Restaurante mexicano (lo más específico)|Menú con precios, fotos de platillos, horario especial en festivos||Hotel boutique en San Miguel de Allende|Local|Hotel|Fotos de habitaciones, atributos (alberca, estacionamiento), reseñas en inglés y español||Inmobiliaria en Aguascalientes|Local|Agencia inmobiliaria|Publicaciones semanales con propiedades nuevas y fotos del equipo||Fotógrafo de bodas en Irapuato|Área de servicio (hasta 2 h de manejo)|Fotógrafo de bodas|Fotos de bodas reales, zonas: Irapuato, Guanajuato, León, Celaya
 Fíjate que en todos lo que suma no es un truco. Es información completa y real.
+!vs Tu Perfil de Negocio, de un vistazo
+x Lo das de alta y no lo vuelves a abrir.
+x Pones palabras clave en el nombre del negocio.
+x Ignoras las reseñas, buenas y malas.
+v Completas horario, servicios, fotos y descripción.
+v Usas el nombre real de tu negocio, tal como aparece en tu letrero.
+v Pides reseñas con un enlace o QR y respondes todas.
+!fin
 ## Errores que te esconden en Google
 - **Poner palabras clave en el nombre.** Es una de las causas más comunes de suspensión.
 - **Tener dos perfiles del mismo negocio.** Si los tienes, pide que se combinen o elimina el duplicado.

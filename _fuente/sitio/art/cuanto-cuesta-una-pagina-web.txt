@@ -138,6 +138,14 @@ La regla que uso: **si ya pagas publicidad, ya justificaste pagar una web que co
 Lo que más tarda casi nunca es el diseño. Son los textos, las fotos y las decisiones. Llega con eso resuelto y el proyecto va el doble de rápido.
 Si quieres que tu web esté pensada para vender desde el primer día, en [páginas web](paginas-web.html) te explico cómo lo trabajo.
 > **Sin ventas no hay negocio.** Tu web es un vendedor: tiene que trabajar todos los días.
+!vs Tu página web, de un vistazo
+x Eliges solo por el precio más bajo.
+x La página queda a nombre de quien la hizo.
+x Se ve bonita pero tarda en cargar en el celular.
+v Sumas dominio, hosting, diseño y mantenimiento del año.
+v El dominio y los accesos quedan a tu nombre.
+v Revisas la velocidad en celular antes de pagar el final.
+!fin
 ## Preguntas frecuentes
 ### ¿Cuánto cuesta una página web en México en 2026?
 Hacerla tú cuesta unos 1 900 pesos el primer año entre hosting prorrateado y un correo, o unos 3 100 si pagas los 48 meses de hosting por adelantado. Una landing con freelance va de 3 000 a 10 000 pesos de diseño, y con agencia parte de más de 10 000, según GoDaddy. A eso súmale dominio, hosting y correo cada año.

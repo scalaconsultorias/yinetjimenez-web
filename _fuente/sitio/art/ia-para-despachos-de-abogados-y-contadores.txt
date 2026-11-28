@@ -116,6 +116,14 @@ Puedes incluir un párrafo parecido en tu propuesta de servicios y en tu aviso d
 1. **Semana 3 · Piloto.** Usa la IA en 10 asuntos o 10 clientes. Anota cuánto tiempo toma cada tarea antes y después.
 1. **Semana 4 · Ajuste.** Corrige las instrucciones que fallaron y extiende el uso al resto del equipo.
 Si quieres ver más tareas de oficina que puedes pasarle, lee [tareas de administración con Claude](tareas-de-administracion-con-claude.html).
+!vs IA en tu despacho, de un vistazo
+x Subes documentos de clientes a una cuenta gratis.
+x Mandas escritos sin revisar cada cita y cada artículo.
+x Cobras igual aunque ahora tardes menos.
+v Usas un plan de empresa que no entrena con tus datos.
+v Un profesional revisa todo antes de firmar.
+v Ajustas tus servicios y precios por valor, no por horas.
+!fin
 ## Errores comunes que veo en despachos
 - **Citar artículos que la IA "recordó".** La IA puede inventar artículos, fechas y tesis con total seguridad. Todo se verifica en la fuente oficial.
 - **Subir documentos completos sin necesidad.** Para resumir cláusulas no hace falta el nombre de nadie.

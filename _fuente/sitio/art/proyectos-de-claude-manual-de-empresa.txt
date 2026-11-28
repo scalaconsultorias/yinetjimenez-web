@@ -111,6 +111,14 @@ Un Proyecto se echa a perder igual que un manual: cuando nadie lo actualiza.
 !lista Checklist de tu primer Proyecto|Elegí **una tarea** concreta para el Proyecto;Le puse un nombre claro con área y tarea;Escribí instrucciones con quién soy, qué hace, tono, qué nunca dice y qué hacer si no sabe;Subí **solo archivos vigentes**, con fecha;Revisé que no haya datos sensibles innecesarios;Hice **tres pruebas reales** antes de compartirlo;Definí **quién edita** y quién solo usa;Agendé la revisión mensual
 !prompts Tres pruebas para saber si tu Proyecto funciona|Prueba de conocimiento::Un cliente pregunta [pregunta real]. Respóndele usando solo los archivos del Proyecto. Al final, dime en qué archivo encontraste cada dato.;;Prueba de límite::Un cliente pide [algo que tu política no permite, como un descuento fuera de regla]. Respóndele siguiendo nuestras políticas.;;Prueba de hueco::Un cliente pregunta [algo que no está en los archivos]. Respóndele. Si no tienes la información, dilo y no la inventes.
 Si las tres salen bien, el Proyecto está listo para el equipo. Si la tercera inventa algo, agrega a las instrucciones: "Si la información no está en los archivos, dilo y no la inventes".
+!vs El manual de tu empresa, de un vistazo
+x Subes todos tus archivos sin ordenar.
+x Mezclas documentos viejos con los nuevos.
+x Nadie es responsable de actualizarlo.
+v Subes los documentos clave, ordenados por tema.
+v Quitas lo que ya no aplica.
+v Una persona revisa y actualiza el proyecto cada mes.
+!fin
 ## Errores comunes con los Proyectos de Claude
 1. **Un Proyecto para todo.** Mezcla información y responde con todo mezclado.
 1. **Archivos sin fecha.** Nadie sabe si el precio es el de este año.

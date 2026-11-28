@@ -116,6 +116,14 @@ Eso es lo que hace que un plan de marketing funcione: que la parte 6 (presupuest
 Puedes ver una [muestra de EVENTIA](eventia.html) y el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
 !fin
 !captura cap-plan-marketing-5.jpg|Tablero de muestra de Eventia: el panel con eventos, cobros y ventas del año en una sola pantalla (datos ficticios)
+!vs Tu plan de marketing, de un vistazo
+x Haces un documento largo que nadie vuelve a abrir.
+x Pones metas como "crecer en redes".
+x Haces de todo un poco cada mes.
+v Lo resumes en una hoja que revisas cada mes.
+v Pones metas en ventas, citas o clientes, con fecha.
+v Eliges pocos canales y los haces bien.
+!fin
 ## Errores que hacen que el plan no sirva
 - **Metas sin número ni fecha.** “Posicionar la marca” no se puede revisar un lunes.
 - **Demasiados canales.** Cinco canales a medias rinden menos que dos bien hechos.

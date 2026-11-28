@@ -121,6 +121,14 @@ Cuando un negocio que acompaño trabaja con varios creadores a la vez, el proble
 - Al cierre del mes, el **reporte por etiqueta** muestra cuántas conversaciones, citas y ventas trajo cada creador.
 Así la siguiente colaboración se decide con datos: se repite con quien trae clientes, no con quien trae más likes.
 !fin
+!vs Tu contrato con influencers, de un vistazo
+x Cierras el trato por mensaje directo.
+x Pagas todo antes de ver el contenido.
+x No dices quién puede usar el video después.
+v Firmas un contrato con entregables, fechas y pagos.
+v Pagas por partes, contra entregas.
+v Dejas por escrito los derechos de uso y su plazo.
+!fin
 ## Errores comunes en los contratos con influencers
 1. **No escribir nada porque es canje.** El canje también es un acuerdo, y también es publicidad.
 1. **Pedir "contenido" sin definir piezas.** Cuántas, de qué duración, en qué red y con qué idea.

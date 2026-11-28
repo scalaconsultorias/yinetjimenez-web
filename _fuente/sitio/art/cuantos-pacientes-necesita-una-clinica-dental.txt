@@ -104,6 +104,14 @@ Y para que cada canal se pueda medir, cada mensaje tiene que llegar etiquetado c
 ## ¿Cuánto puedes pagar por cada paciente nuevo?
 El plan te dice cuánto cuesta traer a los nuevos. La otra pregunta es si te conviene pagarlo. En el ejemplo de Celaya, $16 170 de publicidad traen 71 pacientes nuevos: unos **$228 por paciente nuevo**.
 Una limpieza deja $700. Una corona, $6 000. Pagar $228 por cualquiera de los dos es rentable, y más si ese paciente regresa cada seis meses durante años. Pero si un tratamiento deja poco y cuesta mucho conseguirlo, la cuenta se voltea. Para hacer esa revisión usa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+!vs Los números de tu clínica, de un vistazo
+x Llenas la agenda sin saber cuántos pacientes necesitas.
+x Cuentas primeras consultas y no tratamientos cerrados.
+x Dejas ir a quien no aceptó el presupuesto.
+v Calculas tus pacientes de equilibrio con tus costos fijos.
+v Mides cuántos presupuestos se aceptan.
+v Das seguimiento a cada presupuesto pendiente.
+!fin
 ## Errores comunes al planear pacientes
 1. **Calcular con el precio de lista.** El laboratorio y el material se comen buena parte de los tratamientos grandes.
 1. **Poner una meta que no cabe en el sillón.** Primero agenda, después publicidad.

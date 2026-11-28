@@ -100,6 +100,8 @@ WG_CSS = '''
 .wg input[type=number],.wg input[type=text],.wg textarea,.wg select{font:500 17px "Inter",sans-serif;padding:12px 14px;border:1px solid var(--rule);border-radius:14px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
 .wg input:focus,.wg textarea:focus,.wg select:focus{outline:2px solid #E8A27F;border-color:transparent}
 .wg-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:18px}
+.wg-out:has(>div:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}
+.wg-out:has(>div:nth-child(5):last-child)>div:first-child{grid-column:1/-1}
 .wg-out div{background:#FBF2EC;border-radius:18px;padding:16px 18px}
 .wg-out div.hi{background:var(--ink);color:#fff}
 .wg-out b{display:block;font:600 clamp(26px,3vw,34px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.04em;color:var(--ink);margin-bottom:6px}

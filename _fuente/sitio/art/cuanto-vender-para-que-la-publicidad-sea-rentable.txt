@@ -102,6 +102,14 @@ Si tus ventas están por debajo del equilibrio, no siempre la respuesta es apaga
 Con tu punto de equilibrio ya sabes cuánto tienes que vender. Para decidir cuánto invertir, parte de las ventas que tu negocio puede atender y de lo que cuesta cada clic o mensaje en tu rubro. Te lo explico en [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
 Y si quieres que alguien revise tus campañas con esta cuenta en la mano, conoce cómo trabajo [Google Ads](experta-google-ads.html) y [Meta Ads](experta-meta-ads.html).
 > **Sin ventas no hay negocio.** Y sin margen, las ventas no pagan la publicidad.
+!vs Tu publicidad rentable, de un vistazo
+x Miras solo cuántos clics o mensajes trajo el anuncio.
+x Comparas tu retorno con el de otro negocio.
+x Subes el presupuesto sin saber tu punto de equilibrio.
+v Calculas cuántas ventas necesitas para cubrir la inversión.
+v Usas tu propio margen para saber tu retorno mínimo.
+v Escalas solo cuando cada venta deja ganancia.
+!fin
 ## Preguntas frecuentes
 ### ¿Cómo calculo cuánto tengo que vender para que la publicidad sea rentable?
 Divide lo que inviertes en anuncios, más lo que pagas por gestionarlos, entre lo que te deja cada venta después de costos, envío y comisiones. El resultado es el número de ventas para no perder. Por encima de él, la publicidad deja ganancia.

@@ -182,6 +182,14 @@ Una vez que el embudo funciona en papel, puedes automatizar las partes repetitiv
 - **Al ganar:** pedir la reseña y agendar el mensaje de recompra.
 Lo que no automatizo nunca: la conversación de diagnóstico y el cierre. Ahí gana la persona que escucha. Si quieres ir más lejos con bots que califican y responden preguntas de siempre, lee [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html) y [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
 Y un dato para ponerlo en perspectiva: en el informe State of Sales de Salesforce (sexta edición, 2024, 5 500 profesionales de ventas), los vendedores reportaron pasar **70 % de su tiempo en tareas que no son vender**. Automatizar lo repetitivo es devolverle horas a la venta.
+!vs Tu embudo, de un vistazo
+x Solo cuentas las ventas del mes.
+x Todos los contactos van a una misma lista sin etapas.
+x No sabes en qué paso se pierden los clientes.
+v Cuentas cuántos pasan de cada etapa a la siguiente.
+v Cada contacto tiene etapa, responsable y siguiente paso.
+v Arreglas primero la etapa donde más se pierde.
+!fin
 ## Errores comunes al armar un embudo
 1. **Copiar porcentajes de internet.** Los promedios de otros países y otros rubros no te sirven para planear. Mide los tuyos.
 1. **Contar seguidores como contactos.** Un “me gusta” no es una persona en tu embudo.

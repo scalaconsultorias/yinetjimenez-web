@@ -110,6 +110,14 @@ En México, la Ley Federal de Protección de Datos Personales en Posesión de lo
 ### Cuidado con los archivos de terceros
 La documentación de Claude para Excel advierte que un archivo descargado de fuera, como la plantilla de un proveedor, puede traer instrucciones ocultas que intenten manipular a la IA. **Trabaja con tus propios archivos** y revisa cada confirmación que Claude te pida antes de un cambio grande.
 !lista Antes de delegar una tarea administrativa a Claude|La tarea se repite cada semana o cada mes;Tengo los datos en un archivo limpio, sin celdas combinadas ni totales en medio;Quité datos personales que no hacen falta;Revisé la opción de privacidad de mi cuenta;Sé quién revisa el resultado antes de que salga;Guardé la instrucción que funcionó en un Proyecto;Nada de lo que sale va directo al SAT, al banco o a un cliente sin revisión
+!vs Delegar administración, de un vistazo
+x Le pasas datos sueltos y aceptas lo primero que responde.
+x Lo usas sin revisar cifras.
+x Cada mes empiezas desde cero.
+v Le das tus archivos y le dices qué formato quieres.
+v Revisas las cifras antes de mandar el reporte.
+v Guardas las instrucciones que funcionan para repetirlas.
+!fin
 ## Errores comunes
 - **Subir una foto borrosa** del estado de cuenta. Si el archivo es malo, el resultado también. Descarga el PDF o el Excel del banco.
 - **Pedir “hazme la contabilidad”.** Claude ordena y prepara. Tu contador registra, calcula y declara.

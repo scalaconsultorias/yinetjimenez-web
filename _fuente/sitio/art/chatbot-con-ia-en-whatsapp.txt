@@ -150,6 +150,14 @@ Un estudio publicado en Harvard Business Review en 2011 (Oldroyd, McElheran y El
 ## Cuando el bot ya funciona: el seguimiento
 Un bot que contesta rápido es la mitad del trabajo. La otra mitad es **lo que pasa después**: quién sigue la conversación, qué mensaje se manda al día 2 y al día 7, cuándo se da por perdido un contacto. Eso lo explico en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html). Si estás pensando en algo más autónomo que un bot, revisa [agentes de IA para empresas](agentes-de-ia-para-empresas.html).
 Si tus mensajes llegan por anuncios, el bot tiene que estar listo antes de prender la campaña. Te ayudo con eso en [Meta Ads](experta-meta-ads.html) y, para clínicas, en [marketing médico](marketing-medico.html).
+!vs Tu chatbot en WhatsApp, de un vistazo
+x Mandas mensajes masivos sin permiso.
+x El bot no deja hablar con una persona.
+x Respondes con textos largos y genéricos.
+v Escribes solo a quien te dio permiso, con plantillas aprobadas.
+v Siempre hay una salida para hablar con alguien del equipo.
+v Respuestas cortas que llevan a agendar o comprar.
+!fin
 ## Preguntas frecuentes
 ### ¿El cliente se molesta si le contesta un bot?
 Se molesta si el bot no le resuelve o no lo deja hablar con nadie. Si responde rápido, dice que es un asistente y pasa a una persona cuando hace falta, lo agradece.

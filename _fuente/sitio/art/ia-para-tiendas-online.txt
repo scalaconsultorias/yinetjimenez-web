@@ -151,6 +151,14 @@ El texto de cada mensaje lo escribe la IA una vez, tú lo apruebas y el CRM lo u
 1. **Semana 3 · Atención y carritos.** Guarda 15 respuestas frecuentes y configura la secuencia de carrito abandonado sin descuento.
 1. **Semana 4 · Recompra y números.** Configura un mensaje de recompra y pídele a la IA el análisis del mes.
 !lista Checklist para tu tienda|Tus **políticas** de envío, cambios y pagos están escritas;Tus **20 productos** principales tienen medidas, materiales y cuidados;El **precio total** se ve claro, con impuestos y cargos;Tienes **15 respuestas** frecuentes guardadas;El carrito abandonado **resuelve dudas** antes de dar descuento;Las reseñas se piden **a todos**, sin incentivos;Tu **aviso de privacidad** está en la tienda y en el checkout;Revisas el **análisis de ventas** cada mes
+!vs IA en tu tienda online, de un vistazo
+x Descripciones genéricas que no venden.
+x Nadie responde dudas antes de la compra.
+x Carritos abandonados sin seguimiento.
+v Descripciones con beneficios, medidas y dudas resueltas.
+v Respuestas rápidas en chat y WhatsApp.
+v Recordatorios automáticos para recuperar carritos.
+!fin
 ## Errores comunes que veo en tiendas online
 - **Publicar fichas sin revisar.** Un error de medida es una devolución, y una devolución cuesta envío de ida y de vuelta.
 - **Dejar que la IA decida promociones.** Las promociones las decides tú, con tu margen en la mano.

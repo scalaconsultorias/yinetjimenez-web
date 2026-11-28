@@ -144,6 +144,14 @@ El proceso deja de depender de la memoria de alguien. Se ve, se mide y se corrig
 !fin
 !captura cap-proceso-6.jpg|La página oficial del salesbot de Kommo, el bot que puede hacer las preguntas de calificación al inicio de cada conversación.
 Si quieres llevar esto más lejos con inteligencia artificial aplicada a negocios, revisa [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html) y [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+!vs Tu proceso de ventas, de un vistazo
+x Cada vendedor atiende a su manera.
+x Mandas el precio antes de entender qué necesita.
+x Si no contesta, ya no le escribes.
+v Todos siguen los mismos pasos y el mismo guion.
+v Preguntas primero y propones después.
+v Tienes una secuencia de seguimiento con fechas.
+!fin
 ## Errores comunes en el proceso de ventas
 1. **Dar el precio sin preguntar nada.** Te comparan con el más barato.
 1. **Mandar información y esperar.** “Ahí te mando todo” no es un siguiente paso.

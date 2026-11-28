@@ -152,6 +152,14 @@ Imagina un **salón de eventos en Irapuato** con dos asesoras en Kommo Avanzado:
 ## Cómo medir si tu automatización funciona
 !tabla Indicador|Cómo se calcula|Qué te dice||Tiempo de primera respuesta|minutos entre el primer mensaje y la primera respuesta|si nadie espera||Contactos sin tarea|contactos activos sin siguiente paso programado|si algo se está quedando olvidado (meta: cero)||Respuesta por mensaje|respuestas ÷ mensajes enviados en cada paso de la secuencia|qué mensajes funcionan y cuáles sobran||Conversión por etapa|contactos que avanzan ÷ contactos que entraron a la etapa|dónde se atora la venta||Bajas y bloqueos|solicitudes de baja ÷ mensajes enviados|si estás molestando||Días en etapa|promedio de días que pasa un contacto en cada etapa|dónde hace falta una alerta
 Revísalos cada lunes. Si un mensaje casi no recibe respuesta, cámbialo. Si las bajas suben, escribe menos.
+!vs Automatizar ventas, de un vistazo
+x Mandas lo mismo a todos tus contactos.
+x La secuencia sigue aunque el cliente ya respondió.
+x Automatizas un proceso que no funciona a mano.
+v Cada mensaje depende de la etapa y de lo que pidió.
+v La secuencia se detiene cuando la persona responde.
+v Primero ordenas el proceso y después lo automatizas.
+!fin
 ## Errores que queman tu base de contactos
 - **Mandar lo mismo a todos,** sin importar la etapa ni lo que pidieron.
 - **Seguir escribiendo** a quien ya dijo que no.

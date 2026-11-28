@@ -123,6 +123,14 @@ El presupuesto de Meta es solo una parte. Para que la campaña venda necesitas:
 - **Dónde aterriza:** WhatsApp con mensajes listos, un formulario corto o una [página web](paginas-web.html) que cargue rápido en el celular.
 - **Medición:** saber qué anuncio trajo a qué cliente. Sin eso no sabes qué apagar.
 Si prefieres que alguien lo arme contigo, te cuento cómo trabajo en [experta en Meta Ads](experta-meta-ads.html).
+!vs Tu presupuesto en Meta, de un vistazo
+x Promocionas publicaciones sueltas cada vez que te acuerdas.
+x Cambias el anuncio cada dos días porque "no funciona".
+x Mides likes y seguidores.
+v Defines un presupuesto mensual y lo sostienes al menos dos semanas.
+v Le das a Meta tiempo para aprender antes de mover algo.
+v Mides mensajes, citas y ventas que llegan del anuncio.
+!fin
 ## Errores que encarecen tu publicidad en Facebook e Instagram
 - **Promocionar publicaciones sin objetivo.** El botón Promocionar sirve, pero si eliges “más visitas al perfil” vas a pagar por visitas, no por clientes.
 - **Cambiar todo cada dos días.** Cada edición importante reinicia el aprendizaje y vuelves a pagar caro.

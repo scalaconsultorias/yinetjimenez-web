@@ -98,6 +98,14 @@ Una instrucción buena que vive en el chat de una persona se pierde. Guárdala d
 - **En una Skill:** si es un formato que se repite en varias áreas, como la minuta de juntas o el reporte mensual, la ayuda oficial de Claude explica que las Skills se activan solo cuando la tarea lo pide.
 - **En un documento compartido:** una biblioteca con nombre, para qué sirve, quién la usa y la fecha de la última versión.
 !lista Antes de enviar tu instrucción, revisa|Dije **quién soy** y para quién es;La **tarea** tiene un verbo claro y un resultado concreto;Pegué **un ejemplo** o describí el tono;Dije el **formato**: largo, estructura y destino;Escribí los **límites** con su porqué;Le dije qué hacer **si falta información**;Puse los documentos largos **antes** de la pregunta;Un compañero entendería la instrucción sin preguntarme nada
+!vs Pedirle cosas a Claude, de un vistazo
+x "Hazme un texto de ventas".
+x Le das una sola línea y esperas magia.
+x Si no te gusta, empiezas otra conversación.
+v Le dices para quién es, qué quieres lograr y en qué tono.
+v Le das un ejemplo de lo que te gusta.
+v Le pides cambios concretos en la misma conversación.
+!fin
 ## Errores comunes al pedirle cosas a Claude
 1. **Pedir en una línea lo que necesita un párrafo.** El contexto no es relleno: es la mitad del resultado.
 1. **Escribir solo prohibiciones.** Di lo que sí quieres.

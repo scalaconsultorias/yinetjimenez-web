@@ -122,6 +122,14 @@ Una inmobiliaria que vende a compradores de Estados Unidos y Canadá. La IA trad
 1. **Semana 3 · Automatización.** Respuesta inmediata, reparto por zona, tareas de seguimiento a las 48 horas.
 1. **Semana 4 · Números.** Mide interesados, calificados, visitas, ofertas y cierres por anuncio. Pide a la IA que te diga qué campaña trae interesados que sí visitan.
 !lista Antes de usar IA en tu inmobiliaria|Tienes **plantilla de ficha** con los datos obligatorios;Cada ficha la **revisa un asesor** contra sus notas;Las respuestas automáticas **no prometen** plusvalía ni crédito;Las fotos **no cambian** la propiedad;Cada interesado queda en un **CRM con su etiqueta** de origen;Tu **aviso de privacidad** está publicado y se envía en el primer mensaje;Sabes qué operaciones rebasan el **umbral antilavado**;El propietario recibe **reporte** cada semana
+!vs IA en tu inmobiliaria, de un vistazo
+x Publicas fichas hechas por IA sin revisar.
+x Contestas tarde a quien pregunta por una propiedad.
+x Segmentas anuncios de vivienda como cualquier otro.
+v Revisas medidas, precio y datos legales de cada ficha.
+v Respondes al momento y calificas con una pregunta.
+v Revisas si aplican las reglas de anuncios especiales de vivienda.
+!fin
 ## Errores comunes que veo en inmobiliarias
 - **Publicar fichas sin revisar.** Una IA que inventa un metro de más te puede costar una queja y la venta.
 - **Responder con un PDF y nada más.** El interesado no lee el PDF. Responde con una pregunta.

@@ -125,6 +125,14 @@ David Roche Photography, fotografía de bodas y XV años en el Bajío, llevaba c
 - **No es tu base de datos.** Tus clientes viven en tu CRM y tus números en tu sistema. Claude los lee y los explica.
 - **No es tu estudio de fotografía.** Claude está pensado para texto, análisis, diagramas, tableros y diseños. Para fotos tipo sesión de producto, usa otras herramientas. Lo comparo en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).
 - **Tiene límites de uso.** Incluso en los planes pagados hay un tope cada cinco horas y otro semanal, según la ayuda oficial del plan Pro.
+!vs Claude en tu empresa, de un vistazo
+x Lo usas solo como buscador de respuestas rápidas.
+x Cada persona lo usa con su cuenta personal.
+x Le pides cosas sin darle contexto de tu negocio.
+v Lo usas para tareas completas: reportes, análisis y textos.
+v Contratas un plan de empresa para el equipo.
+v Le das documentos e instrucciones de tu negocio.
+!fin
 ## Errores comunes al empezar con Claude
 1. **Pagar licencias para todos el primer día.** A los tres meses la mitad no las abre.
 1. **Pedir cosas genéricas.** "Hazme un post" da un post genérico. "Escribe un post de 80 palabras para papás de una primaria en Celaya sobre el inicio de inscripciones" da algo que se publica.

@@ -118,6 +118,14 @@ El orden importa: si se conectan los anuncios antes de que el equipo use el embu
 1. **Conecta los anuncios cuando el equipo ya lo use**, no antes.
 1. **Automatiza lo repetitivo después del primer mes**, cuando ya sabes qué se repite.
 Si quieres que el proceso que vive en el CRM esté bien escrito, sigue con la guía de [proceso de ventas](proceso-de-ventas.html). Y si te interesa la parte de bots e inteligencia artificial, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+!vs Elegir CRM, de un vistazo
+x Eliges por el precio más bajo de la página.
+x Pagas licencias para gente que no lo va a usar.
+x Lo compras y nadie carga los contactos.
+v Sumas licencias, implementación, WhatsApp y créditos de IA.
+v Empiezas con quienes venden y atienden todos los días.
+v Defines etapas y reglas antes de contratar.
+!fin
 ## Errores que encarecen un CRM
 - **Comprar el plan más alto “por si acaso”.** Pagas funciones que nadie usa. Empieza abajo y sube cuando lo necesites.
 - **Pagar usuarios que no entran.** Revisa cada trimestre quién usa la herramienta.

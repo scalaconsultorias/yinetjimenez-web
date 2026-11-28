@@ -99,6 +99,14 @@ Si después de tu prueba decides cambiar, el trabajo valioso no está en la herr
 1. **Prueba cada espacio con tres casos reales** antes de avisar al equipo.
 1. **Mantén las dos un mes** solo para quien la necesite, y luego cancela.
 Este inventario es útil aunque no cambies de herramienta. Te obliga a escribir cómo trabaja tu negocio, y eso ya vale.
+!vs Elegir asistente de IA, de un vistazo
+x Eliges por lo que dicen en redes.
+x Pruebas con preguntas sueltas.
+x Pagas planes personales para el equipo.
+v Pruebas los dos con tus tareas reales de la semana.
+v Comparas resultados en textos largos y en datos.
+v Eliges un plan de equipo con control de datos.
+!fin
 ## Errores comunes al elegir entre Claude y ChatGPT
 1. **Elegir por un video de redes.** Las comparaciones virales usan tareas de programación o trucos que no son tu día a día.
 1. **Comparar con instrucciones flojas.** Si le pides "un correo de ventas" a las dos, las dos te darán algo genérico. Compara con instrucciones completas.

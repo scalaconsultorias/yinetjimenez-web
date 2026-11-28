@@ -135,6 +135,14 @@ Son tratamientos de varias sesiones. El reto es que el paciente no abandone a la
 ## ¿Puedo usar IA en los anuncios de mi clínica?
 Sí, para escribir y probar textos. Pero en salud el anuncio tiene reglas extra. Además de las normas de Meta y Google sobre salud, en México la publicidad de servicios de salud está regulada por la autoridad sanitaria, y la Ley Federal de Protección al Consumidor exige que la información sea veraz, comprobable y clara (art. 32).
 En la práctica: **nada de antes y después sin autorización por escrito del paciente**, nada de "garantizado", nada de "el mejor de la ciudad" sin prueba. Si quieres profundizar en cómo anunciar una clínica, revisa mi página de [marketing médico](marketing-medico.html) y la guía de [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+!vs IA en tu clínica, de un vistazo
+x Pegas expedientes de pacientes en una cuenta personal.
+x Dejas que la IA dé diagnósticos por chat.
+x Nadie revisa lo que contesta.
+v Usas un plan de empresa y cuidas los datos personales.
+v La IA agenda y responde dudas generales; el médico diagnostica.
+v Un responsable revisa respuestas y textos.
+!fin
 ## Errores comunes que veo en clínicas
 - **Pegar el expediente completo en un chat personal** para "que la IA lo resuma". Es el error más caro y el más fácil de evitar.
 - **Dejar que el bot conteste todo.** El bot contesta lo frecuente. Lo clínico lo contesta una persona.

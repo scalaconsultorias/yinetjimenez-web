@@ -123,6 +123,14 @@ La licencia es barata. Lo caro es el tiempo de armarla bien: elegir tareas, escr
 - **Hazlo tú** si tienes a una persona con tiempo y gusto por ordenar procesos. Empieza por [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html) y [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
 - **Busca ayuda** si nadie tiene tiempo, si manejas datos sensibles o si quieres conectar Claude con tu CRM, tu correo o tu página web.
 Si quieres que lo implementemos juntos, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo. Y si todavía estás decidiendo entre herramientas, lee [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).
+!vs Contratar Claude, de un vistazo
+x Cada quien paga su cuenta con su tarjeta.
+x No sabes quién tiene acceso a qué.
+x Lo contratas y nadie enseña a usarlo.
+v Contratas un plan de equipo a nombre de la empresa.
+v Un administrador controla accesos y gasto.
+v Arrancas con tres tareas concretas y las mides.
+!fin
 ## Errores comunes al contratar Claude
 1. **Comprar para todos el primer día.** Quitar asientos no genera reembolso.
 1. **Usar cuentas personales con datos de clientes.** Para eso existe Team.
