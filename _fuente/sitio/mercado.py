@@ -13,9 +13,9 @@ MERC = {
  'irapuato': (592953, 'media', (1, '“publicidad Irapuato”: de 10 a 100 al mes')),
  'celaya': (521169, 'media', (2, '“agencia de marketing Celaya” y cinco más con volumen')),
  'san-juan-del-rio': (297804, 'media', (0, 'casi nadie busca con el nombre de la ciudad')),
- 'salamanca': (273271, 'media', (0, 'casi nadie busca con el nombre de la ciudad')),
+ 'salamanca': (273417, 'media', (0, 'casi nadie busca con el nombre de la ciudad')),
  'san-miguel-de-allende': (174615, 'turistica', (2, '“publicidad San Miguel de Allende”: de 100 a mil al mes')),
- 'salvatierra': (97054, 'chica', (0, 'casi nadie busca con el nombre de la ciudad')),
+ 'salvatierra': (94126, 'chica', (0, 'casi nadie busca con el nombre de la ciudad')),
 }
 NIV = ['Muy pocas', 'Pocas', 'Medias', 'Muchas']
 CHIP = {'si': 'Sí, prioridad', 'medio': 'Con medida', 'no': 'No por ahora'}
@@ -122,3 +122,16 @@ MERC_CSS = r'''
 @media (max-width:480px){.cpb span{display:none}.ch-b small{white-space:normal}}
 @media (prefers-reduced-motion:reduce){.cb i,.cpb i,.mkring .rg{animation:none}}
 '''
+
+# Fotos de cada ciudad (img/ciudad-<slug>.jpg, 1200x800). Wikimedia Commons (CC BY-SA, se acredita) y Unsplash (Querétaro).
+FOTO_C = {
+ 'celaya': ('Templo del Carmen, Celaya', 'Juan Carlos Fonseca Mata', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'queretaro': ('Acueducto de Querétaro', 'Unsplash', 'Licencia Unsplash', 'https://unsplash.com/license'),
+ 'leon': ('Arco de la Calzada, León', 'ProtoplasmaKid', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'irapuato': ('Templos de San Francisco y la Tercera Orden, Irapuato', 'Juan Carlos Fonseca Mata', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'salamanca': ('Jardín y templo en el centro de Salamanca', 'Juan Carlos Fonseca Mata', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'salvatierra': ('Puente de Batanes, Salvatierra', 'Djraffa84', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'),
+ 'san-juan-del-rio': ('Puente de piedra, San Juan del Río', 'Neftsaenz', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'san-miguel-de-allende': ('Parroquia de San Miguel Arcángel', 'Carlos Valenzuela', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'aguascalientes': ('Catedral y Plaza de la Patria, Aguascalientes', 'Isacdaavid', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
+}
