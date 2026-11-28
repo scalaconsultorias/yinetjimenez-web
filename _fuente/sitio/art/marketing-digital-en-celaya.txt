@@ -10,6 +10,18 @@ Antes de escribir esto revisé el Planificador de palabras clave de Google para 
 Las que más me interesan son las que nombran la ciudad, porque quien las escribe **ya está buscando a alguien que lo ayude**:
 !tabla Lo que escriben en Google|Qué quieren decir||agencia de marketing Celaya|Quiero contratar a alguien||marketing digital Celaya|Quiero vender más por internet||publicidad Celaya / agencia de publicidad Celaya|Quiero anunciarme y que me vean||páginas web Celaya / diseño web Celaya|Necesito una web que funcione||CRM Celaya|Se me pierden los clientes||automatización Celaya|Hago todo a mano y no me alcanza el tiempo
 Son pocas búsquedas al mes, entre 10 y 100 cada una. Pero son búsquedas de compra. Y hoy, cuando alguien las escribe, Google le muestra sobre todo **directorios y listas**, casi ninguna empresa de la ciudad con una página clara. Eso es una oportunidad.
+## Celaya en números: cómo es el mercado
+Celaya tiene **521 169 habitantes** en el municipio (INEGI, Censo 2020). Es el cruce de caminos del Bajío: autopartes, agroindustria, comercio y servicios, todo en la misma ciudad.
+!tabla Dato|Cifra||Habitantes|521 169||Negocios con internet (Gto.)|1 de cada 4||Usan WhatsApp|91,4 %||Usan Facebook|92,4 %||Usan Instagram|79,9 %||Usan TikTok|79,6 %
+Fuentes: INEGI, Censo 2020 y Censos Económicos 2024. Uso de redes en México: GWI, 2025.
+El dato que más me importa es el segundo: **solo 1 de cada 4 negocios de Guanajuato usa internet**. En Querétaro son casi la mitad. Eso quiere decir que en Celaya tu competencia todavía no está en línea. El que llega primero, se queda con los clientes.
+### ¿Se puede hacer WhatsApp marketing en Celaya?
+Sí, y es donde se cierra la mayoría de las ventas. Nueve de cada diez personas lo usan y es la red favorita de los mexicanos. Pero hay una regla: **solo escríbele a quien te dio permiso**. Los envíos masivos a listas compradas bloquean tu número. Bien usado, WhatsApp sirve para responder rápido, dar seguimiento y avisar promociones a tus clientes.
+### Facebook, Instagram o TikTok
+En Celaya manda Facebook: público adulto, familiar y local, el que decide las compras. Instagram funciona para marcas de consumo y público joven. TikTok solo vale la pena si vendes al consumidor y alguien de tu equipo puede grabar cada semana.
+### Celaya frente a León y Querétaro
+!tabla Ciudad|Búsquedas al mes||Querétaro|100 a mil, clic caro||León|100 a mil||Celaya|10 a 100, clic barato
+En Querétaro y León hay más búsquedas, pero también más anunciantes peleando por cada clic. En Celaya hay menos búsquedas, pero casi nadie compite por ellas. Por eso aquí conviene empezar por el mapa de Google y la búsqueda, y no gastar en todo a la vez.
 ## Qué sí funciona para vender en Celaya
 ### 1. Aparecer en el mapa de Google
 Cuando alguien busca un servicio con el nombre de la ciudad, lo primero que ve es el mapa. Tu **Perfil de Empresa de Google** con fotos reales, horario, servicios y reseñas trae llamadas sin pagar un solo clic. Es lo primero que reviso en cualquier negocio local.

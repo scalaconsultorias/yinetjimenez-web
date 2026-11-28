@@ -95,6 +95,30 @@ CIUDADES_BAJIO = [
        ('¿Qué necesito para empezar?', 'Un diagnóstico sin compromiso. Te digo qué haría yo con tus números y tu presupuesto.')]),
 ]
 
+
+EXTRA_C = {'celaya': ((20.52, -100.81), 'agencia de marketing celaya', [('factory', 'Industria'), ('truck', 'Proveedores'), ('store', 'Comercio'), ('sprout', 'Agroindustria'), ('steth', 'Clínicas'), ('monitor', 'Tiendas online')]), 'queretaro': ((20.59, -100.39), 'marketing digital querétaro', [('plane', 'Aeroespacial'), ('factory', 'Parques industriales'), ('steth', 'Salud'), ('home', 'Inmobiliarias'), ('briefcase', 'Despachos'), ('cart', 'Tiendas online')]), 'leon': ((21.12, -101.68), 'marketing digital en león', [('footprints', 'Calzado'), ('bag', 'Piel y moda'), ('truck', 'Mayoristas'), ('cart', 'Tiendas online'), ('steth', 'Clínicas'), ('store', 'Comercio')]), 'irapuato': ((20.68, -101.35), 'publicidad irapuato', [('sprout', 'Agroindustria'), ('truck', 'Exportación'), ('factory', 'Industria'), ('store', 'Comercio'), ('steth', 'Salud'), ('graduation', 'Escuelas')]), 'salamanca': ((20.57, -101.19), 'publicidad salamanca', [('fuel', 'Energía'), ('factory', 'Industria'), ('car', 'Automotriz'), ('wrench', 'Servicios técnicos'), ('graduation', 'Escuelas'), ('store', 'Comercio')]), 'salvatierra': ((20.21, -100.88), 'publicidad salvatierra', [('landmark', 'Pueblo Mágico'), ('utensils', 'Restaurantes'), ('bed', 'Hospedaje'), ('sprout', 'Campo'), ('store', 'Comercio'), ('steth', 'Salud')]), 'san-juan-del-rio': ((20.39, -99.99), 'publicidad san juan del río', [('factory', 'Manufactura'), ('truck', 'Logística'), ('store', 'Comercio'), ('utensils', 'Restaurantes'), ('bed', 'Hoteles'), ('steth', 'Salud')]), 'san-miguel-de-allende': ((20.91, -100.74), 'publicidad san miguel de allende', [('bed', 'Hoteles'), ('camera', 'Bodas y eventos'), ('utensils', 'Restaurantes'), ('home', 'Bienes raíces'), ('landmark', 'Turismo'), ('msg', 'Clientes bilingües')]), 'aguascalientes': ((21.88, -102.29), 'agencia de marketing aguascalientes', [('car', 'Automotriz'), ('factory', 'Industria'), ('store', 'Franquicias'), ('steth', 'Salud'), ('graduation', 'Escuelas'), ('briefcase', 'Despachos')])}
+for c in CIUDADES_BAJIO:
+    c['geo'], c['busca'], c['negocios'] = EXTRA_C[c['slug']]
+
+IC.update({
+ 'factory':'<path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/>',
+ 'utensils':'<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
+ 'truck':'<path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>',
+ 'sprout':'<path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>',
+ 'home':'<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+ 'graduation':'<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>',
+ 'store':'<path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/>',
+ 'bed':'<path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/>',
+ 'footprints':'<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/>',
+ 'plane':'<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+ 'car':'<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+ 'briefcase':'<path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/>',
+ 'camera':'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',
+ 'fuel':'<line x1="3" x2="15" y1="22" y2="22"/><line x1="4" x2="14" y1="9" y2="9"/><path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5"/>',
+ 'landmark':'<line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/>',
+ 'wrench':'<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+ 'pin':'<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>',
+})
 SRV_LOCAL = [('search', 'Google Ads', 'Apareces cuando te buscan, solo frente a quien quiere contratar.', 'experta-google-ads'),
              ('mega', 'Meta Ads', 'Te ven en Instagram y Facebook antes de buscarte.', 'experta-meta-ads'),
              ('users', 'Ventas y CRM', 'Cada consulta con respuesta, seguimiento y cierre.', 'consultoria-de-ventas'),
@@ -103,35 +127,110 @@ SRV_LOCAL = [('search', 'Google Ads', 'Apareces cuando te buscan, solo frente a 
              ('target', 'Posicionamiento en Google', 'Que te encuentren sin pagar cada clic.', 'posicionamiento-seo')]
 METODO = [('Atraer', 'Publicidad y otras estrategias frente a quien ya quiere comprar.'), ('Nutrir', 'Contenido y respuestas que generan confianza.'),
           ('Cerrar', 'Un equipo que da seguimiento y cierra.'), ('Remarketing', 'Volver a vender a quien ya te conoce.'), ('Medir', 'Cada venta, de dónde vino y cuánto costó.')]
-POST_CIUDAD = {'celaya': 'marketing-digital-en-celaya'}
+POST_CIUDAD = {'celaya': 'marketing-digital-en-celaya', 'leon': 'marketing-digital-en-leon', 'queretaro': 'agencia-de-marketing-en-queretaro', 'aguascalientes': 'publicidad-en-aguascalientes', 'irapuato': 'publicidad-en-irapuato', 'salamanca': 'como-conseguir-clientes-en-salamanca', 'salvatierra': 'como-vender-mas-en-salvatierra', 'san-juan-del-rio': 'marketing-para-empresas-en-san-juan-del-rio', 'san-miguel-de-allende': 'publicidad-en-san-miguel-de-allende'}
 
 def _url_c(c): return f'marketing-digital-{c["slug"]}.html'
 
+DOMINIO = 'yinetjimenez.com'
+def _xy(lat, lon): return round((lon + 102.45) / 2.6 * 500 + 40), round((22.0 - lat) / 1.9 * 330 + 45)
+
+def mapa_bajio(actual):
+    pts = {c['slug']: _xy(*c['geo']) for c in CIUDADES_BAJIO}
+    ax, ay = pts[actual['slug']]
+    rutas = ''.join(f'<line class="mr" x1="{ax}" y1="{ay}" x2="{x}" y2="{y}" style="--d:{k*0.12:.2f}s"/>' for k, (s, (x, y)) in enumerate(pts.items()) if s != actual['slug'])
+    pun = ''
+    for c in CIUDADES_BAJIO:
+        x, y = pts[c['slug']]
+        if c is actual: continue
+        anchor = 'end' if c['slug'] in ('san-juan-del-rio', 'salamanca', 'irapuato') else 'start'
+        dx = -9 if anchor == 'end' else 9
+        pun += f'<a href="{_url_c(c)}"><circle class="mp" cx="{x}" cy="{y}" r="5"/><text x="{x+dx}" y="{y+4}" text-anchor="{anchor}">{c["nom"]}</text></a>'
+    yo = f'<circle class="mh" cx="{ax}" cy="{ay}" r="16"/><circle class="mh m2" cx="{ax}" cy="{ay}" r="16"/><circle class="ma" cx="{ax}" cy="{ay}" r="8"/><text class="mt" x="{ax}" y="{ay-22}" text-anchor="middle">{actual["nom"]}</text>'
+    return f'<svg class="mapa" viewBox="0 0 600 420" role="img" aria-label="Mapa del Bajío con {actual["nom"]} marcada"><defs><pattern id="mg" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#F1E2D8" stroke-width="1"/></pattern></defs><rect x="1" y="1" width="598" height="418" rx="28" class="mf"/><rect x="1" y="1" width="598" height="418" rx="28" fill="url(#mg)"/>{rutas}{pun}{yo}</svg>'
+
+def busqueda(c):
+    q = c['busca']
+    return f'''<div class="gs rv" aria-hidden="true"><div class="gs-b">{svg("search","","2")}<span class="gs-t" style="--n:{len(q)}">{q}</span></div>
+<div class="gs-r"><small>Patrocinado · {DOMINIO}</small><b>Marketing digital en {c["nom"]} que vende</b><span>Publicidad, ventas y números bajo una sola dirección.</span></div>
+<div class="gs-r g2"><small>Mapa · {c["nom"]}, {c["edo"]}</small><b>Yinet Jiménez · Consultora en ventas</b><span>★★★★★ · Abierto</span></div></div>'''
+
 def pag_ciudad(c):
     n = c['nom']
-    btn = '<div class="hero-b in d3" style="margin-top:30px"><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a></div>'
-    x = top(f'Bajío · {c["edo"]}', f'Marketing digital en {n}', 'que termina en ventas.', c['intro'], extra=btn)
-    x += f'<section class="blk"><div class="blk-w"><p class="tag">{n}</p><h2>Así se vende<br><span class="gt">en {n}.</span></h2><div class="g3">' + ''.join(
-        f'<div class="it rv">{ic(i)}<h3>{t}</h3><p>{d}</p></div>' for i, t, d in c['rubros']) + '</div></div></section>'
-    x += f'<section class="blk alt tech"><div class="blk-w"><p class="tag">Lo que dirijo</p><h2>Una consultora,<br><span class="gt">no cinco proveedores.</span></h2><p class="sub">Para empresas de {n} que quieren que la publicidad, la atención y los números trabajen juntos. <b class="sb">Yo dirijo. Mi equipo ejecuta. Tu empresa vende.</b></p><div class="g3">' + ''.join(
-        f'<a class="card rv" href="{s}.html"><small>Servicio</small><h3>{k}</h3><p>{d}</p><em>Ver servicio →</em></a>' for i, k, d, s in SRV_LOCAL) + '</div></div></section>'
-    x += '<section class="blk"><div class="blk-w"><p class="tag">Mi método</p><h2>Cinco pasos.<br><span class="gt">Siempre en este orden.</span></h2><div class="g3">' + ''.join(
-        f'<div class="it rv"><span class="tag">{k + 1}</span><h3 style="margin-top:0">{t}</h3><p>{d}</p></div>' for k, (t, d) in enumerate(METODO)) + '</div>'
-    x += '<div class="a-num" style="margin-top:40px"><div><b>hasta 12,3x</b><span>retorno en publicidad en cuentas que dirijo</span></div><div><b>6</b><span>países con empresas que dirijo</span></div><div><b>+10</b><span>años en publicidad y ventas</span></div></div></div></section>'
-    x += f'<section class="blk alt"><div class="blk-w"><p class="tag">Preguntas frecuentes</p><h2>Lo que me preguntan<br><span class="gt">en {n}.</span></h2>' + faq_html(c['faq']) + '</div></section>'
+    btn = '<div class="hero-b in d3" style="margin-top:28px"><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a></div>'
+    corto = c['intro'].split('. ')[0] + '.'
+    x = '<section class="top ct"><div class="halo" aria-hidden="true"></div><div class="ct-g">'
+    x += f'<div><p class="crumb in d1"><i></i>Bajío · {c["edo"]}</p><h1 class="in d1">Marketing digital<br><span class="gt">en {n}.</span></h1><p class="sub in d2">{corto}</p>{btn}</div>'
+    x += f'<div class="in d2">{mapa_bajio(c)}</div></div></section>'
+    x += f'<section class="blk"><div class="blk-w ct-2"><div><p class="tag">Google · {n}</p><h2>Cuando te buscan,<br><span class="gt">apareces tú.</span></h2></div>{busqueda(c)}</div></section>'
+    x += b_numeros(c) + b_canales(c) + b_comparativa(c)
+    x += f'<section class="blk alt tech"><div class="blk-w"><p class="tag">{n}</p><h2>Negocios que dirijo<br><span class="gt">en {n}.</span></h2><div class="ng">' + ''.join(
+        f'<div class="ng-i rv" style="--i:{k}">{svg(i,"","1.6")}<b>{t}</b></div>' for k, (i, t) in enumerate(c['negocios'])) + '</div></div></section>'
+    x += '<section class="blk"><div class="blk-w"><p class="tag">Lo que dirijo</p><h2>Una consultora,<br><span class="gt">no cinco proveedores.</span></h2><div class="sv">' + ''.join(
+        f'<a class="sv-i rv" href="{s}.html">{svg(i,"","1.6")}<b>{k}</b><span aria-hidden="true">→</span></a>' for i, k, d, s in SRV_LOCAL) + '</div></div></section>'
+    x += '<section class="blk alt tech"><div class="blk-w"><p class="tag">Mi método</p><h2>Cinco pasos.<br><span class="gt">Siempre en orden.</span></h2><ol class="mt5">' + ''.join(
+        f'<li class="rv" style="--i:{k}"><i>{k+1}</i><b>{t}</b></li>' for k, (t, d) in enumerate(METODO)) + '</ol></div></section>'
+    x += '<section class="blk big-n"><div class="blk-w" style="text-align:center"><p class="tag">Resultados</p><p class="bn">hasta <b class="cnt9" data-to="12.3" data-fin="12,3">12,3</b>x</p><p class="sub" style="margin:8px auto 0">de retorno en publicidad en cuentas que dirijo.</p></div></section>'
+    x += f'<section class="blk"><div class="blk-w"><p class="tag">Preguntas frecuentes</p><h2>Lo que me preguntan<br><span class="gt">en {n}.</span></h2>' + faq_html(c['faq'][:3]) + '</div></section>'
     post = POST_CIUDAD.get(c['slug'])
     otras = ''.join(f'<a href="{_url_c(o)}">{o["nom"]}</a>' for o in CIUDADES_BAJIO if o is not c)
-    x += '<section class="blk"><div class="blk-w">'
+    x += '<section class="blk alt"><div class="blk-w">'
     if post:
         a = next((b for b in arts if b['slug'] == post), None)
         if a: x += f'<p class="tag">Del blog</p><div class="cards" style="margin-bottom:56px">{card(a)}</div>'
-    x += f'<p class="tag">También trabajo en</p><div class="ciu">{otras}<a href="marketing-digital-bajio.html">Todo el Bajío →</a></div></div></section>'
+    x += f'<p class="tag">También en</p><div class="ciu">{otras}<a href="marketing-digital-bajio.html">Todo el Bajío →</a></div></div></section>'
     x += b_cierre(None, None)
     title = c.get('title') or f'Marketing digital en {n}: publicidad y ventas | Yinet Jiménez'
     desc = f'Marketing digital en {n}, {c["edo"]}: Google Ads, Meta Ads, ventas, páginas web e IA aplicada a negocios, dirigidos para que tu empresa venda más. Solicita tu diagnóstico.'
-    return pagina2('marketing-digital-' + c['slug'], title, desc, x).replace('</style>', CIU_CSS + '</style>', 1)
+    return pagina2('marketing-digital-' + c['slug'], title, desc, x).replace('</style>', CIU_CSS + MERC_CSS + '</style>', 1).replace('</body>', CNT_JS + '</body>', 1)
 
-CIU_CSS = '.ciu{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.ciu a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15.5px;background:#fff}.ciu a:hover{border-color:var(--acc2);color:var(--acc2)}'
+CIU_CSS = r'''
+.ciu{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.ciu a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--dark);font-weight:600;font-size:15.5px;background:#fff}.ciu a:hover{border-color:var(--acc2);color:var(--acc2)}
+.ct-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;max-width:1160px;margin:0 auto;text-align:left}
+.ct .sub{max-width:34ch;text-wrap:balance}
+.mapa{width:100%;height:auto;display:block}
+.mapa .mf{fill:#fff;stroke:var(--line)}
+.mapa .mr{stroke:var(--acc);stroke-width:1.5;stroke-dasharray:4 6;opacity:.7;animation:mrd 1.6s ease-out both;animation-delay:var(--d)}
+@keyframes mrd{from{stroke-dashoffset:200;opacity:0}to{stroke-dashoffset:0;opacity:.7}}
+.mapa .mp{fill:#fff;stroke:var(--acc2);stroke-width:2}
+.mapa a:hover .mp{fill:var(--acc2)}
+.mapa text{font:500 16px Inter,sans-serif;fill:var(--muted)}
+.mapa .mt{font:600 22px "Inter Tight",sans-serif;fill:var(--dark)}
+.mapa .ma{fill:var(--acc2)}
+.mapa .mh{fill:var(--acc2);opacity:.25;transform-box:fill-box;transform-origin:center;animation:mph 2.4s ease-out infinite}
+.mapa .m2{animation-delay:1.2s}
+@keyframes mph{from{transform:scale(.5);opacity:.35}to{transform:scale(2.6);opacity:0}}
+.ct-2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:40px;align-items:center}
+.gs{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 30px 60px -40px rgba(90,40,20,.35);display:flex;flex-direction:column;gap:12px}
+.gs-b{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:999px;padding:14px 18px;font-size:17px;color:var(--dark)}
+.gs-b svg{width:20px;height:20px;color:var(--muted);flex:none}
+.gs-t{display:inline-block;overflow:hidden;white-space:nowrap;border-right:2px solid var(--acc2);width:0;animation:gst 2.6s steps(var(--n)) .4s forwards,gsc .8s step-end infinite}
+@keyframes gst{to{width:calc(var(--n) * 1ch)}}@keyframes gsc{50%{border-color:transparent}}
+.gs-r{border-radius:18px;padding:14px 16px;background:var(--tint);display:flex;flex-direction:column;gap:3px;opacity:0;transform:translateY(10px);animation:gsr .6s ease-out 3.1s forwards}
+.gs-r.g2{background:#fff;border:1px solid var(--line);animation-delay:3.5s}
+@keyframes gsr{to{opacity:1;transform:none}}
+.gs-r small{font-size:12.5px;color:var(--muted)}.gs-r b{font:600 18px "Inter Tight",sans-serif;color:#1A0DAB;letter-spacing:-.01em}.gs-r span{font-size:14.5px;color:var(--muted)}
+.ng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+.ng-i{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 22px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;transition:translate .35s,box-shadow .35s,border-color .35s}
+.ng-i svg{width:34px;height:34px;color:var(--acc2);transition:transform .5s}
+.ng-i b{font:600 clamp(18px,2vw,22px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;color:var(--dark)}
+.ng-i:hover{translate:0 -4px;border-color:var(--acc);box-shadow:0 24px 48px -30px rgba(90,40,20,.4)}.ng-i:hover svg{transform:scale(1.15) rotate(-6deg)}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
+.sv-i{display:flex;align-items:center;gap:14px;padding:20px 22px;border-radius:20px;background:var(--tint);text-decoration:none;color:var(--dark);transition:background .3s,color .3s}
+.sv-i svg{width:26px;height:26px;color:var(--acc2);flex:none}.sv-i b{font:600 17.5px "Inter Tight",sans-serif;letter-spacing:-.01em;flex:1}.sv-i span{color:var(--acc2);transition:translate .3s}
+.sv-i:hover{background:var(--dark);color:#fff}.sv-i:hover span{translate:4px 0}
+.mt5{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+.mt5 li{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.mt5 i{font:600 22px "Inter Tight",sans-serif;font-style:normal;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1.5px solid var(--acc2);color:var(--acc2)}
+.mt5 b{font:600 18px "Inter Tight",sans-serif;letter-spacing:-.02em}
+.mt5:before{content:"";position:absolute;top:29px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:-1;transform-origin:left;animation:mtl linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+@keyframes mtl{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.bn{font:600 clamp(64px,11vw,140px)/1 "Inter Tight",sans-serif;letter-spacing:-.05em;margin:18px 0 0;color:var(--dark)}
+.bn b{background:linear-gradient(90deg,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:860px){.ct-g,.ct-2{grid-template-columns:minmax(0,1fr);gap:28px}.ng,.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.mt5{grid-template-columns:minmax(0,1fr);gap:14px}.mt5 li{flex-direction:row;text-align:left}.mt5:before{top:10%;bottom:10%;left:29px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--acc),var(--acc2));transform-origin:top}@keyframes mtl{from{transform:scaleY(0)}to{transform:scaleY(1)}}}
+@media (max-width:480px){.sv{grid-template-columns:minmax(0,1fr)}.ng-i{padding:20px 18px}.gs-b{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.gs-t{width:auto;animation:none}.gs-r{opacity:1;transform:none;animation:none}.mapa .mh,.mapa .mr{animation:none}}
+'''
+CNT_JS = '''<script>(function(){var e=document.querySelectorAll('.cnt9,.cntp');if(!('IntersectionObserver'in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;o.unobserve(en.target);var t=en.target,to=parseFloat(t.dataset.to),s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1400,1),v=to*(1-Math.pow(1-p,3));t.textContent=p<1?(t.dataset.fin?v.toFixed(1).replace('.',','):Math.round(v).toLocaleString('es-MX').replace(/,/g,' ')):(t.dataset.fin||Math.round(to).toLocaleString('es-MX').replace(/,/g,' '));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5});e.forEach(function(x){o.observe(x)})})();</script>'''
 
 for c in CIUDADES_BAJIO:
     open(OUT + 'marketing-digital-' + c['slug'] + '.html', 'w').write(pag_ciudad(c))
@@ -141,7 +240,8 @@ bj = top('Bajío', 'Marketing digital en el Bajío', 'ciudad por ciudad.', 'El B
          extra='<a href="#solicitud" class="btn btn-a big-a in d3">Solicitar diagnóstico</a>')
 bj += '<section class="blk"><div class="blk-w"><div class="g3">' + ''.join(
     f'<a class="card rv" href="{_url_c(c)}"><small>{c["edo"]}</small><h3>{c["nom"]}</h3><p>{c["intro"].split(". ")[0]}.</p><em>Ver {c["nom"]} →</em></a>' for c in CIUDADES_BAJIO) + '</div></div></section>'
+bj += '<section class="blk alt"><div class="blk-w"><p class="tag">Estudio de mercado</p><h2>Cada ciudad<br><span class="gt">compra distinto.</span></h2>' + comparativa() + '<p class="fnt">Habitantes: INEGI, Censo 2020. Búsquedas de servicios de marketing con el nombre de la ciudad: Planificador de Google Ads, noviembre de 2026.</p></div></section>'
 bj += b_cierre(None, None)
 open(OUT + 'marketing-digital-bajio.html', 'w').write(pagina2('marketing-digital-bajio', 'Marketing digital en el Bajío: Querétaro, León, Celaya y más | Yinet Jiménez',
-    'Marketing digital y ventas para empresas del Bajío: Querétaro, León, Celaya, Irapuato, Salamanca, Salvatierra, San Juan del Río, San Miguel de Allende y Aguascalientes.', bj))
+    'Marketing digital y ventas para empresas del Bajío: Querétaro, León, Celaya, Irapuato, Salamanca, Salvatierra, San Juan del Río, San Miguel de Allende y Aguascalientes.', bj).replace('</style>', CIU_CSS + MERC_CSS + '</style>', 1))
 print('ciudades ok', len(CIUDADES_BAJIO))

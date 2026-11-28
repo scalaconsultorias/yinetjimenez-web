@@ -220,7 +220,7 @@ def top(crumb, h1a, h1b='', sub='', centro=False, extra=''):
 
 # ---------------- artículos ----------------
 arts = [leer(ART + f) for f in sorted(os.listdir(ART)) if f.endswith('.txt')]
-ORDEN = ['marketing-digital-en-celaya', 'evaluar-agencias-google-ads', 'cuanto-cuesta-google-ads', 'google-ads-el-canal-correcto', 'retargeting-en-meta', 'como-retener-clientes',
+ORDEN = ['marketing-digital-en-celaya', 'marketing-digital-en-leon', 'agencia-de-marketing-en-queretaro', 'publicidad-en-aguascalientes', 'publicidad-en-irapuato', 'como-conseguir-clientes-en-salamanca', 'como-vender-mas-en-salvatierra', 'marketing-para-empresas-en-san-juan-del-rio', 'publicidad-en-san-miguel-de-allende', 'evaluar-agencias-google-ads', 'cuanto-cuesta-google-ads', 'google-ads-el-canal-correcto', 'retargeting-en-meta', 'como-retener-clientes',
          'como-vender-servicios-urgencias', 'landing-web-bilingue-en-eeuu', 'campana-anuncios-meta-floreria', '5-preguntas-clave-nuevos-clientes',
          'marketing-de-atraccion-b2b', 'caso-medica-impaciente']
 arts.sort(key=lambda a: ORDEN.index(a['slug']))
@@ -241,6 +241,14 @@ FOTO_ART = {
  'campana-anuncios-meta-floreria': ('blog-floreria-arreglo-flores.jpg', 'Florista armando un arreglo de flores rosas y blancas en su tienda'),
  '5-preguntas-clave-nuevos-clientes': ('blog-reunion-cierre-nuevo-cliente.jpg', 'Dos personas chocan las manos al cerrar un acuerdo con un nuevo cliente'),
  'marketing-de-atraccion-b2b': ('blog-reunion-empresas-b2b.jpg', 'Equipo reunido en una sala de juntas, reunión de ventas entre empresas'),
+ 'marketing-digital-en-leon': ('blog-marketing-digital-en-leon.jpg', 'Búsqueda en Google con un pin de ubicación en León en el mapa'),
+ 'agencia-de-marketing-en-queretaro': ('blog-agencia-de-marketing-en-queretaro.jpg', 'Búsqueda en Google con un pin de ubicación en Querétaro en el mapa'),
+ 'publicidad-en-aguascalientes': ('blog-publicidad-en-aguascalientes.jpg', 'Búsqueda en Google con un pin de ubicación en Aguascalientes en el mapa'),
+ 'publicidad-en-irapuato': ('blog-publicidad-en-irapuato.jpg', 'Búsqueda en Google con un pin de ubicación en Irapuato en el mapa'),
+ 'como-conseguir-clientes-en-salamanca': ('blog-como-conseguir-clientes-en-salamanca.jpg', 'Búsqueda en Google con un pin de ubicación en Salamanca en el mapa'),
+ 'como-vender-mas-en-salvatierra': ('blog-como-vender-mas-en-salvatierra.jpg', 'Búsqueda en Google con un pin de ubicación en Salvatierra en el mapa'),
+ 'marketing-para-empresas-en-san-juan-del-rio': ('blog-marketing-para-empresas-en-san-juan-del-rio.jpg', 'Búsqueda en Google con un pin de ubicación en San Juan del Río en el mapa'),
+ 'publicidad-en-san-miguel-de-allende': ('blog-publicidad-en-san-miguel-de-allende.jpg', 'Búsqueda en Google con un pin de ubicación en San Miguel de Allende en el mapa'),
  'marketing-digital-en-celaya': ('blog-busqueda-marketing-digital-celaya.jpg', 'Búsqueda de marketing digital en Celaya en Google con un pin de ubicación en el mapa'),
  'caso-medica-impaciente': ('blog-medica-atencion-pacientes.jpg', 'Médica atendiendo una llamada de un paciente mientras revisa su laptop')}
 _DIM = {k: _Im.open(OUT + 'img/' + v[0]).size for k, v in FOTO_ART.items()}
