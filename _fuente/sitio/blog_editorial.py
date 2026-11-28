@@ -152,11 +152,17 @@ ED_CSS = '''
 .ed-faq details[open] summary i{rotate:45deg}
 .ed-faq details>div{padding:0 2px 20px;font-size:16.5px;line-height:1.65;color:#4a4a4e}
 .ed-faq details>div p{margin:0 0 10px !important}
-.ed-pilar{margin:56px 0 0;padding:30px;border:1px solid #EED9CC;border-radius:24px;background:#FCF8F5}
-.ed-pilar small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin-bottom:10px}
-.ed-pilar p{font-size:16.5px !important;line-height:1.6;margin:0 0 18px !important;color:#3a3a3e}
-.ed-pilar .btn{font-size:15px}
-.ed-pilar .lnk{margin-left:14px;font-size:15px}
+.ed-pilar{margin:56px 0 0;padding:30px;border-radius:26px;color:#fff;background:#4A1F0E;background-image:radial-gradient(110% 90% at 0% 0%,#E8A27F 0%,rgba(181,83,43,.9) 40%,transparent 78%),radial-gradient(80% 70% at 100% 100%,rgba(232,162,127,.35),transparent 70%);box-shadow:0 18px 40px rgba(90,40,20,.22)}
+.ed-pw{display:flex;align-items:center;gap:16px}
+.ed-pw img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid rgba(255,255,255,.85);flex:none}
+.ed-pilar small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);margin-bottom:4px}
+.ed-pilar .ed-pt{font-size:clamp(22px,2.6vw,28px) !important;line-height:1.15 !important;font-weight:600;letter-spacing:-.015em;margin:0 !important;color:#fff}
+.ed-pok{display:flex !important;flex-direction:row !important;flex-wrap:wrap;gap:8px !important;margin:20px 0 22px !important}
+.ed-pok li{display:inline-flex !important;align-items:center;gap:8px;margin:0 !important;padding:7px 13px 7px 9px !important;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);font-size:14px;color:#fff}
+.ed-pok li::before{content:"" !important;position:static !important;display:block !important;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/11px no-repeat !important}
+.ed-pb{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.ed-pilar .btn{font-size:15px;background:#fff !important;color:#2A140B !important;border-color:#fff !important}
+.ed-pilar .lnk{font-size:15px;color:#fff !important;border-color:rgba(255,255,255,.6) !important}
 .ed-autor{display:flex;gap:22px;align-items:flex-start;margin:40px 0 0;padding:26px;border:1px solid var(--rule);border-radius:18px;background:#fbf7f4}
 .ed-autor img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
 .ed-autor small{display:block;font:500 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#a0623f}
@@ -219,7 +225,7 @@ a:hover .eb-ir i{translate:5px 0}
 .eb-men{grid-template-columns:110px 1fr}
 .ed-top,.eb-top{padding-top:108px}
 .ed-w{font-size:17.5px}
-.ed-caso,.ed-pilar{padding:22px 20px}
+.ed-caso{padding:22px 20px}.ed-pilar{padding:24px 20px}
 .ed-w .a-num div+div{border-left:0;border-top:1px solid var(--rule);padding-left:0}
 }
 '''
@@ -430,8 +436,10 @@ def articulo_ed(a):
     if faqs:
         faq_h = '<section class="ed-faq" id="preguntas-frecuentes"><h2>Preguntas frecuentes</h2>' + ''.join(
             f'<details><summary>{q}<i aria-hidden="true">+</i></summary><div>{md(r)}</div></details>' for q, r in faqs) + '</section>'
-    pilar = (f'<aside class="ed-pilar"><small>¿Lo vemos en tu negocio?</small><p>Te digo qué haría yo con tus números, tu ciudad y tu presupuesto. '
-             f'Sin compromiso y con respuesta en 48 horas.</p><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="{href}">Ver {nom}</a></aside>')
+    pilar = (f'<aside class="ed-pilar"><div class="ed-pw"><img src="img/yinet-retrato.jpg" alt="Yinet Jiménez" width="64" height="64" loading="lazy" decoding="async">'
+             f'<div><small>¿Lo vemos en tu negocio?</small><p class="ed-pt">Te digo qué haría yo con tus números.</p></div></div>'
+             f'<ul class="ed-pok"><li>Con tu ciudad y tu presupuesto</li><li>Sin costo y sin compromiso</li><li>Respuesta en menos de 48 horas</li></ul>'
+             f'<div class="ed-pb"><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="{href}">Ver {nom}</a></div></aside>')
     cuerpo = top_h + f'<article class="ed-art"><div class="ed-w">{caja_recursos(rec)}{resp}{ind}<div class="ed-body">{cuerpo_h}</div>{faq_h}{pilar}{fuentes_h(a['slug'])}{AUTORA}</div></article>'
     cuerpo += f'<section class="ed-rel"><div class="ed-rel-w"><h2>Sigue leyendo</h2><div class="cards">{"".join(card(b) for b in rel)}</div></div></section>'
     t = pagina2(a['slug'], a['TITULO'] + ' | Yinet Jiménez', a['DESC'], cuerpo, 'blog.html')
