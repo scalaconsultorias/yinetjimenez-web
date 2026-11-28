@@ -1,0 +1,97 @@
+TITULO: Cómo calificar leads cuando llegan muchos y no compran
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Aprende a calificar leads con criterios claros, lead scoring simple y tu CRM. Deja de perder tiempo con contactos que no compran: te explico cómo hacerlo.
+RESP: Calificar leads es decidir, con criterios fijos, qué contactos merecen la atención de tu vendedor. Defines tu cliente ideal, haces 3 a 5 preguntas clave (necesidad, presupuesto, urgencia, quién decide), asignas puntos a cada respuesta y mueves al lead por etapas en tu CRM. Así tu equipo dedica su tiempo a quien sí puede comprar.
+ALT: Dos personas planeando un proceso de ventas en un pizarrón blanco
+FOTO: blog-embudo-de-ventas.jpg
+---
+Tu publicidad funciona. El WhatsApp no deja de sonar y el formulario se llena todos los días. Pero a fin de mes las ventas no se mueven. Tu vendedor está agotado, contesta a todos por igual y termina persiguiendo a gente que solo quería "saber el precio". Si te pasa esto, el problema rara vez es la falta de contactos. Lo que falta es **calificar leads**.
+En las cuentas que manejo lo veo seguido. El dueño cree que necesita más anuncios, cuando en realidad necesita un filtro. Más volumen sin filtro significa más horas perdidas, más frustración en el equipo y un costo por cliente que se dispara sin que nadie sepa por qué.
+Al terminar de leer vas a saber qué es un lead calificado, por qué te llegan tantos contactos que no compran, cómo armar un lead scoring sencillo con puntos y cómo dejarlo funcionando en tu CRM esta misma semana.
+## ¿Qué es un lead calificado y por qué no todos los contactos lo son?
+Un lead es cualquier persona que te deja un dato: un mensaje, un teléfono, un correo. Un **lead calificado** es el que cumple las condiciones mínimas para poder comprarte: tiene la necesidad que resuelves, puede pagarla, la necesita en un plazo razonable y decide la compra o influye en ella.
+La diferencia importa porque tu recurso más caro no es la publicidad. Es el tiempo de tu equipo comercial.
+Haz esta cuenta con tus propios números. Supón que una clínica dental en Celaya recibe 200 contactos al mes y que su recepcionista dedica 15 minutos en promedio a cada uno, entre mensajes, llamadas y seguimiento. Son 50 horas al mes. Si solo una parte de esos contactos tenía posibilidades reales de agendar, la mayoría de esas horas se fue en conversaciones que nunca iban a cerrar.
+Calificar no es despreciar al contacto. Es ordenar la atención: primero a quien está listo, después a quien todavía no lo está.
+## ¿Por qué me llegan tantos leads de mala calidad?
+Los **leads de mala calidad** casi nunca son mala suerte. Tienen causas concretas, y la mayoría se corrigen:
+- **Optimizas por volumen.** Si le pides a Google o a Meta "más formularios", el algoritmo te trae formularios, no clientes. Busca a la gente que llena formularios con más facilidad.
+- **El formulario es demasiado fácil.** Nombre y teléfono, autocompletados, un clic. Entra cualquiera, incluso quien tocó el anuncio sin querer.
+- **El anuncio promete de más o explica de menos.** "Consulta gratis" atrae curiosos. Si no dices qué haces, para quién y en qué zona, llega gente que no encaja.
+- **No mencionas un rango de precio.** No siempre conviene publicar precios, pero un "desde" o un "planes para empresas" filtra mucho.
+- **La segmentación está abierta.** Anuncios que se muestran fuera de tu zona de servicio o a públicos que nunca te comprarían.
+Si quieres revisar el lado de los anuncios a fondo, en [cómo saber si Google Ads es el canal correcto para tu negocio](google-ads-el-canal-correcto.html) explico cuándo conviene buscar intención y cuándo conviene buscar volumen.
+## Los cuatro criterios para calificar leads
+Existen modelos clásicos como BANT (presupuesto, autoridad, necesidad y tiempo). Te sirven como referencia, pero en la práctica yo los bajo a cuatro preguntas que cualquier recepcionista o vendedor puede hacer sin sonar a interrogatorio:
+1. **Necesidad:** ¿qué quiere resolver exactamente?
+1. **Capacidad de pago:** ¿el rango de inversión encaja con lo que ofreces?
+1. **Urgencia:** ¿para cuándo lo necesita?
+1. **Decisión:** ¿decide sola esta persona o hay alguien más?
+Así se ven esos criterios en distintos rubros:
+!tabla Rubro|Pregunta de necesidad|Señal de que sí califica|Señal de alerta||Clínica o consultorio|"¿Qué tratamiento te interesa?"|Pide valoración para un tratamiento concreto|"Solo quiero saber precios" sin dar más datos||Inmobiliaria|"¿Buscas para vivir o para invertir?"|Tiene crédito aprobado o enganche definido|Busca en una zona donde no tienes inventario||Despacho de abogados o contadores|"¿Cuál es tu situación hoy?"|Tiene un plazo legal o fiscal encima|Quiere una asesoría gratis por mensaje||Agencia de viajes u hotel|"¿Para qué fechas y cuántas personas?"|Fechas definidas y grupo confirmado|"Algún día del próximo año"||Bodas y eventos|"¿Cuál es la fecha y el número de invitados?"|Fecha apartada y presupuesto aproximado|Su presupuesto está muy por debajo de tu paquete base||Ecommerce con venta a empresas|"¿Es para uso personal o para tu negocio?"|Pide volumen, factura o mayoreo|Quiere una sola pieza con descuento de mayoreo
+Si quieres afinar qué preguntar en la primera conversación, te sirven [las 5 preguntas clave para nuevos clientes](5-preguntas-clave-nuevos-clientes.html).
+## Lead scoring simple: cómo poner puntos sin complicarte
+El **lead scoring** suena sofisticado, pero en su versión útil es una tabla de puntos. Cada respuesta suma o resta, y el total te dice a quién llamar primero.
+Este es un modelo base que puedes adaptar a tu negocio:
+!tabla Criterio|Respuesta|Puntos||Necesidad|Pide un servicio específico|+3||Necesidad|"Solo información"|0||Capacidad de pago|Acepta tu rango de inversión|+3||Capacidad de pago|Busca "lo más barato" sin importar nada más|0||Urgencia|Lo necesita este mes|+3||Urgencia|En 1 a 3 meses|+2||Urgencia|"Algún día"|0||Decisión|Decide la compra|+2||Decisión|Lo consulta con alguien|+1||Zona o cobertura|Dentro de tu zona de servicio|+2||Zona o cobertura|Fuera de cobertura|Se descarta||Respuesta|Contestó en menos de 24 horas|+1
+El máximo posible es 14 puntos. Con eso defines tres temperaturas:
+- **Caliente (10 a 14):** llamada o cita el mismo día.
+- **Tibio (6 a 9):** seguimiento programado y contenido que le ayude a decidir.
+- **Frío (0 a 5):** a una lista de seguimiento de largo plazo, sin gastar horas de vendedor.
+Los cortes no son una ley. Son tu punto de partida. Después de un mes revisas cuántos calientes cerraron de verdad y ajustas los puntos.
+## Paso a paso para calificar leads en tu CRM esta semana
+No necesitas un proyecto de tres meses. Necesitas orden. Así lo implementas:
+1. **Escribe en una hoja a tu cliente ideal.** Rubro, zona, rango de inversión, plazo típico de compra. Si no lo tienes por escrito, cada vendedor califica con su propio criterio.
+1. **Elige tus 3 a 5 preguntas.** Usa los cuatro criterios de arriba y redáctalas como las diría una persona, no como un formulario de banco.
+1. **Crea campos en tu CRM para cada respuesta.** Uno por criterio, con opciones cerradas para que nadie escriba "pues más o menos".
+1. **Define tus etapas de calificación.** Por ejemplo: nuevo, en calificación, calificado, no calificado, nutrir a largo plazo. Si todavía no tienes CRM, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html) antes de elegir.
+1. **Asigna la tabla de puntos y las temperaturas.** Que el vendedor vea de un vistazo quién es caliente.
+1. **Fija un tiempo de respuesta por temperatura.** Caliente, el mismo día. Tibio, en 48 horas. Frío, a la secuencia automática.
+1. **Automatiza las preguntas iniciales.** Un bot en WhatsApp puede hacer las primeras preguntas y dejar los datos en el CRM. Te lo explico en [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+1. **Revisa cada mes.** Compara la temperatura asignada con lo que realmente cerró y ajusta.
+Esto encaja dentro de un [proceso de ventas](proceso-de-ventas.html) completo. La calificación es la puerta de entrada: si la puerta está mal puesta, todo lo de adentro se desordena.
+## Cómo filtrar desde el anuncio para que lleguen menos curiosos
+Calificar en la conversación funciona. Calificar antes de que llegue la conversación funciona todavía mejor. Estas son las palancas que muevo en las campañas:
+### En Meta Ads
+- Uso formularios con una pantalla de revisión antes de enviar, para que la persona confirme sus datos. [VERIFICAR: nombre actual de la opción de formulario de mayor intención en el Administrador de anuncios de Meta, a noviembre de 2026]
+- Agrego una o dos preguntas de selección dentro del formulario: rango de inversión, fecha, zona.
+- Le devuelvo a Meta la información de quién sí compró, para que el algoritmo aprenda a buscar compradores y no solo a quienes llenan formularios.
+### En Google Ads
+- Trabajo palabras clave con intención clara ("implantes dentales en Celaya precio") y excluyo términos de curiosos ("gratis", "curso", "qué es").
+- Importo las ventas cerradas desde el CRM como conversiones, para que la campaña optimice hacia clientes y no hacia clics.
+### En el mensaje
+- Digo para quién es y para quién no es el servicio.
+- Si conviene, menciono un precio "desde". Menos contactos, mejores contactos.
+Si llegas a este punto y quieres saber cuántos clientes necesitas para que la inversión dé números positivos, revisa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html). Para el detalle de campañas, están mis páginas de [gestión de Google Ads](experta-google-ads.html) y [gestión de Meta Ads](experta-meta-ads.html).
+## ¿Qué hago con los leads que no califican hoy?
+No los borres. Un lead frío hoy puede ser un cliente en seis meses. La pareja que "algún día" se casa termina poniendo fecha. El paciente que "solo preguntaba" vuelve cuando el dolor aprieta.
+Lo que sí haces es dejar de gastar horas de vendedor en ellos. En su lugar:
+- **Los pasas a una secuencia de seguimiento automática:** mensajes espaciados con contenido útil, no con presión.
+- **Los incluyes en tus audiencias de remarketing** para que vuelvan a verte cuando estén listos. Te explico cómo en [retargeting en Meta](retargeting-en-meta.html).
+- **Los invitas a tu lista de correo** con algo que les sirva de verdad.
+- **Marcas el motivo de descarte.** Si la mitad de tus no calificados dicen "muy caro", ese dato vale oro para tus anuncios y tu oferta.
+## Cómo lo hago yo en Scala
+Cuando entro a una empresa, lo primero que pido no es acceso a las campañas. Pido los últimos 90 días de conversaciones y el registro de ventas. Sin ventas no hay negocio, y sin cruzar contactos con ventas no hay forma de saber qué está fallando.
+Mi proceso es este:
+1. **Cruzo contactos contra ventas cerradas.** Busco patrones: qué preguntaban los que compraron, de qué campaña venían, cuánto tardaron en responder.
+1. **Defino los criterios con el dueño y el equipo de ventas juntos.** Si el vendedor no cree en los criterios, no los usa.
+1. **Configuro el CRM.** Como partner de Kommo, armo campos personalizados, etapas del embudo y un bot que hace las primeras preguntas por WhatsApp. Lo detallo en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+1. **Conecto la calificación con la publicidad.** Las ventas regresan a Google y Meta para que las campañas aprendan.
+Los errores que más veo en las cuentas:
+- Medir la campaña por costo por lead y no por costo por cliente.
+- Un vendedor atendiendo todo en orden de llegada, sin prioridad.
+- Leads calientes que esperan un día entero a que alguien les conteste.
+- Nadie registra por qué no se cerró una venta.
+Lo que mido cada mes es concreto: porcentaje de leads calificados, tiempo de primera respuesta, tasa de cierre por temperatura y costo por cliente. Ahí la publicidad, el CRM y el equipo dejan de tocar cada uno por su lado y empiezan a sonar como una orquesta. Yo la dirijo hasta que suena.
+## ¿Quieres que revisemos tus leads juntos?
+Si tus anuncios traen contactos pero no ventas, empezamos por ahí: reviso tus conversaciones, tu CRM y tus campañas, y te digo dónde se está yendo el tiempo de tu equipo. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce mi [consultoría de ventas](consultoria-de-ventas.html) o [pide tu diagnóstico aquí](contacto.html).
+## Preguntas frecuentes
+### ¿Qué porcentaje de mis leads debería estar calificado?
+No hay un número universal. Depende de tu rubro, tu ticket y tu canal. [VERIFICAR: referencia confiable de tasas de calificación por industria antes de citar cualquier cifra.] Lo útil es medir tu propia línea base durante un mes y trabajar para mejorarla. Si casi nadie califica, el problema empieza en el anuncio.
+### ¿Quién debe calificar: el vendedor, una recepcionista o un bot?
+Lo ideal es combinar. El bot o la recepcionista hacen las preguntas básicas y asignan la temperatura. El vendedor entra solo con leads tibios y calientes. Así cada quien hace lo que le toca.
+### ¿Califico igual los leads de WhatsApp que los de formulario?
+Usa los mismos criterios, pero espera comportamientos distintos. En WhatsApp la gente escribe más rápido y con menos compromiso. En formularios bien armados suele llegar con más datos. Registra el origen de cada lead para comparar cuál cierra mejor.
+### ¿Cada cuánto debo revisar mis criterios de calificación?
+Revisa los puntos una vez al mes durante los primeros tres meses. Después, cada trimestre o cuando cambies de oferta, de precios o de campaña principal.

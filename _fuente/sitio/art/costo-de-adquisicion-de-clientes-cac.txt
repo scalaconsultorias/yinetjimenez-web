@@ -1,0 +1,93 @@
+TITULO: Costo de adquisición de clientes: cómo calcularlo y bajarlo
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Aprende a calcular el costo de adquisición de clientes (CAC) con un ejemplo numérico y pasos concretos para bajarlo sin frenar ventas. Pide tu diagnóstico.
+RESP: El costo de adquisición de clientes (CAC) es lo que gastas en marketing y ventas para conseguir un cliente nuevo. Se calcula sumando publicidad, sueldos y comisiones comerciales, herramientas y agencia de un periodo, y dividiendo entre los clientes nuevos de ese mismo periodo. Se baja mejorando conversión y seguimiento, no solo recortando anuncios.
+ALT: Manos usando una calculadora sobre un escritorio
+FOTO: blog-como-calcular-el-precio-de-un-servicio.jpg
+---
+Inviertes cada mes en Google Ads y Meta Ads. Entran mensajes, el WhatsApp suena y el equipo está ocupado. Pero cuando te preguntas cuánto te cuesta realmente cada cliente nuevo, la respuesta se vuelve borrosa. Ese número tiene nombre: **costo de adquisición de clientes**, o CAC. Si no lo conoces, estás decidiendo tu presupuesto a ciegas.
+Lo veo en clínicas, agencias de turismo, organizadores de eventos y tiendas en línea que ya facturan bien. El dueño sabe cuánto gasta en anuncios y cuánto vendió. Lo que casi nunca sabe es cuánto le costó cada cliente. Tampoco sabe qué parte de ese costo viene de la publicidad y qué parte se pierde en un seguimiento lento.
+En esta guía te enseño a calcular tu CAC con un ejemplo numérico, a leerlo junto al retorno de la inversión publicitaria y a bajarlo con acciones que puedes empezar el lunes.
+## Qué es el costo de adquisición de clientes y por qué importa
+El CAC responde una pregunta simple: **¿cuánto dinero tengo que poner para que entre un cliente nuevo?**
+Importa por tres razones:
+- **Te dice si tu crecimiento es rentable.** Vender más no sirve si cada venta nueva te cuesta más de lo que te deja.
+- **Te permite comparar canales.** Google Ads, Meta Ads, referidos y alianzas no cuestan lo mismo por cliente, aunque parezcan parecidos por costo por clic.
+- **Te da un límite claro para invertir.** Si sabes que puedes pagar hasta cierto monto por cliente y seguir ganando, ya no decides el presupuesto por intuición.
+Un error muy común es confundir el CAC con el costo por lead o con el costo por clic. Un lead es alguien que levantó la mano. Un cliente es alguien que pagó. Entre uno y otro hay agenda, seguimiento, asistencia y cierre. Ahí se gana o se pierde casi todo el dinero.
+Sin ventas no hay negocio. Y sin el CAC no sabes cuánto te cuesta cada venta.
+## ¿Cómo calcular el CAC paso a paso?
+La fórmula es sencilla:
+**CAC = (gasto total de marketing + gasto total de ventas del periodo) ÷ clientes nuevos del mismo periodo**
+Lo difícil no es dividir. Lo difícil es sumar bien. Estos son los pasos que sigo:
+1. **Elige un periodo fijo.** Un mes calendario funciona para la mayoría de los negocios con ciclo de venta corto. Si tu venta tarda más de 60 días en cerrarse, usa trimestres.
+1. **Suma la inversión en medios.** Incluye Google Ads, Meta Ads y cualquier otra plataforma pagada.
+1. **Suma el costo del equipo comercial.** Considera la parte proporcional del sueldo de quien atiende, agenda y cierra, además de las comisiones.
+1. **Suma herramientas y servicios.** Incluye el CRM, el software de agenda, las automatizaciones y la agencia o el consultor que gestiona campañas.
+1. **Cuenta solo clientes nuevos.** No sumes recompras ni pacientes que regresan. Esos tienen su propio análisis.
+1. **Divide y anota el resultado por canal y en total.** El CAC general te da la foto completa. El CAC por canal te dice dónde mover el dinero.
+### Ejemplo numérico: una clínica dental en Celaya
+Imagina una clínica dental en Celaya con este mes de operación. Los montos son ilustrativos y sirven para mostrar el cálculo:
+!tabla Concepto|Monto mensual (USD)||Inversión en Google Ads|2.500||Inversión en Meta Ads|1.500||Parte proporcional del sueldo de recepción y ventas|1.200||CRM y herramientas de agenda|150||Gestión de campañas|650||**Gasto total de adquisición**|**6.000**||Pacientes nuevos del mes|40||**CAC completo**|**150**||CAC solo de medios (4.000 ÷ 40)|100
+Fíjate en las dos últimas filas. Si la clínica solo mira la inversión en anuncios, cree que cada paciente le cuesta 100 USD. En realidad le cuesta 150 USD. Esa diferencia del 50 % es la que descuadra los números a fin de año.
+## CAC y retorno de la inversión publicitaria: cómo se conectan
+El retorno de la inversión publicitaria, que muchas plataformas llaman ROAS, mide cuánto ingreso genera cada dólar invertido en anuncios. Es útil, pero solo mira los medios y el ingreso de la primera venta. El CAC mira el costo completo de conseguir al cliente.
+Para decidir bien necesitas leerlos juntos, y sumarles un tercer número: **cuánto te deja un cliente a lo largo de la relación**. Ese valor se conoce como valor de vida del cliente o LTV.
+Sigamos con la clínica, también con números ilustrativos:
+- Primer tratamiento promedio: 400 USD.
+- Margen después de costos directos (materiales, laboratorio, tiempo clínico): 50 %, es decir, 200 USD.
+- CAC completo: 150 USD.
+Con la primera venta, la clínica recupera el CAC y le quedan 50 USD. Si además ese paciente vuelve a limpiezas y tratamientos durante los siguientes años, cada peso invertido en conseguirlo rinde mucho más.
+Una referencia muy citada en la industria es que el valor de vida del cliente sea al menos tres veces el CAC [VERIFICAR: fuente y año de la referencia LTV/CAC 3:1]. Úsala como punto de partida, no como regla. Una tienda en línea con márgenes bajos y un organizador de eventos con clientes de una sola compra tienen realidades muy distintas.
+La pregunta práctica es esta: **¿en cuántos meses recupero lo que me costó el cliente?** Si la respuesta es "en la primera venta", tienes margen para invertir más. Si es "en un año", necesitas caja para aguantar ese tiempo.
+## ¿Cuál es un buen CAC para tu negocio?
+No existe un CAC "bueno" universal. Un CAC de 150 USD puede ser excelente para una clínica de implantes y ruinoso para una tienda que vende productos de 30 USD.
+Un buen CAC cumple tres condiciones:
+1. **Es menor que el margen de la primera venta**, o lo recuperas en un plazo que tu flujo de caja aguanta.
+1. **Es estable o va a la baja** cuando el negocio madura y los canales se optimizan.
+1. **Se sostiene al escalar.** Si al duplicar el presupuesto el CAC se dispara, el canal tiene un techo y hay que abrir otro.
+Para fijar tu límite, calcula tu **CAC máximo tolerable**: el margen que te deja un cliente en el periodo en que quieres recuperar la inversión. Todo lo que esté por debajo es espacio para crecer. Todo lo que esté por encima es una alerta.
+Por sector, lo que veo con más frecuencia es esto:
+- **Clínicas y consultorios:** el CAC sube por citas que no se presentan, más que por anuncios caros.
+- **Turismo:** el ciclo de decisión es largo y estacional. Hay que medir por temporada, no por mes aislado.
+- **Eventos:** muchas ventas llegan en las últimas semanas. Medir a mitad de campaña da un CAC engañosamente alto.
+- **Ecommerce:** el CAC se diluye cuando hay recompra. Sin recompra, el margen se lo comen los anuncios.
+## Cómo bajar el costo de adquisición sin frenar las ventas
+El reflejo natural cuando el CAC sube es recortar anuncios. A veces es correcto, pero casi siempre es la última palanca que yo movería. El dinero se pierde más abajo del embudo.
+Volvamos a la clínica de Celaya. Con el mismo gasto de 6.000 USD, comparemos el embudo antes y después de ordenar el seguimiento. Las cifras son ilustrativas:
+!tabla Etapa|Antes|Después||Leads recibidos|400|400||Citas agendadas|100 (25 %)|120 (30 %)||Pacientes que asisten|50 (50 % de las citas)|75 (62,5 % de las citas)||Pacientes que aceptan tratamiento|40 (80 %)|60 (80 %)||Gasto total|6.000 USD|6.000 USD||**CAC**|**150 USD**|**100 USD**
+No se tocó el presupuesto de anuncios ni la tasa de cierre del doctor. Solo se agendó mejor y se redujo la inasistencia. El CAC bajó un tercio.
+Estos son los pasos, en el orden en que los aplico:
+1. **Responde en minutos, no en horas.** Un lead que espera se enfría y le escribe a otro. Define un tiempo máximo de respuesta y mídelo.
+1. **Registra todo en un CRM.** Si los leads viven en el WhatsApp personal de alguien, no puedes medir ni mejorar. Aquí te explico cómo organizar tu embudo de ventas en Kommo [VERIFICAR: slug del artículo sobre Kommo].
+1. **Automatiza recordatorios y confirmaciones.** Un mensaje 24 horas antes y otro el mismo día reducen las inasistencias sin cargar al equipo.
+1. **Etiqueta el origen de cada cliente.** Sin origen no hay CAC por canal, y sin CAC por canal no sabes dónde poner el siguiente dólar.
+1. **Mejora la página de destino.** Una landing lenta o confusa encarece cada lead. Revisa velocidad, claridad de la oferta y el botón de contacto.
+1. **Ajusta la segmentación y las palabras clave.** Excluye búsquedas que nunca compran y públicos que solo curiosean. Esto baja el costo por lead calificado.
+1. **Trabaja la recompra y los referidos.** No bajan el CAC de forma directa, pero suben el valor de vida y te dan clientes con costo casi nulo.
+## Cómo lo hago yo en Scala
+Mi negocio es una orquesta, y el tuyo también. Los anuncios, las ventas, el CRM y las finanzas son instrumentos que tienen que sonar a tiempo. Si los anuncios traen 400 leads y ventas solo atiende 200, la orquesta desafina, y el CAC es el primer número que lo delata.
+En las cuentas que manejo, el proceso es siempre el mismo:
+- **Semana 1: auditoría del gasto real.** Reúno todo lo que se invierte en adquisición, no solo los anuncios. Casi siempre aparecen costos que nadie estaba sumando.
+- **Semana 2: trazabilidad.** Conecto anuncios, formularios y WhatsApp con el CRM para que cada cliente tenga origen, fecha y monto.
+- **Semana 3 en adelante: tablero y ajustes.** Armo un tablero de ROI para dueños de negocio [VERIFICAR: slug del artículo sobre tableros de ROI] con CAC general, CAC por canal, tasa de agenda, asistencia y cierre. Ajusto primero donde se fuga más dinero.
+Los errores que más encuentro:
+- Dividir el gasto entre leads y llamarlo CAC.
+- Mezclar periodos: el lead entra en octubre, cierra en noviembre y nadie sabe a qué mes asignarlo.
+- Contar como nuevos a clientes que ya habían comprado.
+- No registrar el origen. Todo termina en "llegó por redes".
+- Recortar la campaña que mejor funciona porque su costo por clic "se ve caro".
+Lo que mido cada semana: costo por lead calificado, tasa de agenda, asistencia, cierre y CAC por canal. Cada mes reviso el CAC completo contra el margen. Con el cierre de año encima, este es el momento de dejar estos números listos para planear el presupuesto de 2027.
+No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## Siguiente paso
+Si quieres saber cuánto te cuesta de verdad cada cliente y dónde se está escapando el dinero, puedo revisarlo contigo. En un diagnóstico vemos tu gasto real, tu embudo y tu CAC por canal, y salimos con una lista clara de qué ajustar primero. Cuando quieras, agenda tu diagnóstico [VERIFICAR: URL interna de la página de diagnóstico].
+## Preguntas frecuentes
+### ¿Cada cuánto debo calcular el CAC?
+Mensualmente, si tu ciclo de venta es corto. Revisa también el promedio de los últimos tres meses para no reaccionar a un mes atípico. Si vendes por temporada, como en turismo o eventos, compara temporada contra temporada.
+### ¿Incluyo mi propio sueldo en el CAC?
+Sí, en la parte del tiempo que dedicas a vender. Si pasas diez horas a la semana en llamadas de cierre, ese tiempo tiene un costo. Si lo dejas fuera, tu CAC parecerá más bajo de lo que es y te costará delegar cuando crezcas.
+### ¿Qué hago si mi venta tarda varios meses en cerrarse?
+Asigna cada cliente al mes en que entró como lead, no al mes en que pagó, y calcula el CAC por cohortes. Así sabes cuánto te costó realmente cada grupo de leads y no castigas a una campaña por ventas que todavía no maduran.
+### ¿Conviene tener un CAC distinto para cada servicio o producto?
+Sí, cuando los tickets son muy diferentes. Una clínica que vende limpiezas e implantes no debería medir ambos con el mismo CAC objetivo. Cada servicio tiene su margen y, por lo tanto, su límite de inversión.

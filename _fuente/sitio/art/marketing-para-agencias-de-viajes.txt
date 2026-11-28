@@ -1,0 +1,88 @@
+TITULO: Marketing para agencias de viajes: clientes todo el año
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Marketing para agencias de viajes: cómo conseguir clientes todo el año con anuncios, CRM y seguimiento. Pasos concretos y números. Pide tu diagnóstico.
+RESP: El marketing para agencias de viajes que funciona todo el año combina tres cosas. La primera son anuncios por intención y temporada en Google Ads y Meta Ads. La segunda, un CRM que responda cada lead en minutos y le dé seguimiento por WhatsApp. La tercera, clientes que vuelven a comprar. Mides costo por venta, no por clic.
+ALT: Recepción de hotel moderna con sillones y paredes de madera
+FOTO: blog-ia-para-hoteles-y-agencias-de-viajes.jpg
+---
+Si tienes una agencia de viajes, conoces el patrón. En Semana Santa, verano y diciembre no te alcanza el día para cotizar. En los meses de en medio, el WhatsApp se queda callado. Casi nunca faltan viajeros. Lo que pasa es que el marketing para agencias de viajes se suele hacer a empujones: se prende la publicidad cuando urge vender y se apaga en cuanto llega la temporada.
+Ese ritmo sale caro. Pagas anuncios justo cuando toda tu competencia también paga. Recibes cientos de mensajes que nadie alcanza a contestar bien. Y los clientes que ya te compraron reservan solos en una plataforma porque nadie los volvió a buscar.
+Al terminar de leer vas a saber cuatro cosas: cómo armar un calendario de ventas para los 12 meses, qué publicidad usar en cada caso, cómo no perder leads de viajes en el seguimiento y cuánto puedes pagar por un cliente sin perder dinero.
+## ¿Por qué tu agencia vende mucho en temporada y casi nada el resto del año?
+En las cuentas que reviso, la caída de los meses flojos casi siempre tiene tres causas. Ninguna de ellas es el destino ni el precio.
+1. **Marketing reactivo.** Los anuncios arrancan cuando el viajero ya está comparando opciones, y para entonces ya hay otros cinco cotizándole.
+1. **Seguimiento roto.** Entran muchos mensajes, se contestan los primeros y el resto se enfría. Un lead que pidió precio y no recibió respuesta el mismo día suele terminar comprando en otro lado.
+1. **Base de clientes olvidada.** Tu activo más barato es la gente que ya viajó contigo y quedó contenta. La mayoría de las agencias no le vuelve a escribir hasta el año siguiente, si acaso.
+Si corriges estas tres, la temporada alta deja de ser tu único momento de venta. Se vuelve tu pico dentro de un año que ya vende.
+## Arma un calendario de demanda para los 12 meses
+El primer paso es dejar de improvisar. Planea por temporadas y decide qué vas a vender, a quién y por qué canal, con anticipación.
+!tabla Temporada|Cuándo viaja la gente|Qué vender|Canal principal||Semana Santa y Pascua|Marzo o abril (cambia cada año)|Playa, paquetes familiares, escapadas cortas|Google Ads + Meta Ads||Verano y vacaciones escolares|Julio y agosto|Familias, viajes largos, internacional|Meta Ads para inspirar, Google Ads para cerrar||Fin de año|Diciembre y enero|Navidad, Año Nuevo, nieve, viajes de lujo|Google Ads + base de clientes||Puentes y fines de semana largos|Repartidos en el año|Escapadas de 2 a 4 noches cerca de tu ciudad|Meta Ads + WhatsApp a tu base||Bodas destino y lunas de miel|Todo el año, se planean con meses de anticipación|Paquetes para novios e invitados|Google Ads + alianzas con organizadores||Viajes corporativos e incentivos|Todo el año|Convenciones, viajes de premio para equipos|Prospección directa y LinkedIn||Fechas de descuento (como el Buen Fin, en noviembre)|Compran ahora, viajan después|Preventa de la siguiente temporada|Meta Ads + base de clientes
+¿Cuándo arrancar cada campaña? Eso no lo decide un promedio de internet. Lo deciden tus datos. Abre tu CRM o tu historial de WhatsApp y busca cuándo entró la primera cotización de cada temporada el año pasado. Empieza a comunicar antes de esa fecha. [VERIFICAR: ventana de reserva promedio de tus clientes por temporada, sacada de tu propio historial de ventas].
+## ¿Qué publicidad funciona para una agencia de viajes?
+La publicidad para agencias de viajes funciona cuando cada canal cumple su papel. Ninguno es mejor que el otro: hacen trabajos distintos.
+!tabla |Google Ads|Meta Ads (Facebook e Instagram)||Qué hace|Atrapa a quien ya está buscando|Despierta las ganas de viajar||Ejemplo de búsqueda o público|"paquete a Cancún desde Querétaro", "viaje a Europa con guía"|Parejas, familias o grupos de tu zona interesados en viajes||Formato que mejor funciona|Anuncio de texto que lleva a una landing con el paquete|Video corto, carrusel del itinerario, testimonios||Cuándo pesa más|Semanas cercanas a la fecha del viaje|Antes de la temporada y en retargeting||Qué medir|Costo por cotización y por venta|Costo por conversación y por venta
+Dos reglas que aplico siempre:
+- **No compitas con las grandes plataformas en búsquedas genéricas.** "Vuelos baratos" es una guerra que no te conviene. Gana en lo que ellas no hacen bien: salidas grupales desde tu ciudad, viajes con acompañamiento, lunas de miel armadas a la medida, atención por WhatsApp de una persona real.
+- **Usa retargeting.** Quien vio tu video del crucero y no escribió es tu público más caliente. Te lo explico a fondo en [cómo hacer retargeting en Meta](retargeting-en-meta.html).
+Si quieres saber cuánto invertir, revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html) y [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html). Si prefieres que alguien lo maneje contigo, este es mi servicio de [gestión de Google Ads](experta-google-ads.html) y este el de [Meta Ads](experta-meta-ads.html).
+## Leads de viajes: por qué se pierden y cómo convertirlos en ventas
+Aquí se gana o se pierde la mayor parte del dinero. Puedes tener la mejor campaña del mercado: si los leads de viajes llegan a un WhatsApp personal sin orden, vas a pagar por clientes que nunca atiendes. Sin ventas no hay negocio.
+Este es el proceso que instalo en agencias:
+1. **Centraliza todo en un CRM.** WhatsApp, Instagram, Facebook y formularios entran a un solo lugar, con responsable asignado. Yo trabajo con Kommo, del que soy partner. Si quieres comparar opciones, mira [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+1. **Responde en minutos, no en horas.** Un mensaje automático puede saludar y pedir datos al instante. Una persona entra después a cotizar.
+1. **Califica con cuatro preguntas:** destino, fechas tentativas, número de viajeros y presupuesto aproximado. Sin esto, cotizas a ciegas.
+1. **Envía una cotización clara.** Usa una sola página con qué incluye, qué no incluye, precio, forma de pago y fecha límite de la tarifa. Nada de diez opciones mezcladas en un chat.
+1. **Programa el seguimiento.** Un recordatorio a las 24 horas, otro a los tres días y otro cerca de la fecha límite. El CRM te avisa para que no dependa de la memoria de nadie.
+1. **Registra por qué se perdió cada venta.** "Precio", "cambió de fechas" o "compró en otro lado". Con 30 o 40 registros ya ves patrones que te cambian la oferta.
+Si quieres ver cómo encaja esto en el recorrido completo del cliente, lee mi guía del [embudo de ventas](embudo-de-ventas.html).
+## ¿Cuánto puedes pagar por cada cliente?
+Esta es la pregunta que casi nadie se hace antes de invertir en anuncios. La respuesta sale de tres números tuyos:
+- **Ganancia por venta:** lo que realmente le queda a la agencia (comisión o margen), no el precio total del paquete.
+- **Tasa de cierre:** de cada 10 leads, cuántos compran.
+- **Margen que quieres conservar** después de pagar publicidad.
+**Ejemplo con números redondos e hipotéticos, no promedios del mercado:** una agencia en León gana 4.000 pesos por paquete vendido y cierra 1 de cada 10 leads. Puede pagar hasta 400 pesos por lead y quedar en cero. Si quiere conservar la mitad de su ganancia, su tope es de 200 pesos por lead. Arriba de eso, cada venta le cuesta dinero aunque el anuncio "funcione".
+!tabla Escenario (ejemplo)|Ganancia por venta|Cierre|Tope por lead para no perder|Tope conservando 50%||Escapada nacional|$4.000|1 de 10|$400|$200||Viaje internacional|$12.000|1 de 15|$800|$400||Grupo o boda destino|$30.000|1 de 20|$1.500|$750
+Fíjate en lo que dice la tabla. Los viajes de mayor ticket aguantan un costo por lead mucho más alto. Por eso conviene separar campañas por tipo de viaje y no meter todo en un solo anuncio. El cálculo completo lo explico en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Cómo conseguir clientes para tu agencia de viajes en temporada baja
+Los meses flojos no se llenan con más anuncios. Se llenan con estrategia.
+### Vuelve a venderle a quien ya viajó contigo
+Escríbele a tu base 30 o 60 días después del viaje, en su aniversario o antes de su próxima temporada favorita. Una familia que fue a la playa en verano es candidata natural para diciembre. Te dejo más ideas en [cómo retener clientes](como-retener-clientes.html).
+### Crea salidas grupales con fecha fija
+Un viaje grupal con fecha y cupo limitado genera urgencia real y se vende con meses de anticipación. Así llenas huecos del calendario con ventas que ya conoces.
+### Busca empresas
+Los viajes de incentivo y las convenciones no dependen de las vacaciones escolares. Esta venta es más lenta pero de ticket alto. Te sirve mi guía de [marketing de atracción B2B](marketing-de-atraccion-b2b.html).
+### Cuida tu ficha de Google y tu contenido
+Reseñas recientes, fotos reales y respuestas rápidas en tu perfil de empresa ayudan a que te encuentren en tu ciudad. Si aún no lo tienes bien armado, empieza por [cómo publicar tu negocio en Google](como-publicar-mi-negocio-en-google.html). A mediano plazo, el [posicionamiento SEO](posicionamiento-seo.html) con guías de destinos te trae búsquedas sin pagar por cada clic.
+## ¿Dónde entra la IA en tu agencia?
+La IA no sustituye a tu asesor de viajes. Le quita el trabajo repetitivo para que dedique su tiempo a cerrar ventas. En agencias la uso para tres cosas:
+- **Primer contacto por WhatsApp:** contesta al instante, hace las preguntas de calificación y pasa el lead al asesor. Lo explico en [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+- **Borradores de itinerarios y cotizaciones:** el asesor revisa precios y disponibilidad antes de enviar. Ese paso no se salta nunca.
+- **Análisis de ventas:** qué destinos dejan más margen, qué temporadas se te caen y por qué se pierden las cotizaciones. Mira [cómo analizar ventas con IA](analizar-ventas-con-ia.html).
+Tengo una guía completa con ejemplos para tu rubro: [IA para hoteles y agencias de viajes](ia-para-hoteles-y-agencias-de-viajes.html).
+## Cómo lo hago yo en Scala
+Una agencia de viajes es una orquesta. Están los anuncios, el WhatsApp, los asesores, la cotización, el cobro y el seguimiento. Si cada uno toca a su ritmo, se oye ruido. Mi trabajo es dirigirlos para que suenen juntos.
+**Mi proceso:**
+1. **Diagnóstico de números.** Antes de tocar un anuncio reviso ganancia por venta, tasa de cierre, tiempo de respuesta y de dónde vienen las ventas de los últimos meses.
+1. **Calendario de 12 meses.** Defino qué se vende en cada temporada y cuándo arranca cada campaña, con base en el historial de la agencia.
+1. **CRM antes que publicidad.** Primero ordeno Kommo con etapas, responsables y seguimientos automáticos. Luego prendo los anuncios.
+1. **Campañas separadas por tipo de viaje**, cada una con su tope de costo por lead.
+1. **Revisión semanal** con el dueño. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+**Errores que veo seguido en cuentas de agencias:**
+- Medir "me gusta" y mensajes, pero no ventas cerradas.
+- Mandar los anuncios a la página de inicio y no a una landing del paquete.
+- Un solo asesor contestando todo en su celular personal.
+- Cero comunicación con clientes pasados.
+- Publicar ofertas sin fecha límite, así que nadie siente prisa.
+**Lo que mido:** costo por lead, costo por venta, tasa de cierre por asesor, tiempo de primera respuesta, porcentaje de clientes que repiten y retorno de la inversión publicitaria por temporada.
+## ¿Quieres que revisemos tu agencia?
+Si tu agencia vende bien en temporada pero los meses de en medio te pesan, el primer paso es ver tus números reales. Hay que saber cuánto te cuesta hoy cada cliente, cuántos leads se pierden y qué temporadas tienes descuidadas. Puedes [pedirme un diagnóstico aquí](contacto.html) o conocer cómo trabajo como [agencia de marketing](agencia-de-marketing.html).
+## Preguntas frecuentes
+### ¿Me conviene más publicar contenido orgánico o pagar anuncios?
+Las dos cosas cumplen funciones distintas. El contenido orgánico construye confianza y le da a tu base razones para volver. Los anuncios te dan volumen predecible cuando lo necesitas. Si hoy tu presupuesto es mínimo, empieza por lo que explico en [cómo conseguir clientes sin pagar anuncios](como-conseguir-clientes-sin-pagar-anuncios.html).
+### ¿Sirve trabajar con influencers de viajes?
+Puede servir si el público del influencer coincide con tu cliente y si mides ventas, no solo alcance. Pon por escrito entregables, fechas y uso del contenido. Aquí te explico qué incluir en un [contrato con influencers](contrato-con-influencers.html).
+### ¿Necesito página web o me basta con WhatsApp e Instagram?
+Para anuncios en Google necesitas al menos una landing por paquete o tipo de viaje. Ahí el cliente ve precio, inclusiones y un botón directo a WhatsApp. Revisa [cuánto cuesta una página web](cuanto-cuesta-una-pagina-web.html) o mi servicio de [páginas web](paginas-web.html).
+### ¿Puedo venderle a viajeros latinos en Estados Unidos?
+Sí, y es un mercado interesante para agencias que venden destinos en México o Latinoamérica. Necesitas una página pensada para ese público y campañas segmentadas por zona. Te lo detallo en [landing web bilingüe en EE. UU.](landing-web-bilingue-en-eeuu.html).

@@ -1,0 +1,87 @@
+TITULO: Seguimiento de ventas: cuántas veces escribir y qué decir
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Seguimiento de ventas sin parecer insistente: cuántas veces escribir, cada cuánto y plantillas de mensajes listas para usar. Aplícalo esta semana.
+RESP: Un buen seguimiento de ventas suele tener de 5 a 7 contactos en 2 a 3 semanas, combinando WhatsApp, llamada y correo. El primero va el mismo día, idealmente en la primera hora. Cada mensaje debe aportar algo nuevo: una duda resuelta, un caso, una fecha. Si no hay respuesta, cierras con un mensaje de despedida amable.
+ALT: Dos personas chocan las manos al cerrar un acuerdo con un nuevo cliente
+FOTO: blog-reunion-cierre-nuevo-cliente.jpg
+---
+Te llega un mensaje por WhatsApp. Mandas la cotización y el cliente responde "lo reviso y te aviso". Nunca avisa. Si te pasa seguido, el problema casi nunca es el precio ni el anuncio: es el seguimiento de ventas. Pagaste por ese contacto, alguien de tu equipo lo atendió y se quedó a medio camino.
+En las cuentas que manejo veo lo mismo una y otra vez. El equipo escribe una vez, quizá dos, y luego da al prospecto por perdido. No es flojera. Nadie definió cuántas veces escribir, por qué canal ni qué decir para no sonar insistente.
+Al terminar de leer vas a tener tres cosas: una cadencia de seguimiento concreta, plantillas de mensajes para cada contacto que puedes copiar y adaptar, y una regla clara para saber cuándo soltar a un prospecto.
+## ¿Por qué se pierden ventas que ya estaban casi cerradas?
+El prospecto que pidió información no te olvidó por falta de interés. Se le cruzó el día: una junta, los hijos, otro proveedor que sí le contestó a tiempo. Tu trabajo es volver a ponerte enfrente sin estorbar.
+Cuando reviso conversaciones de WhatsApp de una empresa, casi siempre encuentro estos cuatro patrones:
+- **Respuesta lenta.** El cliente escribe a las 11:00 y le contestan al día siguiente. Para entonces ya habló con otros dos.
+- **Mensajes vacíos.** "¿Pudiste revisar la propuesta?" no aporta nada. Obliga al cliente a hacer un esfuerzo y no le da una razón para contestar.
+- **Nadie es dueño del seguimiento.** Lo atiende la recepción, luego el vendedor, luego nadie.
+- **No queda registrado.** El seguimiento vive en el celular personal de alguien. Si esa persona falta o se va, el prospecto desaparece con ella.
+Sin ventas no hay negocio. Y en muchos negocios que ya invierten en publicidad, la venta perdida no está en el anuncio: está en el tercer mensaje que nadie mandó.
+## ¿Cuántas veces hay que escribirle a un cliente potencial?
+No existe un número mágico, pero sí un rango que funciona en la mayoría de los negocios de servicios. Esta es la cadencia de seguimiento base que uso como punto de partida y luego ajusto según el rubro:
+!tabla Contacto|Cuándo|Canal|Objetivo||1|Día 0, primeros minutos|WhatsApp o llamada|Responder, saludar y hacer 2 o 3 preguntas para entender el caso||2|Día 1|WhatsApp|Enviar la propuesta o información útil, ya personalizada||3|Día 2 o 3|Llamada|Resolver dudas de viva voz||4|Día 5|WhatsApp|Compartir un caso, una reseña o una respuesta a la objeción más común||5|Día 7 a 8|Correo o WhatsApp|Hacer una pregunta fácil de contestar (sí / no / más adelante)||6|Día 10 a 12|WhatsApp|Avisar de una fecha o condición real (agenda, tarifa, disponibilidad)||7|Día 14 a 21|WhatsApp|Despedida amable que deja la puerta abierta
+Dos aclaraciones importantes. Primero, si el cliente responde, la cadencia se detiene y empieza la conversación. No sigues mandando plantillas a alguien que ya te contestó. Segundo, el ritmo depende de cuánto tarda en decidir tu cliente. Una urgencia dental se resuelve en horas. La compra de un departamento puede tomar meses.
+Esta cadencia no garantiza cierres. Lo que sí hace es que ningún prospecto se pierda por olvido, que es la fuga más cara y la más fácil de tapar.
+## Cadencia de seguimiento: cómo armarla en tu negocio
+Si hoy tu seguimiento depende de la memoria de cada vendedor, sigue estos pasos:
+1. **Define dónde empieza y dónde termina.** Empieza cuando entra el contacto y termina cuando hay un sí, un no o la despedida. Si todavía no tienes claras las etapas, primero revisa tu [proceso de ventas](proceso-de-ventas.html).
+1. **Asigna un dueño por prospecto.** Una persona responsable con nombre y apellido, no "el equipo".
+1. **Elige los canales.** En México y Latinoamérica, WhatsApp es el principal en la mayoría de los rubros. La llamada desbloquea decisiones. El correo sirve para propuestas formales y para clientes de empresa.
+1. **Escribe los mensajes una sola vez.** Arma tus plantillas (abajo te dejo las mías) y guárdalas donde el equipo las tenga a la mano.
+1. **Programa el seguimiento en un CRM.** Cada contacto genera una tarea con fecha. Si nadie la cumple, se ve. Si estás evaluando herramientas, aquí te explico [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+1. **Mide cada semana.** Revisa el tiempo de primera respuesta, cuántos prospectos recibieron todos sus contactos y en qué paso se cierran o se pierden.
+## Mensajes de seguimiento: plantillas para cada contacto
+Cambia lo que va entre corchetes. La regla de oro es que cada mensaje aporte algo nuevo. Si no tienes nada que aportar, todavía no es momento de escribir.
+### Mensaje 1: respuesta inmediata (día 0)
+> Hola, [Nombre]. Soy [tu nombre] de [empresa]. Gracias por escribirnos. Para darte una respuesta precisa: ¿[pregunta 1]? ¿[pregunta 2]? Con eso te paso opciones hoy mismo.
+Funciona porque responde rápido y convierte el interés en una conversación. Si no sabes qué preguntar, te sirven estas [5 preguntas clave para nuevos clientes](5-preguntas-clave-nuevos-clientes.html).
+### Mensaje 2: la propuesta (día 1)
+> [Nombre], con lo que me contaste te recomiendo [opción]. Incluye [beneficio concreto 1] y [beneficio concreto 2]. Inversión: [precio]. Te dejo el detalle aquí: [enlace o PDF]. ¿Te queda mejor revisarlo por aquí o en una llamada de 10 minutos?
+Ofrecer dos caminos sencillos facilita que conteste.
+### Mensaje 3: la llamada (día 2 o 3)
+No es un mensaje, es una llamada corta. Guion base:
+> Hola, [Nombre], te hablo por la propuesta de [servicio]. Solo quiero saber si te surgió alguna duda que pueda resolverte ahora.
+Si no contesta, deja un WhatsApp breve: "Te marqué para resolver dudas de la propuesta. ¿A qué hora te queda mejor?"
+### Mensaje 4: prueba o caso (día 5)
+> [Nombre], muchas personas en tu situación me preguntan [objeción frecuente]. Te comparto cómo lo resolvimos con [tipo de cliente, sin nombre]: [resultado o proceso en una línea].
+Ejemplo para una clínica dental en Celaya: "Muchos pacientes me preguntan si el tratamiento duele. Te comparto cómo es la primera cita, paso a paso."
+### Mensaje 5: pregunta fácil (día 7 a 8)
+> [Nombre], para no llenarte de mensajes: ¿sigues interesado en [servicio]? Me basta con un sí, un no o un "más adelante".
+Este mensaje suele destrabar conversaciones porque contestar cuesta tres segundos.
+### Mensaje 6: fecha o condición real (día 10 a 12)
+> [Nombre], te aviso que [condición real: la agenda de diciembre se está llenando / la tarifa cotizada vale hasta el viernes]. Si quieres que te aparte lugar, dime y lo dejo listo.
+Usa solo fechas y condiciones que existan de verdad. Inventar escasez quema tu credibilidad.
+### Mensaje 7: despedida (día 14 a 21)
+> [Nombre], no quiero insistir de más, así que cierro tu solicitud por ahora. Si más adelante quieres retomar [servicio], aquí sigo. Que te vaya muy bien.
+Una despedida amable muchas veces recibe respuesta. Y aunque no la reciba, cuidas la relación.
+**Un detalle técnico:** si usas la API de WhatsApp Business (por ejemplo, conectada a Kommo), fuera de la ventana de 24 horas desde el último mensaje del cliente solo puedes enviar plantillas aprobadas por Meta [VERIFICAR: condiciones vigentes y costo por mensaje en la documentación oficial de WhatsApp Business Platform, 2026]. Por eso conviene dar de alta tus mensajes 5, 6 y 7 como plantillas desde el inicio.
+## Cómo adaptar el seguimiento a tu rubro
+La estructura es la misma. Cambian el ritmo y lo que aporta cada mensaje:
+!tabla Rubro|Ritmo típico|Qué aporta el seguimiento|Error que más veo||Clínicas y consultorios|Rápido: 1 a 2 semanas|Horarios disponibles, cómo es la primera cita, resolver miedos|Mandar solo el precio y esperar||Inmobiliarias|Largo: semanas o meses|Nuevas propiedades según su perfil, fechas de visita|Insistir con la misma propiedad||Despachos de abogados y contadores|Medio: 2 a 4 semanas|Explicar el proceso, los tiempos y los documentos necesarios|Enviar la propuesta sin una llamada previa||Hoteles y agencias de viajes|Según la fecha del viaje|Disponibilidad real, vigencia de la tarifa|Mensajes genéricos sin fechas||Bodas y eventos|Según la fecha del evento|Confirmar si la fecha sigue libre, mostrar montajes|Dejar enfriar al cliente después de la cita||Ecommerce|Corto: horas o días|Recordatorio de carrito, envío, cambios y devoluciones|Mandar un solo correo y ya
+En inmobiliarias, la cadencia de 21 días es solo la primera fase. Después pasa a un contacto mensual con propiedades nuevas que coincidan con lo que buscaba.
+## ¿Cuándo dejar de dar seguimiento a un cliente potencial?
+Detienes la cadencia activa en tres casos:
+- **Te dijo que no.** Agradece y pregunta el motivo: "¿Me ayudas a saber qué pesó más en tu decisión?" Ese dato vale oro para tus próximas ventas.
+- **Te pidió que no le escribas.** Se respeta de inmediato y se marca en el CRM.
+- **Terminaste la cadencia sin respuesta.** Mandas la despedida y lo pasas a una lista de contacto ocasional: novedades, contenido útil o promociones reales, una vez al mes como máximo.
+Soltar no es perder. Un prospecto que se fue con buena impresión vuelve con más facilidad que uno al que saturaste.
+## Cómo lo hago yo en Scala
+Cuando entro a una empresa, no empiezo por los anuncios. Empiezo leyendo conversaciones reales de WhatsApp. Ahí está la verdad del negocio. Veo cuánto tardan en responder, qué preguntan los clientes, en qué momento se quedan callados y qué mensaje fue el último antes del silencio. Para hacerlo rápido con cientos de conversaciones, me apoyo en IA. Aquí te cuento cómo [analizar tus ventas con IA](analizar-ventas-con-ia.html).
+Después armo el embudo en Kommo, del que soy partner. Cada etapa tiene su tarea automática, sus plantillas aprobadas y un responsable. Si un prospecto lleva dos días sin contacto, el sistema lo marca. Cuando conviene, sumo automatizaciones para el primer mensaje o para los recordatorios, sin quitarle al vendedor la parte humana. Lo explico en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+Los errores que más encuentro:
+- La primera respuesta tarda horas, aunque el anuncio funciona bien.
+- El seguimiento se detiene en el segundo mensaje.
+- No existe un motivo de pérdida registrado, así que nadie sabe por qué no se cierra.
+- Cada vendedor escribe como quiere y el cliente recibe mensajes muy distintos de la misma marca.
+Lo que mido cada semana: tiempo de primera respuesta, porcentaje de prospectos que completan la cadencia, tasa de cierre por etapa, motivos de pérdida y costo por cliente. Así sabemos si la publicidad está trayendo gente que sí compra. Pienso en el negocio como una orquesta: el anuncio, el vendedor, el CRM y el seguimiento tienen que entrar a tiempo, y yo dirijo para que suenen juntos.
+## ¿Quieres que revisemos tu seguimiento?
+Si sientes que estás pagando por contactos que se quedan a medio camino, puedo revisar tus conversaciones, tu embudo y tus números para decirte dónde se está fugando la venta. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce mi [consultoría de ventas](consultoria-de-ventas.html) o [pide un diagnóstico](contacto.html).
+## Preguntas frecuentes
+### ¿Es mejor dar seguimiento por WhatsApp, llamada o correo?
+Combínalos. WhatsApp es el canal más cómodo para la mayoría de los clientes. La llamada resuelve dudas que por texto se alargan días. El correo funciona para propuestas formales y para clientes de empresa. Usar un solo canal limita tus oportunidades de respuesta.
+### ¿Puedo automatizar todo el seguimiento?
+Puedes automatizar recordatorios, el primer mensaje y las tareas del vendedor. La llamada y la respuesta a objeciones conviene que las haga una persona. Si quieres un primer filtro automático, revisa cómo funciona un [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+### ¿Qué hago si el cliente me deja en visto?
+No reclames ni repitas el mismo mensaje. Espera al siguiente paso de la cadencia y aporta algo nuevo. El mensaje de pregunta fácil ("¿sí, no o más adelante?") existe justo para esos casos.
+### ¿A qué hora conviene escribir?
+En horario laboral del cliente, considerando su zona horaria si vendes a otro país. Evita noches y fines de semana, salvo que tu rubro lo justifique (eventos, turismo) o que el propio cliente te haya escrito en ese horario.

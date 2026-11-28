@@ -299,7 +299,7 @@ LNK = f'<li><a href="{QSLUG}.html">Quién es Yinet Jiménez</a></li>'
 for f in glob.glob(OUT + '*.html'):
     s = open(f).read(); s0 = s
     if LNK not in s: s = s.replace('<li><a href="contacto.html">Escríbeme</a></li>', LNK + '<li><a href="contacto.html">Escríbeme</a></li>', 1)
-    if f.endswith('/index.html') and 'class="yo-more' not in s:
+    if os.path.basename(f) == 'index.html' and 'class="yo-more' not in s:  # basename: en Windows glob devuelve "out\index.html" y endswith("/index.html") fallaba
         s = s.replace('hasta que tu negocio vende.</b></p>', f'hasta que tu negocio vende.</b></p>\n<p class="yo-p rv yo-more"><a href="{QSLUG}.html" style="color:var(--acc2);font-weight:600;text-decoration:none">Conoce quién soy →</a></p>', 1)
     if s != s0: open(f, 'w').write(s)
 print('quien ok')

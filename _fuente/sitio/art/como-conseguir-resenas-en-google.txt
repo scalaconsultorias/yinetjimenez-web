@@ -1,0 +1,75 @@
+TITULO: Cómo conseguir reseñas en Google sin romper las reglas
+CATEGORIA: Estrategias · Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Aprende cómo conseguir reseñas en Google según sus políticas oficiales: qué se permite, qué está prohibido y un sistema paso a paso. Léelo hoy.
+RESP: Para conseguir reseñas en Google, pide la reseña a todos tus clientes, justo después de entregar el servicio, con el enlace o el código QR oficial de tu Perfil de Empresa. Google prohíbe dar descuentos o regalos a cambio, filtrar solo a clientes contentos, presionar en el local y fijar cuotas al personal.
+ALT: Clienta sonriente en una cafetería
+FOTO: blog-clienta-satisfecha-retencion.jpg
+---
+Tienes clientes contentos cada semana. Te lo dicen en persona y te recomiendan. Pero cuando alguien te busca en Google, ve 14 reseñas y la última es de hace ocho meses. El competidor de la otra cuadra tiene 300. Si te preguntas **cómo conseguir reseñas en Google** sin rogarle a nadie y sin arriesgar tu perfil, este artículo es para ti.
+El problema casi nunca es el servicio. Es que nadie en tu equipo tiene la tarea de pedir la reseña en el momento correcto. Y cuando alguien lo intenta, muchas veces lo hace mal: regala un descuento, solo se lo pide a los clientes felices o le pone una tableta en la mano en la recepción. Todo eso va contra las políticas de Google.
+Al terminar vas a saber qué permite y qué prohíbe Google (con sus políticas oficiales), cómo armar un sistema para pedir reseñas a clientes que funcione solo, qué hacer con las negativas y qué números revisar cada mes.
+## ¿Por qué las reseñas de Google Maps pesan tanto en tus ventas?
+Por dos razones: te ayudan a aparecer y te ayudan a que te elijan.
+**Para aparecer.** Google ordena los resultados locales con tres criterios: relevancia, distancia y prominencia. La prominencia es qué tan conocido es tu negocio, y se mide, entre otras cosas, por cuántas reseñas tiene. La propia ayuda de Google sobre clasificación local dice que más reseñas y buenas calificaciones pueden ayudar a tu posicionamiento local (citada por Vendasta, 2026). La distancia no la controlas. Las reseñas, sí.
+**Para que te elijan.** Entre tres clínicas a la misma distancia, la gente abre la que tiene más reseñas recientes y respuestas del dueño. Una reseña de hace dos años no dice nada de cómo atiendes hoy.
+Si tu perfil todavía no está verificado o está a medias, empieza por ahí: te lo explico en la guía para [publicar tu negocio en Google](como-publicar-mi-negocio-en-google.html). Sin un perfil de empresa en Google bien armado, las reseñas no tienen dónde sumar.
+## Qué permite y qué prohíbe Google al pedir reseñas
+Google lo dice en dos documentos oficiales: la ayuda de Perfil de Empresa ("Consejos para obtener más reseñas") y la Política de contenido generado por usuarios de Google Maps, en la sección de contenido prohibido y restringido (ambas consultadas en noviembre de 2026).
+!tabla Lo que SÍ puedes hacer|Lo que Google prohíbe||Recordar a tus clientes que dejen una reseña|Ofrecer pagos, descuentos, productos o servicios gratis a cambio de una reseña||Compartir el enlace o el código QR oficial de tu perfil|Ofrecer algo a cambio de que alguien modifique o borre una reseña negativa||Pedírsela a todos tus clientes, sin importar cómo les fue|Pedir reseñas solo a clientes satisfechos o desalentar las negativas||Responder todas las reseñas, buenas y malas|Exigir o presionar para que califiquen mientras están en tu local||Reportar reseñas que violan las políticas|Pedir que la reseña incluya un contenido específico o el nombre de un empleado||Animar a que cuenten su experiencia real, sin incentivos ni influir en la calificación|Pedirle a tu personal que consiga cierto número de reseñas|||Publicar contenido con conflicto de interés (por ejemplo, reseñas tuyas o de tu equipo)
+Google es claro en su política de Maps: la interacción falsa "no está permitida y será eliminada". Además, según PPC Land (2026), Google actualizó esta política el 17 de abril de 2026 para prohibir de forma explícita las cuotas de reseñas al personal y que se pida mencionar a empleados por nombre. El mismo medio reporta que Google Maps empezó a preguntar a los usuarios si un negocio les pagó por su reseña, para detectar y eliminar las incentivadas después de publicadas.
+Lo que le pasa a un perfil que reincide, más allá de borrar reseñas: [VERIFICAR: sanciones oficiales vigentes de Google a perfiles por interacción falsa, como avisos públicos o bloqueo de nuevas reseñas].
+## ¿Cómo pedir reseñas a clientes sin que suene a súplica?
+Pedir una reseña no es pedir un favor. Es cerrar bien una venta. Este es mi proceso:
+1. **Saca tu enlace oficial.** En tu Perfil de Empresa entra a "Leer reseñas" y luego a "Obtener más reseñas". Ahí copias el enlace o descargas el código QR (Ayuda de Perfil de Empresa de Google, 2026).
+1. **Define el momento exacto.** Es el punto en que el cliente ya recibió lo que pagó y todavía lo recuerda. Ni antes ni semanas después.
+1. **Pídesela a todos.** El feliz y el que salió con dudas reciben el mismo mensaje.
+1. **Escribe un mensaje corto y neutral.** Sin pedir estrellas, sin sugerir frases, sin prometer nada.
+1. **Envíalo por el canal donde ya hablas con el cliente.** Si ya confirmas citas por WhatsApp, ese es tu canal.
+1. **Manda un solo recordatorio.** A los tres o cuatro días. Más ya es presión.
+1. **Responde cada reseña** en menos de 72 horas, como sugiere la Comunidad de Ayuda de Perfil de Empresa de Google (2025). El cliente que ve que contestas se anima a escribir.
+Un mensaje que cumple las reglas:
+> "Hola, Laura. Gracias por venir hoy. Si tienes un minuto, nos ayudaría mucho que contaras tu experiencia en Google, sea cual sea. Aquí está el enlace: [enlace]. Lo leemos todo."
+Un detalle que frena a mucha gente: para dejar una reseña hay que tener sesión iniciada en una cuenta de Google, y se puede crear con un correo que no sea Gmail (Ayuda de Perfil de Empresa de Google, 2026). Si tus clientes son poco digitales, avísales.
+### El momento correcto según tu rubro
+!tabla Rubro|Momento para pedir la reseña|Canal sugerido||Clínica o consultorio|Mismo día, después de la consulta o al alta del tratamiento|WhatsApp||Inmobiliaria|Al entregar llaves o firmar el contrato|WhatsApp o correo||Despacho de abogados o contadores|Al cerrar el asunto o entregar la declaración|Correo||Hotel o agencia de viajes|Un día después del check-out o del regreso del viaje|WhatsApp o correo||Bodas y eventos|Una semana después del evento, con las fotos ya entregadas|WhatsApp||Ecommerce con tienda física o punto de recogida|Al confirmar la entrega del pedido|Correo o WhatsApp
+### Escenario: una clínica dental en Celaya
+Una clínica dental en Celaya atiende 40 pacientes a la semana y ya confirma citas por WhatsApp. Agregar un segundo mensaje dos horas después de la consulta, con el enlace, cuesta un minuto por paciente. No te prometo una tasa de respuesta; en un mes, contando cuántos de los 40 dejan reseña, tienes tu propio número. En clínicas, cuida además la confidencialidad: nunca confirmes en una respuesta pública que alguien es tu paciente ni menciones su tratamiento. [VERIFICAR: obligaciones de protección de datos de salud aplicables en tu país]. Si tienes un consultorio, en [marketing médico](marketing-medico.html) trabajo esto dentro de toda la estrategia.
+## Errores que hoy te pueden costar reseñas (o el perfil)
+Los que más encuentro al revisar cuentas:
+- **El filtro de satisfacción.** "¿Del 1 al 10, qué tan contento estás?" y solo a los de 9 y 10 les mandas el enlace de Google. Eso es justo lo que la política prohíbe: pedir reseñas de forma selectiva. Se conoce como *review gating*.
+- **La tableta en recepción.** La política de Maps dice que no se debe exigir ni presionar a los clientes para que califiquen mientras están en el local. Three Chapter Media (2026) interpreta que eso deja fuera los quioscos y tabletas para reseñas en el negocio. Un letrero con tu QR que el cliente usa cuando quiera es otra cosa.
+- **"Menciona a la doctora Pérez."** Pedir contenido específico, incluido el nombre de un empleado, está prohibido. Tampoco pidas que escriban "el mejor dentista de Celaya" para ganar posiciones.
+- **El concurso entre vendedores.** Pagar un bono a quien junte 20 reseñas al mes es una cuota de reseñas. Prohibido.
+- **El cupón de agradecimiento.** "Deja tu reseña y llévate 10 % en tu próxima visita." Prohibido, aunque la reseña sea honesta.
+- **Las reseñas de la casa.** Tú o tu equipo opinando de tu propio negocio es conflicto de interés, y la política lo prohíbe.
+En Estados Unidos, además de las políticas de Google, existen reglas federales sobre reseñas falsas e incentivadas: [VERIFICAR: alcance vigente de la regla de la FTC sobre reseñas y testimonios]. Si vendes allá, revísalo con tu abogado.
+## ¿Qué hago con las reseñas negativas?
+Respóndelas. Siempre. La ayuda de Google lo dice sin rodeos: una mezcla de opiniones positivas y negativas suele dar más confianza, y como buena práctica recomienda responder y dar tu perspectiva (Ayuda de Perfil de Empresa de Google, 2026). Para contestar necesitas tener el perfil verificado (Comunidad de Ayuda de Perfil de Empresa de Google, 2025).
+### Pasos para contestar una reseña negativa
+1. Si te molestó, espera unas horas. Nunca contestes enojado.
+1. Agradece el comentario y reconoce el problema concreto, sin excusas largas.
+1. Explica qué cambiaste o qué vas a revisar.
+1. Ofrece seguir la conversación por un canal privado (teléfono o WhatsApp del negocio).
+1. Si resuelves el problema, no le ofrezcas nada a cambio de borrar o cambiar la reseña. Si quiere actualizarla, que sea decisión suya.
+Si la reseña es falsa, ofensiva o de alguien que nunca fue cliente, repórtala desde tu perfil. Una crítica que no te gustó se responde, no se reporta.
+## Cómo medir si tu sistema de reseñas funciona
+Sin números, esto es una buena intención. Mide cada mes:
+!tabla Indicador|Cómo se calcula|Para qué sirve||Solicitudes enviadas|Clientes a los que se les mandó el enlace|Saber si el equipo cumple el proceso||Tasa de conversión a reseña|Reseñas nuevas ÷ solicitudes enviadas|Detectar si falla el mensaje o el momento||Reseñas nuevas por mes|Conteo en tu perfil|Ver si el ritmo es constante||Tasa de respuesta|Reseñas respondidas ÷ reseñas recibidas|Medir tu disciplina||Calificación promedio|La que muestra Google|Detectar problemas de servicio||Llamadas y rutas desde el perfil|Estadísticas del Perfil de Empresa|Conectar reseñas con ventas
+Lo importante es el ritmo: diez reseñas al mes, todos los meses, dicen más que 80 juntas y luego nada.
+## Cómo lo hago yo en Scala
+Cuando entro a una cuenta, reviso el perfil completo: categorías, horarios, fotos e historial de reseñas. Casi siempre encuentro lo mismo: buen servicio, cero proceso.
+Lo meto dentro del proceso de ventas, no como algo aparte. En Kommo, cuando un trato pasa a la etapa de "servicio entregado", sale en automático un WhatsApp con el enlace oficial. El disparador es la etapa, nunca una encuesta de satisfacción: así todos los clientes reciben la misma invitación y cumplimos la política sin depender de la memoria de nadie. Si quieres ver cómo se arma, lo cuento en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+Con Claude preparo borradores de respuesta a reseñas con el tono de cada negocio, pero una persona del equipo los revisa y publica. Una respuesta automática que no entendió la queja hace más daño que el silencio.
+Y cada mes reviso el tablero: solicitudes, reseñas, calificación y llamadas desde el perfil, al lado del costo por cliente de los anuncios. Las reseñas no van solas: le dan confianza a quien llega desde [Google Ads](experta-google-ads.html) y alimentan el [posicionamiento SEO](posicionamiento-seo.html) local. Una empresa es como una orquesta: si las reseñas van desafinadas, se nota en todo lo demás.
+## ¿Quieres un sistema de reseñas que funcione sin perseguir a nadie?
+Si tu perfil tiene pocas reseñas o hace meses que no recibe una, lo reviso contigo y te digo qué falla: el perfil, el momento o el proceso. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. [Pide tu diagnóstico aquí](contacto.html).
+## Preguntas frecuentes
+### ¿Puedo hacer una encuesta de satisfacción y también pedir reseñas en Google?
+Sí, siempre que el enlace de Google les llegue a todos, sin importar lo que respondieron en la encuesta. Si solo lo mandas a los que calificaron alto, estás filtrando y eso va contra la política.
+### ¿Puedo poner mi código QR en el mostrador o en la factura?
+Sí. Google ofrece el QR justamente para eso. Lo que no puedes es exigir o presionar al cliente para que deje la reseña en ese momento, dentro de tu local.
+### ¿Y si un cliente me pide algo a cambio de su reseña?
+Agradece y explica que Google no permite reseñas con incentivos. Si lo aceptas, la reseña puede ser eliminada y quien arriesga es tu perfil.
+### ¿Puedo pedir reseñas de clientes antiguos?
+Sí, si de verdad fueron tus clientes y la invitación es igual para todos. Hazlo una sola vez y, desde ahí, pide la reseña en cada servicio entregado.

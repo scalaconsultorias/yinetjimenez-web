@@ -1,0 +1,84 @@
+TITULO: Anuncios de Google Ads que atraen compradores (2026)
+CATEGORIA: Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Cómo escribir anuncios de Google Ads que atraen compradores: límites oficiales de caracteres, fórmula de 15 títulos y ejemplos por rubro. Aplícalo hoy.
+RESP: Un anuncio de búsqueda responsivo admite hasta 15 títulos de 30 caracteres, 4 descripciones de 90 y 2 rutas de 15 (Ayuda de Google Ads, 2026). Para atraer compradores, dale a cada título una función distinta: repetir la búsqueda, mostrar la oferta, filtrar por precio o perfil, dar prueba y pedir la acción.
+ALT: Escritorio de madera con computadora portátil, café y hojas de notas
+FOTO: blog-proyectos-de-claude-manual-de-empresa.jpg
+---
+Tus anuncios de Google Ads reciben clics, el presupuesto se gasta y el WhatsApp suena. El problema es quién te escribe: gente que pregunta "¿cuánto cuesta?" y desaparece, estudiantes haciendo la tarea o personas que buscan algo que tú no vendes. Cada uno de esos clics lo pagaste.
+En las cuentas que manejo, el texto del anuncio es el primer filtro de ventas, no un adorno. Un buen anuncio no busca que todos hagan clic. Busca que haga clic quien está listo para comprar y que el curioso siga de largo sin costarte un peso.
+Al terminar esta guía vas a tener los límites oficiales de caracteres de 2026, una fórmula para escribir 15 títulos que filtran, ejemplos por rubro y los errores que hacen que te rechacen el anuncio o te encarecen cada cliente.
+## Límites de caracteres oficiales de los anuncios de Google Ads en 2026
+Antes de escribir, conoce la cancha. Estos son los límites que publica la Ayuda de Google Ads (consultada el 28/11/2026) para campañas de búsqueda:
+!tabla Elemento|Límite|Cantidad|Fuente||Títulos|30 caracteres|De 3 a 15 por anuncio|Ayuda de Google Ads, 2026||Descripciones|90 caracteres|Hasta 4 por anuncio (mínimo 2)|Ayuda de Google Ads y Adobe Experience League, 2026||Rutas de la URL visible|15 caracteres|2 campos|Ayuda de Google Ads, 2026||URL final|2,048 caracteres|1|Ayuda de Google Ads, 2026||Texto de vínculo a sitio|25 caracteres|Google recomienda al menos 4 con descripción|Ayuda de Google Ads, 2026||Descripciones de vínculo a sitio|[VERIFICAR: límite de caracteres de cada línea de descripción]|2 líneas|—||Texto destacado|25 caracteres|Se pueden mostrar hasta 10|Ayuda de Google Ads, 2026||Fragmentos estructurados|[VERIFICAR: límite oficial por valor]|Varios valores|Google sugiere 12 caracteres o menos para móvil
+Un detalle práctico: en cada impresión, Google muestra como máximo tres títulos y dos descripciones (Adobe Experience League, 2026). Por eso cada título tiene que funcionar solo y también junto a cualquier otro.
+## ¿Qué es un anuncio de búsqueda responsivo y cómo arma Google tu anuncio?
+Los anuncios de búsqueda responsivos funcionan así: tú escribes varios títulos y descripciones, y Google prueba combinaciones con el tiempo para encontrar las que rinden mejor (Ayuda de Google Ads, 2026). De forma predeterminada, esas piezas pueden aparecer en cualquier orden.
+Eso cambia la forma de redactar. Ya no escribes "un anuncio": escribes un banco de mensajes. Si tus 15 títulos dicen lo mismo con otras palabras, Google no tiene nada que probar.
+Google mide esto con la **calidad del anuncio** (Deficiente, Regular, Buena, Excelente). Según su propia Ayuda, los anunciantes que suben de "Deficiente" a "Excelente" obtienen en promedio un 15% más de clics y conversiones. Es un promedio de Google, no una garantía. Los factores que señala son concretos:
+- Títulos y descripciones únicos, sin repetir ideas.
+- Que la palabra clave quepa completa en un solo título.
+- Al menos 2 anuncios responsivos con calidad "Buena" o "Excelente" por grupo de anuncios.
+Ojo: la calidad del anuncio mide qué tan bien armaste el banco de mensajes, no si te compran. Eso lo mides tú.
+## ¿Cómo escribir anuncios de Google que atraigan compradores y no curiosos?
+El comprador y el curioso hacen búsquedas parecidas, pero leen distinto. El comprador busca tres cosas: que hagas exactamente lo que necesita, que tu servicio sea para alguien como él y que contratarte sea fácil.
+### Repite su búsqueda, no tu eslogan
+Si alguien busca "implantes dentales en Celaya", el título que gana es "Implantes dentales en Celaya". Tu eslogan puede esperar. La gente hace clic en lo que reconoce como respuesta.
+### Filtra con el texto
+Un título que dice para quién es tu servicio aleja a quien no es tu cliente antes de que te cueste dinero. Por ejemplo, "Para empresas que ya facturan" en un despacho contable, o "Solo compra, no rentas" en una inmobiliaria. Vas a tener menos clics, y está bien: lo que quieres son más clientes.
+### Da una señal de precio si tu ticket es alto
+Si tu servicio cuesta más que el promedio, dilo con algo como "Desde $[tu precio real]" o "Plan y presupuesto por escrito". Así evitas clics de quien solo busca lo más barato. Si no tienes claros tus números, revisa primero [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+### Promete solo lo que tu página cumple
+El anuncio abre una conversación que la landing page tiene que terminar. Si el título dice "Cita esta semana" y la página no muestra cómo agendar, perdiste al comprador. Por eso siempre reviso la [página web o landing](paginas-web.html) junto con el anuncio.
+## Títulos Google Ads: la fórmula de 15 títulos en 5 bloques
+Esta es la estructura que uso para que los títulos de Google Ads trabajen en equipo. Son tres títulos por bloque:
+!tabla Bloque|Qué hace|Ejemplo (clínica dental en Celaya)||1. Búsqueda|Repite la palabra clave|Implantes dentales en Celaya||2. Oferta|Dice qué recibe el cliente|Plan y presupuesto por escrito||3. Filtro|Precio, perfil o zona|Desde $[tu precio real]||4. Prueba|Da razones para confiar|[Años reales] años en Celaya||5. Acción|Facilita el siguiente paso|Agenda tu valoración hoy
+Todos los ejemplos caben en 30 caracteres. Usa solo datos reales: años, reseñas o certificaciones que puedas demostrar.
+Así lo aplicas en tu cuenta el lunes:
+1. Abre el informe de términos de búsqueda y anota las 10 búsquedas que más clientes te trajeron, no las que más clics tuvieron.
+1. Escribe las tres preguntas que te hace un comprador antes de pagar. Suelen ser sobre precio, tiempo y confianza.
+1. Redacta 15 títulos con la fórmula de los 5 bloques y verifica que ninguno pase de 30 caracteres.
+1. Escribe 4 descripciones: dos de oferta con filtro, una de prueba y una que explique el proceso ("Escríbenos, te llamamos y agendas").
+1. Llena las dos rutas visibles con la palabra clave y la ciudad, por ejemplo /implantes/celaya.
+1. Crea un segundo anuncio en el mismo grupo con otro enfoque y revisa que ambos lleguen a "Buena" o "Excelente".
+1. Después de unas semanas, mide el costo por contacto calificado y el costo por cliente, no solo la tasa de clics.
+Si quieres acelerar el primer borrador, una IA puede proponerte variantes. Te explico cómo darle instrucciones en [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html). La revisión final siempre es tuya.
+## Ejemplos de anuncios de Google Ads por rubro
+Son ejemplos genéricos para que los adaptes. Cada título cabe en 30 caracteres y cada descripción en 90.
+!tabla Rubro|Título de búsqueda|Título filtro|Descripción||Inmobiliaria en Querétaro|Casas en venta en Querétaro|Solo compra, no rentas|Te mostramos casas que se ajustan a tu crédito o presupuesto. Agenda tu recorrido.||Despacho contable en León|Contador para empresas León|Para empresas que ya facturan|Llevamos tu contabilidad y declaraciones mes a mes. Pide una revisión de tu caso.||Hotel en San Miguel|Hotel boutique en San Miguel|Ideal para escapada en pareja|Reserva directo con el hotel y recibe confirmación al momento. Consulta fechas.||Bodas y eventos|Salón para bodas en Querétaro|Para bodas de [rango real]|Visita el salón, conoce los paquetes y aparta tu fecha con anticipo. Agenda tu cita.||Ecommerce|[Producto] con envío a México|Compra segura con factura|Elige tu modelo, paga en línea y recibe en casa. Revisa tiempos de envío por zona.
+Las clínicas y consultorios tienen reglas y matices propios del sector salud. Los trabajo a fondo en [marketing médico](marketing-medico.html).
+## ¿Cuándo fijar títulos y cuándo dejar que Google combine?
+Fijar un título o una descripción obliga a que aparezca siempre en la misma posición. Google lo desaconseja para la mayoría de los anunciantes, porque reduce las combinaciones posibles y puede bajar la calidad del anuncio (Ayuda de Google Ads, 2026).
+Fija solo cuando tengas una razón de negocio:
+- **Un aviso legal o una condición** que debe salir siempre. Google pone como ejemplo fijarlo en la descripción 1.
+- **La palabra clave principal** en el título 1, si tu grupo es muy específico y ves combinaciones que no tienen sentido.
+Si fijas, pon 2 o 3 opciones en la misma posición para que Google siga probando. Nunca fijes textos casi idénticos en el mismo lugar: la Ayuda oficial advierte que eso bloquea las pruebas.
+## Errores que te rechazan o te encarecen cada cliente
+La política editorial de Google Ads (2026) rechaza anuncios con:
+- Signos repetidos, como "¡¡Oferta!!".
+- Letras cambiadas por símbolos o números, como "0ferta" u "of@rta".
+- Asteriscos o viñetas de adorno, salvo usos convencionales como "hotel 5*".
+- Mayúsculas para gritar, como "GRATIS".
+- Emojis, que la política de puntuación y símbolos considera caracteres no compatibles.
+En los textos destacados tampoco se permiten signos de exclamación ni símbolos como ► para llamar la atención. Y si repites la misma frase en el anuncio y en un texto destacado, ese texto destacado puede ser rechazado.
+Hay otros errores que no causan rechazo pero sí te cuestan dinero: títulos genéricos ("Los mejores del mercado"), cinco títulos con el nombre de tu marca y descripciones que no piden ninguna acción.
+## Cómo lo hago yo en Scala
+Yo dirijo la cuenta como una orquesta: el anuncio, la landing, el CRM y el equipo de ventas tienen que sonar juntos. Si uno desafina, el costo por cliente sube.
+Mi proceso para escribir anuncios es corto:
+1. **Escucho llamadas y leo chats reales.** Las palabras del cliente valen más que las mías.
+1. **Escribo el banco de 15 títulos** con los 5 bloques y lo comparo con la landing.
+1. **Conecto cada contacto al CRM.** Como partner de Kommo, registro qué anuncio trajo cada contacto y si terminó en venta.
+1. **Mido lo que se convierte en dinero:** costo por contacto calificado, porcentaje de contactos que compran y costo de adquisición por cliente (CAC).
+Estos son los errores que más encuentro al auditar cuentas: 15 títulos que en realidad son el mismo, anuncios que hablan de la empresa y no del problema del cliente, y equipos que celebran la tasa de clics mientras el costo por cliente se dispara. Sin ventas no hay negocio.
+## ¿Quieres que revise tus anuncios?
+Si tus anuncios traen clics pero no clientes, puedo revisar tu cuenta y decirte qué cambiar primero. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce cómo trabajo como [experta en Google Ads](experta-google-ads.html) o [pide un diagnóstico](contacto.html).
+## Preguntas frecuentes
+### ¿Puedo poner el precio en el anuncio?
+Sí, si es real y coincide con la página de destino. Un "desde" honesto filtra a los curiosos. Si el precio cambia mucho según el caso, usa una señal como "Presupuesto por escrito".
+### ¿Cada cuánto debo cambiar los textos?
+Cuando tengas datos, no por ansiedad. Reviso qué títulos y descripciones funcionan mejor, cambio los más débiles y dejo correr los cambios antes de juzgarlos.
+### ¿Sirve el mismo anuncio para todas mis palabras clave?
+No. Si un grupo mezcla "implantes" y "ortodoncia", ningún título responde bien a las dos búsquedas. Separa los grupos por servicio y escribe anuncios para cada uno.
+### ¿Escribir mejores anuncios baja lo que pago por clic?
+Puede ayudar, pero el costo depende de muchos factores. Para entender de qué depende tu inversión, revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).

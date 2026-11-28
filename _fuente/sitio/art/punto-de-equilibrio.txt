@@ -1,0 +1,98 @@
+TITULO: Punto de equilibrio: cuánto vender para no perder
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Calcula el punto de equilibrio de tu negocio paso a paso: costos fijos y variables, fórmula y un ejemplo con números. Mira cuánto vender para no perder.
+RESP: El punto de equilibrio es el nivel de ventas en el que cubres todos tus costos y no ganas ni pierdes. Se calcula dividiendo tus costos fijos mensuales entre el margen de contribución (precio menos costo variable). Si tus fijos son 120.000 pesos y cada venta te deja 1.500 de margen, necesitas 80 ventas al mes.
+ALT: Computadora portátil con un tablero de ventas y gráficas en pantalla
+FOTO: blog-analizar-ventas-con-ia.jpg
+---
+Hay meses en que vendes bien, la agenda está llena y aun así, cuando llega el corte, no queda nada. O queda menos de lo que esperabas. El problema casi nunca es "vender más" a ciegas. El problema es que no sabes cuál es tu **punto de equilibrio**: el número exacto de ventas a partir del cual tu negocio deja de perder y empieza a ganar.
+En las cuentas que manejo veo lo mismo una y otra vez. Una clínica que cree que necesita 50 pacientes al mes cuando en realidad necesita 80. Una tienda online que festeja 200 pedidos sin saber que cada uno le cuesta más de lo que deja. Sin ese número, cada decisión es una apuesta: bajar precios, contratar a alguien o subir la inversión en anuncios.
+Al terminar de leer vas a saber separar tus costos fijos y variables, calcular tu punto de equilibrio con una fórmula sencilla y convertir ese resultado en una meta diaria que tu equipo pueda cumplir desde el lunes.
+## ¿Qué es el punto de equilibrio y por qué te debería importar?
+El punto de equilibrio es la línea entre perder y ganar. Por debajo de ese número, cada mes pones dinero de tu bolsa. Por encima, cada venta adicional ya es utilidad.
+Te importa por tres razones muy prácticas:
+- **Te da una meta concreta.** "Vender más" no es una meta. "80 pacientes al mes, 4 por día hábil" sí lo es.
+- **Te deja medir antes de decidir.** Antes de dar un descuento, abrir una sucursal o contratar a una persona, sabes cuántas ventas extra te va a exigir esa decisión.
+- **Conecta marketing y finanzas.** Si sabes cuántas ventas necesitas, sabes cuántos prospectos necesitas y cuánto puedes pagar por cada uno.
+Sin ventas no hay negocio. Pero sin punto de equilibrio no sabes si esas ventas te están sosteniendo o te están hundiendo más despacio.
+## Costos fijos y variables: cómo separarlos sin enredarte
+Todo el cálculo depende de clasificar bien tus costos. La regla es sencilla:
+- **Costos fijos:** los pagas vendas 0 o vendas 200. Renta, sueldos base, software, contador, internet, mantenimiento del equipo.
+- **Costos variables:** suben o bajan con cada venta. Materiales, insumos, comisiones por venta, comisión de la terminal o pasarela de pago, envíos, empaque.
+Hay costos que confunden. Así los resuelvo yo:
+!tabla Costo|¿Fijo o variable?|Cómo lo trato||Sueldo base de recepción|Fijo|Lo pagas aunque no entre nadie||Comisión del especialista por paciente|Variable|Sube con cada atención||Publicidad con presupuesto mensual fijo|Fijo|Si gastas lo mismo cada mes, va en fijos||Publicidad calculada por cliente (CAC)|Variable|Si escalas inversión según ventas, conviene tratarla por venta||Comisión de terminal o pasarela|Variable|Es un porcentaje de cada cobro||Luz y agua|Mayormente fijo|Si casi no cambia con el volumen, déjalo en fijos
+Un consejo: trabaja con precios **sin IVA**. Ese dinero no es tuyo, solo pasa por tu cuenta. Los detalles fiscales de tu caso los revisas con tu contador.
+## ¿Cómo calcular el punto de equilibrio paso a paso?
+La fórmula es esta:
+**Punto de equilibrio (en ventas) = Costos fijos mensuales ÷ Margen de contribución por venta**
+El margen de contribución es lo que te queda de cada venta después de pagar sus costos variables. Es la parte que va a cubrir tus fijos.
+1. **Suma tus costos fijos del mes.** Saca los últimos 3 meses de estados de cuenta y promedia. No lo hagas de memoria.
+1. **Calcula tu ticket promedio sin IVA.** Ingresos del mes entre número de ventas. Si vendes varios servicios, usa el promedio real.
+1. **Suma el costo variable de cada venta.** Materiales, comisiones, pasarela, envío. Todo lo que no gastarías si esa venta no existiera.
+1. **Resta: ticket promedio menos costo variable.** Ese es tu margen de contribución.
+1. **Divide los costos fijos entre el margen.** El resultado es cuántas ventas necesitas para no perder.
+1. **Redondea siempre hacia arriba.** No existen 80,3 pacientes. Si te da 80,3, tu meta es 81.
+1. **Conviértelo a una meta diaria o semanal.** Divide entre los días que realmente operas.
+Si todavía no tienes claro cuánto debe valer lo que vendes, empieza por ahí: en [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html) te explico cómo armar un precio que cubra costos y deje utilidad. El punto de equilibrio y el precio se calculan juntos; uno sin el otro está incompleto.
+## Ejemplo con números: una clínica dental en Celaya
+Vamos a un caso. Las cifras son ilustrativas para que veas el método; no son promedios del mercado. Reemplázalas por las tuyas.
+Una clínica dental en Celaya tiene estos costos fijos mensuales:
+!tabla Costo fijo|Monto mensual (MXN)||Renta del consultorio|25.000||Sueldos base (recepción, asistente, odontóloga)|60.000||Luz, agua e internet|6.000||Software de agenda y CRM|3.000||Contador|5.000||Publicidad con presupuesto fijo|15.000||Mantenimiento y reposición de equipo|6.000||**Total costos fijos**|**120.000**
+Ahora el ticket. El ingreso promedio por atención es de **2.000 pesos** sin IVA. Cada atención tiene estos costos variables:
+- Materiales y desechables: 300
+- Insumos de laboratorio y esterilización: 140
+- Comisión de terminal bancaria: 60 (usa la tasa de tu contrato)
+**Costo variable por atención: 500 pesos.**
+**Margen de contribución: 2.000 − 500 = 1.500 pesos.**
+El cálculo:
+**120.000 ÷ 1.500 = 80 atenciones al mes.**
+En dinero: 80 × 2.000 = **160.000 pesos de facturación** para quedar en cero. Por debajo de eso, la clínica pierde. Con 20 días hábiles al mes, son **4 atenciones por día**. Esa es la meta que pongo en la pared de recepción, no "hay que vender más".
+### Y si además quieres ganar
+Si la dueña quiere una utilidad de 30.000 pesos al mes, la fórmula se ajusta:
+**(Costos fijos + utilidad deseada) ÷ margen = (120.000 + 30.000) ÷ 1.500 = 100 atenciones al mes.**
+Son 5 por día. La diferencia entre sobrevivir y ganar 30.000 pesos es **una atención diaria más**. Así de concreto.
+Si tienes clínica y quieres profundizar en cuántos pacientes nuevos y recurrentes necesitas, lo desarrollo en [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html).
+## ¿Qué pasa con mi punto de equilibrio si bajo precios o contrato a alguien?
+Aquí está el verdadero valor de este cálculo: te deja ver el impacto de una decisión **antes** de tomarla. Con la misma clínica:
+!tabla Escenario|Margen por atención|Costos fijos|Punto de equilibrio|Cambio||Situación actual|1.500|120.000|80|—||Descuento de 10% (precio 1.800)|1.300|120.000|93|+13 atenciones||Contratar otra asistente (+12.000)|1.500|132.000|88|+8 atenciones||Subir precio 10% (precio 2.200)|1.700|120.000|71|−9 atenciones
+Fíjate en el descuento. Bajar 10% el precio no te pide 10% más de ventas: te pide **16% más** (de 80 a 93). Eso pasa porque el descuento sale completo de tu margen, no del precio total. Por eso insisto tanto con mis clientes: antes de lanzar una promoción, calcula cuántas ventas extra necesitas solo para quedar igual.
+### Cómo cambia según tu rubro
+El método es el mismo; lo que cambia es la escala. Tres ejemplos ilustrativos:
+- **Inmobiliaria:** si cada operación deja a la agencia 27.000 pesos netos después de pagar la comisión del asesor y tus fijos son 150.000, necesitas 6 operaciones al mes. Pocas ventas, mucho peso en cada una.
+- **Tienda online:** producto a 800 pesos, con 460 de costo variable (producto, envío, pasarela y empaque), te deja 340. Con 60.000 de fijos, necesitas 177 pedidos. Muchas ventas, margen delgado: cada peso de envío cuenta.
+- **Despacho contable:** si tus igualas mensuales dejan 4.000 de margen cada una y tus fijos son 100.000, necesitas 25 clientes activos. Aquí el riesgo no es vender, es **perder clientes**: retener vale oro.
+## Cuánto vender para no perder: del número a tu embudo
+Saber que necesitas 80 ventas no sirve de mucho si no sabes de dónde van a salir. Por eso bajo el punto de equilibrio hasta el embudo.
+Sigamos con la clínica (cifras ilustrativas):
+- De las 80 atenciones, 50 son de pacientes recurrentes. Faltan **30 pacientes nuevos**.
+- De cada 10 personas que escriben por WhatsApp, 4 agendan y 3 asisten. Conversión: 30%.
+- Para conseguir 30 pacientes nuevos necesitas **100 prospectos al mes**.
+Ahora la pregunta de publicidad cambia. Ya no es "¿cuánto invierto?", sino "¿cuánto puedo pagar por prospecto sin romper mi punto de equilibrio?". Ese cálculo lo hago completo en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html). Y si no tienes medidas tus etapas, empieza por armar tu [embudo de ventas](embudo-de-ventas.html).
+Muchas veces el camino más barato para llegar al punto de equilibrio no es conseguir más prospectos, sino **mejorar la conversión**. Pasar de 30% a 40% con un mejor seguimiento en el CRM te ahorra 25 prospectos al mes.
+## Cómo lo hago yo en Scala
+Cuando entro a un negocio, el punto de equilibrio es de lo primero que calculo, antes de tocar un solo anuncio. Mi trabajo es dirigir la orquesta completa: publicidad, ventas, CRM y finanzas. Y si la sección de finanzas no tiene la partitura, el resto toca a ciegas.
+Mi proceso:
+1. **Me siento con los números reales.** Tres meses de estados de cuenta, no estimaciones. Casi siempre aparecen costos fijos que el dueño había olvidado: suscripciones, mantenimientos, el sueldo que él mismo no se paga.
+1. **Separo costos por servicio o línea de producto.** El ticket promedio esconde cosas. A veces un servicio estrella deja un margen bajísimo y otro "secundario" sostiene el negocio.
+1. **Calculo tres puntos:** equilibrio, meta de utilidad y meta de crecimiento. El equipo comercial conoce los tres.
+1. **Lo traduzco a metas diarias en el CRM.** En Kommo configuro el tablero para que cada día se vea cuántas ventas van contra la meta.
+1. **Lo reviso cada mes.** Si subió la renta o cambió la comisión de la terminal, el punto de equilibrio cambió también.
+Los errores que más veo en cuentas:
+- **No incluir el sueldo del dueño.** Si tú trabajas en el negocio y no te pagas, tu punto de equilibrio real es más alto de lo que crees.
+- **Calcular con precios con IVA.** Infla el margen y da una meta falsa.
+- **Usar el precio de lista en lugar del cobrado.** Si das descuentos seguido, tu ticket real es menor.
+- **Meter toda la publicidad en fijos cuando escala con las ventas.** Si duplicas la inversión para duplicar pacientes, ese costo es variable.
+Lo que mido mes a mes: ventas contra punto de equilibrio, margen de contribución por servicio, costo por cliente y margen de seguridad (cuánto podrían caer tus ventas antes de perder). Si quieres ahorrar tiempo en el análisis, también uso IA para revisar reportes; te lo explico en [analizar ventas con IA](analizar-ventas-con-ia.html).
+No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende.
+## ¿Quieres saber cuál es tu número real?
+Si tienes la sensación de que vendes, pero no ves el dinero, probablemente tu punto de equilibrio está más arriba de lo que crees. Puedo revisarlo contigo y convertirlo en metas claras para tu equipo y tu publicidad. Conoce cómo trabajo en [consultoría de ventas](consultoria-de-ventas.html) o [pide un diagnóstico](contacto.html).
+## Preguntas frecuentes
+### ¿Cada cuánto debo recalcular mi punto de equilibrio?
+Al menos una vez al mes y siempre que cambie algo importante: subes o bajas precios, contratas, cambias de local o renegocias proveedores. Es un número vivo, no un cálculo que haces una vez.
+### ¿Qué es el margen de seguridad?
+Es qué tan lejos estás del punto de equilibrio. Si la clínica del ejemplo hace 95 atenciones y su equilibrio es 80, su margen de seguridad es (95 − 80) ÷ 95 = 15,8%. Sus ventas podrían caer casi 16% antes de empezar a perder.
+### ¿Cómo lo calculo si vendo muchos productos distintos?
+Usa el margen de contribución promedio en porcentaje: (ventas − costos variables) ÷ ventas. Luego divide tus costos fijos entre ese porcentaje y obtienes la facturación mínima en pesos. En el ejemplo: 120.000 ÷ 0,75 = 160.000 pesos.
+### ¿El punto de equilibrio incluye impuestos sobre la utilidad?
+El cálculo básico no los incluye, porque esos impuestos se pagan sobre la ganancia. Si quieres una meta de utilidad después de impuestos, revisa con tu contador la tasa que aplica a tu régimen [VERIFICAR: tasa según el régimen fiscal de cada negocio] y ajusta la utilidad deseada.

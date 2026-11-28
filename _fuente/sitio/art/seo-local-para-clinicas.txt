@@ -1,0 +1,81 @@
+TITULO: SEO local para clínicas: cómo salir primero en Google Maps
+CATEGORIA: Estrategias · Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: SEO local para clínicas: qué revisa Google para mostrarte en Maps, cómo pedir reseñas y qué medir para llenar tu agenda. Pasos claros para empezar hoy.
+RESP: El SEO local para clínicas consiste en optimizar tu Perfil de Empresa de Google, tu web y tus reseñas para que Google te muestre en Maps cuando alguien busca tu especialidad cerca. Google ordena por relevancia, distancia y prominencia: no controlas la distancia, pero sí lo completo de tu perfil, tus reseñas y la coherencia de tus datos.
+ALT: Mano sosteniendo un celular con Google Maps abierto
+FOTO: blog-como-publicar-mi-negocio-en-google.jpg
+---
+Un paciente con dolor de muela no compara diez sitios web. Abre Google, escribe "dentista cerca de mí" y llama a una de las tres clínicas que le aparecen en el mapa. Si tu clínica no está ahí, ese paciente no sabe que existes. Por eso el **SEO local para clínicas** pesa tanto: decide quién recibe la llamada.
+En las cuentas médicas que manejo veo una y otra vez el mismo caso. La clínica tiene buenos doctores, equipo moderno y precios razonables, pero su perfil en Google está a medias, la dirección no coincide con la de su web y tiene doce reseñas de hace tres años. Mientras tanto, el consultorio de enfrente, con menos experiencia, aparece primero y se lleva la agenda llena.
+Al terminar de leer vas a saber cómo decide Google qué clínica mostrar en Maps, qué cambiar esta semana en tu perfil y en tu web, cómo conseguir reseñas sin romper reglas y qué números revisar para saber si todo esto te trae pacientes y no solo visitas.
+## ¿Cómo decide Google qué clínica aparece primero en Maps?
+Google lo explica en su centro de ayuda de Perfil de Empresa: los resultados locales se ordenan con tres criterios ([VERIFICAR: revisar la versión vigente a 2026 de la página de ayuda "Cómo mejorar tu posición en los resultados locales de Google"]).
+- **Relevancia.** Qué tan bien coincide tu perfil con lo que la persona busca. Si alguien escribe "ortodoncista en León" y tu categoría dice solo "Clínica", pierdes terreno frente a quien eligió "Ortodoncista".
+- **Distancia.** Qué tan cerca estás de quien busca o de la zona que menciona. Esto no lo controlas, salvo que abras otra sede.
+- **Prominencia.** Qué tan conocida y confiable es tu clínica: reseñas, calificación, menciones en otros sitios y la fuerza de tu página web.
+La conclusión práctica: no puedes mover tu consultorio de lugar, pero sí puedes ganar en relevancia y en prominencia. Ahí está tu margen. Y ese margen se trabaja con disciplina, no con trucos.
+## Tu Perfil de Empresa: el expediente que Google lee primero
+Tu Perfil de Empresa de Google (antes Google My Business) es la ficha que aparece en Maps con tu nombre, dirección, horario, fotos y reseñas. Si todavía no lo tienes creado, empieza por la guía de [cómo publicar tu negocio en Google](como-publicar-mi-negocio-en-google.html). Si ya existe, esta es la revisión que hago yo, en este orden:
+1. **Reclama y verifica el perfil.** Confirma que el acceso esté a nombre de la clínica y no de un exempleado o de una agencia anterior. Sin acceso no puedes corregir nada.
+1. **Usa tu nombre real, sin palabras clave añadidas.** "Clínica Dental Sonrisa" está bien. "Clínica Dental Sonrisa, dentista Celaya, implantes baratos" va contra las directrices de Google y puede costarte la suspensión del perfil.
+1. **Elige la categoría principal más precisa.** "Dentista", "Ortodoncista", "Dermatólogo", "Ginecólogo". Después agrega categorías secundarias solo si de verdad ofreces ese servicio.
+1. **Revisa la dirección y la ubicación del pin.** Incluye piso y número de consultorio si estás en una torre médica. Abre Maps y confirma que el pin cae en la entrada correcta.
+1. **Pon horarios reales, incluidos los días festivos.** Un paciente que llega y encuentra cerrado deja una reseña de una estrella.
+1. **Usa un teléfono que siempre conteste una persona.** Agrega el enlace para agendar cita o el de WhatsApp, si tu recepción responde rápido.
+1. **Carga tus servicios con una descripción corta.** "Limpieza dental", "Blanqueamiento", "Consulta de valoración". Así Google entiende qué haces y el paciente también.
+1. **Sube fotos reales.** Fachada (para que te encuentren), recepción, consultorios, equipo y médicos. Nada de fotos de banco de imágenes.
+1. **Escribe una descripción clara.** Especialidades, para quién trabajas, zona que atiendes. Sin promesas de resultados médicos.
+1. **Publica con regularidad.** Una publicación cada semana o cada dos semanas sobre un servicio, un horario especial o un consejo de salud mantiene el perfil activo.
+Este trabajo no es glamoroso, pero es la base. He visto perfiles que mejoran su posición solo con corregir la categoría y el pin.
+## ¿Cuántas reseñas necesita mi clínica para aparecer en Maps?
+No existe un número mágico, y desconfía de quien te dé uno. Lo que sí funciona es compararte con quien ya aparece arriba. Busca tu especialidad en tu ciudad, anota cuántas reseñas tienen los tres primeros resultados, su calificación promedio y qué tan recientes son. Esa es tu referencia real.
+Para pedir reseñas de forma constante:
+- **Pídela en el momento correcto.** Al terminar una consulta que salió bien, no tres semanas después.
+- **Facilítala.** Un enlace corto por WhatsApp y un código QR en la recepción.
+- **Que la pida una persona concreta.** "Doctor, ¿le pido la reseña a la señora?" funciona mejor que un cartel en la pared.
+- **No ofrezcas nada a cambio.** Google prohíbe dar descuentos o regalos por reseñas.
+- **No filtres.** Pedir reseña solo a los pacientes contentos y desviar a los molestos a un formulario privado también va contra las reglas.
+Responde todas las reseñas, buenas y malas, con un cuidado extra: **nunca confirmes que la persona es tu paciente ni menciones su tratamiento.** Una respuesta segura se ve así: "Gracias por tu comentario. Queremos revisarlo contigo; por favor comunícate a recepción al [teléfono]." Si te cuesta mantener el ritmo de respuestas, aquí te explico cómo usar [IA en clínicas y consultorios](ia-para-clinicas-y-consultorios.html) para redactar borradores que luego revisa una persona.
+## Tu web: la otra mitad del SEO para consultorios
+Muchos dueños creen que el mapa y la web son cosas separadas. No lo son. Tu sitio alimenta la prominencia de tu perfil y es a donde llega el paciente cuando quiere comparar antes de llamar.
+Lo que reviso en la web de una clínica:
+- **Datos idénticos en todos lados.** Nombre, dirección y teléfono escritos exactamente igual en la web, en el Perfil de Empresa, en Facebook, en directorios médicos y en aseguradoras. Si en un lado dice "Av." y en otro "Avenida", no pasa nada; si en un lado aparece otro teléfono u otra dirección, sí.
+- **Una página por especialidad o servicio clave.** "Ortodoncia en Querétaro" con información útil: qué es, para quién, cuánto dura un tratamiento, cómo es la primera consulta.
+- **Una página por sede**, si tienes más de una, con mapa, horarios y fotos de esa sede.
+- **Datos estructurados** (código que le dice a Google que eres una clínica médica, dónde estás y en qué horario atiendes). Tu desarrollador puede implementarlos en una tarde.
+- **Velocidad en celular.** La mayoría de tus pacientes te va a buscar desde el teléfono.
+- **Médicos con nombre, foto y cédula profesional visible.** Además de generar confianza, en México la publicidad de servicios médicos tiene reglas propias ([VERIFICAR: requisitos vigentes de COFEPRIS para publicidad de servicios de salud en 2026, incluida la cédula profesional]).
+Si tu web no cumple con esto, conviene revisarla con calma. Aquí detallo [cuánto cuesta una página web](cuanto-cuesta-una-pagina-web.html) para que tengas una referencia antes de cotizar. Y si quieres ver cómo trabajo el posicionamiento completo, web y mapa juntos, está explicado en mi servicio de [posicionamiento SEO](posicionamiento-seo.html).
+## Clínica, consultorio o médico independiente: ¿qué necesita cada uno?
+El posicionamiento local para médicos cambia según cómo está organizada tu práctica. Las directrices de Google contemplan perfiles para la clínica y también para profesionales individuales, con reglas específicas para cada caso ([VERIFICAR: revisar las "Directrices para representar tu empresa en Google" vigentes sobre profesionales de la salud]).
+!tabla Tipo de práctica|Qué perfil necesita|Dónde poner la energía|Error frecuente||Clínica dental con una sede (ej. en Celaya)|Un perfil de la clínica|Categoría precisa, reseñas constantes, fotos del lugar|Tener dos perfiles duplicados de la misma dirección||Clínica con varias sedes (ej. Querétaro y León)|Un perfil por sede|Página web por sede, horarios y teléfono propios de cada una|Usar el mismo teléfono y la misma web para todas||Especialista en torre médica|Perfil propio con número de consultorio|Pin exacto, nombre real, especialidad como categoría|Que el pin apunte al hospital y no al consultorio||Médico que atiende en clínica y en consultorio propio|Revisar con cuidado qué perfil corresponde a cada lugar|Datos coherentes entre perfiles y web|Mezclar horarios y teléfonos de ambos lugares||Clínica de medicina estética|Un perfil de la clínica y, si aplica, de cada médico|Servicios bien descritos y fotos de instalaciones|Prometer resultados en la descripción o en las publicaciones
+La regla de fondo es simple: cada perfil debe reflejar un lugar real donde un paciente puede llegar y ser atendido.
+## Cómo saber si el SEO local te trae pacientes (no solo vistas)
+Sin ventas no hay negocio, y en una clínica las ventas son citas que se presentan. Las vistas del perfil sirven de termómetro, pero lo que importa es lo que pasa después.
+Lo que mido cada mes:
+- **Desde el Perfil de Empresa:** llamadas, clics para pedir indicaciones (rutas), clics al sitio web y mensajes.
+- **Desde la web:** formularios y clics a WhatsApp que llegan desde Maps (se etiqueta el enlace del perfil para distinguirlo).
+- **En recepción o en el CRM:** cuántos de esos contactos agendaron y cuántos se presentaron. Aquí entra registrar en tu sistema de qué canal llegó cada paciente; si no tienes uno, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+Un ejemplo hipotético para que veas la lógica: si el perfil genera 80 llamadas al mes, recepción agenda 30 y se presentan 24, tu tasa de llamada a paciente atendido es del 30 %. Si mañana suben las llamadas pero no las citas, el problema ya no es Google: es cómo contesta tu recepción. Para saber cuántos pacientes necesitas al mes para que los números cierren, te sirve esta guía sobre [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html), que aplica con ajustes a otras especialidades.
+## Cómo lo hago yo en Scala
+Cuando una clínica me pide ayuda para aparecer en Google Maps, no empiezo por el perfil. Empiezo por buscar como paciente: escribo la especialidad y la colonia desde un celular, anoto quién sale arriba y por qué. Esa foto del mercado me dice qué tan lejos estás y qué te falta.
+Después sigo este proceso:
+1. **Auditoría de datos:** perfil, web, redes y directorios. Busco direcciones viejas, teléfonos distintos y perfiles duplicados.
+1. **Corrección del perfil** con la lista de diez puntos de arriba.
+1. **Sistema de reseñas** dentro de la operación diaria: quién la pide, en qué momento y con qué mensaje.
+1. **Páginas de especialidad y de sede** en la web.
+1. **Tablero mensual** que une las llamadas y los clics del perfil con las citas reales y el costo por paciente.
+Los errores que más encuentro en cuentas médicas: perfiles con palabras clave metidas en el nombre, dos perfiles para la misma clínica, reseñas sin responder desde hace meses, una categoría genérica y teléfonos que nadie contesta después de las siete de la noche. Ninguno es difícil de corregir; lo difícil es sostener el ritmo.
+El perfil, la web, las reseñas y la recepción tienen que tocar la misma partitura. Yo dirijo esa orquesta para que nada desafine. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Si quieres ver el enfoque completo para el sector salud, está en mi servicio de [marketing médico](marketing-medico.html).
+## ¿Revisamos tu clínica en Google Maps?
+Si tu clínica tiene buena atención pero no aparece cuando la buscan, el problema casi siempre está en detalles concretos que se pueden medir y corregir. Puedo hacer un diagnóstico de tu perfil, tu web y tus reseñas frente a la competencia de tu zona, y decirte qué mover primero. Escríbeme desde [contacto](contacto.html) o conoce cómo trabajo el [marketing médico](marketing-medico.html).
+## Preguntas frecuentes
+### ¿Cuánto tiempo tarda en verse el resultado del SEO local?
+Depende de tu punto de partida y de la competencia en tu zona. Corregir errores graves, como la categoría o el pin, a veces se refleja pronto; construir reseñas y páginas fuertes toma meses. Yo evalúo avances reales a los 90 días, sin prometer posiciones, porque nadie puede garantizarlas.
+### Atiendo a domicilio y no recibo pacientes en un consultorio fijo. ¿Puedo tener perfil?
+Sí. Google permite perfiles de empresas que atienden en una zona de servicio y ocultan la dirección cuando no reciben clientes en el lugar. Configura bien las zonas que cubres y revisa las directrices vigentes antes de crearlo.
+### ¿Conviene pagar anuncios mientras el SEO local madura?
+En muchos casos, sí. Google Ads te da llamadas desde el primer mes mientras el posicionamiento orgánico crece. Revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html) para calcular un presupuesto inicial con números reales de tu especialidad.
+### ¿Qué hago con una reseña falsa o injusta?
+Repórtala desde tu Perfil de Empresa si viola las políticas de Google (por ejemplo, si es de alguien que nunca fue paciente o contiene insultos). Mientras se revisa, respóndela con calma y sin datos clínicos. Los futuros pacientes leen tu respuesta más que la queja.

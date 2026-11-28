@@ -1,0 +1,100 @@
+TITULO: Guion de ventas por WhatsApp: plantillas por etapa
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Guion de ventas por WhatsApp con plantillas listas para cada etapa del embudo: primer contacto, cotización, seguimiento y cierre. Úsalas desde el lunes.
+RESP: Un guion de ventas por WhatsApp es un conjunto de mensajes escritos por etapa del embudo: primer contacto, calificación, propuesta, seguimiento, cierre y posventa. Cada mensaje tiene un objetivo, una pregunta que hace avanzar y un tiempo de respuesta definido. No se lee como robot: se adapta, pero nadie improvisa lo importante.
+ALT: Mano sosteniendo un celular con el menú de WhatsApp en pantalla
+FOTO: blog-chatbot-con-ia-en-whatsapp.jpg
+---
+Pagas anuncios, el lead escribe por WhatsApp y ahí se cae todo. Alguien de tu equipo responde horas después y manda el precio sin preguntar nada. Otra persona manda un audio de dos minutos. Nadie hace seguimiento. Si te suena, no te falta publicidad: te falta un **guion de ventas por WhatsApp**.
+En la mayoría de los negocios que reviso, WhatsApp es el canal donde más dinero se pierde. Ahí llegan los prospectos más calientes y ahí reciben la atención más improvisada. Cada vendedor escribe a su manera y nadie sabe qué mensaje funciona y cuál espanta.
+Al terminar de leer vas a tener plantillas concretas para cada etapa del embudo, una tabla con el objetivo de cada mensaje, ajustes por rubro y los pasos para ponerlo en marcha esta misma semana.
+## ¿Qué es un guion de ventas por WhatsApp y por qué no es copiar y pegar?
+Un guion no es un texto que se pega igual a todos. Es una estructura. Define qué quieres lograr en cada etapa, qué pregunta haces para avanzar y qué no se dice nunca, como el precio sin contexto o un "¿pudiste verlo?".
+La diferencia se nota en los resultados. Sin guion, cada conversación depende del humor y la experiencia de quien contesta. Con guion, puedes medir en qué etapa se caen los prospectos y corregir ese mensaje en concreto.
+El guion se monta sobre tu embudo. Si todavía no tienes claras tus etapas, empieza por aquí: [cómo armar tu embudo de ventas paso a paso](embudo-de-ventas.html). Sin embudo, el guion no tiene dónde apoyarse.
+## Las 6 etapas de una venta por WhatsApp
+Cada etapa tiene un solo objetivo. Si un mensaje intenta lograr dos cosas, normalmente no logra ninguna.
+!tabla Etapa|Objetivo del mensaje|Lo que nunca debe faltar|Tiempo de respuesta que yo pido||1. Primer contacto|Que el prospecto conteste|Tu nombre, el negocio y una pregunta|Lo más rápido posible en horario hábil||2. Calificación|Saber si es un cliente posible y para cuándo|2 o 3 preguntas, no más|En la misma conversación||3. Propuesta|Recomendar una opción con precio y contexto|Qué incluye y el siguiente paso|El mismo día||4. Seguimiento|Recuperar al que se quedó callado|Algo útil, no solo "¿lo pensaste?"|Según el calendario de seguimiento||5. Cierre|Convertir el "sí" en pago o cita|Instrucción concreta y fácil|Inmediato||6. Posventa|Reseña, recompra o recomendación|Agradecimiento y una sola petición|Al entregar el servicio
+Los tiempos no son una ley de WhatsApp. Son el estándar que pido en las cuentas que manejo: el prospecto que escribió hace cinco minutos todavía está pensando en ti, y el de hace un día ya le escribió a tu competencia.
+## Plantillas de mensajes de venta por WhatsApp para cada etapa
+Cambia lo que está entre corchetes. Uso el tuteo, pero en clínicas y despachos muchas veces conviene el "usted". Decídelo una vez y que todo el equipo lo respete.
+### Etapa 1: primer contacto
+> Hola, [nombre]. Soy [tu nombre], de [negocio]. Vi que preguntaste por [servicio]. Para darte información exacta y no mandarte un PDF genérico, ¿me dices [pregunta clave: para cuándo lo necesitas / qué te gustaría resolver]?
+Funciona porque abre con una pregunta fácil de contestar. El precio todavía no va.
+### Etapa 2: calificación
+> Perfecto, gracias. Dos preguntas rápidas para recomendarte bien: ¿[pregunta de necesidad]? y ¿[pregunta de tiempo o presupuesto]?
+Si no sabes qué preguntar, aquí tienes una base: [las 5 preguntas clave para nuevos clientes](5-preguntas-clave-nuevos-clientes.html). Elige las dos o tres que más filtran en tu negocio.
+### Etapa 3: propuesta
+> Con lo que me cuentas, te recomiendo [opción]. Incluye [beneficio 1], [beneficio 2] y [beneficio 3]. La inversión es de [precio]. ¿Prefieres que te lo explique en una llamada corta o te mando el detalle por aquí?
+Una sola recomendación, no un menú de seis opciones. Y siempre termina con una pregunta que decide el siguiente paso.
+### Etapa 4: seguimiento
+Seguimiento 1, al día siguiente:
+> [Nombre], te comparto [dato, caso genérico o respuesta a la duda más común] porque es lo que más nos preguntan antes de decidir. ¿Te quedó alguna duda de la propuesta?
+Seguimiento 2, unos días después:
+> ¿Sigue en pie lo de [objetivo del cliente]? Si cambió la prioridad, dímelo con confianza y no te escribo más por ahora.
+Seguimiento de cierre de ciclo:
+> Cierro tu solicitud para no llenarte de mensajes. Si más adelante quieres retomarlo, escríbeme aquí y lo vemos desde donde lo dejamos.
+Este último mensaje suele reactivar conversaciones. Al quitar la presión, el prospecto contesta con honestidad.
+### Objeciones frecuentes
+"Está caro":
+> Te entiendo. ¿Lo comparas con otra opción o es un tema de presupuesto este mes? Te pregunto porque tengo [alternativa más corta / pago en partes] y quiero recomendarte lo que sí te sirva.
+"Lo voy a pensar":
+> Claro. Para ayudarte a decidir: ¿qué es lo que más te hace dudar, el precio, el tiempo o si es la opción correcta para ti?
+### Etapa 5: cierre
+> Excelente. Para apartar tu [cita / fecha / lugar] solo necesito [anticipo / datos]. Te mando el enlace de pago, ¿a nombre de quién lo hago?
+### Etapa 6: posventa
+> [Nombre], gracias por confiar en [negocio]. Si te gustó el resultado, ¿nos ayudas con una reseña en Google? Te dejo el enlace: [enlace]. Nos ayuda muchísimo.
+Una sola petición por mensaje. La recomendación o la recompra van en otro momento. Para eso te sirve esta guía: [cómo retener clientes](como-retener-clientes.html).
+## ¿Cómo vender por WhatsApp sin parecer robot ni insistente?
+El guion falla cuando se nota. Estas reglas evitan que pase:
+- **Mensajes cortos.** Cuatro líneas como máximo. En el celular, un bloque largo no se lee.
+- **Una pregunta por mensaje.** Si haces tres, te contestan una.
+- **Usa el nombre y lo que te dijo.** Repetir un detalle de su respuesta es lo que hace que no suene a plantilla.
+- **Audios solo si el cliente los manda primero.** Y que sean breves.
+- **Nada de "¿pudiste verlo?".** No aporta nada. Cada seguimiento lleva algo útil.
+- **Horario razonable.** Escribir de noche a un prospecto nuevo resta más de lo que suma.
+Sin ventas no hay negocio, y en WhatsApp una venta se pierde por un mensaje torpe tan rápido como por un mal precio.
+## Cómo adaptar el guion a tu rubro
+La estructura es la misma. Cambian las preguntas de calificación y el cierre.
+- **Clínicas y consultorios:** califica por motivo de consulta y urgencia. El cierre es agendar, no "pensarlo". Ejemplo: una clínica dental en Celaya cierra con "¿te queda mejor martes en la mañana o jueves en la tarde?".
+- **Inmobiliarias:** califica por zona, presupuesto y forma de pago (contado o crédito) antes de mandar fichas. El cierre es una visita con fecha.
+- **Despachos de abogados y contadores:** usa el "usted" y califica por tipo de caso. El cierre es una primera consulta, con o sin costo según tu política.
+- **Agencias de viajes y hoteles:** califica por fechas, número de personas y presupuesto. El seguimiento puede apoyarse en temporadas y disponibilidad real, nunca en urgencias inventadas.
+- **Bodas y eventos:** la primera pregunta siempre es la fecha. Si no está disponible, lo demás sobra.
+- **Ecommerce:** el guion es más corto. Resuelve la duda, manda el enlace directo al producto y recupera carritos con un mensaje útil, no con presión.
+## Plantillas de WhatsApp Business: ¿app, API o CRM?
+Dónde guardas tus plantillas importa tanto como lo que dicen.
+!tabla Opción|Para quién|Lo que te da|Lo que te limita||App WhatsApp Business|Negocios con una o dos personas atendiendo|Respuestas rápidas, etiquetas, mensajes de bienvenida y ausencia, catálogo|Poca medición, difícil de usar en equipo||API de WhatsApp Business conectada a un CRM|Equipos de ventas con varios vendedores|Conversaciones asignadas, etapas visibles, historial, automatizaciones|Costo por mensaje según las reglas de Meta [VERIFICAR: tarifas vigentes en la página oficial de Meta para tu país]
+En la app, carga cada mensaje del guion como respuesta rápida y usa etiquetas con el nombre de cada etapa. Ya con eso ganas orden.
+Con la API hay reglas claras. Para escribirle a un prospecto que no te ha escrito recientemente, Meta pide usar plantillas aprobadas previamente y contar con su consentimiento [VERIFICAR: reglas vigentes de Meta sobre plantillas, categorías y ventana de atención en 2026]. Por eso el seguimiento de cierre de ciclo conviene enviarlo mientras la conversación sigue abierta.
+Si estás evaluando un CRM, revisa primero [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html) para que la decisión dependa de números y no de una demo bonita.
+## Cómo poner tu guion en marcha esta semana
+1. **Exporta o lee 30 conversaciones recientes**, ganadas y perdidas. Ahí está tu mejor material.
+1. **Marca en qué etapa se cayó cada una.** Casi siempre verás un patrón: precio sin contexto, falta de seguimiento o respuestas tardías.
+1. **Escribe un mensaje por etapa** con las plantillas de arriba, en tu tono y con un máximo de cuatro líneas.
+1. **Cárgalos** como respuestas rápidas en la app o como plantillas en tu CRM.
+1. **Crea etiquetas o etapas** con los mismos nombres del guion, para que todo el equipo hable igual.
+1. **Define quién es dueño de cada conversación.** Un chat sin dueño es un chat perdido.
+1. **Mide durante dos semanas** y corrige solo el mensaje de la etapa donde más se pierde.
+## Cómo lo hago yo en Scala
+Yo no escribo un guion sin leer antes conversaciones reales. Me siento con el equipo, abrimos WhatsApp y revisamos qué se dijo en las ventas ganadas y qué se dijo en las perdidas. El guion sale de ahí, no de una plantilla de internet.
+Los errores que más veo en las cuentas que reviso:
+- El precio va en el primer mensaje, sin una sola pregunta.
+- Se manda un PDF de diez páginas en lugar de una recomendación.
+- Todo pasa por el WhatsApp personal del dueño, y cuando él no contesta, nadie contesta.
+- El seguimiento se queda en un "¿pudiste verlo?" y luego silencio.
+- Los anuncios funcionan, pero nadie conecta lo que se gasta con lo que se cierra en el chat.
+Mido cuatro cosas: tiempo de primera respuesta, porcentaje de prospectos que llegan a recibir una propuesta, porcentaje de propuestas que se cierran y costo por cliente. Ese último lo cruzo con la inversión en anuncios para saber si la publicidad es rentable. Aquí lo explico: [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+Un negocio es una orquesta. Los anuncios, el WhatsApp, el CRM y el equipo tienen que tocar la misma partitura, y el guion es esa partitura. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Si quieres ver cómo trabajo esta parte, está en [consultoría de ventas](consultoria-de-ventas.html).
+## ¿Quieres que revisemos tus conversaciones?
+Si tus anuncios traen prospectos pero WhatsApp no los convierte, el problema suele estar en dos o tres mensajes concretos. Puedes [pedirme un diagnóstico](contacto.html): revisamos tus conversaciones reales y te digo en qué etapa estás perdiendo ventas y qué cambiaría primero.
+## Preguntas frecuentes
+### ¿Qué hago si el prospecto me pide el precio en el primer mensaje?
+Dale un rango o un "desde" y haz enseguida una pregunta de calificación. Por ejemplo: "Va desde [precio], depende de [variable]. ¿Me dices [pregunta] para darte el precio exacto?". Así respondes sin esquivar y la conversación sigue.
+### ¿Puedo mandar promociones masivas por WhatsApp?
+Solo a personas que aceptaron recibirlas y, si usas la API, con plantillas aprobadas por Meta. Los envíos masivos sin consentimiento desde la app pueden provocar bloqueos del número [VERIFICAR: políticas vigentes de WhatsApp Business sobre mensajes masivos].
+### ¿Un chatbot puede llevar este guion?
+Puede encargarse del primer contacto y de la calificación, sobre todo fuera de horario. La propuesta y las objeciones conviene dejarlas en manos de una persona, al menos al principio. Aquí explico cómo montarlo: [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+### ¿Cada cuánto conviene actualizar el guion?
+Revísalo cada dos semanas al inicio y después una vez al mes. Cambia un mensaje a la vez. Si cambias todo junto, no sabrás qué funcionó.

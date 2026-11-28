@@ -1,0 +1,92 @@
+TITULO: KPIs de marketing: los que debes revisar cada semana
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Los KPIs de marketing que todo dueño de negocio debe revisar cada semana: fórmulas, frecuencia y un tablero de ROI listo para usar. Arma el tuyo hoy.
+RESP: Los KPIs de marketing que un dueño debe revisar cada semana son pocos: inversión, prospectos, costo por prospecto, tasa de cierre, ventas atribuidas, costo de adquisición (CAC), ticket promedio y retorno sobre la inversión publicitaria (ROAS). Con esos ocho números, en un tablero de quince minutos, sabes si tu marketing vende o solo gasta.
+ALT: Pantalla con indicadores de ventas y gráficas de conversión
+FOTO: blog-automatizacion-de-ventas-con-ia-y-crm.jpg
+---
+Cada mes pagas publicidad, una agencia o un equipo interno, y cada mes recibes un reporte lleno de gráficas: alcance, impresiones, clics, seguidores nuevos. Lo lees, asientes y cierras el archivo con la misma duda: ¿esto me está dejando dinero o no? El problema no es la falta de datos. Es que nadie eligió los **KPIs de marketing** correctos para quien firma los cheques.
+Un dueño de negocio no necesita cuarenta métricas. Necesita ocho o diez números que respondan tres preguntas: cuánto estoy invirtiendo, cuántos clientes me trae esa inversión y cuánto me queda después de pagarla. Todo lo demás es información de apoyo para el equipo operativo.
+Al terminar de leer vas a saber qué indicadores revisar cada semana, cuáles cada mes, cómo se calcula cada uno y cómo armar un tablero de ROI que puedas revisar en quince minutos los lunes.
+## ¿Qué son los KPIs de marketing y en qué se diferencian de una métrica?
+Una métrica es cualquier cosa que se puede contar: visitas, me gusta, correos abiertos. Un KPI (indicador clave de desempeño) es una métrica que elegiste porque está conectada directamente con un objetivo de negocio y porque, si cambia, tú tomas una decisión.
+La prueba es sencilla. Pregúntate: "Si este número sube o baja un 30 %, ¿hago algo distinto?". Si la respuesta es no, es una métrica, no un KPI.
+Ejemplo: el número de seguidores en Instagram de una inmobiliaria es una métrica. El número de citas para visitar un inmueble que salieron de Instagram esta semana es un KPI, porque si cae, revisas anuncios, mensajes y tiempos de respuesta ese mismo día.
+Sin ventas no hay negocio. Por eso todos los indicadores de marketing que vale la pena seguir terminan, tarde o temprano, en una venta cobrada.
+## Tu tablero de ROI: indicador, fórmula y frecuencia
+Este es el tablero que te recomiendo tener. No hace falta que lo armes completo desde el primer día: empieza por los semanales y agrega los mensuales cuando tus datos estén limpios.
+!tabla Indicador|Fórmula|Frecuencia|Qué te dice||Inversión en marketing|Suma de anuncios + agencia/equipo + herramientas del periodo|Semanal|Cuánto estás poniendo||Prospectos (leads)|Número de contactos nuevos con datos completos|Semanal|Si el anuncio genera interés real||Costo por prospecto (CPL)|Inversión en anuncios ÷ prospectos|Semanal|Qué tan caro te sale cada contacto||Tiempo de primera respuesta|Promedio de minutos entre que llega el prospecto y alguien le contesta|Semanal|Si tu equipo está desperdiciando prospectos||Tasa de agendamiento|Citas o reuniones agendadas ÷ prospectos × 100|Semanal|Si el primer contacto funciona||Tasa de cierre|Clientes nuevos ÷ prospectos × 100|Semanal|Si tu proceso de ventas convierte||Ventas atribuidas a marketing|Suma de ventas cobradas de clientes que llegaron por marketing|Semanal|El dinero que de verdad entró||Costo de adquisición (CAC)|Inversión total en marketing y ventas ÷ clientes nuevos|Semanal y mensual|Cuánto te cuesta conseguir un cliente||Ticket promedio|Ventas ÷ número de ventas|Semanal|Cuánto deja cada venta||ROAS|Ventas atribuidas ÷ inversión en anuncios|Semanal|Cuántos pesos regresan por cada peso en anuncios||ROI de marketing|(Utilidad bruta atribuida − inversión total en marketing) ÷ inversión total en marketing × 100|Mensual|Si el marketing deja ganancia después de costos||Valor de vida del cliente (LTV)|Ticket promedio × compras por año × años que se queda × margen|Trimestral|Cuánto vale un cliente a largo plazo||Relación LTV/CAC|LTV ÷ CAC|Trimestral|Si puedes darte el lujo de invertir más para crecer||Tasa de recompra|Clientes que vuelven a comprar ÷ clientes totales del periodo × 100|Mensual|Si estás reteniendo o solo reponiendo
+Dos aclaraciones que evitan malas decisiones:
+- **ROAS no es lo mismo que ROI.** El ROAS compara ventas contra lo que pagaste en anuncios, sin restar el costo de lo que vendes. Puedes tener un ROAS que se ve bien y aun así perder dinero si tu margen es bajo. El ROI sí resta costos.
+- **CAC no es lo mismo que costo por prospecto.** Un prospecto barato que nunca compra sale carísimo. Lo que importa es cuánto pagas por cliente que paga.
+### Un ejemplo con números (ilustrativos)
+Supongamos una clínica dental en Celaya. Las cifras son inventadas para explicar el cálculo, no son un promedio del sector:
+- Inversión en anuncios de la semana: 10.000 MXN
+- Prospectos: 80 → costo por prospecto de 125 MXN
+- Citas agendadas: 40 → tasa de agendamiento del 50 %
+- Pacientes que iniciaron tratamiento: 12 → tasa de cierre del 15 %
+- CAC (solo anuncios): 10.000 ÷ 12 = 833 MXN por paciente
+- Ticket promedio: 6.000 MXN → ventas atribuidas de 72.000 MXN
+- ROAS: 72.000 ÷ 10.000 = 7,2
+Ahora la pregunta que hace el dueño: ¿es bueno? Depende del margen del tratamiento y de cuánto cuesta atenderlo. Eso es justo lo que el tablero te obliga a revisar. Si quieres el cálculo completo del punto de equilibrio, lo explico en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## ¿Cuánto debería costarme conseguir un cliente?
+Es la pregunta que más me hacen y no tiene una cifra universal. Cualquiera que te dé un "CAC ideal" sin conocer tu margen te está adivinando.
+La regla práctica es esta: **tu CAC tiene que ser menor que la utilidad bruta que te deja ese cliente**, ya sea en la primera venta o a lo largo de la relación. Para saber cuál de las dos usar, mira tu modelo:
+!tabla Tipo de negocio|Con qué comparar el CAC|Por qué||Venta única (inmueble, boda, viaje de grupo)|Utilidad de la primera venta|Es probable que el cliente no vuelva pronto||Servicio recurrente (despacho contable, clínica con tratamientos largos)|LTV con margen|El cliente paga durante meses o años||Ecommerce con recompra|Utilidad de la primera compra + recompras esperadas|Depende de qué tanto regresa el cliente
+Si tu CAC supera la utilidad de la primera venta, no necesariamente estás mal, pero entonces dependes de que el cliente vuelva. Ahí la tasa de recompra deja de ser un dato bonito y se vuelve vital. Te dejo más ideas en [cómo retener clientes](como-retener-clientes.html).
+## Las métricas que se ven bien y no pagan la nómina
+No digo que no sirvan. Digo que no van en el tablero del dueño. Sirven para que quien opera las campañas ajuste, pero no te dicen si ganas dinero:
+- **Alcance e impresiones.** Cuánta gente vio algo. Nada sobre si compró.
+- **Me gusta y seguidores.** Útiles para la reputación, poco conectados con la caja.
+- **CTR (porcentaje de clics) aislado.** Un anuncio con muchos clics puede traer curiosos que nunca compran.
+- **Tráfico web total.** Mil visitas que rebotan valen menos que veinte que llenan un formulario.
+- **"Conversiones" sin definir.** Si tu reporte dice "120 conversiones", pregunta qué cuenta como conversión. A veces es un clic en el botón de WhatsApp, no una venta.
+Cuando una agencia te reporta solo estas métricas, no es mala fe necesariamente; muchas veces nadie conectó los anuncios con el CRM. Para saber qué pedir, revisa [cómo evaluar agencias de Google Ads](evaluar-agencias-google-ads.html).
+## ¿Qué KPIs de marketing debo seguir según mi rubro?
+Los indicadores del tablero aplican a todos. Lo que cambia es el KPI "estrella", el que más mueve el resultado en tu tipo de negocio.
+### Clínicas y consultorios
+Tasa de asistencia a la primera cita y tasa de aceptación del plan de tratamiento. Un paciente que agenda y no llega es inversión perdida. Si trabajas en salud, en [marketing médico](marketing-medico.html) y en [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html) bajo esto a números.
+### Inmobiliarias
+Visitas a inmuebles por cada prospecto y tiempo de respuesta. El ciclo es largo, así que mide también cuántos prospectos de hace 60 o 90 días siguen activos en tu CRM.
+### Despachos de abogados y contadores
+Tasa de conversión de la primera consulta a contrato y LTV. Un cliente contable mensual puede justificar un CAC alto si se queda años.
+### Agencias de viajes y hoteles
+Reservas confirmadas, ticket promedio por reserva y estacionalidad. Compara semanas contra la misma semana del año anterior, no contra la semana pasada.
+### Bodas y eventos
+Tasa de cierre después de la cotización y tiempo entre primer contacto y anticipo. Muchos prospectos se enfrían esperando el presupuesto.
+### Ecommerce
+Tasa de conversión de la tienda, ticket promedio, ROAS por campaña y tasa de recompra a 90 días.
+## Cómo armar tu tablero de marketing en cinco pasos
+1. **Define qué es un cliente nuevo y qué es una venta.** Parece obvio y no lo es. ¿Cuenta el anticipo o solo la venta liquidada? Escríbelo y que todo el equipo use la misma definición.
+1. **Conecta el origen de cada prospecto.** Cada contacto debe tener registrado de dónde llegó: Google Ads, Meta Ads, orgánico, recomendación. Sin esto, el ROAS es una suposición. Un CRM resuelve la mayor parte; revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html) para dimensionarlo.
+1. **Elige una sola fuente de verdad para las ventas.** Las ventas salen del CRM o del sistema de facturación, no de la plataforma de anuncios. Meta y Google reportan sus propias conversiones con sus propias reglas de atribución.
+1. **Arma la hoja con los ocho KPIs semanales primero.** Una hoja de cálculo bien hecha alcanza para empezar. Cuando los datos estén limpios, la pasas a un tablero visual.
+1. **Agenda la revisión.** Quince minutos cada lunes, siempre a la misma hora, con quien opera marketing y quien opera ventas en la misma llamada. Si un número se movió más de lo normal, se sale de la reunión con una acción y un responsable.
+Si quieres entender cómo se conectan esos números con cada etapa por la que pasa un cliente, te recomiendo [embudo de ventas](embudo-de-ventas.html).
+## Cómo lo hago yo en Scala
+En las cuentas que manejo, el tablero es lo primero que armo, antes de tocar un solo anuncio. Si no sé cuánto cuesta hoy un cliente, no tengo contra qué comparar lo que mejore.
+**Mi proceso:**
+- Reviso cómo se registra hoy un prospecto: formulario, WhatsApp, llamada. Casi siempre hay una fuga.
+- Configuro el embudo en Kommo (soy partner) para que cada prospecto lleve su origen y su etapa.
+- Cruzo la inversión de Google Ads y Meta Ads con las ventas cobradas, no con las "conversiones" de la plataforma.
+- Cada lunes reviso el tablero con el dueño. Cada mes, el ROI completo con los costos reales.
+**Los errores que más veo:**
+- Medir el éxito por costo por prospecto y bajar presupuesto justo en la campaña que traía los mejores clientes.
+- Tiempo de respuesta de horas en negocios donde el cliente cotiza con tres opciones el mismo día.
+- Nadie registra el origen de las ventas por recomendación, así que el marketing parece peor de lo que es.
+- Un reporte de 20 páginas que nadie abre.
+Cuando una pieza desafina, el tablero me dice cuál es: el anuncio, la atención o el cierre. Así dirijo la orquesta completa y no solo la sección de publicidad. También uso IA para revisar las conversaciones de ventas y detectar por qué se caen los cierres; lo cuento en [analizar ventas con IA](analizar-ventas-con-ia.html).
+## ¿Quieres saber cuánto te cuesta hoy un cliente?
+Si al leer esto te diste cuenta de que no sabes tu CAC ni tu ROAS real, es el mejor punto para empezar. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Puedes [pedirme un diagnóstico](contacto.html) o ver cómo trabajo en [consultoría de ventas](consultoria-de-ventas.html).
+## Preguntas frecuentes
+### ¿Qué herramienta uso para mi tablero de marketing?
+Para empezar, una hoja de cálculo compartida basta. Cuando ya registras bien el origen de cada cliente, puedes pasar a un tablero visual conectado a tu CRM y a tus cuentas de anuncios. La herramienta importa menos que la disciplina de llenarla y revisarla.
+**Vendo casi todo por WhatsApp. ¿Cómo sé de dónde llegó cada cliente?**
+Pregúntalo en el primer mensaje y regístralo en el CRM, o usa enlaces y mensajes prellenados distintos para cada campaña. Integrar WhatsApp con el CRM reduce mucho el trabajo manual; lo explico en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+### ¿Cada cuánto debo cambiar los KPIs que reviso?
+Los indicadores base casi no cambian. Lo que ajustas son las metas: revísalas cada trimestre o cuando cambie algo grande, como un nuevo servicio, un aumento de precio o un canal nuevo.
+### ¿Tiene sentido medir todo esto si invierto poco en publicidad?
+Sí, y con más razón. Con presupuesto chico, cada peso mal asignado pesa más. Ocho números en una hoja te protegen de seguir pagando lo que no vende.
+### ¿Quién debe llenar el tablero?
+Marketing llena inversión y prospectos; ventas llena citas, cierres y montos cobrados. Si una sola persona llena todo de memoria el lunes en la mañana, los datos no van a ser confiables.

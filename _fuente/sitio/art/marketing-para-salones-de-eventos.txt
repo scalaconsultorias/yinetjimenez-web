@@ -1,0 +1,98 @@
+TITULO: Marketing para salones de eventos: llena tu calendario
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Marketing para salones de eventos: cómo conseguir clientes, qué publicidad funciona y cómo medir cada reservación. Pide tu diagnóstico y llena fechas.
+RESP: El marketing para salones de eventos funciona cuando combinas tres piezas: Google Ads y perfil de Google para captar a quien ya busca fecha, Meta Ads para mostrar el lugar a parejas y empresas, y un CRM que responda en minutos y dé seguimiento hasta la visita. Mide costo por visita agendada y por contrato firmado.
+ALT: Pareja de novios bailando en la pista de un salón de eventos decorado con flores y candelabros
+FOTO: drp-boda-fiesta.jpg
+---
+Tienes un lugar bonito, buenas reseñas y clientes que salen felices. Aun así, abres el calendario y ves sábados vacíos dentro de tres meses, viernes que nadie pide y entre semana un desierto. El problema casi nunca es el salón. El problema es que el **marketing para salones de eventos** suele quedarse en "subir fotos a Instagram y esperar".
+Lo veo seguido en el Bajío y fuera de él: llegan mensajes, alguien contesta cuando puede, se manda un PDF con paquetes y la conversación muere. El interesado no desaparece porque no le gustó tu lugar. Se fue con quien le respondió primero y lo invitó a conocer el salón.
+En este artículo vas a ver qué canales traen clientes para cada tipo de evento, qué tiene que pasar entre el primer mensaje y la firma, y cómo calcular si tu publicidad para eventos de verdad deja dinero. Esto aplica igual si tienes salón, jardín, hacienda o si organizas eventos sin un espacio propio.
+## ¿Por qué un salón con buenas reseñas tiene fechas vacías?
+Porque las reseñas convencen a quien ya te encontró, pero no hacen que te encuentren. Y porque entre "me interesa" y "firmo" hay varios pasos donde se pierde gente.
+Estas son las fugas que más encuentro cuando reviso un salón:
+- **Nadie te ve cuando buscan.** El perfil de Google está incompleto, sin fotos recientes ni horarios de atención para visitas.
+- **Respondes tarde.** El mensaje entra un domingo a las 10 de la noche y lo contestas el martes.
+- **Mandas precio antes que experiencia.** Un PDF con paquetes, sin invitación a conocer el lugar, convierte tu salón en una comparación de precios.
+- **No hay seguimiento.** Si la persona no contesta, nadie vuelve a escribirle.
+- **No sabes de dónde vienen tus contratos.** Sin ese dato, no sabes qué canal pagar y cuál cortar.
+Cada fuga se arregla con una pieza distinta. Ese es el trabajo.
+## ¿Cómo conseguir clientes para un salón de eventos?
+Combinando canales que atrapan a la gente en momentos distintos: cuando ya busca fecha, cuando apenas está soñando el evento y cuando pregunta a alguien de confianza. Esta tabla te ayuda a decidir dónde poner tu tiempo y tu dinero.
+!tabla Canal|Qué cliente trae|Para qué eventos rinde más|Qué medir||Perfil de Empresa en Google|Quien busca "salón de eventos cerca de mí"|Todos|Llamadas, clics a WhatsApp, solicitudes de ruta||Google Ads (búsqueda)|Intención alta, ya tiene fecha aproximada|Corporativos, XV años, bodas con fecha|Costo por visita agendada||Meta Ads (Instagram y Facebook)|Gente que todavía no busca, pero se enamora del lugar|Bodas, XV años, infantiles|Costo por conversación calificada||Alianzas (wedding planners, fotógrafos, banquetes)|Referidos que llegan con confianza|Bodas y eventos sociales grandes|Contratos por aliado||Clientes anteriores|El cliente más barato que vas a conseguir|Corporativos que repiten, familias|Recompra y referidos
+Si todavía no tienes bien montado tu perfil, empieza por ahí: [cómo publicar tu negocio en Google](como-publicar-mi-negocio-en-google.html). Es gratis y es lo primero que ve quien busca un lugar en tu ciudad.
+## Publicidad para eventos: qué funciona según el tipo de evento
+No es lo mismo vender una boda que una posada de empresa. Cambia quién decide, cuánto tarda en decidir y dónde busca.
+### Bodas
+Deciden dos personas (y muchas veces sus familias). Buscan inspiración mucho antes de buscar proveedor. Aquí Meta Ads es fuerte: videos del lugar montado, recorridos cortos y fotos reales de eventos. Google Ads entra después, cuando la pareja ya busca "jardín para boda en Querétaro" o "hacienda para boda cerca de San Miguel de Allende".
+### XV años e infantiles
+Decide la mamá o el papá, casi siempre por WhatsApp y comparando varias opciones en pocos días. Funciona un anuncio con capacidad, ubicación y un "paquetes desde" claro, que lleve directo a WhatsApp.
+### Eventos corporativos
+Decide alguien de recursos humanos o de dirección, con fecha fija y presupuesto aprobado. Buscan en Google con términos muy concretos: "salón para posada de empresa", "espacio para conferencia 150 personas". Aquí la búsqueda pagada suele rendir mejor que las redes. Si quieres entender cómo se estructura bien una cuenta, aquí te explico [cómo trabajo como experta en Google Ads](experta-google-ads.html).
+### Si organizas eventos sin salón propio
+Tu producto eres tú y tu criterio. Tu marketing vive de portafolio, testimonios con permiso y alianzas con salones. Los anuncios deben mostrar eventos resueltos, no listas de servicios.
+Un recurso que pocos salones aprovechan: el [retargeting en Meta](retargeting-en-meta.html). Quien vio tu video completo o visitó tu página y no escribió todavía está pensando. Mostrarle un recorrido del salón o testimonios en las siguientes semanas cuesta poco y recupera interesados.
+## Marketing para bodas: un ciclo largo que se gana con seguimiento
+El marketing para bodas tiene una particularidad: la pareja suele empezar a buscar con muchos meses de anticipación, visita varios lugares y decide en conjunto. Eso significa que el primer mensaje casi nunca es el momento de la venta.
+Lo que gana bodas no es el anuncio más bonito. Es el seguimiento más ordenado:
+- Preguntas clave desde el primer contacto: fecha tentativa, número de invitados, presupuesto aproximado y quién más decide.
+- Una invitación concreta a visitar el lugar, con dos opciones de horario.
+- Un recordatorio el día anterior a la visita.
+- Un mensaje después de la visita con fotos del montaje que les gustó.
+- Seguimiento con fecha en el calendario, no "cuando me acuerde".
+Si te preguntas qué preguntar exactamente, te sirve este artículo sobre [las 5 preguntas clave para nuevos clientes](5-preguntas-clave-nuevos-clientes.html).
+## Lo que debe tener tu página para que agenden una visita
+Muchos salones mandan el tráfico de sus anuncios al perfil de Instagram. Funciona a medias. Una landing page bien hecha te deja medir cada solicitud y filtra mejor a los interesados. Lo mínimo:
+- **Fotos y video reales**, del salón montado y vacío, de día y de noche.
+- **Capacidad** por tipo de montaje (banquete, auditorio, cóctel).
+- **Paquetes con precio "desde"** para que no te escriban personas fuera de tu rango.
+- **Ubicación, estacionamiento y accesos**, que son preguntas que vas a recibir de todos modos.
+- **Botón a WhatsApp** y formulario corto que pida fecha y número de invitados.
+- **Testimonios** de clientes, siempre con su permiso.
+Si quieres ver qué incluye una página de este tipo y su inversión, revisa [cuánto cuesta una página web](cuanto-cuesta-una-pagina-web.html) o mi servicio de [páginas web y landing pages](paginas-web.html).
+## El embudo que convierte mensajes en contratos
+Aquí está la diferencia entre un salón que "recibe muchos mensajes" y uno que llena fechas. Este es el orden que uso:
+1. **Captar con intención.** Anuncios que pidan fecha y número de invitados desde el formulario o el primer mensaje.
+1. **Responder rápido.** Una respuesta inicial inmediata (puede ser automatizada) y una persona que tome la conversación en minutos, no en días.
+1. **Calificar.** ¿La fecha está libre? ¿El presupuesto entra en tus paquetes? ¿Cuántos invitados? Si no encaja, se lo dices con respeto y cierras.
+1. **Agendar la visita.** La visita es tu momento de venta. Ofrece horarios concretos.
+1. **Recibir bien.** Que quien atiende la visita conozca los paquetes, tenga la disponibilidad a la mano y pueda apartar fecha ahí mismo.
+1. **Dar seguimiento.** Mensajes programados con fecha, no al azar.
+1. **Cerrar con anticipo.** Contrato claro y anticipo para apartar la fecha.
+1. **Pedir reseña y referidos** después del evento.
+Todo esto vive en un CRM. Yo trabajo con Kommo porque conecta WhatsApp, Instagram y Facebook en un solo embudo y deja ver en qué etapa se queda cada interesado. Si quieres comparar opciones, aquí está [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html), y si quieres ver el modelo completo, lee sobre el [embudo de ventas](embudo-de-ventas.html).
+Para la respuesta inmediata fuera de horario, un [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html) puede contestar lo básico (capacidad, ubicación, disponibilidad general) y pasarle la conversación a tu equipo con los datos ya tomados.
+## ¿Cuánto invertir en publicidad para tu salón y cómo saber si es rentable?
+No hay una cifra correcta para todos. Depende de tu ciudad, de tu tipo de evento y del margen que te deja cada contrato. Para tener un punto de partida en costos de plataformas, revisa [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html) y [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+Lo que sí tienes que hacer es calcular hacia atrás, desde el contrato. Este es un **ejemplo con números redondos para ilustrar el cálculo**; no son promedios del mercado:
+!tabla Etapa|Ejemplo ilustrativo||Inversión mensual en anuncios|20,000 MXN||Conversaciones recibidas|160||Conversaciones calificadas (fecha, invitados, presupuesto)|80||Visitas agendadas y realizadas|20||Contratos firmados|5||Costo por visita|1,000 MXN||Costo por contrato|4,000 MXN
+Con estos datos te haces una sola pregunta: ¿el margen de un contrato cubre con holgura esos 4,000 pesos más tus costos? Si sí, tiene sentido invertir más. Si no, el problema puede estar en la publicidad, en la calificación o en la visita, y la tabla te dice dónde.
+Ojo con un detalle: si de 20 visitas cierras 5, mejorar la visita (recorrido, propuesta, rapidez para apartar fecha) puede bajar tu costo por contrato sin gastar un peso más en anuncios. Para hacer tu propio cálculo, te dejo [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Cómo lo hago yo en Scala
+Cuando entro a un salón de eventos, no empiezo por los anuncios. Empiezo por el calendario y las conversaciones de los últimos meses. Ahí está casi todo.
+**Mi proceso:**
+- Reviso qué fechas se venden solas y cuáles se quedan vacías. Las campañas se diseñan para llenar los huecos, no para seguir vendiendo los sábados de temporada alta que ya se venden.
+- Leo conversaciones reales de WhatsApp. En muchas cuentas encuentro que la mitad del problema no está en el anuncio, sino en la respuesta.
+- Monto el embudo en Kommo con etapas claras: nuevo, calificado, visita agendada, visitó, propuesta, anticipo, perdido (con motivo).
+- Separo campañas por tipo de evento. Mezclar bodas con corporativos en una misma campaña confunde a la plataforma y a ti.
+**Errores frecuentes que veo:**
+- Medir "mensajes" en lugar de visitas y contratos.
+- Mandar precio sin invitar a conocer el lugar.
+- No registrar por qué se pierde cada interesado.
+- Pagar anuncios para fechas que ya estaban llenas.
+**Qué mido cada semana:** costo por conversación calificada, costo por visita, porcentaje de visitas que firman, costo por contrato y fechas libres de los próximos meses.
+Un salón es una orquesta: anuncios, atención, visita y cierre tienen que sonar al mismo tiempo. Yo dirijo cada pieza contigo hasta que tu calendario se llena. Sin ventas no hay negocio.
+## ¿Quieres saber dónde se te están yendo las fechas?
+Si tienes un salón o organizas eventos y quieres ver con números dónde se pierden tus interesados, te hago un diagnóstico: reviso tus campañas, tus conversaciones y tu embudo, y te digo qué hacer primero. Puedes pedirlo en [contacto](contacto.html) o conocer mi trabajo en [consultoría de ventas](consultoria-de-ventas.html).
+## Preguntas frecuentes
+### ¿Conviene publicar precios en redes sociales?
+Publica un precio "desde" y lo que incluye el paquete base. Filtra a quien no está en tu rango y te ahorra conversaciones. El detalle y las opciones se explican en la visita. Si necesitas revisar tus paquetes, te sirve [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html).
+### ¿Sirven los influencers para promocionar un salón?
+Pueden servir para bodas y XV años si su público vive en tu zona y está en edad de organizar ese evento. Antes de hacer intercambios, deja todo por escrito: entregables, fechas y uso del contenido. Aquí te explico cómo armar un [contrato con influencers](contrato-con-influencers.html).
+### ¿En cuánto tiempo se ven resultados?
+Las conversaciones suelen empezar a llegar pronto una vez que la campaña está bien montada, pero los contratos dependen de tu ciclo de venta, que en bodas es largo. Yo no juzgo una campaña sin haber completado al menos un ciclo de seguimiento. No hay resultados garantizados; lo que sí hay es medición clara para decidir.
+### ¿Puedo dejar que la IA atienda todos los mensajes?
+Para lo básico, sí: disponibilidad general, capacidad, ubicación y toma de datos. La venta, la visita y la negociación necesitan a una persona. La IA te gana tiempo; tu equipo gana el contrato.
+### ¿Esto sirve si mi salón está fuera de una ciudad grande?
+Sí, y a veces mejor, porque hay menos competencia en los anuncios. Ajustas la zona geográfica de las campañas a donde viven tus clientes, no solo a donde está tu salón. Si estás en la región, revisa también [marketing digital en el Bajío](marketing-digital-bajio.html).

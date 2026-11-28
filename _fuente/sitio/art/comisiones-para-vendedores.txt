@@ -1,0 +1,100 @@
+TITULO: Comisiones para vendedores: 4 esquemas y cómo elegir el tuyo
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Comisiones para vendedores: compara 4 esquemas con números, sueldos reales en México 2026 y lo que dice la ley. Elige hoy el que te hace vender más.
+RESP: Hay cuatro esquemas de comisiones para vendedores: solo comisión, sueldo base más porcentaje, comisión escalonada por metas y comisión sobre margen. En México, el sueldo promedio publicado para un vendedor es de $10,671 al mes (Indeed, 2026). Para la mayoría de las pymes, una base cercana al mercado más una comisión escalonada funciona mejor.
+ALT: Dos personas estrechando la mano al cerrar un acuerdo en una oficina
+FOTO: blog-proceso-de-ventas.jpg
+---
+Contrataste a un vendedor y le prometiste "buenas comisiones para vendedores". A los tres meses pasa una de dos cosas: o gana más que tú porque vende con descuento, o se va porque con lo que le pagas no llega a fin de mes. En los dos casos el problema no es la persona. Es el esquema.
+Cómo pagar a un vendedor es una decisión financiera, no un detalle de recursos humanos. El esquema de comisiones decide qué clientes busca tu equipo, cuánto descuento da, si cobra o solo cierra, y cuánto te cuesta de verdad cada cliente nuevo.
+Al terminar vas a saber cuánto se le paga hoy a un vendedor en México, cuáles son los 4 esquemas que funcionan y cuánto ganaría tu vendedor con cada uno. También vas a saber qué dice la ley y cómo armar el tuyo en seis pasos.
+## ¿Cuánto gana un vendedor en México en 2026?
+Antes de hablar de porcentajes, mira contra quién compites cuando publicas una vacante:
+!tabla Fuente|Puesto|Sueldo mensual|Fecha del dato||Indeed México|Vendedor/a, promedio nacional|$10,671|Actualizado al 21/09/2026||Indeed México|Vendedor/a profesional|$13,877|2026||Indeed México|Vendedor/a senior|$15,293|2026||Indeed México|Vendedor/a técnico/a|$13,626|Actualizado al 06/02/2026||Indeed México|Vendedor/a de mostrador|$8,753|Actualizado al 06/09/2026||Indeed México|Ventas, Ciudad de México|$11,339|Actualizado al 29/10/2026||Computrabajo|Vendedores/as|$8,334|Últimos 12 meses (2026)||CONASAMI|Salario mínimo general|$315.04 diarios|Vigente desde el 01/01/2026
+Dos aclaraciones para leer bien la tabla:
+- Indeed saca su promedio de más de 39 mil sueldos publicados en ofertas de empleo de los últimos 36 meses (Indeed México, 2026). Refleja lo que las empresas publican en sus vacantes, no necesariamente lo que el vendedor termina ganando con comisiones.
+- El salario mínimo general de 2026 es de $315.04 diarios y de $440.87 en la Zona Libre de la Frontera Norte, según el acuerdo de la CONASAMI del 3 de diciembre de 2025 (Littler, 2025). Por 30 días son unos $9,451 al mes. [VERIFICAR: salario mínimo 2027, que la CONASAMI suele anunciar en diciembre].
+Lo que me dicen estos números: el sueldo promedio publicado para un vendedor en México está apenas arriba del mínimo. Entre un vendedor promedio y uno senior hay unos $4,600 al mes de diferencia, según Indeed. Esa diferencia no la cierras con sueldo base. La cierras con un buen esquema de comisiones.
+## Los 4 esquemas de comisiones para vendedores
+### 1. Solo comisión (100 % variable)
+El vendedor cobra solo un porcentaje de lo que vende. Parece perfecto: si no vende, no te cuesta.
+- **Funciona cuando:** el ticket es alto, el ciclo de venta es corto y el vendedor consigue sus propios prospectos.
+- **Falla cuando:** tú pagas la publicidad que trae los prospectos, el ciclo es largo o necesitas que el vendedor dé seguimiento, capture en el CRM y cuide a los clientes actuales.
+- **Riesgo real:** mucha rotación y descuentos para cerrar a cualquier precio.
+### 2. Sueldo base + porcentaje fijo
+Un sueldo fijo cercano al mercado más el mismo porcentaje sobre toda la venta. Es el esquema más común y el más fácil de entender.
+- **Funciona cuando:** necesitas estabilidad, el vendedor atiende prospectos que tú generas y tiene tareas además de cerrar (seguimiento, cobranza, posventa).
+- **Falla cuando:** el porcentaje es tan bajo que le da lo mismo vender $100,000 que $300,000.
+### 3. Comisión escalonada por metas
+Base más una comisión que sube por tramos: poco o nada abajo de un piso, un porcentaje al llegar a la meta y uno mayor (acelerador) sobre lo que pase de la meta.
+- **Funciona cuando:** ya tienes datos para fijar una meta realista y quieres premiar al que de verdad empuja.
+- **Falla cuando:** la meta se inventa. Una meta imposible desmotiva más que no tener meta.
+### 4. Comisión sobre margen o utilidad
+El porcentaje se calcula sobre la ganancia bruta de la venta, no sobre el precio. Si el vendedor da descuento, su comisión baja en la misma proporción.
+- **Funciona cuando:** el vendedor puede negociar el precio o vende productos con márgenes muy distintos.
+- **Falla cuando:** el vendedor no puede ver el cálculo del margen o no confía en él. Si no es transparente, cada fin de mes hay pleito.
+## Cuánto gana tu vendedor en cada esquema (con números)
+Ejemplo ilustrativo, no son datos de mercado: un vendedor con meta mensual de $200,000 y un margen bruto del 30 %. Cada esquema está calibrado para que, al llegar a la meta, gane lo mismo: $16,000.
+- **Solo comisión:** 8 % de la venta.
+- **Base + fijo:** $10,000 de base + 3 % de la venta.
+- **Escalonada:** $10,000 de base. Abajo del 70 % de la meta no hay comisión. Al pasar el 70 %, 3 % de toda la venta. Sobre lo que pase de la meta, 5 % adicional.
+- **Sobre margen:** $10,000 de base + 10 % del margen bruto.
+!tabla Venta del mes|Solo comisión|Base + fijo|Escalonada|Sobre margen||$100,000 (mal mes)|$8,000|$13,000|$10,000|$13,000||$200,000 (meta)|$16,000|$16,000|$16,000|$16,000||$300,000 (gran mes)|$24,000|$19,000|$24,000|$19,000||$200,000 con 10 % de descuento ($180,000 cobrados)|$14,400|$15,400|$15,400|$14,000*
+\* Con 10 % de descuento sobre una venta de $200,000, el margen baja de $60,000 a $40,000. El vendedor pierde $2,000 de comisión y entiende de inmediato lo que le cuesta a la empresa regalar precio.
+Lo que muestra la tabla:
+- **Solo comisión** castiga los malos meses, y por eso la gente se va.
+- **Base + fijo** premia poco al que se esfuerza.
+- **Escalonada** empuja a pasar la meta.
+- **Sobre margen** es el único que le hace sentir el descuento al vendedor.
+## ¿Comisión sobre lo vendido o sobre lo cobrado?
+Esto dice la Ley Federal del Trabajo (artículos 286 a 288, consultados en vLex México):
+- La comisión puede calcularse sobre el valor de lo vendido, sobre el pago inicial, sobre los pagos periódicos o sobre una combinación de esas bases (art. 286).
+- Si pactas una comisión única, el derecho a cobrarla nace cuando se perfecciona la operación. Si pactas comisiones sobre pagos periódicos, nace cuando el cliente hace cada pago (art. 287).
+- Las comisiones ya generadas no se pueden retener ni descontar aunque después se cancele la operación (art. 288).
+En la práctica: si tu cliente cancela o no paga, después no puedes "quitarle" la comisión al vendedor. Por eso conviene pactar desde el contrato que la comisión se paga sobre lo que de verdad se cobró. Sobre todo en ventas a plazos, paquetes de tratamientos o anticipos de eventos. [VERIFICAR con tu abogado laboral: en qué momento se considera "perfeccionada" la operación en tu tipo de venta].
+## Lo que dice la ley: tu vendedor a comisión sí es tu trabajador
+Muchos dueños creen que un vendedor "solo a comisión" no es empleado. No es tan simple:
+- Según el artículo 285 de la Ley Federal del Trabajo, los vendedores, agentes de comercio e impulsores de ventas son trabajadores de la empresa cuando su actividad es permanente. Las excepciones: que no hagan el trabajo en persona o que solo participen en operaciones aisladas (vLex México).
+- Las comisiones son parte del salario ordinario del trabajador comisionista. Lo único que cambia es que el monto depende de sus resultados (IDC Online, 2024). Esto cuenta para vacaciones, aguinaldo y, si llega el caso, una liquidación.
+- El artículo 27 de la Ley del Seguro Social incluye las comisiones en el salario base de cotización. Traducido: las comisiones también pagan cuotas al IMSS y al Infonavit.
+- [VERIFICAR con tu abogado laboral: cómo garantizar el salario mínimo en los meses en que un vendedor solo a comisión no vende].
+Por eso el costo real de un vendedor no es "sueldo + comisión". Es sueldo + comisión + cuotas + prestaciones. Antes de fijar porcentajes, pídele a tu contador el costo total por cada $1,000 de comisión. [VERIFICAR con tu contador: retención de ISR sobre comisiones].
+## Cómo pagar a un vendedor: arma tu esquema de comisiones en 6 pasos
+1. **Calcula cuánto puedes pagar por cliente.** Tu costo real por cliente nuevo es publicidad más comisión más el costo del vendedor. Si un cliente te cuesta $1,500 en anuncios y $1,200 en comisión, tu costo por cliente es de $2,700. Si eso no cabe en tu margen, ningún esquema te va a salvar. Te lo explico a detalle en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+1. **Fija la meta con datos, no con deseos.** Prospectos al mes × tasa de cierre × ticket promedio. Si tu CRM no te da esos tres números, empieza por ahí. Si todavía no tienes uno, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+1. **Define la base con el mercado.** Usa la tabla de arriba como referencia para tu puesto y tu ciudad. Nunca pagues menos del mínimo legal.
+1. **Elige sobre qué se calcula la comisión.** Lo vendido, lo cobrado o el margen. Si vendes a plazos o con anticipos, lo cobrado. Si el vendedor negocia el precio, el margen.
+1. **Diseña los tramos.** Un piso (abajo de ahí no hay comisión), la meta y un acelerador. Evita los topes: si tu vendedor estrella vende el doble, quieres que lo vuelva a hacer.
+1. **Simula, escríbelo y pruébalo.** Prueba el esquema con tus últimos tres meses reales en una hoja de cálculo, ponlo por escrito en el contrato y revísalo cada trimestre. Nunca lo cambies a mitad de mes.
+## ¿Qué esquema de comisiones conviene según tu giro?
+- **Clínicas y consultorios:** base + porcentaje sobre tratamientos cobrados. Paga comisión por el paciente que llega a su cita y por el plan que se paga, no por la cita agendada.
+- **Inmobiliarias:** la comisión del asesor se calcula sobre lo que cobra la inmobiliaria, no sobre el valor del inmueble. Se paga cuando la inmobiliaria cobra.
+- **Despachos de abogados y contadores:** base + comisión por cada cliente nuevo con iguala, pagada sobre los primeros meses que de verdad se cobren.
+- **Agencias de viajes y hoteles:** comisión sobre margen. El mismo paquete puede dejarte márgenes muy distintos según la temporada y el proveedor.
+- **Bodas y eventos:** comisión en dos partes: una con el anticipo y otra cuando el cliente liquida el evento.
+- **Ecommerce:** si el vendedor atiende el chat o WhatsApp, base + escalonada sobre pedidos pagados. Define en el contrato qué pasa con las devoluciones y valídalo con tu abogado.
+## Cómo lo hago yo en Scala
+Una empresa es como una orquesta: si ventas toca con una partitura distinta a la de marketing y finanzas, suena mal aunque cada músico sea bueno. Por eso el esquema de comisiones es de lo primero que reviso.
+- **Separo de dónde viene el prospecto.** En las cuentas que manejo, el prospecto que llega por Google Ads o Meta Ads lleva un porcentaje menor que el que el vendedor consigue solo.
+- **Configuro la comisión dentro del CRM.** Trabajo con Kommo y cada negociación lleva su monto, su margen, si ya se cobró y quién la vendió. El cálculo sale solo y nadie discute a fin de mes.
+- **Mido cinco números por vendedor:** tasa de cierre, ticket promedio, descuento promedio, tiempo de primera respuesta y comisión como porcentaje de la venta.
+Los errores que más veo:
+- Pagar sobre lo vendido en negocios con muchas cancelaciones.
+- Usar el mismo porcentaje para productos con márgenes muy distintos.
+- Metas que el dueño pone "a ojo" y cambia cada mes.
+- No sumar la comisión al costo por cliente. Así la publicidad parece rentable y no lo es.
+Sin ventas no hay negocio. Pero tampoco hay negocio con ventas que no dejan margen.
+## ¿Quieres revisar el esquema de comisiones de tu equipo?
+Si tu equipo vende pero no sabes si las comisiones te están dejando ganancia, lo revisamos con tus números reales. No te dejo un informe: me siento contigo y dirijo cada pieza hasta que tu negocio vende. Conoce la [consultoría de ventas](consultoria-de-ventas.html) o [pide un diagnóstico](contacto.html).
+## Preguntas frecuentes
+### ¿Qué porcentaje de comisión le doy a un vendedor?
+No hay un porcentaje universal. Empieza por tu margen: decide cuánto de cada venta puedes dedicar a conseguir al cliente (publicidad + comisión) y repártelo. Un negocio con 60 % de margen aguanta comisiones que hunden a uno con 15 %.
+### ¿Puedo contratar a un vendedor freelance solo por comisión?
+Solo si de verdad participa en operaciones aisladas o no hace el trabajo en persona. Si vende para ti de forma permanente, la Ley Federal del Trabajo lo considera trabajador. Revísalo con tu abogado antes de firmar.
+### ¿Cada cuánto conviene pagar las comisiones?
+Una vez al mes, con fecha de corte fija y un reporte del CRM que el vendedor pueda revisar. Pagarlas cada trimestre desmotiva.
+### ¿Le pongo tope a las comisiones?
+En general, no. Un tope le dice a tu mejor vendedor que deje de vender a mitad de mes. Si te preocupa pagar de más, el problema está en el porcentaje o en la base de cálculo, no en el techo.
+### ¿Debo pagarle comisión a la recepcionista o al equipo de atención?
+Sí, si influye en que el cliente compre o regrese. Dale un bono pequeño ligado a algo que sí controla, como pacientes que llegan a su cita o clientes que regresan. Más ideas en [cómo retener clientes](como-retener-clientes.html).
