@@ -796,6 +796,25 @@ EXTRA += '''
 .x-c1.ph .bd{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
 @media (max-width:900px){.x-cs.k3,.x-cs.k2{grid-template-columns:minmax(0,1fr);width:min(520px,100%)}}
 '''
+# Marcas con nombre: captura de su web (pedido de Yinet). Clínicas: foto del rubro, sin logo ni nombre.
+CASO_WEB = {'plantas_g': ('caso-brote-web.jpg', 'Web de la tienda de plantas Brote', 'www.brote.uy'),
+            'viajes': ('caso-gallo-travel-web.jpg', 'Web de la agencia Gallo Travel', 'gallotravelagency.us')}
+CASO_MOCK = {'clinica_est': ('carillas dentales montevideo', 'Clínica estética dental · Montevideo', 'Carillas y diseño de sonrisa | Primera consulta de evaluación', 'Agenda tu evaluación. Tratamientos estéticos con plan a tu medida.')}
+EXTRA += '''
+.x-c1.ph figure.wb{aspect-ratio:auto;padding:0;display:block;background:#fff}
+.x-c1.ph figure.wb img{position:static;width:100%;height:auto;object-fit:cover;aspect-ratio:16/7;object-position:left top}
+.x-c1.ph figure.gm{aspect-ratio:auto;flex-direction:column;align-items:stretch;justify-content:center;gap:12px;padding:22px 18px;min-height:0;text-align:left}
+.x-c1.ph figure.gm .q{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--rule);border-radius:999px;padding:9px 14px;font-size:14px;box-shadow:0 8px 20px -14px rgba(20,17,15,.3)}
+.x-c1.ph figure.gm .q svg{width:16px;height:16px;color:#8a817a;flex:none}
+.x-c1.ph figure.gm .ad{background:#fff;border-radius:12px;padding:12px 14px;border:1px solid var(--rule)}
+.x-c1.ph figure.gm .ad small{display:block;font:400 11.5px 'Inter',sans-serif;letter-spacing:0;text-transform:none;color:#5a524c}.x-c1.ph figure.gm .ad small .sp{font-weight:700;color:#202124}
+.x-c1.ph figure.gm .ad strong{display:block;margin-top:4px;color:#1a4fbf;font:500 15px/1.3 "Inter",sans-serif}
+.x-c1.ph figure.gm .ad p{margin:4px 0 0;font-size:12.5px;line-height:1.4;color:#5a524c}
+.x-c1.ph .bar{display:flex;align-items:center;gap:5px;padding:8px 12px;border-bottom:1px solid var(--rule);background:#faf7f4}
+.x-c1.ph .bar i{width:7px;height:7px;border-radius:50%;background:#e2d8cf}
+.x-c1.ph .bar span{margin-left:8px;font:500 11px "JetBrains Mono",monospace;color:#8a817a}
+.x-c1.ph .bd a+a{margin-top:-4px}
+'''
 def e_casos(p, d):
     cards = ''
     for k in d['casos']:
@@ -803,7 +822,17 @@ def e_casos(p, d):
         lis = ''.join(f'<li>{x}</li>' for x in li)
         a = f'<a href="{url}" target="_blank" rel="noopener">Leer el caso completo →</a>' if url else ''
         f, alt = CASO_IMG[k]; w, h = _CD[f]
-        cards += f'<article class="x-c1 ph rv"><figure><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure><div class="bd"><small>{S(ic)}{rub}</small><b>{num}</b><h3>{t}</h3><ul>{lis}</ul>{a}</div></article>'
+        wb = CASO_WEB.get(k) if d.get('web') else None
+        if wb:
+            f, alt, dom = wb; w, h = _ImW.open(OUT + 'img/' + f).size
+            a += f'<a href="https://{dom}" target="_blank" rel="noopener">Ver {dom.replace("www.", "")} →</a>'
+            fig = f'<figure class="wb"><div class="bar"><i></i><i></i><i></i><span>{dom.replace("www.", "")}</span></div><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
+        else:
+            fig = f'<figure><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
+            if d.get('web') and k in CASO_MOCK:
+                q, u, ti, de = CASO_MOCK[k]
+                fig = f'<figure class="gm" aria-label="Ejemplo de anuncio de búsqueda en Google"><div class="q">{S("search")}<span>{q}</span></div><div class="ad"><small><span class="sp">Patrocinado</span> · {u}</small><strong>{ti}</strong><p>{de}</p></div></figure>'
+        cards += f'<article class="x-c1 ph rv">{fig}<div class="bd"><small>{S(ic)}{rub}</small><b>{num}</b><h3>{t}</h3><ul>{lis}</ul>{a}</div></article>'
     tit = d.get('casos_t', ('Casos reales.', 'Resultados medibles.'))
     n = len(d['casos'])
     return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs k{n}">{cards}</div><p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'
@@ -858,3 +887,113 @@ EXTRA += '''
 '''
 ESP['casotienda'] = e_casotienda
 DISENO['gestion-ecommerce']['orden'] = ['tienda', 'casotienda', 'incluye', 'pasos', 'casos', 'faq', 'cierre']
+
+# Carrusel de tiendas: ejemplos de rubros con lo que Google Ads puede lograr. Cifras solo del caso real (sin nombre).
+def e_carrusel(p, d):
+    real = ('cart', 'Tienda de plantas', '«plantas de interior»', '+60 % de conversiones desde Google Ads', '+20 % de ventas en Black Friday y Navidad')
+    ej = [('bag', 'Moda y accesorios', '«vestido midi negro»', 'Cada prenda en Shopping, con foto y precio.'),
+          ('spark', 'Cosmética y cuidado', '«sérum vitamina c»', 'Recompra con correos y remarketing.'),
+          ('target', 'Joyería y relojes', '«anillo de compromiso oro»', 'Picos de venta en fechas de regalo.'),
+          ('zap', 'Electrónica', '«auriculares inalámbricos»', 'Ventas de quien compara precios.'),
+          ('users', 'Mascotas', '«alimento para perro adulto»', 'Compras que se repiten cada mes.'),
+          ('layout', 'Hogar y decoración', '«lámpara de pie nórdica»', 'Tickets altos con búsquedas precisas.'),
+          ('trend', 'Deporte', '«zapatillas para correr mujer»', 'Temporadas medidas venta por venta.'),
+          ('clock', 'Café y gourmet', '«café de especialidad en grano»', 'Suscripciones y pedidos recurrentes.')]
+    def card(ic, t, q, r, r2=None, cls=''):
+        extra = f'<p>{S("trend")}{r2}</p>' if r2 else ''
+        tag = '<em>Resultado real · Montevideo</em>' if cls else '<em>Lo que se puede lograr</em>'
+        return f'<article class="{cls}"><i>{S(ic)}</i>{tag}<h3>{t}</h3><code>{q}</code><p>{S("trend")}{r}</p>{extra}</article>'
+    cards = card(*real[:4], r2=real[4], cls='on') + ''.join(card(*c) for c in ej)
+    return f'''<section class="scr light"><p class="eye rv">Ejemplos</p><h2 class="rv">Tiendas que venden<br><span class="gt">con Google Ads.</span></h2>
+<p class="sub rv">Lo que la gente escribe en Google y lo que una tienda puede lograr con eso.</p>
+<div class="x-car rv" aria-label="Ejemplos de tiendas"><div>{cards}{cards.replace('<article', '<article aria-hidden="true"')}</div></div>
+<p class="x-car-n rv">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'''
+
+EXTRA += '''
+.x-car{overflow:hidden;width:100%;margin:40px auto 0;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.x-car>div{display:flex;gap:16px;width:max-content;animation:car 60s linear infinite;padding:8px 0 14px}
+.x-car:hover>div{animation-play-state:paused}
+@keyframes car{to{transform:translateX(calc(-50% - 8px))}}
+.x-car article{flex:none;width:248px;background:#fff;border:1px solid var(--rule);border-radius:18px;padding:18px 18px 16px;text-align:left;box-shadow:0 18px 40px -30px rgba(20,17,15,.35);transition:transform .3s}
+.x-car article:hover{transform:translateY(-4px)}
+.x-car article>i{display:inline-flex;width:36px;height:36px;border-radius:50%;align-items:center;justify-content:center;background:rgba(180,100,60,.1);color:var(--acc2)}
+.x-car article>i svg{width:18px;height:18px}
+.x-car em{display:block;margin-top:12px;font:500 10.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;font-style:normal;color:var(--acc2)}
+.ap .x-car h3{font:600 18px/1.2 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:4px 0 10px}
+.x-car code{display:block;font:400 12.5px/1.3 "JetBrains Mono",monospace;color:#5a524c;background:#f6f1ec;border-radius:8px;padding:7px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.x-car p{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:14.5px;line-height:1.4}
+.x-car p svg{flex:none;width:16px;height:16px;margin-top:2px;color:var(--acc2)}
+.x-car article.on{background:var(--ink);color:#fff;border-color:transparent}
+.x-car article.on code{background:rgba(255,255,255,.1);color:#f1e6dd}
+.x-car article.on em,.x-car article.on p svg{color:#e7a67f}
+.x-car article.on>i{background:rgba(231,166,127,.18);color:#e7a67f}
+.x-car-n{margin:18px auto 0;font:500 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#8a817a;text-align:center}
+.x-car article p:last-child{margin-bottom:0}
+@media (prefers-reduced-motion:reduce){.x-car{overflow-x:auto}.x-car>div{animation:none}}
+@media (max-width:734px){.x-car article{width:228px}.x-car>div{animation-duration:48s}}
+'''
+ESP['carrusel'] = e_carrusel
+DISENO['gestion-ecommerce']['orden'] = ['tienda', 'casotienda', 'incluye', 'pasos', 'carrusel', 'faq', 'cierre']
+
+# ---- Experta en Meta Ads: portada con el Administrador de anuncios y casos en un solo bloque ----
+def _meta_hero():
+    camp = [('msg', 'Mensajes a WhatsApp', 'Consultas listas para comprar', 92),
+            ('users', 'Clientes potenciales', 'Formulario que filtra antes de llegar a ti', 74),
+            ('cart', 'Ventas en la web', 'Cada compra medida con el píxel', 86)]
+    rows = ''.join(f'<div class="mh-r" style="--d:{1.2 + i * .45}s"><i>{S(ic)}</i><div><b>{t}</b><small>{s}</small><span class="mh-b"><em style="--w:{w}%"></em></span></div><span class="mh-on">Activa</span></div>' for i, (ic, t, s, w) in enumerate(camp))
+    return f'''<div class="mh" aria-label="Ejemplo del Administrador de anuncios de Meta">
+<div class="mh-top"><span class="mh-lg">{S("mega")}Administrador de anuncios</span><span class="mh-ch"><i>Instagram</i><i>Facebook</i></span></div>
+<div class="mh-h"><span>Campaña</span><span>Estado</span></div>{rows}
+<div class="mh-t"><i>{S("msg")}</i><div><b>Nuevo mensaje de WhatsApp</b><small>Desde un anuncio de Instagram · hace 1 min</small></div></div></div>'''
+EXTRA += '''
+.mh{position:relative;width:100%;max-width:470px;justify-self:end;align-self:center;background:#fff;color:#1D1D1F;border-radius:24px;padding:18px 18px 22px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8);margin-bottom:60px;text-align:left}
+.mh-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid #EEE}
+.mh-lg{display:inline-flex;align-items:center;gap:8px;font:600 14px "Inter",sans-serif}.mh-lg svg{width:18px;height:18px;color:#0866FF}
+.mh-ch{display:flex;gap:6px}.mh-ch i{font:500 11px "Inter",sans-serif;font-style:normal;padding:4px 9px;border-radius:999px;background:#F0F2F5;color:#4B4F56}
+.mh-h{display:flex;justify-content:space-between;font:500 10.5px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8A8D91;padding:12px 4px 4px}
+.mh-r{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 4px;border-top:1px solid #F2F2F2;opacity:0;animation:gqr .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d)}
+.mh-r>i{width:36px;height:36px;border-radius:10px;background:#EEF3FF;color:#0866FF;display:flex;align-items:center;justify-content:center}.mh-r>i svg{width:18px;height:18px}
+.mh-r b{display:block;font:600 14.5px/1.25 "Inter",sans-serif}.mh-r small{display:block;font-size:12px;color:#65676B;margin-top:2px}
+.mh-b{display:block;height:5px;border-radius:9px;background:#F0F2F5;margin-top:8px;overflow:hidden}.mh-b em{display:block;height:100%;width:0;background:linear-gradient(90deg,#0866FF,#B5532B);border-radius:9px;animation:mhw 1.4s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:inherit}
+@keyframes mhw{to{width:var(--w)}}
+.mh-on{font:500 11.5px "Inter",sans-serif;color:#1E8E3E;display:inline-flex;align-items:center;gap:6px}.mh-on::before{content:"";width:7px;height:7px;border-radius:50%;background:#34A853;animation:pul 1.4s infinite}
+.mh-t{position:absolute;left:-28px;bottom:-34px;display:flex;gap:10px;align-items:center;background:#1D1D1F;color:#fff;border-radius:16px;padding:11px 14px;box-shadow:0 18px 30px -14px rgba(0,0,0,.6);opacity:0;animation:gqr .6s forwards 3s;max-width:300px}
+.mh-t>i{width:30px;height:30px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;flex:none}.mh-t>i svg{width:16px;height:16px;color:#fff}
+.mh-t b{display:block;font:600 13px "Inter",sans-serif}.mh-t small{display:block;font-size:11.5px;opacity:.7}
+.x-dark .hero-g:has(.mh){align-items:center}.x-dark .hero-t:has(~.mh){padding-bottom:60px}
+@media (max-width:900px){.mh{justify-self:center;margin:10px auto 70px}.mh-t{left:8px;bottom:-40px}}
+@media (prefers-reduced-motion:reduce){.mh-r,.mh-t{opacity:1;animation:none}.mh-b em{width:var(--w);animation:none}}
+'''
+DISENO['experta-meta-ads']['vis_html'] = _meta_hero()
+
+def e_casosmeta(p, d):
+    hace = [('target', 'Estrategia y presupuesto'), ('spark', 'Creatividades y videos'), ('chart', 'Píxel y API de conversiones'),
+            ('msg', 'Campañas de mensajes'), ('users', 'Clientes potenciales'), ('cart', 'Campañas de ventas'), ('eye', 'Control de saturación'), ('trend', 'Informe de facturación')]
+    ch = ''.join(f'<span>{S(i)}{t}</span>' for i, t in hace)
+    res = [('cal', 'Consultorio médico', 'Montevideo', 'Mensajes', '+75 %', 'pacientes gracias a Meta Ads'),
+           ('trend', 'Agencia de viajes', 'Miami', 'Ventas', '+50 %', 'viajes por carretera en temporada alta'),
+           ('spark', 'Florería de barrio', 'Montevideo', 'Ventas', '51x', 'retorno en 5 días de campaña')]
+    cols = ''.join(f'<div class="rv"><small>{S(ic)}{r} · {c}</small><em>Campaña de {o.lower()}</em><b>{n}</b><p>{t}</p></div>' for ic, r, c, o, n, t in res)
+    return f'''<section class="scr light"><p class="eye rv">Casos reales</p><h2 class="rv">Lo que hacemos en Meta.<br><span class="gt">Y lo que da.</span></h2>
+<div class="x-cm rv"><div class="x-cm-h">{ch}</div><div class="x-cm-r">{cols}</div></div>
+<p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'''
+EXTRA += '''
+.x-cm{width:min(1080px,100%);margin:40px auto 0;background:#fff;border:1px solid var(--rule);border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(20,17,15,.4);text-align:left}
+.x-cm-h{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:26px 24px;background:var(--ink);}
+.x-cm-h span{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-size:13.5px}
+.x-cm-h svg{width:15px;height:15px;color:#e7a67f}
+.x-cm-r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.x-cm-r>div{padding:28px 28px 30px}.x-cm-r>div+div{border-left:1px solid var(--rule)}
+.x-cm-r small{display:flex;align-items:center;gap:7px;font:500 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8a817a}.x-cm-r small svg{width:15px;height:15px;color:var(--acc2)}
+.x-cm-r em{display:inline-block;margin-top:14px;font-style:normal;font-size:12px;padding:4px 10px;border-radius:999px;background:#EEF3FF;color:#0866FF}
+.x-cm-r b{display:block;margin-top:10px;font:700 clamp(40px,4.4vw,56px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em}
+.x-cm-r p{margin:8px 0 0;font-size:15.5px;line-height:1.4;color:#3a3430}
+@media (max-width:820px){.x-cm-r{grid-template-columns:minmax(0,1fr)}.x-cm-r>div+div{border-left:0;border-top:1px solid var(--rule)}.x-cm-h{padding:20px 16px}.x-cm-h span{font-size:12.5px;padding:7px 11px}}
+'''
+ESP['casosmeta'] = e_casosmeta
+DISENO['experta-meta-ads']['orden'] = [('casosmeta' if x == 'casos' else x) for x in DISENO['experta-meta-ads']['orden']]
+EXTRA += '''
+.hero1.x-dark:has(.mh){justify-content:center !important;padding-bottom:90px !important}
+.scr:has(> .say-sm){min-height:0 !important;padding-top:110px !important;padding-bottom:110px !important}
+@media (max-width:734px){.scr:has(> .say-sm){padding-top:80px !important;padding-bottom:80px !important}}
+'''
