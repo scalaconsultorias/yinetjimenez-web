@@ -1,0 +1,803 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculadora de hora clínica | Yinet Jiménez</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://yinetjimenez.com/blog"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet"><style>:root{
+  color-scheme: light;
+
+  
+  --paper:#FAF7EF;
+  --surface:#FFFFFF;
+  --sunk:#F4EFE1;
+
+  
+  --ink:#1B1710;
+  --ink-2:#5F5747;
+  --ink-3:#8A8272;
+
+  
+  --rule:#EAE1CB;
+  --rule-soft:#F2EBDA;
+
+  
+  --brand:#F5C230;
+  --brand-soft:#FDF0C4;
+  --brand-deep:#7E6000;
+  --on-brand:#1B1710;
+
+  
+  --mk:#0F7B5A;
+  --mk-deep:#0B5F45;
+  --mk-bg:#E3F1EA;
+  --mk-card:#F3F9F6;
+  --mk-rule:#BFE0D0;
+  --mk-ink:#0B3B2C;
+  --mk-ink-2:#3C6656;
+
+  
+  --ok:#0F7B5A;
+  --ok-wash:#E3F1EA;
+  --bad:#B84A2C;
+  --bad-wash:#FBE2D9;
+
+  --shadow:0 2px 3px rgba(80,62,10,.05), 0 18px 40px -26px rgba(80,62,10,.45);
+
+  --f-title:'Poppins','Trebuchet MS',system-ui,sans-serif;
+  --f-body:'Nunito','Segoe UI',system-ui,-apple-system,sans-serif;
+
+  --r:20px;   
+  --r-s:12px; 
+  --r-p:99px; 
+
+  
+  --papel:var(--paper);
+  --blanco:var(--surface);
+  --crema:var(--sunk);
+  --tinta:var(--ink);
+  --tinta-2:var(--ink-2);
+  --gris:var(--ink-3);
+  --linea:var(--rule);
+  --linea-2:#DED4BC;
+  --amarillo:var(--brand);
+  --amarillo-suave:var(--brand-soft);
+  --verde:var(--mk);
+  --verde-2:var(--mk-deep);
+  --verde-suave:var(--mk-bg);
+  --sombra:var(--shadow);
+  --f:var(--f-body);
+}*{box-sizing:border-box}[hidden]{display:none !important}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}img{max-width:100%}h1,h2,h3{font-family:var(--f-title);font-weight:600;line-height:1.15;margin:0;
+  letter-spacing:-.02em;text-wrap:balance}p{margin:0}button{font-family:inherit;color:inherit;cursor:pointer}input,select,textarea{font-family:inherit;color:inherit}:focus-visible{outline:3px solid var(--mk);outline-offset:3px;border-radius:8px}.num{font-variant-numeric:tabular-nums}@keyframes navin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}.appicon{display:grid;place-items:center;width:74px;height:74px;border-radius:23px;
+  background:var(--brand);color:var(--on-brand);margin:0 auto 18px;
+  box-shadow:0 14px 28px -14px rgba(120,92,10,.85), inset 0 -2px 0 rgba(0,0,0,.07)}.appicon svg{width:38px;height:38px;display:block;fill:none;stroke:currentColor;
+  stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.notafin{max-width:900px;margin:30px auto 0;padding:16px 22px;background:var(--sunk);
+  border-radius:var(--r-s);font-size:.82rem;line-height:1.65;color:var(--ink-3);
+  text-align:center}@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms !important;animation-duration:.001ms !important}}[id]{scroll-margin-top:84px}:root{--paper:#FBFAF6;--rule:rgba(27,23,16,.09)}body{background:#FBFAF6}h1,h2{letter-spacing:-.03em}:root{
+    
+    --amarillo-claro:var(--brand-soft);
+    --amarillo-borde:#EFDCA4;
+    --fondo:var(--paper);
+    --gris-claro:var(--rule);
+    --s1:var(--ink); --s2:#5F5747; --s3:var(--ink-3); --s4:#C08A2E; --s5:var(--brand);
+    --rojo:var(--bad); --rojo-fondo:var(--bad-wash);
+  }*{box-sizing:border-box}body{background:var(--fondo);color:var(--tinta);
+    font-family:var(--f-body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}.wrap{max-width:900px;margin:0 auto;padding:0 20px 60px}.head{text-align:center;padding:clamp(20px,3.4vw,34px) 0 clamp(16px,2.4vw,24px)}h1{font-size:clamp(1.8rem,4.8vw,2.8rem);line-height:1.12;margin:0;font-weight:600;letter-spacing:-.02em;text-wrap:balance;max-width:19ch;margin-inline:auto}.etiqueta{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.72rem;
+    font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 15px;border-radius:var(--r-p);margin-bottom:16px}.ventajas{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0 0;padding:0;list-style:none}.ventajas li{font-size:.84rem;font-weight:700;color:var(--ink-2);background:var(--blanco);
+    border:1px solid var(--rule);border-radius:var(--r-p);padding:7px 14px}.lede{font-size:1.04rem;color:var(--ink-2);max-width:52ch;margin:14px auto 0;font-weight:400}.progress{margin:0 0 22px}.track{display:none}.steps{display:flex;gap:8px;justify-content:center;margin-top:0}.steps button{width:34px;height:7px;border-radius:99px;background:var(--rule);border:0;padding:0;
+    cursor:pointer;transition:background .2s ease;font-size:0}.steps button.done{background:var(--brand-soft)}.steps button[aria-current="step"]{background:var(--brand)}.card{background:var(--blanco);border:1px solid var(--rule-soft);border-radius:var(--r);
+    padding:clamp(22px,4vw,34px);box-shadow:var(--sombra)}@media (max-width:560px){.card{padding:22px 18px 20px}}.pasoNum{font-size:12px;font-weight:600;color:var(--gris);letter-spacing:.1em;text-transform:uppercase;margin:0 0 8px}.pregunta{font-size:clamp(21px,3.2vw,26px);font-weight:600;line-height:1.25;margin:0;letter-spacing:-.015em;text-wrap:balance}.ayuda{font-size:14px;color:var(--gris);margin:10px 0 0;max-width:54ch}.campos{margin-top:24px;display:flex;flex-direction:column;gap:16px}.campo{display:flex;flex-direction:column;gap:7px}.campo>label{font-size:14px;font-weight:500;color:var(--tinta)}.campo .sub{font-size:12.5px;color:var(--gris);font-weight:400;display:block;margin-top:1px}.par{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:520px){.par{grid-template-columns:1fr}}input[type="text"],input[type="number"],select{
+    font-family:inherit;font-size:16px;font-weight:500;color:var(--tinta);
+    background:var(--papel);border:1.5px solid var(--gris-claro);border-radius:var(--r-s);
+    padding:12px 14px;width:100%;
+  }select{cursor:pointer}input:hover,select:hover{border-color:var(--amarillo-borde)}input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--mk);outline-offset:3px}input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}input[type=number]{-moz-appearance:textfield}.conSigno{position:relative;display:flex;align-items:center}.conSigno .sig{position:absolute;left:14px;font-size:15px;color:var(--gris);font-weight:500;pointer-events:none}.conSigno input{padding-left:38px}.conSigno.suf .sig{left:auto;right:14px}.conSigno.suf input{padding-left:14px;padding-right:38px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.chip{font-family:var(--f-body);font-size:.95rem;font-weight:600;color:var(--ink-2);
+    background:var(--papel);border:1.5px solid var(--gris-claro);border-radius:var(--r-p);
+    padding:10px 18px;cursor:pointer}.chip:hover{border-color:var(--amarillo-borde)}.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand);font-weight:700}.fila{display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--gris-claro)}.fila:last-of-type{border-bottom:0}.fila label{font-size:14px;color:var(--tinta);line-height:1.3}.fila .sub{font-size:12px;color:var(--gris);display:block}.fila input{font-size:15px;text-align:right;padding-top:9px;padding-bottom:9px}@media (max-width:520px){.fila{grid-template-columns:minmax(0,1fr) 128px;gap:10px}}.vermas{
+    font-family:inherit;font-size:13.5px;font-weight:500;color:var(--tinta);background:none;
+    border:0;padding:10px 0 0;cursor:pointer;display:inline-flex;align-items:center;gap:7px;
+  }.vermas:hover{color:var(--gris)}.vermas .mas{
+    width:20px;height:20px;border-radius:50%;background:var(--amarillo-claro);border:1px solid var(--amarillo-borde);
+    display:grid;place-items:center;font-size:13px;line-height:1;font-weight:600;
+  }.totalfila{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+    margin-top:18px;padding:15px 17px;background:var(--amarillo-claro);border-radius:var(--r-s)}.totalfila span{font-size:13.5px;font-weight:500}.totalfila b{font-size:20px;font-weight:600;letter-spacing:-.01em}.nav{display:flex;gap:12px;align-items:center;margin-top:26px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--f-body);
+    font-size:1rem;font-weight:700;cursor:pointer;border:2px solid var(--brand);border-radius:var(--r-p);
+    padding:14px 30px;background:var(--brand);color:var(--on-brand);
+    transition:transform .15s ease,background .15s ease,border-color .15s ease}.btn:hover{transform:translateY(-2px)}.btn.amarillo{background:var(--brand);color:var(--on-brand)}.btn.verde{background:var(--mk);border-color:var(--mk);color:#fff}.btn.linea{background:transparent;color:var(--ink-2);border:2px solid var(--rule);font-weight:700}.btn.linea:hover{color:var(--tinta);border-color:var(--ink-3)}.btn.chico{font-size:.92rem;padding:11px 22px}.resultado{display:flex;flex-direction:column;gap:18px}.destacado{background:var(--amarillo);border-radius:var(--r);padding:32px 28px;text-align:center}.destacado .kicker{font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin:0;color:#6B5410}.destacado .cifra{font-size:clamp(40px,9vw,60px);font-weight:700;letter-spacing:-.035em;line-height:1;margin:10px 0 6px;color:var(--tinta)}.destacado .cifra small{font-size:19px;font-weight:500;letter-spacing:0}.destacado p{margin:0;font-size:14.5px;color:#4A3B12;font-weight:500}.bloqueRes{background:var(--blanco);border:1px solid var(--rule-soft);border-radius:var(--r);
+    box-shadow:var(--sombra);padding:clamp(20px,3.2vw,28px)}.bloqueRes h2{font-size:16px;font-weight:600;margin:0 0 4px;letter-spacing:-.01em}.bloqueRes .nota{font-size:13.5px;color:var(--gris);margin:0 0 18px;max-width:56ch}.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--gris-claro)}.bar i{display:block;height:100%}.leyenda{list-style:none;margin:16px 0 0;padding:0}.leyenda li{display:grid;grid-template-columns:11px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--gris-claro);font-size:13.5px}.leyenda li:last-child{border-bottom:0}.sw{width:11px;height:11px;border-radius:3px}.leyenda .v{font-weight:600}.leyenda .p{color:var(--gris);font-size:12.5px;min-width:46px;text-align:right}.metricas{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metrica{background:var(--crema);border-radius:var(--r-s);padding:16px 17px}.metrica dt{font-size:12.5px;color:var(--gris);margin:0 0 3px}.metrica dd{margin:0;font-size:19px;font-weight:600;letter-spacing:-.01em}table{width:100%;border-collapse:collapse;font-size:14px}.tablewrap{overflow-x:auto}th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--gris-claro);white-space:nowrap}th:first-child,td:first-child{text-align:left}thead th{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--gris);font-weight:600}tbody td{font-weight:500}tbody td:first-child{font-weight:400;color:var(--gris)}tbody tr:last-child td{border-bottom:0}.chart{display:flex;align-items:flex-end;gap:9px;height:190px;padding-top:24px}.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}.col .val{font-size:11.5px;font-weight:600;color:var(--gris);margin-bottom:6px;white-space:nowrap}.col .stem{width:100%;background:var(--s3);border-radius:5px 5px 0 0;min-height:4px}.col.aqui .stem{background:var(--amarillo)}.col.aqui .val{color:var(--tinta)}.eje{display:flex;gap:9px;margin-top:9px;border-top:1.5px solid var(--gris-claro);padding-top:8px}.eje span{flex:1;text-align:center;font-size:12px;color:var(--gris)}.eje span.aqui{color:var(--tinta);font-weight:600}details.metodo{background:var(--blanco);border:1px solid var(--rule-soft);border-radius:var(--r);padding:18px 24px}details.metodo summary{font-size:15px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}details.metodo summary::-webkit-details-marker{display:none}details.metodo summary::after{content:"+";font-size:20px;font-weight:500;color:var(--gris)}details.metodo[open] summary::after{content:"−"}details.metodo .cuerpo{font-size:14px;color:var(--gris);padding-top:14px}details.metodo .cuerpo p{margin:0 0 12px;max-width:58ch}.formula{
+    font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:12.5px;line-height:1.75;
+    color:var(--tinta);background:var(--papel);border-radius:10px;padding:14px 16px;overflow-x:auto;
+    white-space:pre;margin:0 0 14px;
+  }.aviso{background:var(--rojo-fondo);border-left:3px solid var(--rojo);padding:12px 15px;border-radius:0 10px 10px 0;font-size:13.5px;color:var(--tinta)}.aviso[hidden]{display:none}.toast{
+    position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(8px);
+    background:var(--tinta);color:var(--papel);font-size:13.5px;font-weight:500;
+    padding:11px 20px;border-radius:99px;opacity:0;pointer-events:none;
+    transition:opacity .2s,transform .2s;z-index:30;
+  }.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}[hidden]{display:none!important}@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}:root{--paper:#FFFFFF;--surface:#FFFFFF;--sunk:#F5F5F7;--ink:#1D1D1F;--ink-2:#55555A;--ink-3:#86868B;--rule:#E5E5EA;--rule-soft:#F0F0F3;
+--brand:#B5532B;--brand-soft:#FBF2EC;--brand-deep:#8C4A2F;--on-brand:#FFFFFF;
+--mk:#8C4A2F;--mk-deep:#6E3A24;--mk-bg:#FBF2EC;--mk-card:#FDF8F4;--mk-rule:#EED9CC;--mk-ink:#3B2419;--mk-ink-2:#6E5244;
+--ok:#2F7D5B;--amarillo-borde:#EED9CC;--ok-wash:#E6F2EC;--bad:#B84A2C;--bad-wash:#FBE2D9;
+--shadow:0 1px 2px rgba(20,17,15,.04),0 18px 40px -28px rgba(20,17,15,.35);
+--f-title:"Inter Tight","Inter",system-ui,sans-serif;--f-body:"Inter",system-ui,-apple-system,sans-serif}html,body{background:#fff !important;overflow:hidden}body{padding:0 !important}.wrap{padding-top:8px !important;padding-bottom:8px !important}.head .etiqueta{color:var(--brand-deep)}h1,h2,h3{letter-spacing:-0.025em}</style><base target="_top"></head><body>
+
+
+
+
+<div class="wrap">
+  <header class="head">
+    <span class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12.5" r="8"/><path d="M12 8v4.5l3 1.8"/><path d="M9 2.6h6"/></svg></span>
+    <span class="etiqueta">Herramienta gratuita · sin registro</span>
+    <h1>¿Cuánto vale una hora de tu consultorio?</h1>
+    <p class="lede">Seis pasos cortos para saber cuánto te cuesta cada hora de atención y cuánto
+      deberías cobrarla para que el negocio deje ganancia.</p>
+    <ul class="ventajas"><li>6 preguntas</li><li>Dental, estética, fisio, psicología, médica y veterinaria</li><li>Precio por duración de cita</li><li>Se descarga en PDF</li></ul>
+  </header>
+
+  <div class="progress">
+    <div class="track"><i id="track" style="width:16.6%"></i></div>
+    <div class="steps" id="steps"></div>
+  </div>
+
+  <!-- ================= PASO 1 ================= -->
+  <section class="card" id="p1">
+    <p class="pasoNum">Paso 1 de 6</p>
+    <h2 class="pregunta">¿Qué tipo de consultorio o centro es?</h2>
+    <p class="ayuda">Solo sirve para usar tus palabras: sillón, camilla, cabina o box. Los cálculos son los mismos para cualquier negocio que venda tiempo de atención.</p>
+    <div class="chips" id="chips"></div>
+
+    <div class="campos" style="margin-top:26px">
+      <div class="campo">
+        <label for="moneda">¿En qué moneda trabajas?</label>
+        <select id="moneda">
+          <option value="MXN">Peso mexicano — MXN</option>
+          <option value="UYU">Peso uruguayo — UYU</option>
+          <option value="ARS">Peso argentino — ARS</option>
+          <option value="COP">Peso colombiano — COP</option>
+          <option value="CLP">Peso chileno — CLP</option>
+          <option value="PEN">Sol peruano — PEN</option>
+          <option value="USD">Dólar — USD</option>
+        </select>
+      </div>
+    </div>
+    <div class="nav"><button class="btn" type="button" data-ir="2">Empezar</button></div>
+  </section>
+
+  <!-- ================= PASO 2 ================= -->
+  <section class="card" id="p2" hidden>
+    <p class="pasoNum">Paso 2 de 6</p>
+    <h2 class="pregunta">¿Cuántas horas de atención vendes al mes?</h2>
+    <p class="ayuda">No las horas que abres, sino las que realmente se ocupan. Un espacio vacío o un paciente que no llega cuestan lo mismo que uno lleno.</p>
+    <div class="campos">
+      <div class="par">
+        <div class="campo"><label for="unidades" id="lblUnidades">¿Cuántos sillones tienes?</label><input type="number" id="unidades" min="1" step="1" value="2"></div>
+        <div class="campo"><label for="dias">Días de atención al mes</label><input type="number" id="dias" min="1" step="1" value="22"></div>
+      </div>
+      <div class="par">
+        <div class="campo"><label for="horas">Horas de atención por día</label><input type="number" id="horas" min="1" step="0.5" value="8"></div>
+        <div class="campo"><label for="ocupacion">¿Qué tan llena está la agenda?<span class="sub">Porcentaje de esas horas que se ocupan</span></label><div class="conSigno suf"><span class="sig">%</span><input type="number" id="ocupacion" min="1" max="100" step="1" value="60"></div></div>
+      </div>
+    </div>
+    <div class="totalfila"><span>Horas de atención que facturas al mes<br><small id="horasDisp" style="color:#7A6E4E;font-weight:400"></small></span><b id="horasMes">—</b></div>
+    <div class="nav">
+      <button class="btn" type="button" data-ir="3">Continuar</button>
+      <button class="btn linea chico" type="button" data-ir="1">Atrás</button>
+    </div>
+  </section>
+
+  <!-- ================= PASO 3 ================= -->
+  <section class="card" id="p3" hidden>
+    <p class="pasoNum">Paso 3 de 6</p>
+    <h2 class="pregunta">¿Qué pagas todos los meses, atiendas o no?</h2>
+    <p class="ayuda">Los gastos que se pagan igual aunque no entre nadie. Pon cero en lo que no aplique a tu caso.</p>
+    <div class="campos" style="gap:0" id="fijos"></div>
+    <button class="vermas" type="button" id="masFijos"><span class="mas">+</span> Ver más gastos del mes</button>
+    <div class="totalfila"><span>Total que se paga cada mes</span><b id="totFijos">—</b></div>
+    <div class="nav">
+      <button class="btn" type="button" data-ir="4">Continuar</button>
+      <button class="btn linea chico" type="button" data-ir="2">Atrás</button>
+    </div>
+  </section>
+
+  <!-- ================= PASO 4 ================= -->
+  <section class="card" id="p4" hidden>
+    <p class="pasoNum">Paso 4 de 6</p>
+    <h2 class="pregunta">¿Qué gastas en cada hora de atención?</h2>
+    <p class="ayuda">Lo que se consume solo cuando hay alguien siendo atendido. Si no lo tienes medido, pon un aproximado: siempre es mejor que dejarlo en cero.</p>
+    <div class="campos" style="gap:0" id="vars"></div>
+    <button class="vermas" type="button" id="masVars"><span class="mas">+</span> Ver más gastos por hora</button>
+    <div class="totalfila"><span>Gasto por cada hora de atención</span><b id="totVars">—</b></div>
+    <div class="nav">
+      <button class="btn" type="button" data-ir="5">Continuar</button>
+      <button class="btn linea chico" type="button" data-ir="3">Atrás</button>
+    </div>
+  </section>
+
+  <!-- ================= PASO 5 ================= -->
+  <section class="card" id="p5" hidden>
+    <p class="pasoNum">Paso 5 de 6</p>
+    <h2 class="pregunta">¿Cómo cobra quien atiende?</h2>
+    <p class="ayuda">Si el profesional es el dueño y ya se puso un sueldo en los gastos del mes, elige “un monto fijo por hora” y déjalo en cero: si no, se cuenta dos veces.</p>
+    <div class="chips" style="margin-top:22px">
+      <button class="chip" type="button" id="modoPct" aria-pressed="true">Un porcentaje de lo que factura</button>
+      <button class="chip" type="button" id="modoFijo" aria-pressed="false">Un monto fijo por hora</button>
+    </div>
+    <div class="campos">
+      <div class="campo" id="cPct">
+        <label for="honPct">¿Qué porcentaje se lleva?<span class="sub">De todo lo que se cobra en esa hora</span></label>
+        <div class="conSigno suf"><span class="sig">%</span><input type="number" id="honPct" min="0" max="99" step="0.5" value="35"></div>
+      </div>
+      <div class="campo" id="cFijo" hidden>
+        <label for="honFijo">¿Cuánto se le paga por hora de atención?</label>
+        <div class="conSigno"><span class="sig" data-sig>$</span><input type="text" inputmode="numeric" id="honFijo" data-money="honFijo" value="0"></div>
+      </div>
+    </div>
+    <div class="nav">
+      <button class="btn" type="button" data-ir="6">Continuar</button>
+      <button class="btn linea chico" type="button" data-ir="4">Atrás</button>
+    </div>
+  </section>
+
+  <!-- ================= PASO 6 ================= -->
+  <section class="card" id="p6" hidden>
+    <p class="pasoNum">Paso 6 de 6</p>
+    <h2 class="pregunta">¿Cuánto se va en impuestos y cuánto quieres ganar?</h2>
+    <p class="ayuda">Estos tres porcentajes se calculan sobre el precio que cobras, no sobre el costo. La ganancia es lo que queda en el negocio para reinvertir: equipos, capacitación, meses flojos.</p>
+    <div class="campos">
+      <div class="campo"><label for="impuestos">Impuestos sobre lo que facturas<span class="sub">Sin contar el IVA que se le traslada al paciente</span></label><div class="conSigno suf"><span class="sig">%</span><input type="number" id="impuestos" min="0" max="60" step="0.5" value="5"></div></div>
+      <div class="campo"><label for="comision">Comisión de tarjetas y medios de pago<span class="sub">Un promedio entre efectivo, tarjeta y cuotas</span></label><div class="conSigno suf"><span class="sig">%</span><input type="number" id="comision" min="0" max="30" step="0.1" value="3.5"></div></div>
+      <div class="campo"><label for="margen">Ganancia que quieres que quede en el negocio</label><div class="conSigno suf"><span class="sig">%</span><input type="number" id="margen" min="0" max="80" step="1" value="20"></div></div>
+    </div>
+    <div class="nav">
+      <button class="btn amarillo" type="button" data-ir="7">Ver mi resultado</button>
+      <button class="btn linea chico" type="button" data-ir="5">Atrás</button>
+    </div>
+  </section>
+
+  <!-- ================= RESULTADO ================= -->
+  <div class="resultado" id="p7" hidden>
+    <div class="destacado">
+      <p class="kicker">Deberías cobrar</p>
+      <p class="cifra" id="precioHora">—<small> / hora</small></p>
+      <p id="frase">—</p>
+    </div>
+
+    <div class="aviso" id="aviso" hidden></div>
+
+    <section class="bloqueRes">
+      <h2>De dónde sale ese precio</h2>
+      <p class="nota">Cada peso que cobras por una hora se reparte así. Lo resaltado es lo único que queda en el negocio.</p>
+      <div class="bar" id="bar" role="img" aria-label="Reparto del precio por hora"></div>
+      <ul class="leyenda" id="leyenda"></ul>
+    </section>
+
+    <section class="bloqueRes">
+      <h2>Tus números del mes</h2>
+      <p class="nota">Con la agenda como la cargaste, y cobrando el precio sugerido.</p>
+      <dl class="metricas">
+        <div class="metrica"><dt>Horas que necesitas vender para cubrir gastos</dt><dd id="be">—</dd></div>
+        <div class="metrica"><dt>Eso equivale a una agenda llena al</dt><dd id="beOcup">—</dd></div>
+        <div class="metrica"><dt>Facturación del mes</dt><dd id="facturacion">—</dd></div>
+        <div class="metrica"><dt>Ganancia del mes</dt><dd id="utilidad">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloqueRes">
+      <h2>Precio según la duración de la cita</h2>
+      <p class="nota">El mismo precio por hora, llevado a los bloques con los que armas la agenda. Tómalo como piso: si el tratamiento suma laboratorio o materiales caros, va por encima.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Duración</th><th>Te cuesta</th><th>Deberías cobrar</th><th>Te queda</th></tr></thead>
+          <tbody id="bloques"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloqueRes">
+      <h2>Qué pasa si la agenda se llena más</h2>
+      <p class="nota">Los gastos del mes se reparten entre las horas que vendes. Con la agenda a medias, cada hora carga el doble de estructura y el precio se dispara.</p>
+      <div class="chart" id="chart"></div>
+      <div class="eje" id="eje"></div>
+      <p class="nota" style="margin:14px 0 0">Precio sugerido según qué tan llena esté la agenda. Resaltada, tu situación de hoy.</p>
+    </section>
+
+    <details class="metodo">
+      <summary>Cómo se calcula</summary>
+      <div class="cuerpo">
+        <p class="formula">horas vendidas   = espacios × días × horas por día × ocupación
+costo fijo/hora  = gastos del mes ÷ horas vendidas
+costo real/hora  = costo fijo/hora + gasto por hora
+
+precio = costo real/hora ÷ (1 − honorarios% − impuestos% − comisión% − ganancia%)</p>
+        <p>La división final es la parte que casi siempre se hace mal. Si quien atiende se lleva 35%, entre impuestos y comisiones se va otro 8,5% y quieres que quede 20%, de cada peso que cobras solo te quedan 36,5 centavos para pagar el costo real de la hora. Sumarle porcentajes al costo, en vez de dividir, deja al negocio corto todos los meses.</p>
+        <p>Las horas para cubrir gastos salen de lo que aporta cada hora vendida —el precio menos los porcentajes que se van y menos el gasto por hora— frente al total de gastos del mes.</p>
+      </div>
+    </details>
+
+    <div class="nav">
+      <button class="btn verde" type="button" id="pdf" hidden>Descargar mi informe en PDF</button>
+      <button class="btn linea chico" type="button" id="copiar">Copiar mi resultado</button>
+      <button class="btn linea chico" type="button" data-ir="2">Cambiar mis datos</button>
+      <button class="btn linea chico" type="button" id="reset">Empezar de nuevo</button>
+    </div>
+
+    <a id="wa" hidden></a></div>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<p class="notafin">Sirve para clínicas dentales, centros de estética, fisioterapia, consultorios de psicología, consulta médica y veterinarias: cualquier negocio de salud que venda tiempo de atención. Los valores cargados son un ejemplo, no datos de un negocio real. Cambiar la moneda solo cambia el formato: no convierte los importes. Todo se calcula en tu navegador y no se envía a ningún lado.</p>
+
+
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- rubros ---------- */
+  var RUBROS = {
+    dental:   {n:"Clínica dental", uni:"sillones", pregunta:"¿Cuántos sillones tienes?", vars:["Insumos y descartables","Esterilización: bolsas, indicadores, autoclave","Laboratorio dental prorrateado"]},
+    estetica: {n:"Estética o dermatología", uni:"cabinas", pregunta:"¿Cuántas cabinas tienes?", vars:["Insumos y descartables","Productos y cosmética por sesión","Ropa descartable y limpieza"]},
+    fisio:    {n:"Fisioterapia o rehabilitación", uni:"camillas", pregunta:"¿Cuántas camillas tienes?", vars:["Insumos y descartables","Ropa de camilla y limpieza","Materiales de terapia y vendajes"]},
+    psico:    {n:"Psicología o terapia", uni:"consultorios", pregunta:"¿Cuántos consultorios tienes?", vars:["Materiales, tests y licencias por sesión","Limpieza y reposición del consultorio","Supervisión clínica prorrateada"]},
+    medica:   {n:"Consulta médica", uni:"consultorios", pregunta:"¿Cuántos consultorios tienes?", vars:["Insumos y descartables","Esterilización y limpieza","Estudios y laboratorio prorrateados"]},
+    vet:      {n:"Veterinaria", uni:"consultorios", pregunta:"¿Cuántos consultorios tienes?", vars:["Insumos y descartables","Esterilización y limpieza","Laboratorio y análisis prorrateados"]},
+    otro:     {n:"Otro servicio con cita", uni:"espacios de atención", pregunta:"¿Cuántos espacios de atención tienes?", vars:["Insumos y materiales por hora","Limpieza y reposición","Servicios de terceros prorrateados"]}
+  };
+
+  var FIJOS_BASE = [
+    ["Renta o alquiler del local", 25000, false],
+    ["Sueldos del equipo: recepción, asistentes", 28000, false],
+    ["Luz, agua, gas e internet", 6500, false],
+    ["Publicidad y marketing", 12000, false],
+    ["Créditos, cuotas o leasing de equipos", 6000, false],
+    ["Software de agenda e historia clínica", 1200, true],
+    ["Contador y honorarios profesionales", 4500, true],
+    ["Seguros, licencias y permisos sanitarios", 2000, true],
+    ["Limpieza y mantenimiento", 3500, true],
+    ["Desgaste de los equipos (lo que costará reponerlos)", 8000, true]
+  ];
+  var VARS_EXTRA = ["Otros gastos por hora de atención", 0, true];
+
+  var MILES_PUNTO = {UYU:1, ARS:1, COP:1, CLP:1};
+  var LOCALES = {MXN:"es-MX", UYU:"es-UY", ARS:"es-AR", COP:"es-CO", CLP:"es-CL", PEN:"es-PE", USD:"en-US"};
+  var SIGNOS  = {MXN:"$", UYU:"$U", ARS:"$", COP:"$", CLP:"$", PEN:"S/", USD:"US$"};
+
+  var state = {
+    rubro:"dental", moneda:"MXN", unidades:2, dias:22, horas:8, ocupacion:60,
+    fijos:null, vars:null, verFijos:false, verVars:false,
+    modo:"pct", honPct:35, honFijo:0, impuestos:5, comision:3.5, margen:20
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var paso = 1;
+  var NOMBRES = ["Tu consultorio","Tu agenda","Gastos del mes","Gastos por hora","Quien atiende","Impuestos y ganancia","Resultado"];
+
+  /* ---------- utilidades de número ---------- */
+  function sep(){ return MILES_PUNTO[state.moneda] ? "." : ","; }
+  function miles(n){
+    var s = String(Math.abs(Math.round(n)));
+    var out = "", c = 0;
+    for(var i = s.length - 1; i >= 0; i--){
+      out = s[i] + out; c++;
+      if(c % 3 === 0 && i > 0) out = sep() + out;
+    }
+    return (n < 0 ? "-" : "") + out;
+  }
+  function fmt(n){
+    if(!isFinite(n)) return "—";
+    return SIGNOS[state.moneda] + " " + miles(n);
+  }
+  function num(n,d){
+    if(!isFinite(n)) return "—";
+    return n.toLocaleString(LOCALES[state.moneda] || "es-MX", {minimumFractionDigits:d||0, maximumFractionDigits:d||0});
+  }
+  function pctTxt(x){ return (x*100).toFixed(1).replace(".",",") + "%"; }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  function attachMoney(input, onChange){
+    input.addEventListener("input", function(){
+      var el = input;
+      var before = el.value.slice(0, el.selectionStart || 0).replace(/\D/g,"").length;
+      var digits = el.value.replace(/\D/g,"");
+      var val = digits === "" ? 0 : parseInt(digits,10);
+      el.value = digits === "" ? "" : miles(val);
+      var pos = 0, seen = 0;
+      while(pos < el.value.length && seen < before){
+        if(/\d/.test(el.value[pos])) seen++;
+        pos++;
+      }
+      try{ el.setSelectionRange(pos,pos); }catch(e){}
+      onChange(val);
+    });
+    input.addEventListener("blur", function(){ if(input.value === "") { input.value = "0"; onChange(0); } });
+  }
+
+  /* ---------- render de listas ---------- */
+  function filaHTML(item, i, kind){
+    return '<div class="fila"'+ (item.x ? ' data-extra="1"' : '') +'>' +
+      '<label for="'+kind+i+'">'+ esc(item.n) +'</label>' +
+      '<div class="conSigno"><span class="sig" data-sig>'+ SIGNOS[state.moneda] +'</span>' +
+      '<input type="text" inputmode="numeric" id="'+kind+i+'" data-kind="'+kind+'" data-i="'+i+'" value="'+ miles(item.v) +'"></div>' +
+    '</div>';
+  }
+  function renderListas(){
+    $("fijos").innerHTML = state.fijos.map(function(it,i){ return filaHTML(it,i,"f"); }).join("");
+    $("vars").innerHTML  = state.vars.map(function(it,i){ return filaHTML(it,i,"v"); }).join("");
+    aplicarVerMas();
+    Array.prototype.forEach.call(document.querySelectorAll("[data-kind]"), function(inp){
+      var arr = inp.dataset.kind === "f" ? state.fijos : state.vars;
+      var idx = +inp.dataset.i;
+      attachMoney(inp, function(v){ arr[idx].v = v; calcular(); });
+    });
+  }
+  function aplicarVerMas(){
+    Array.prototype.forEach.call($("fijos").querySelectorAll('[data-extra]'), function(el){ el.hidden = !state.verFijos; });
+    Array.prototype.forEach.call($("vars").querySelectorAll('[data-extra]'), function(el){ el.hidden = !state.verVars; });
+    $("masFijos").innerHTML = '<span class="mas">'+ (state.verFijos ? "−" : "+") +'</span> ' + (state.verFijos ? "Ver menos" : "Ver más gastos del mes");
+    $("masVars").innerHTML  = '<span class="mas">'+ (state.verVars ? "−" : "+") +'</span> ' + (state.verVars ? "Ver menos" : "Ver más gastos por hora");
+  }
+
+  function aplicarRubro(conservar){
+    var r = RUBROS[state.rubro];
+    $("lblUnidades").textContent = r.pregunta;
+    var prev = (conservar && state.vars && state.vars.length) ? state.vars.map(function(v){ return v.v; }) : [180,45,90,VARS_EXTRA[1]];
+    state.vars = r.vars.map(function(n,i){ return {n:n, v: (prev[i] != null ? prev[i] : 0), x:false}; });
+    state.vars.push({n:VARS_EXTRA[0], v:(prev[3] != null ? prev[3] : 0), x:true});
+    $("chips").innerHTML = Object.keys(RUBROS).map(function(k){
+      return '<button class="chip" type="button" data-rubro="'+k+'" aria-pressed="'+ (k===state.rubro) +'">'+ esc(RUBROS[k].n) +'</button>';
+    }).join("");
+  }
+
+  /* ---------- cálculo ---------- */
+  function compute(ocupOverride){
+    var ocup = (ocupOverride == null ? state.ocupacion : ocupOverride) / 100;
+    var horasDisp = state.unidades * state.dias * state.horas;
+    var horasMes = horasDisp * ocup;
+    var totFijos = state.fijos.reduce(function(a,b){ return a + (+b.v||0); }, 0);
+    var totVars  = state.vars.reduce(function(a,b){ return a + (+b.v||0); }, 0);
+
+    var honFijoHora = state.modo === "fijo" ? (+state.honFijo||0) : 0;
+    var honPct = state.modo === "pct" ? (+state.honPct||0)/100 : 0;
+    var imp = (+state.impuestos||0)/100, com = (+state.comision||0)/100, mar = (+state.margen||0)/100;
+
+    var fijoHora = horasMes > 0 ? totFijos/horasMes : Infinity;
+    var varHora = totVars + honFijoHora;
+    var costoHora = fijoHora + varHora;
+    var denom = 1 - honPct - imp - com - mar;
+    var precio = denom > 0 ? costoHora/denom : Infinity;
+
+    var segHon = state.modo === "pct" ? precio*honPct : honFijoHora;
+    var contrib = precio*(1 - honPct - imp - com) - varHora;
+    var beHoras = contrib > 0 ? totFijos/contrib : Infinity;
+
+    return {
+      horasDisp:horasDisp, horasMes:horasMes, totFijos:totFijos, totVars:totVars,
+      fijoHora:fijoHora, varHora:varHora, costoHora:costoHora, precio:precio, denom:denom,
+      segFijo:fijoHora, segVar:totVars, segHon:segHon, segImp:precio*(imp+com), segUtil:precio*mar,
+      beHoras:beHoras, beOcup: horasDisp>0 ? beHoras/horasDisp : Infinity,
+      facturacion: precio*horasMes, utilidad: precio*horasMes*mar
+    };
+  }
+
+  var SEGS = [
+    {k:"segFijo", n:"Gastos del mes repartidos", c:"--s1"},
+    {k:"segVar",  n:"Gasto por hora de atención", c:"--s2"},
+    {k:"segHon",  n:"Pago a quien atiende", c:"--s3"},
+    {k:"segImp",  n:"Impuestos y comisiones", c:"--s4"},
+    {k:"segUtil", n:"Ganancia del negocio", c:"--s5"}
+  ];
+
+  function calcular(){
+    var r = compute();
+    $("totFijos").textContent = fmt(r.totFijos);
+    $("totVars").textContent = fmt(r.totVars) + " / hora";
+    $("horasMes").textContent = num(r.horasMes,0) + " h";
+    $("horasDisp").textContent = num(r.horasDisp,0) + " h abiertas × " + state.ocupacion + "% de agenda llena";
+
+    var ok = r.denom > 0 && isFinite(r.precio) && r.horasMes > 0;
+    if(!ok){
+      $("aviso").hidden = false;
+      $("aviso").textContent = r.horasMes <= 0
+        ? "Con esos datos no hay horas para vender: revisa espacios, días, horas u ocupación."
+        : "Entre el pago al profesional, los impuestos, las comisiones y la ganancia se va el " + pctTxt(1-r.denom) + " del precio. No queda nada para cubrir el costo de la hora: baja alguno de esos porcentajes.";
+    } else { $("aviso").hidden = true; }
+
+    $("precioHora").innerHTML = (ok ? fmt(r.precio) : "—") + "<small> / hora</small>";
+    $("frase").textContent = ok
+      ? "Cada hora te cuesta " + fmt(r.costoHora) + " y te deja " + fmt(r.segUtil) + " de ganancia."
+      : "Revisa los datos para ver tu precio.";
+
+    var total = ok ? r.precio : 0;
+    $("bar").innerHTML = SEGS.map(function(s){
+      var w = total>0 ? r[s.k]/total*100 : 0;
+      return '<i style="width:'+ w.toFixed(2) +'%;background:var('+ s.c +')"></i>';
+    }).join("");
+    $("leyenda").innerHTML = SEGS.map(function(s){
+      var v = ok ? r[s.k] : NaN, p = total>0 ? r[s.k]/total : NaN;
+      return '<li><span class="sw" style="background:var('+ s.c +')"></span><span>'+ s.n +'</span>' +
+        '<span class="v">'+ (isFinite(v)?fmt(v):"—") +'</span><span class="p">'+ (isFinite(p)?pctTxt(p):"—") +'</span></li>';
+    }).join("");
+
+    $("be").textContent = isFinite(r.beHoras) ? num(r.beHoras,0)+" h" : "—";
+    $("beOcup").textContent = isFinite(r.beOcup) ? num(r.beOcup*100,0)+"%" : "—";
+    $("facturacion").textContent = ok ? fmt(r.facturacion) : "—";
+    $("utilidad").textContent = ok ? fmt(r.utilidad) : "—";
+
+    $("bloques").innerHTML = [30,45,60,90,120].map(function(m){
+      var f = m/60;
+      return "<tr><td>"+m+" min</td><td>"+(isFinite(r.costoHora)?fmt(r.costoHora*f):"—")+"</td><td>"+
+        (ok?fmt(r.precio*f):"—")+"</td><td>"+(ok?fmt(r.segUtil*f):"—")+"</td></tr>";
+    }).join("");
+
+    var buckets = [40,50,60,70,80,90,100];
+    var vals = buckets.map(function(o){ return compute(o).precio; });
+    var maxv = Math.max.apply(null, vals.filter(isFinite));
+    var cerca = buckets.reduce(function(a,b){ return Math.abs(b-state.ocupacion) < Math.abs(a-state.ocupacion) ? b : a; }, buckets[0]);
+    $("chart").innerHTML = buckets.map(function(o,i){
+      var v = vals[i];
+      var h = (isFinite(v) && maxv>0) ? Math.max(4, v/maxv*100) : 4;
+      return '<div class="col'+(o===cerca?' aqui':'')+'"><span class="val">'+(isFinite(v)?fmt(v):"—")+
+        '</span><span class="stem" style="height:'+h.toFixed(1)+'%"></span></div>';
+    }).join("");
+    $("eje").innerHTML = buckets.map(function(o){ return '<span class="'+(o===cerca?'aqui':'')+'">'+o+'%</span>'; }).join("");
+
+    guardar();
+  }
+
+  /* ---------- navegación ---------- */
+  function irA(n){
+    paso = n;
+    for(var i=1;i<=7;i++){ $("p"+i).hidden = (i !== n); }
+    $("track").style.width = Math.round(n/7*100) + "%";
+    $("steps").innerHTML = NOMBRES.map(function(nom,i){
+      var k = i+1;
+      return '<button type="button" data-ir="'+k+'" class="'+ (k<n?"done":"") +'"'+
+        (k===n?' aria-current="step"':'') +' aria-label="Paso '+k+': '+nom+'"></button>';
+    }).join("");
+    window.scrollTo({top:0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target.closest ? e.target.closest("[data-ir]") : null;
+    if(b){ irA(+b.dataset.ir); return; }
+    var c = e.target.closest ? e.target.closest("[data-rubro]") : null;
+    if(c){
+      state.rubro = c.dataset.rubro;
+      aplicarRubro(true); renderListas(); calcular();
+    }
+  });
+
+  /* ---------- entradas ---------- */
+  function bind(id, key, ent){
+    $(id).addEventListener("input", function(){
+      var v = parseFloat($(id).value);
+      state[key] = isNaN(v) ? 0 : (ent ? Math.round(v) : v);
+      calcular();
+    });
+  }
+  ["unidades","dias","ocupacion"].forEach(function(k){ bind(k,k,true); });
+  ["horas","honPct","impuestos","comision","margen"].forEach(function(k){ bind(k,k,false); });
+  attachMoney($("honFijo"), function(v){ state.honFijo = v; calcular(); });
+
+  $("moneda").addEventListener("change", function(){
+    state.moneda = $("moneda").value;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-sig]"), function(s){ s.textContent = SIGNOS[state.moneda]; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-kind]"), function(inp){
+      var arr = inp.dataset.kind === "f" ? state.fijos : state.vars;
+      inp.value = miles(arr[+inp.dataset.i].v);
+    });
+    $("honFijo").value = miles(state.honFijo);
+    calcular();
+  });
+
+  $("masFijos").addEventListener("click", function(){ state.verFijos = !state.verFijos; aplicarVerMas(); });
+  $("masVars").addEventListener("click", function(){ state.verVars = !state.verVars; aplicarVerMas(); });
+
+  function setModo(m){
+    state.modo = m;
+    $("modoPct").setAttribute("aria-pressed", m==="pct");
+    $("modoFijo").setAttribute("aria-pressed", m==="fijo");
+    $("cPct").hidden = m!=="pct";
+    $("cFijo").hidden = m!=="fijo";
+    calcular();
+  }
+  $("modoPct").addEventListener("click", function(){ setModo("pct"); });
+  $("modoFijo").addEventListener("click", function(){ setModo("fijo"); });
+
+  /* ---------- guardado local ---------- */
+  var KEY = "scala-hora-clinica-v2";
+  function guardar(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+  function cargar(){
+    try{
+      var raw = localStorage.getItem(KEY);
+      if(!raw) return false;
+      var s = JSON.parse(raw);
+      if(!s || !s.fijos || !s.vars) return false;
+      Object.keys(s).forEach(function(k){ state[k] = s[k]; });
+      return true;
+    }catch(e){ return false; }
+  }
+  $("reset").addEventListener("click", function(){
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    state.rubro="dental"; state.unidades=2; state.dias=22; state.horas=8; state.ocupacion=60;
+    state.fijos = FIJOS_BASE.map(function(r){ return {n:r[0], v:r[1], x:r[2]}; });
+    state.modo="pct"; state.honPct=35; state.honFijo=0; state.impuestos=5; state.comision=3.5; state.margen=20;
+    state.verFijos=false; state.verVars=false; state.vars=null;
+    aplicarRubro(false); sincronizar(); renderListas(); setModo("pct"); calcular(); irA(1);
+    toast("Listo, empezamos de nuevo");
+  });
+
+  function sincronizar(){
+    $("moneda").value = state.moneda;
+    ["unidades","dias","horas","ocupacion","honPct","impuestos","comision","margen"].forEach(function(k){ $(k).value = state[k]; });
+    $("honFijo").value = miles(state.honFijo);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-sig]"), function(s){ s.textContent = SIGNOS[state.moneda]; });
+  }
+
+  /* ---------- copiar ---------- */
+  $("copiar").addEventListener("click", function(){
+    var r = compute();
+    var L = [];
+    L.push("MI HORA CLÍNICA — " + RUBROS[state.rubro].n);
+    L.push("Agenda: " + state.unidades + " " + RUBROS[state.rubro].uni + " · " + state.dias + " días · " + state.horas + " h/día · " + state.ocupacion + "% de ocupación");
+    L.push("Horas que vendo al mes: " + num(r.horasMes,0));
+    L.push("Gastos del mes: " + fmt(r.totFijos) + "  →  " + fmt(r.fijoHora) + " por hora");
+    L.push("Gasto por hora de atención: " + fmt(r.varHora));
+    L.push("ME CUESTA LA HORA: " + fmt(r.costoHora));
+    L.push("DEBERÍA COBRAR: " + fmt(r.precio) + " por hora");
+    L.push("  · Quien atiende: " + fmt(r.segHon) + "  · Impuestos y comisiones: " + fmt(r.segImp) + "  · Ganancia: " + fmt(r.segUtil));
+    L.push("Para cubrir gastos necesito vender " + num(r.beHoras,0) + " h al mes (agenda llena al " + num(r.beOcup*100,0) + "%)");
+    L.push("Facturación del mes: " + fmt(r.facturacion) + " · Ganancia: " + fmt(r.utilidad));
+    L.push("Calculado en la calculadora de hora clínica de yinetjimenez.com");
+    var txt = L.join("\n");
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){ toast("Resultado copiado"); }, function(){ toast("No se pudo copiar"); });
+    } else { toast("No se pudo copiar"); }
+  });
+
+  /* ---------- informe en PDF ---------- */
+  if(window.jspdf) $("pdf").hidden = false;
+
+  function armarPDF(){
+    var jsPDF = window.jspdf && window.jspdf.jsPDF;
+    if(!jsPDF) return null;
+    var r = compute();
+    var doc = new jsPDF({unit:"pt", format:"a4"});
+    var M = 48, W = 595, AN = W - M*2, y = 0;
+
+    function texto(s, x, yy, size, bold, color, align){
+      doc.setFont("helvetica", bold ? "bold" : "normal");
+      doc.setFontSize(size);
+      var c = color || [27,23,16];
+      doc.setTextColor(c[0],c[1],c[2]);
+      doc.text(String(s), x, yy, align ? {align:align} : undefined);
+    }
+    function linea(yy){
+      doc.setDrawColor(231,225,212); doc.setLineWidth(.7);
+      doc.line(M, yy, M+AN, yy);
+    }
+    function titulo(t){
+      y += 30;
+      doc.setFillColor(232,162,127); doc.rect(M, y-9, 4, 12, "F");
+      texto(t, M+12, y, 11.5, true);
+      y += 8; linea(y); y += 6;
+    }
+    function fila(izq, der, bold){
+      y += 17;
+      texto(izq, M, y, 9.5, false, [90,83,66]);
+      texto(der, M+AN, y, 10, bold !== false, [27,23,16], "right");
+      linea(y+6);
+    }
+
+    /* cabecera */
+    doc.setFillColor(232,162,127); doc.rect(0, 0, W, 92, "F");
+    doc.setFillColor(27,23,16);
+    doc.roundedRect(M, 26, 5, 22, 1.5, 1.5, "F");
+    doc.roundedRect(M+9, 19, 5, 29, 1.5, 1.5, "F");
+    doc.roundedRect(M+18, 12, 5, 36, 1.5, 1.5, "F");
+    texto("SCALA CONSULTORÍAS", M+34, 26, 8.5, true, [107,84,16]);
+    texto("Mi hora clínica", M+34, 47, 21, true);
+    var hoy = new Date();
+    texto(RUBROS[state.rubro].n, M+AN, 26, 9, true, [107,84,16], "right");
+    texto(hoy.toLocaleDateString("es-MX", {day:"2-digit", month:"long", year:"numeric"}), M+AN, 42, 9, false, [107,84,16], "right");
+
+    /* cifra principal */
+    y = 132;
+    texto("DEBERÍAS COBRAR POR HORA DE ATENCIÓN", M, y, 8.5, true, [138,130,114]);
+    y += 30;
+    texto(fmt(r.precio), M, y, 30, true);
+    y += 20;
+    texto("Cada hora te cuesta " + fmt(r.costoHora) + " y te deja " + fmt(r.segUtil) + " de ganancia.", M, y, 10, false, [90,83,66]);
+
+    /* agenda */
+    titulo("Tu agenda");
+    fila("Espacios de atención", num(state.unidades,0) + " " + RUBROS[state.rubro].uni);
+    fila("Días y horas de atención", num(state.dias,0) + " días × " + num(state.horas,1) + " h");
+    fila("Agenda llena", state.ocupacion + "%");
+    fila("Horas que vendes al mes", num(r.horasMes,0) + " h");
+
+    /* reparto */
+    titulo("De dónde sale ese precio");
+    SEGS.forEach(function(s){
+      fila(s.n, fmt(r[s.k]) + "   (" + pctTxt(r[s.k]/r.precio) + ")");
+    });
+
+    /* mes */
+    titulo("Tus números del mes");
+    fila("Gastos fijos del mes", fmt(r.totFijos));
+    fila("Horas que necesitas vender para cubrirlos", num(r.beHoras,0) + " h  (agenda al " + num(r.beOcup*100,0) + "%)");
+    fila("Facturación del mes", fmt(r.facturacion));
+    fila("Ganancia del mes", fmt(r.utilidad));
+
+    /* duración */
+    titulo("Precio según la duración de la cita");
+    y += 15;
+    texto("Duración", M, y, 8.5, true, [138,130,114]);
+    texto("Te cuesta", M+AN*0.52, y, 8.5, true, [138,130,114], "right");
+    texto("Deberías cobrar", M+AN*0.78, y, 8.5, true, [138,130,114], "right");
+    texto("Te queda", M+AN, y, 8.5, true, [138,130,114], "right");
+    linea(y+6);
+    [30,45,60,90,120].forEach(function(m){
+      var f = m/60; y += 17;
+      texto(m + " min", M, y, 9.5, false, [90,83,66]);
+      texto(fmt(r.costoHora*f), M+AN*0.52, y, 9.5, false, [27,23,16], "right");
+      texto(fmt(r.precio*f), M+AN*0.78, y, 10, true, [27,23,16], "right");
+      texto(fmt(r.segUtil*f), M+AN, y, 9.5, false, [27,23,16], "right");
+      linea(y+6);
+    });
+
+    /* cierre */
+    y += 26;
+    doc.setFillColor(27,23,16);
+    doc.roundedRect(M, y, AN, 74, 10, 10, "F");
+    texto("Si el número te dio incómodo, casi siempre no es el precio: es la agenda.", M+20, y+27, 10.5, true, [255,255,255]);
+    texto("Pide tu diagnóstico en yinetjimenez.com y lo miramos juntos, sin costo.", M+20, y+45, 9.5, false, [201,194,180]);
+    texto("yinetjimenez.com", M+20, y+61, 9, false, [232,162,127]);
+
+    texto("Calculadora de hora clínica de yinetjimenez.com. Estimación orientativa a partir de los datos que cargaste.", M, 812, 8, false, [138,130,114]);
+
+    return doc;
+  }
+
+  $("pdf").addEventListener("click", function(){
+    var chequeo = compute();
+    if(!(chequeo.denom > 0 && isFinite(chequeo.precio) && chequeo.horasMes > 0)){
+      toast("Revisa tus datos antes de descargar");
+      return;
+    }
+    var doc = armarPDF();
+    if(!doc){ toast("No se pudo preparar el PDF"); return; }
+    try{
+      doc.save("mi-hora-clinica-" + state.rubro + ".pdf");
+      toast("Informe descargado");
+    }catch(e){
+      toast("No se pudo descargar el PDF");
+    }
+  });
+
+  var tt;
+  function toast(m){
+    $("toast").textContent = m;
+    $("toast").classList.add("on");
+    clearTimeout(tt);
+    tt = setTimeout(function(){ $("toast").classList.remove("on"); }, 2200);
+  }
+
+  /* ---------- inicio ---------- */
+  var restaurado = cargar();
+  if(!state.fijos) state.fijos = FIJOS_BASE.map(function(r){ return {n:r[0], v:r[1], x:r[2]}; });
+  aplicarRubro(restaurado);
+  sincronizar();
+  renderListas();
+  setModo(state.modo || "pct");
+  calcular();
+  irA(1);
+})();
+</script>
+
+
+<script>
+(function(){var S='calculadora-de-hora-clinica';function h(){var v=Math.ceil(document.documentElement.getBoundingClientRect().height);parent.postMessage({hz:S,h:v},"*")}
+if(window.ResizeObserver)new ResizeObserver(h).observe(document.documentElement);addEventListener("load",h);setInterval(h,1200);h();
+window.scrollTo=function(){parent.postMessage({hz:S,top:1},"*")};
+var F=window.fetch;window.fetch=function(u,o){if(o&&o.method==="POST"&&typeof o.body==="string"&&String(u).indexOf("enviar.php")<0){
+var p=new URLSearchParams(o.body),d={};p.forEach(function(v,k){d[k]=v});d.email=d.email||d.correo||"";d.tipo="herramienta";d.herramienta=S;d.pagina=(document.referrer||"").replace(/^https?:\/\/[^\/]+/,"")||location.pathname;
+return F("/enviar.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return{ok:!!j.ok}})})}return F.apply(this,arguments)};
+})();
+</script></body></html>

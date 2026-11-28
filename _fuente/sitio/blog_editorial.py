@@ -308,11 +308,18 @@ def con_banners(h, c0, href, nom):
 
 AUTORA = '''<div class="ed-autor"><img src="img/yinet-retrato.jpg" alt="Yinet Jiménez, consultora en ventas y marketing" width="76" height="76" decoding="async"><p><b>Yinet Jiménez</b>Consultora integral en ventas y CEO de Scala Consultorías. Ordeno publicidad, ventas y números de negocios en México, Estados Unidos, Canadá, España y Uruguay. <a href="quien-es-yinet-jimenez.html">Conóceme</a></p></div>'''
 
+_CIU = re.compile(r'celaya|leon|queretaro|salamanca|irapuato|salvatierra|aguascalientes|san-miguel|san-juan|bajio|guanajuato', re.I)
+_STOP = set('para como cuanto cuesta tu tus que con del los las una por sin mas qué cómo cuánto guía 2026 en de la el y a mi un es al'.split())
+def _pal(x): return {w for w in re.findall(r'[a-záéíóúñ]{4,}', (x['TITULO'] + ' ' + x['DESC']).lower())} - _STOP
+def _afin(a, b):
+    sc = 3 * len(set(cats(a)) & set(cats(b))) + len(_pal(a) & _pal(b))
+    if _CIU.search(b['slug']) and not _CIU.search(a['slug']): sc -= 6
+    return sc
+
 def articulo_ed(a):
     c0 = CAT_SLUG[cats(a)[-1]]
     href, nom = SERV_REL['meta-ads' if 'Meta Ads' in cats(a) else c0]
-    rel = [b for b in arts if b is not a and set(cats(b)) & set(cats(a))][:3]
-    rel += [b for b in arts if b is not a and b not in rel][:3 - len(rel)]
+    rel = sorted((b for b in arts if b is not a), key=lambda b: -_afin(a, b))[:3]
     pre, faqs = faq_de(a['body'])
     cuerpo_h, idx = md_ed(pre)
     cuerpo_h = con_banners(semaforo(partir_parrafos(cuerpo_h)), c0 if c0 in GANCHO else 'estrategias', href, nom)

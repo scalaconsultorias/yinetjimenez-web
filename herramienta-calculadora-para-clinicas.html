@@ -1,0 +1,1226 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculadora de pacientes para clínicas | Yinet Jiménez</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://yinetjimenez.com/blog"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet"><style>:root{
+  color-scheme: light;
+
+  
+  --paper:#FAF7EF;
+  --surface:#FFFFFF;
+  --sunk:#F4EFE1;
+
+  
+  --ink:#1B1710;
+  --ink-2:#5F5747;
+  --ink-3:#8A8272;
+
+  
+  --rule:#EAE1CB;
+  --rule-soft:#F2EBDA;
+
+  
+  --brand:#F5C230;
+  --brand-soft:#FDF0C4;
+  --brand-deep:#7E6000;
+  --on-brand:#1B1710;
+
+  
+  --mk:#0F7B5A;
+  --mk-deep:#0B5F45;
+  --mk-bg:#E3F1EA;
+  --mk-card:#F3F9F6;
+  --mk-rule:#BFE0D0;
+  --mk-ink:#0B3B2C;
+  --mk-ink-2:#3C6656;
+
+  
+  --ok:#0F7B5A;
+  --ok-wash:#E3F1EA;
+  --bad:#B84A2C;
+  --bad-wash:#FBE2D9;
+
+  --shadow:0 2px 3px rgba(80,62,10,.05), 0 18px 40px -26px rgba(80,62,10,.45);
+
+  --f-title:'Poppins','Trebuchet MS',system-ui,sans-serif;
+  --f-body:'Nunito','Segoe UI',system-ui,-apple-system,sans-serif;
+
+  --r:20px;   
+  --r-s:12px; 
+  --r-p:99px; 
+
+  
+  --papel:var(--paper);
+  --blanco:var(--surface);
+  --crema:var(--sunk);
+  --tinta:var(--ink);
+  --tinta-2:var(--ink-2);
+  --gris:var(--ink-3);
+  --linea:var(--rule);
+  --linea-2:#DED4BC;
+  --amarillo:var(--brand);
+  --amarillo-suave:var(--brand-soft);
+  --verde:var(--mk);
+  --verde-2:var(--mk-deep);
+  --verde-suave:var(--mk-bg);
+  --sombra:var(--shadow);
+  --f:var(--f-body);
+}*{box-sizing:border-box}[hidden]{display:none !important}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}img{max-width:100%}h1,h2,h3{font-family:var(--f-title);font-weight:600;line-height:1.15;margin:0;
+  letter-spacing:-.02em;text-wrap:balance}p{margin:0}button{font-family:inherit;color:inherit;cursor:pointer}input,select,textarea{font-family:inherit;color:inherit}:focus-visible{outline:3px solid var(--mk);outline-offset:3px;border-radius:8px}.num{font-variant-numeric:tabular-nums}@keyframes navin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}.appicon{display:grid;place-items:center;width:74px;height:74px;border-radius:23px;
+  background:var(--brand);color:var(--on-brand);margin:0 auto 18px;
+  box-shadow:0 14px 28px -14px rgba(120,92,10,.85), inset 0 -2px 0 rgba(0,0,0,.07)}.appicon svg{width:38px;height:38px;display:block;fill:none;stroke:currentColor;
+  stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.notafin{max-width:900px;margin:30px auto 0;padding:16px 22px;background:var(--sunk);
+  border-radius:var(--r-s);font-size:.82rem;line-height:1.65;color:var(--ink-3);
+  text-align:center}@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms !important;animation-duration:.001ms !important}}[id]{scroll-margin-top:84px}:root{--paper:#FBFAF6;--rule:rgba(27,23,16,.09)}body{background:#FBFAF6}h1,h2{letter-spacing:-.03em}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}h1,h2,h3{font-family:var(--f-title);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}p{margin:0}button{font-family:inherit}:focus-visible{outline:3px solid var(--mk);outline-offset:3px;border-radius:8px}.wrap{max-width:900px;margin-inline:auto;padding-inline:20px}.num{font-variant-numeric:tabular-nums}input[type=number]{appearance:textfield;-moz-appearance:textfield}input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}.head{text-align:center;padding:clamp(20px,3.4vw,34px) 0 clamp(16px,2.4vw,24px)}.head h1{font-size:clamp(1.8rem,4.8vw,2.8rem);max-width:18ch;margin-inline:auto;font-weight:600}.head p{margin-top:14px;color:var(--ink-2);font-size:1.04rem;max-width:46ch;margin-inline:auto}.card{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);
+  border:1px solid var(--rule-soft);padding:clamp(22px,4vw,40px);margin-bottom:20px}.dots{display:flex;gap:8px;justify-content:center;margin-bottom:clamp(22px,3.5vw,32px)}.dots button{width:34px;height:7px;border-radius:99px;border:0;background:var(--rule);padding:0;
+  cursor:pointer;transition:background .2s ease}.dots button.on{background:var(--brand)}.dots button.done{background:var(--brand-soft)}.dots button[disabled]{cursor:default}.step{text-align:center}.icon{width:54px;height:54px;margin:0 auto 18px;border-radius:18px;background:var(--brand-soft);
+  display:grid;place-items:center;color:var(--brand-deep)}.icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}.q{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:600;max-width:20ch;margin-inline:auto}.qhint{margin-top:12px;color:var(--ink-2);font-size:.96rem;max-width:44ch;margin-inline:auto}.bignum{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;
+  flex-wrap:wrap}.bignum .cur{font-family:var(--f-title);font-size:1.9rem;color:var(--ink-3);font-weight:500}input.big{width:min(300px,100%);font-family:var(--f-title);font-weight:500;
+  font-size:clamp(2rem,7vw,2.8rem);text-align:center;color:var(--ink);background:var(--sunk);
+  border:2px solid var(--rule);border-radius:16px;padding:10px 14px;font-variant-numeric:tabular-nums}input.big:focus{border-color:var(--brand)}select.cursel{font-family:var(--f-body);font-size:.9rem;font-weight:600;color:var(--ink-2);
+  background:transparent;border:1.5px solid var(--rule);border-radius:99px;padding:7px 14px;
+  cursor:pointer}.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}.chip{font-family:var(--f-body);font-size:1rem;font-weight:600;color:var(--ink-2);
+  background:var(--surface);border:2px solid var(--rule);border-radius:99px;padding:11px 20px;
+  cursor:pointer;transition:all .15s ease}.chip:hover{border-color:var(--brand);color:var(--ink)}.chip.on{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}.chip.add{border-style:dashed;color:var(--ink-3)}.chip.add:hover{color:var(--brand-deep)}.chips.small .chip{font-size:.92rem;padding:9px 16px}.grouplab{font-family:var(--f-body);font-size:.78rem;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--ink-3);margin-top:24px}.rows{margin-top:24px;text-align:left;max-width:540px;margin-inline:auto}.row{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:14px;
+  background:var(--sunk);margin-bottom:9px}.row .nm{flex:1 1 auto;font-weight:600;font-size:.98rem;min-width:0}.row input.nmi{flex:1 1 auto;min-width:0;font-family:var(--f-body);font-weight:600;
+  font-size:.96rem;color:var(--ink);background:var(--surface);border:1.5px dashed var(--rule);
+  border-radius:10px;padding:8px 10px}.row .un{font-size:.8rem;font-weight:700;color:var(--ink-3);white-space:nowrap}.row input.n{width:94px;flex:0 0 94px;font-family:var(--f-body);font-weight:700;font-size:1.05rem;
+  text-align:center;color:var(--ink);background:var(--surface);border:1.5px solid var(--rule);
+  border-radius:10px;padding:9px 8px;font-variant-numeric:tabular-nums}.row input:focus{border-color:var(--brand);border-style:solid}.hintbox{margin-top:16px;font-size:.86rem;color:var(--ink-3);max-width:48ch;margin-inline:auto}.nav{display:flex;justify-content:center;gap:12px;margin-top:clamp(24px,3.5vw,34px);flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--f-body);font-size:1rem;
+  font-weight:700;padding:14px 30px;border-radius:99px;border:2px solid transparent;cursor:pointer;
+  text-decoration:none;transition:transform .15s ease,background .15s ease}.btn--go{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}.btn--go:hover{transform:translateY(-2px)}.btn--mk{background:var(--mk);color:#fff;border-color:var(--mk)}.btn--mk:hover{transform:translateY(-2px)}.btn--back{background:transparent;border-color:var(--rule);color:var(--ink-2)}.btn--back:hover{border-color:var(--ink-3);color:var(--ink)}.btn--sm{font-size:.92rem;padding:11px 22px}.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}.rhead{text-align:center}.rhead .lab{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3)}.rbig{font-family:var(--f-title);font-weight:600;font-size:clamp(3rem,11vw,5.2rem);line-height:.95;
+  color:var(--ink);font-variant-numeric:tabular-nums;margin-top:6px}.rbig .u{font-size:.3em;color:var(--ink-2);display:block;margin-top:10px;font-weight:400}.rsplit{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}@media (max-width:540px){.rsplit{grid-template-columns:1fr}}.rmini{background:var(--sunk);border-radius:14px;padding:16px;text-align:center}.rmini .k{font-size:.8rem;font-weight:700;color:var(--ink-2)}.rmini .v{font-family:var(--f-title);font-weight:600;font-size:1.7rem;margin-top:3px;
+  font-variant-numeric:tabular-nums}.strip{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;
+  margin-top:22px;border-radius:14px;padding:16px 18px}.strip.ok{background:var(--ok-wash)}.strip.bad{background:var(--bad-wash)}.strip h3{font-size:1.1rem;font-weight:600}.strip.ok h3{color:var(--ok)}.strip.bad h3{color:var(--bad)}.strip p{font-size:.9rem;color:var(--ink-2);max-width:48ch;margin-top:4px}.gauge{flex:1 1 190px;min-width:170px}.gauge .track{height:14px;border-radius:99px;background:rgba(0,0,0,.09);overflow:hidden}.gauge .fill{height:100%;border-radius:99px;background:var(--ok);transition:width .3s ease}.strip.bad .gauge .fill{background:var(--bad)}.gauge .lg{display:flex;justify-content:space-between;font-size:.74rem;font-weight:700;
+  color:var(--ink-2);margin-top:6px;font-variant-numeric:tabular-nums}.tag{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;
+  letter-spacing:.09em;text-transform:uppercase;padding:6px 13px;border-radius:99px;
+  margin-bottom:14px}.tag.v{background:var(--brand);color:var(--on-brand)}.tag.m{background:var(--mk);color:#fff}.sech{font-family:var(--f-title);font-weight:600;font-size:1.45rem;margin-bottom:6px}.secp{color:var(--ink-2);font-size:.95rem;margin-bottom:18px;max-width:58ch}.plot{display:flex;align-items:flex-end;gap:clamp(6px,1.6vw,16px);height:190px;margin-top:8px}.col{flex:1 1 0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;
+  height:100%;min-width:0}.col .v{font-family:var(--f-title);font-weight:600;font-size:.95rem;margin-bottom:6px;
+  font-variant-numeric:tabular-nums}.col .b{width:100%;max-width:60px;border-radius:9px 9px 0 0;background:var(--brand);min-height:4px;
+  transition:height .3s ease}.xl{display:flex;gap:clamp(6px,1.6vw,16px);margin-top:9px}.xl div{flex:1 1 0;text-align:center;font-size:.75rem;color:var(--ink-2);font-weight:600;
+  line-height:1.3;overflow-wrap:anywhere;min-width:0}.tbl-scroll{overflow-x:auto;margin-top:12px}table{border-collapse:collapse;width:100%;min-width:500px;font-size:.92rem}th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--rule-soft);
+  font-variant-numeric:tabular-nums}th{font-size:.67rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);
+  line-height:1.3}th:first-child,td:first-child{text-align:left}td.gap{font-weight:700;color:var(--bad)}td.gap.zero{color:var(--ok)}tfoot td{font-weight:700;border-bottom:0;border-top:1.5px solid var(--rule)}.mkcard{background:var(--mk-bg);border:1px solid var(--mk-rule);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:clamp(22px,4vw,40px);margin-bottom:20px;color:var(--mk-ink)}.mkcard .sech{color:var(--mk-deep)}.mkcard .secp{color:var(--mk-ink-2)}.mkcard table{min-width:600px}.mkcard th{color:var(--mk-ink-2)}.mkcard th,.mkcard td{border-bottom-color:var(--mk-rule)}.mkcard tfoot td{border-top-color:var(--mk);border-bottom:0}.mkcard td.hi{color:var(--mk-deep);font-weight:700}.totrow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}@media (max-width:540px){.totrow{grid-template-columns:1fr}}.totrow > div{background:var(--mk-card);border:1px solid var(--mk-rule);border-radius:14px;
+  padding:16px;text-align:center}.totrow .k{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;
+  color:var(--mk-ink-2);line-height:1.35}.totrow .v{font-family:var(--f-title);font-weight:600;font-size:1.7rem;margin-top:4px;
+  font-variant-numeric:tabular-nums;color:var(--mk-deep)}.cplbox{margin-top:20px;background:var(--mk-card);border:1.5px solid var(--mk-rule);
+  border-radius:16px;padding:18px}.cplbox.first{margin-top:0;margin-bottom:22px;border-width:2px;border-color:var(--mk);
+  padding:20px 20px 18px}.cplbox .step1{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mk-deep);background:var(--mk-bg);border-radius:99px;
+  padding:5px 12px;margin-bottom:10px}.cplbox.first .cplrow input{font-size:1.35rem;width:150px;padding:12px 8px}.cplbox.first .cplrow{margin-top:14px}.cplbox .t{font-family:var(--f-title);font-weight:600;font-size:1.05rem;color:var(--mk-deep)}.cplrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:12px}.cplrow label{flex:1 1 240px;font-size:.92rem;font-weight:700;color:var(--mk-ink)}.cplrow .fieldwrap{display:flex;align-items:center;gap:8px}.cplrow input{width:126px;font-family:var(--f-body);font-weight:700;font-size:1.1rem;
+  text-align:center;color:var(--mk-ink);background:var(--mk-bg);border:2px solid var(--mk-rule);
+  border-radius:12px;padding:10px 8px;font-variant-numeric:tabular-nums}.cplrow input:focus{border-color:var(--mk)}.ref{margin-top:14px;font-size:.86rem;color:var(--mk-ink-2);line-height:1.55}.ref b{color:var(--mk-ink)}details.tune{margin-top:18px}details.tune > summary{list-style:none;cursor:pointer;font-weight:700;font-size:.9rem;
+  color:var(--mk-ink-2);padding:11px 16px;border-radius:99px;border:2px dashed var(--mk-rule);
+  text-align:center}details.tune > summary::-webkit-details-marker{display:none}details.tune > summary:hover{color:var(--mk-deep)}details.tune[open] > summary{margin-bottom:16px}.tuneh,.tuner{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:8px}.tuneh{margin-bottom:6px}.tuneh span{font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;
+  color:var(--mk-ink-2);text-align:center;line-height:1.3}.tuneh span:first-child{text-align:left}.tuner{align-items:center;margin-bottom:7px}.tuner .nm{font-size:.88rem;font-weight:600;min-width:0;color:var(--mk-ink)}.tuner input{width:100%;font-family:var(--f-body);font-size:.9rem;font-weight:700;text-align:center;
+  color:var(--mk-ink);background:var(--mk-card);border:1.5px solid var(--mk-rule);border-radius:9px;
+  padding:7px 6px;font-variant-numeric:tabular-nums}.tuner input:focus{border-color:var(--mk)}@media (max-width:620px){.tuneh{display:none}.tuner{grid-template-columns:1fr 1fr 1fr;gap:6px;background:var(--mk-card);border-radius:12px;
+    padding:10px;margin-bottom:10px}.tuner .nm{grid-column:1/-1;margin-bottom:2px}}.warn{margin-top:16px;font-size:.85rem;color:var(--mk-ink-2);background:var(--mk-card);
+  border-radius:12px;padding:14px 16px;line-height:1.55}.warn b{color:var(--mk-ink)}.lead h2{font-family:var(--f-title);font-weight:600;font-size:clamp(1.3rem,3.2vw,1.7rem);
+  text-align:center;max-width:22ch;margin-inline:auto}.lead > p{color:var(--ink-2);text-align:center;margin-top:12px;max-width:46ch;margin-inline:auto;
+  font-size:.99rem}.lfields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}@media (max-width:560px){.lfields{grid-template-columns:1fr}}.lfull{grid-column:1/-1}.lfields label{display:block;font-size:.79rem;font-weight:700;color:var(--ink-2);margin-bottom:6px}.lfields input{width:100%;font-family:var(--f-body);font-size:1rem;color:var(--ink);
+  background:var(--sunk);border:1.5px solid var(--rule);border-radius:12px;padding:11px 12px}.lfields input:focus{border-color:var(--brand)}.lstatus{margin-top:14px;text-align:center;font-size:.9rem;font-weight:600}.lstatus.err{color:var(--bad)}.lead .tiny{text-align:center;margin-top:14px;font-size:.82rem;color:var(--ink-3);font-weight:600}.lstep .lfields{max-width:520px;margin-inline:auto;text-align:left}.lstep .qhint{margin-bottom:4px}.lchips .chip.on{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}.done{text-align:center}.done h3{font-family:var(--f-title);font-weight:600;font-size:1.45rem;color:var(--ok)}.done p{margin-top:10px;color:var(--ink-2);max-width:44ch;margin-inline:auto}@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms !important}}.etiqueta{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-family:var(--f-body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;padding:7px 15px;border-radius:var(--r-p);margin-bottom:16px}.ventajas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
+  margin:18px 0 0;padding:0;list-style:none}.ventajas li{font-size:.84rem;font-weight:700;color:var(--ink-2);background:var(--surface);
+  border:1px solid var(--rule);border-radius:var(--r-p);padding:7px 14px}:root{--paper:#FFFFFF;--surface:#FFFFFF;--sunk:#F5F5F7;--ink:#1D1D1F;--ink-2:#55555A;--ink-3:#86868B;--rule:#E5E5EA;--rule-soft:#F0F0F3;
+--brand:#B5532B;--brand-soft:#FBF2EC;--brand-deep:#8C4A2F;--on-brand:#FFFFFF;
+--mk:#8C4A2F;--mk-deep:#6E3A24;--mk-bg:#FBF2EC;--mk-card:#FDF8F4;--mk-rule:#EED9CC;--mk-ink:#3B2419;--mk-ink-2:#6E5244;
+--ok:#2F7D5B;--amarillo-borde:#EED9CC;--ok-wash:#E6F2EC;--bad:#B84A2C;--bad-wash:#FBE2D9;
+--shadow:0 1px 2px rgba(20,17,15,.04),0 18px 40px -28px rgba(20,17,15,.35);
+--f-title:"Inter Tight","Inter",system-ui,sans-serif;--f-body:"Inter",system-ui,-apple-system,sans-serif}html,body{background:#fff !important;overflow:hidden}body{padding:0 !important}.wrap{padding-top:8px !important;padding-bottom:8px !important}.head .etiqueta{color:var(--brand-deep)}h1,h2,h3{letter-spacing:-0.025em}</style><base target="_top"></head><body>
+
+
+
+
+<form name="plan-clinica" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="plan-clinica">
+  <input name="bot-field">
+  <input type="text" name="nombre">
+  <input type="text" name="clinica">
+  <input type="text" name="ciudad">
+  <input type="text" name="whatsapp">
+  <input type="text" name="correo">
+  <input type="text" name="moneda">
+  <input type="text" name="invierteHoy">
+  <input type="text" name="dispuestoAInvertir">
+  <input type="text" name="inversionQuePideElPlan">
+  <input type="text" name="quienLlevaLaPublicidad">
+  <input type="text" name="nivel">
+  <input type="text" name="meta">
+  <input type="text" name="facturacionHoy">
+  <input type="text" name="diasMes">
+  <input type="text" name="horasDia">
+  <input type="text" name="sillones">
+  <input type="text" name="pacientesMes">
+  <input type="text" name="pacientesHoy">
+  <input type="text" name="pacientesNuevosMes">
+  <input type="text" name="pacientesRecurrentes">
+  <input type="text" name="mensajesMes">
+  <input type="text" name="costoPorMensaje">
+  <input type="text" name="horasNecesarias">
+  <input type="text" name="horasDisponibles">
+  <input type="text" name="leCabe">
+  <input type="text" name="facturacionMaxima">
+  <input type="text" name="plan">
+  <input type="text" name="recibido">
+</form>
+
+<div class="wrap">
+
+  <header class="head">
+    <span class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 4.2C5.2 4.2 4 6 4 8.2c0 2.4 1 3.9 1.4 6.3.3 2.4.4 5 1.6 5s1.5-2.6 2-4.5c.3-1.2 1-1.8 3-1.8s2.7.6 3 1.8c.5 1.9.8 4.5 2 4.5s1.3-2.6 1.6-5c.4-2.4 1.4-3.9 1.4-6.3 0-2.2-1.2-4-3.5-4-2 0-2.9 1-4.5 1s-2.5-1-4.5-1Z"/></svg></span>
+    <span class="etiqueta">Herramienta gratuita · sin registro</span>
+    <h1>Tu plan de ventas del mes, en 5 preguntas</h1>
+    <p>Para clínicas dentales. Te dice cuántos pacientes necesitas de cada tratamiento para
+      llegar a tu meta, y cuánta publicidad hace falta para conseguirlos.</p>
+    <ul class="ventajas"><li>5 preguntas</li><li>Plan por tratamiento</li><li>Horas de sillón</li><li>Presupuesto de publicidad</li><li>Se descarga en PDF</li></ul>
+  </header>
+
+  <section class="card" id="quiz">
+    <div class="dots" id="dots"></div>
+
+    <!-- 1 -->
+    <div class="step" data-step="0">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7h6.5a2.5 2.5 0 0 1 0 5h-5a2.5 2.5 0 0 0 0 5H16"/></svg></div>
+      <h2 class="q">¿Cuánto quieres facturar al mes?</h2>
+      <p class="qhint">La cifra completa que quieres que entre a la clínica cada mes.</p>
+      <div class="bignum">
+        <span class="cur" id="cur1">$</span>
+        <input class="big num" type="number" id="meta" value="300000" min="0" step="1000"
+               inputmode="numeric" aria-label="Meta de facturación al mes">
+      </div>
+      <div class="chips small" data-target="meta">
+        <button class="chip" type="button" data-v="150000">150 mil</button>
+        <button class="chip" type="button" data-v="300000">300 mil</button>
+        <button class="chip" type="button" data-v="500000">500 mil</button>
+        <button class="chip" type="button" data-v="1000000">1 millón</button>
+      </div>
+      <div class="chips small" style="margin-top:14px">
+        <select class="cursel" id="moneda" aria-label="Moneda">
+          <option value="MXN" selected>Pesos mexicanos</option>
+          <option value="UYU">Pesos uruguayos</option>
+          <option value="USD">Dólares</option>
+          <option value="COP">Pesos colombianos</option>
+          <option value="ARS">Pesos argentinos</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="step" data-step="1" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M7.5 4.2C5.2 4.2 4 6 4 8.2c0 2.4 1 3.9 1.4 6.3.3 2.4.4 5 1.6 5s1.5-2.6 2-4.5c.3-1.2 1-1.8 3-1.8s2.7.6 3 1.8c.5 1.9.8 4.5 2 4.5s1.3-2.6 1.6-5c.4-2.4 1.4-3.9 1.4-6.3 0-2.2-1.2-4-3.5-4-2 0-2.9 1-4.5 1s-2.5-1-4.5-1Z"/></svg></div>
+      <h2 class="q">¿Qué tratamientos hace tu clínica?</h2>
+      <p class="qhint">Toca los que ofreces. Si falta alguno, agrégalo con «Otro» y le pones
+        nombre en la siguiente pantalla.</p>
+      <div class="chips" id="tratChips"></div>
+      <p class="hintbox" id="selWarn" hidden>Elige al menos un tratamiento para continuar.</p>
+    </div>
+
+    <!-- 3 -->
+    <div class="step" data-step="2" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><rect x="4.5" y="4" width="15" height="16.5" rx="2.5"/><path d="M9 4V2.8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1V4"/><path d="M9.2 10.5c-.8 0-1.2.6-1.2 1.3 0 .8.4 1.3.5 2.1.1.8.1 1.7.5 1.7s.5-.9.7-1.5c.1-.4.3-.6 1-.6s.9.2 1 .6c.2.6.3 1.5.7 1.5s.4-.9.5-1.7c.1-.8.5-1.3.5-2.1 0-.7-.4-1.3-1.2-1.3-.7 0-1 .35-1.5 .35s-.8-.35-1.5-.35Z"/></svg></div>
+      <h2 class="q">¿Cuál es tu ganancia por paciente?</h2>
+      <p class="qhint">De cada tratamiento, lo que te queda <strong>después</strong> de
+        descontar material, laboratorio y comisiones. No es el precio de lista. Ya vienen
+        números de arranque: cambia los que no cuadren.</p>
+      <div class="rows" id="rowsTicket"></div>
+    </div>
+
+    <!-- 4 -->
+    <div class="step" data-step="3" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 17.5v-3a2.5 2.5 0 0 1 2.5-2.5H16a3 3 0 0 1 3 3v2.5"/><path d="M6.5 12V6.5A2.5 2.5 0 0 1 9 4h2.5A2.5 2.5 0 0 1 14 6.5V12"/><path d="M3 20.5h18M8 17.5v3M16 17.5v3"/></svg></div>
+      <h2 class="q">¿Cuántos pacientes atiendes hoy al mes?</h2>
+      <p class="qhint">De cada tratamiento, más o menos, en un mes normal. De aquí sale cuánto
+        facturas hoy y cuánto te falta.</p>
+      <div class="rows" id="rowsHoy"></div>
+    </div>
+
+    <!-- 5 -->
+    <div class="step" data-step="4" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div>
+      <h2 class="q">¿Cuánto abre la clínica?</h2>
+      <p class="qhint">Sirve para saber si tu meta cabe en las horas que tienes.</p>
+      <p class="grouplab">Días al mes</p>
+      <div class="chips" data-target="dias" data-only="1">
+        <button class="chip" type="button" data-v="16">16</button>
+        <button class="chip" type="button" data-v="20">20</button>
+        <button class="chip on" type="button" data-v="22">22</button>
+        <button class="chip" type="button" data-v="26">26</button>
+      </div>
+      <input type="hidden" id="dias" value="22">
+      <p class="grouplab">Horas al día</p>
+      <div class="chips" data-target="horasdia" data-only="1">
+        <button class="chip" type="button" data-v="4">4</button>
+        <button class="chip" type="button" data-v="6">6</button>
+        <button class="chip on" type="button" data-v="8">8</button>
+        <button class="chip" type="button" data-v="10">10</button>
+      </div>
+      <input type="hidden" id="horasdia" value="8">
+      <p class="grouplab">Sillones que atienden a la vez</p>
+      <div class="chips" data-target="puestos" data-only="1">
+        <button class="chip on" type="button" data-v="1">1</button>
+        <button class="chip" type="button" data-v="2">2</button>
+        <button class="chip" type="button" data-v="3">3</button>
+        <button class="chip" type="button" data-v="4">4</button>
+      </div>
+      <input type="hidden" id="puestos" value="1">
+    </div>
+
+    <div class="nav">
+      <button class="btn btn--back" type="button" id="back" hidden>Atrás</button>
+      <button class="btn btn--go" type="button" id="next">Siguiente</button>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section class="card" id="result" hidden>
+    <div class="rhead">
+      <p class="lab">Para llegar a tu meta necesitas</p>
+      <p class="rbig num" id="rTot">—<span class="u">pacientes al mes</span></p>
+    </div>
+    <div class="rsplit">
+      <div class="rmini"><p class="k">Hoy facturas</p><p class="v num" id="rHoy">—</p></div>
+      <div class="rmini"><p class="k">Te falta</p><p class="v num" id="rFalta">—</p></div>
+    </div>
+    <div class="strip ok" id="strip">
+      <div style="flex:1 1 250px">
+        <h3 id="sTitle">—</h3>
+        <p id="sText"></p>
+      </div>
+      <div class="gauge">
+        <div class="track"><div class="fill" id="gFill" style="width:0%"></div></div>
+        <div class="lg"><span id="gA">—</span><span id="gB">—</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN DE VENTAS -->
+  <section class="card" id="ventasCard" hidden>
+    <span class="tag v">Parte 1</span>
+    <p class="sech">Tu plan de ventas</p>
+    <p class="secp">Cuántos pacientes necesitas de cada tratamiento al mes, manteniendo la
+      misma proporción que tienes hoy.</p>
+    <div class="plot" id="plot"></div>
+    <div class="xl" id="xl"></div>
+    <div class="tbl-scroll">
+      <table>
+        <thead><tr><th>Tratamiento</th><th>Pacientes hoy</th><th>Pacientes que necesitas</th><th>Te faltan</th><th>Facturación</th></tr></thead>
+        <tbody id="vBody"></tbody>
+        <tfoot><tr id="vFoot"></tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <!-- PLAN DE MARKETING -->
+  <section class="mkcard" id="mktCard" hidden>
+    <span class="tag m">Parte 2</span>
+    <p class="sech">Tu plan de marketing</p>
+    <p class="secp">Los pacientes que ya son tuyos regresan. Los nuevos hay que salir a
+      buscarlos, y no todos los que escriben terminan agendando. Esto traduce tu plan de
+      ventas en mensajes y en presupuesto.</p>
+    <div class="cplbox first">
+      <p class="step1">Empieza por aquí</p>
+      <p class="t">¿Cuánto te cuesta un mensaje?</p>
+      <p class="ref" style="margin-top:8px">Lo que pagas en publicidad por cada persona que
+        te escribe o deja sus datos. <b>Este dato define todos los números de abajo</b>, así
+        que vale la pena revisarlo antes de leer la tabla.</p>
+      <div class="cplrow">
+        <label for="cplAll">Costo por mensaje o lead</label>
+        <div class="fieldwrap">
+          <span class="num" id="cur2" style="font-weight:700;color:var(--mk-ink-2)">$</span>
+          <input type="number" id="cplAll" value="90" min="0" step="5"
+                 aria-label="Costo por mensaje">
+        </div>
+      </div>
+      <p class="ref"><b>¿De dónde sacas tu número?</b> Si ya haces publicidad, entra al
+        administrador de anuncios de Meta y mira la columna <b>«Costo por resultado»</b> de
+        tus campañas de mensajes: ese es exactamente este dato. Si nunca has anunciado, deja
+        el valor de arranque y ajústalo el primer mes con lo que te salga de verdad.</p>
+      <p class="ref"><b>El número que ves ahora no es un promedio del mercado.</b> Es un punto
+        de partida para que la calculadora funcione desde el primer clic. El costo real cambia
+        mucho según tu ciudad, la competencia y qué tan bueno sea tu anuncio.</p>
+    </div>
+
+    <div class="tbl-scroll">
+      <table>
+        <thead><tr><th>Tratamiento</th><th>Pacientes que necesitas</th><th>Ya son tuyos</th><th>Nuevos</th><th>Mensajes que necesitas</th><th>Costo por mensaje</th><th>Inversión</th></tr></thead>
+        <tbody id="mBody"></tbody>
+        <tfoot><tr id="mFoot"></tr></tfoot>
+      </table>
+    </div>
+    <div class="totrow">
+      <div><p class="k">Personas que deben escribirte al mes</p><p class="v num" id="mLeads">—</p></div>
+      <div><p class="k">Inversión en publicidad al mes</p><p class="v num" id="mPauta">—</p></div>
+    </div>
+
+    <details class="tune">
+      <summary>Ajustar las tasas de cierre por tratamiento</summary>
+      <div class="tuneh">
+        <span>Tratamiento</span>
+        <span>% de pacientes nuevos</span>
+        <span>De cada 100 que escriben, agendan</span>
+        <span>Costo por mensaje</span>
+      </div>
+      <div id="tuneRows"></div>
+      <p class="warn"><b>Ojo con estos números.</b> Vienen como punto de partida, no son
+        promedios del mercado ni de tu clínica. En cuanto tengas tus propios datos —tu
+        administrador de anuncios y tu agenda te los dan— cámbialos aquí: el plan se
+        recalcula solo.</p>
+    </details>
+
+    <div class="nav">
+      <button class="btn btn--back btn--sm" type="button" id="again">Cambiar mis datos</button>
+      <button class="btn btn--mk btn--sm" type="button" id="dl">Descargar mi plan en PDF</button>
+    </div>
+  </section>
+
+  <!-- LEAD -->
+  <section class="card lead" id="leadCard" hidden>
+
+    <div id="leadIntro">
+      <h2>¿Revisamos tu plan contigo?</h2>
+      <p>Miramos tus números y te decimos qué habría que mover en tu contenido y en tu
+        publicidad para llegar a esa meta.</p>
+      <div class="nav">
+        <button class="btn btn--go" type="button" id="startLead">Revisemos el plan contigo</button>
+      </div>
+      <p class="tiny">4 preguntas rápidas · gratis · sin compromiso</p>
+    </div>
+
+    <div id="leadFlow" hidden>
+      <div class="dots" id="ldots"></div>
+
+      <div class="step lstep" data-l="0">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17.5 9 11l4 4 8-8.5"/><path d="M15 6.5h6v6"/></svg></div>
+        <h2 class="q">¿Cuánto inviertes hoy en publicidad?</h2>
+        <p class="qhint">Al mes, solo el dinero que le pagas a Meta o a Google. Si no
+          anuncias todavía, toca «Nada».</p>
+        <div class="bignum">
+          <span class="cur lcur">$</span>
+          <input class="big num" type="number" id="qInvHoy" value="0" min="0" step="500"
+                 inputmode="numeric" aria-label="Inversión actual en publicidad al mes">
+        </div>
+        <div class="chips small lchips" data-ltarget="qInvHoy">
+          <button class="chip" type="button" data-v="0">Nada</button>
+        </div>
+      </div>
+
+      <div class="step lstep" data-l="1" hidden>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M9.5 10h4a1.7 1.7 0 0 1 0 3.4h-3a1.7 1.7 0 0 0 0 3.4h4"/></svg></div>
+        <h2 class="q">¿Cuánto estarías dispuesto a invertir al mes?</h2>
+        <p class="qhint" id="qHintPauta">Tu plan pide cierta inversión para funcionar.</p>
+        <div class="bignum">
+          <span class="cur lcur">$</span>
+          <input class="big num" type="number" id="qInvPuede" value="0" min="0" step="500"
+                 inputmode="numeric" aria-label="Inversión mensual dispuesta">
+        </div>
+        <div class="chips small lchips" data-ltarget="qInvPuede" id="qPautaChips"></div>
+      </div>
+
+      <div class="step lstep" data-l="2" hidden>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M17 8.5h4M19 6.5v4"/></svg></div>
+        <h2 class="q">¿Quién lleva hoy tu publicidad?</h2>
+        <p class="qhint">Para saber con quién habría que coordinarse.</p>
+        <div class="chips lchips one" data-ltarget="qQuien">
+          <button class="chip" type="button" data-v="Nadie">Nadie por ahora</button>
+          <button class="chip" type="button" data-v="Yo mismo">Yo mismo</button>
+          <button class="chip" type="button" data-v="Alguien del equipo">Alguien del equipo</button>
+          <button class="chip" type="button" data-v="Una agencia">Una agencia</button>
+        </div>
+        <input type="hidden" id="qQuien" value="">
+      </div>
+
+      <div class="step lstep" data-l="3" hidden>
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="m4 7 8 6 8-6"/></svg></div>
+        <h2 class="q">¿A dónde te mandamos el plan?</h2>
+        <p class="qhint" id="qResumen">Ya tenemos tus números, solo faltan tus datos.</p>
+        <form id="leadForm" novalidate>
+          <div class="lfields">
+            <div><label for="lNombre">Tu nombre</label><input type="text" id="lNombre" autocomplete="name" placeholder="Dra. …"></div>
+            <div><label for="lNegocio">Nombre de la clínica</label><input type="text" id="lNegocio" autocomplete="organization"></div>
+            <div><label for="lCiudad">Ciudad</label><input type="text" id="lCiudad" autocomplete="address-level2"></div>
+            <div><label for="lTel">Teléfono <span style="font-weight:400">(opcional)</span></label><input type="tel" id="lTel" autocomplete="tel"></div>
+            <div class="lfull"><label for="lCorreo">Tu correo</label><input type="email" id="lCorreo" required autocomplete="email" placeholder="nombre@clinica.com"></div>
+          </div>
+          <div class="nav"><button class="btn btn--go" type="submit" id="lSend">Enviar mi plan</button></div>
+          <p class="lstatus" id="lStatus" hidden></p>
+        </form>
+      </div>
+
+      <div class="nav" id="lnav">
+        <button class="btn btn--back btn--sm" type="button" id="lback" hidden>Atrás</button>
+        <button class="btn btn--go btn--sm" type="button" id="lnext">Siguiente</button>
+      </div>
+    </div>
+
+    <div class="done" id="leadDone" hidden>
+      <h3 id="leadDoneT">¡Listo!</h3>
+      <p id="leadDoneMsg">Guardamos tu plan. Te escribimos en menos de 24 horas hábiles.</p>
+    </div>
+  </section>
+
+
+
+  </div>
+
+<p class="notafin">Herramienta de planeación. Trabaja con los datos que tú escribas y no es una proyección garantizada de ingresos.</p>
+
+
+
+<script>
+(function(){
+var $ = function(id){ return document.getElementById(id); };
+
+/* deja / horas / nuevos / cierre / cpl son PUNTOS DE PARTIDA editables */
+var CAT = [
+  {id:'limp', n:'Limpieza',        deja:700,   horas:0.75, nuevos:40, cierre:45, on:true},
+  {id:'resi', n:'Resina',          deja:1100,  horas:1,    nuevos:35, cierre:40, on:true},
+  {id:'endo', n:'Endodoncia',      deja:3500,  horas:1.5,  nuevos:30, cierre:35, on:false},
+  {id:'extr', n:'Extracción',      deja:1200,  horas:0.75, nuevos:35, cierre:40, on:false},
+  {id:'coro', n:'Corona',          deja:6000,  horas:2,    nuevos:25, cierre:30, on:true},
+  {id:'prot', n:'Prótesis',        deja:9000,  horas:2.5,  nuevos:25, cierre:25, on:false},
+  {id:'brac', n:'Brackets',        deja:12000, horas:1.5,  nuevos:70, cierre:20, on:true},
+  {id:'ajus', n:'Ajuste brackets', deja:600,   horas:0.33, nuevos:5,  cierre:90, on:false},
+  {id:'impl', n:'Implante',        deja:18000, horas:2,    nuevos:30, cierre:20, on:false},
+  {id:'blan', n:'Blanqueamiento',  deja:3000,  horas:1,    nuevos:45, cierre:35, on:false},
+  {id:'nino', n:'Odontopediatría', deja:900,   horas:0.75, nuevos:40, cierre:45, on:false}
+];
+var HOY0 = {limp:18, resi:12, coro:3, brac:2, endo:4, extr:5, prot:1, ajus:20, impl:1,
+  blan:2, nino:6};
+var CPL0 = 90, otroN = 0;
+
+var TOTAL = 5, step = 0, finished = false;
+var state = {moneda:'MXN'};
+
+/* ---------- chips de tratamientos ---------- */
+function paintChips(){
+  var tc = $('tratChips');
+  tc.innerHTML = '';
+  CAT.forEach(function(t){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip' + (t.on ? ' on' : '');
+    b.dataset.id = t.id;
+    b.textContent = t.n;
+    b.setAttribute('aria-pressed', t.on ? 'true' : 'false');
+    tc.appendChild(b);
+  });
+  var add = document.createElement('button');
+  add.type = 'button';
+  add.className = 'chip add';
+  add.id = 'addOtro';
+  add.textContent = '+ Otro tratamiento';
+  tc.appendChild(add);
+}
+paintChips();
+
+$('tratChips').addEventListener('click', function(e){
+  var b = e.target.closest('.chip');
+  if (!b) return;
+  if (b.id === 'addOtro'){
+    otroN++;
+    CAT.push({id:'otro' + otroN, n:'Otro tratamiento ' + otroN, deja:1500, horas:1,
+      nuevos:35, cierre:35, on:true, custom:true});
+    paintChips(); buildRows();
+    if (finished) compute();
+    return;
+  }
+  var t = CAT.filter(function(x){ return x.id === b.dataset.id; })[0];
+  t.on = !t.on;
+  b.classList.toggle('on', t.on);
+  b.setAttribute('aria-pressed', t.on ? 'true' : 'false');
+  $('selWarn').hidden = sel().length > 0;
+  buildRows();
+  if (finished) compute();
+});
+function sel(){ return CAT.filter(function(t){ return t.on; }); }
+
+/* ---------- filas ---------- */
+function buildRows(){
+  var keep = {deja:{}, hoy:{}, nuevos:{}, cierre:{}, cpl:{}};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-f]'), function(i){
+    if (keep[i.dataset.f]) keep[i.dataset.f][i.dataset.id] = i.value;
+  });
+  var rt = $('rowsTicket'), rh = $('rowsHoy'), tr = $('tuneRows');
+  rt.innerHTML = ''; rh.innerHTML = ''; tr.innerHTML = '';
+
+  sel().forEach(function(t){
+    var vD = keep.deja[t.id]   !== undefined ? keep.deja[t.id]   : t.deja;
+    var vH = keep.hoy[t.id]    !== undefined ? keep.hoy[t.id]    : (HOY0[t.id] || 0);
+    var vN = keep.nuevos[t.id] !== undefined ? keep.nuevos[t.id] : t.nuevos;
+    var vC = keep.cierre[t.id] !== undefined ? keep.cierre[t.id] : t.cierre;
+    var vP = keep.cpl[t.id]    !== undefined ? keep.cpl[t.id]    : CPL0;
+    var nm = t.custom
+      ? '<input class="nmi" type="text" value="' + t.n + '" data-f="nom" data-id="' + t.id +
+        '" aria-label="Nombre del tratamiento">'
+      : '<span class="nm">' + t.n + '</span>';
+
+    var a = document.createElement('div');
+    a.className = 'row';
+    a.innerHTML = nm + '<input class="n" type="number" min="0" step="50" value="' + vD +
+      '" data-f="deja" data-id="' + t.id + '" aria-label="Ganancia por paciente en ' + t.n +
+      '"><span class="un">de ganancia</span>';
+    rt.appendChild(a);
+
+    var b = document.createElement('div');
+    b.className = 'row';
+    b.innerHTML = '<span class="nm" data-nm="' + t.id + '">' + t.n +
+      '</span><input class="n" type="number" min="0" step="1" value="' + vH +
+      '" data-f="hoy" data-id="' + t.id + '" aria-label="Pacientes de ' + t.n +
+      ' al mes"><span class="un">al mes</span>';
+    rh.appendChild(b);
+
+    var c = document.createElement('div');
+    c.className = 'tuner';
+    c.innerHTML = '<span class="nm" data-nm="' + t.id + '">' + t.n + '</span>' +
+      '<input type="number" min="0" max="100" step="1" value="' + vN + '" data-f="nuevos" data-id="' + t.id + '" aria-label="Porcentaje de pacientes nuevos en ' + t.n + '">' +
+      '<input type="number" min="1" max="100" step="1" value="' + vC + '" data-f="cierre" data-id="' + t.id + '" aria-label="De cada 100 que escriben, cuántos agendan en ' + t.n + '">' +
+      '<input type="number" min="0" step="5" value="' + vP + '" data-f="cpl" data-id="' + t.id + '" aria-label="Costo por mensaje en ' + t.n + '">';
+    tr.appendChild(c);
+  });
+}
+buildRows();
+
+/* renombrar tratamientos personalizados en vivo */
+document.addEventListener('input', function(e){
+  if (e.target.dataset && e.target.dataset.f === 'nom'){
+    var id = e.target.dataset.id;
+    var t = CAT.filter(function(x){ return x.id === id; })[0];
+    if (t) t.n = e.target.value || 'Otro tratamiento';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-nm="' + id + '"]'), function(el){
+      el.textContent = t.n;
+    });
+    var chip = document.querySelector('#tratChips .chip[data-id="' + id + '"]');
+    if (chip) chip.textContent = t.n;
+    if (finished) compute();
+  }
+});
+
+/* costo global -> todos */
+$('cplAll').addEventListener('input', function(){
+  var v = this.value;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-f="cpl"]'), function(i){
+    i.value = v;
+  });
+  if (finished) compute();
+});
+
+/* ---------- puntitos ---------- */
+var dots = $('dots');
+for (var i = 0; i < TOTAL; i++){
+  var bb = document.createElement('button');
+  bb.type = 'button'; bb.dataset.i = i;
+  bb.setAttribute('aria-label', 'Pregunta ' + (i + 1));
+  dots.appendChild(bb);
+}
+dots.addEventListener('click', function(e){
+  var b = e.target.closest('button');
+  if (b && !b.disabled) go(parseInt(b.dataset.i, 10));
+});
+function paintDots(){
+  Array.prototype.forEach.call(dots.children, function(b, i){
+    b.className = i === step ? 'on' : ((i < step || finished) ? 'done' : '');
+    b.disabled = !(i < step || finished);
+  });
+}
+function go(n){
+  step = Math.max(0, Math.min(TOTAL - 1, n));
+  Array.prototype.forEach.call(document.querySelectorAll('.step'), function(el){
+    el.hidden = parseInt(el.dataset.step, 10) !== step;
+  });
+  $('back').hidden = step === 0;
+  $('next').textContent = step === TOTAL - 1 ? 'Ver mi plan' : 'Siguiente';
+  paintDots();
+}
+$('next').addEventListener('click', function(){
+  if (step === 1 && sel().length === 0){ $('selWarn').hidden = false; return; }
+  if (step < TOTAL - 1){ go(step + 1); return; }
+  finished = true; paintDots(); compute();
+  $('result').hidden = false; $('ventasCard').hidden = false;
+  $('mktCard').hidden = false; $('leadCard').hidden = false;
+  $('result').scrollIntoView({behavior:'smooth', block:'start'});
+});
+$('back').addEventListener('click', function(){ go(step - 1); });
+$('again').addEventListener('click', function(){
+  go(0); $('quiz').scrollIntoView({behavior:'smooth', block:'start'});
+});
+
+document.addEventListener('click', function(e){
+  var chip = e.target.closest('.chip');
+  if (!chip) return;
+  var g = chip.closest('[data-target]');
+  if (!g) return;
+  var t = g.dataset.target;
+  if (g.dataset.only){
+    Array.prototype.forEach.call(g.children, function(c){ c.classList.remove('on'); });
+    chip.classList.add('on');
+  }
+  $(t).value = chip.dataset.v;
+  if (finished) compute();
+});
+
+/* ---------- formato ---------- */
+function fmtMoney(v){
+  try{
+    return new Intl.NumberFormat('es-MX',{style:'currency',currency:state.moneda,
+      maximumFractionDigits:0}).format(Math.round(v));
+  }catch(e){ return '$' + Math.round(v).toLocaleString('es-MX'); }
+}
+function fmtNum(v,d){
+  return v.toLocaleString('es-MX',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+}
+function val(f, id, dflt){
+  var el = document.querySelector('[data-f="'+f+'"][data-id="'+id+'"]');
+  var v = el ? parseFloat(el.value) : NaN;
+  return isFinite(v) ? v : dflt;
+}
+function nOf(id, dflt){ var v = parseFloat($(id).value); return isFinite(v) ? v : dflt; }
+
+/* ---------- cálculo ---------- */
+function compute(){
+  state.moneda = $('moneda').value;
+  var sign = fmtMoney(0).replace(/[\d.,\s]/g,'') || '$';
+  $('cur1').textContent = sign; $('cur2').textContent = sign;
+
+  var meta     = Math.max(0, nOf('meta', 0));
+  var dias     = Math.max(1, nOf('dias', 22));
+  var horasdia = Math.max(1, nOf('horasdia', 8));
+  var puestos  = Math.max(1, nOf('puestos', 1));
+
+  var items = sel().map(function(t){
+    return {
+      id:t.id, n:t.n, horas:t.horas,
+      deja:   Math.max(0, val('deja', t.id, t.deja)),
+      hoy:    Math.max(0, val('hoy',  t.id, 0)),
+      pctNue: Math.min(100, Math.max(0, val('nuevos', t.id, t.nuevos))) / 100,
+      cierre: Math.min(100, Math.max(1, val('cierre', t.id, t.cierre))) / 100,
+      cpl:    Math.max(0, val('cpl', t.id, CPL0))
+    };
+  });
+
+  items.forEach(function(s){ s.factHoy = s.hoy * s.deja; });
+  var factHoy = items.reduce(function(a,s){ return a + s.factHoy; }, 0);
+
+  items.forEach(function(s){
+    s.share = factHoy > 0 ? s.factHoy / factHoy : (items.length ? 1 / items.length : 0);
+    s.fact  = meta * s.share;
+    s.nec   = s.deja > 0 ? s.fact / s.deja : 0;
+    s.falta = Math.max(0, s.nec - s.hoy);
+    s.horasMes = s.nec * s.horas;
+    s.nuevos = s.nec * s.pctNue;
+    s.recur  = s.nec - s.nuevos;
+    s.leads  = s.nuevos / s.cierre;
+    s.pauta  = s.leads * s.cpl;
+  });
+
+  var T = function(k){ return items.reduce(function(a,s){ return a + s[k]; }, 0); };
+  var capacidad = puestos * horasdia * dias;
+  var totHoras = T('horasMes');
+
+  state.c = {meta:meta, dias:dias, horasdia:horasdia, puestos:puestos, items:items,
+    factHoy:factHoy, totNec:T('nec'), totHoy:T('hoy'), totHoras:totHoras, totNue:T('nuevos'),
+    totRec:T('recur'), totLeads:T('leads'), totPauta:T('pauta'), capacidad:capacidad,
+    techo: totHoras > 0 ? capacidad * (meta / totHoras) : 0,
+    cplProm: T('leads') > 0 ? T('pauta') / T('leads') : 0, sign:sign};
+  render();
+}
+
+function render(){
+  var c = state.c, items = c.items;
+
+  $('rTot').innerHTML = fmtNum(Math.ceil(c.totNec),0) + '<span class="u">pacientes al mes</span>';
+  $('rHoy').textContent = fmtMoney(c.factHoy);
+  $('rFalta').textContent = fmtMoney(Math.max(0, c.meta - c.factHoy));
+
+  var cabe = c.totHoras <= c.capacidad;
+  var st = $('strip');
+  st.className = 'strip ' + (cabe ? 'ok' : 'bad');
+  $('sTitle').textContent = cabe ? 'Sí te dan las horas' : 'No te dan las horas';
+  $('sText').textContent = cabe
+    ? 'Tu plan ocupa ' + fmtNum(c.totHoras,0) + ' de las ' + fmtNum(c.capacidad,0) +
+      ' horas que tienes abiertas al mes.'
+    : 'Tu plan pide ' + fmtNum(c.totHoras,0) + ' horas y solo tienes ' + fmtNum(c.capacidad,0) +
+      '. Con este horario tu techo es ' + fmtMoney(c.techo) + ' al mes: habría que abrir otro ' +
+      'sillón, ampliar horario o mover el plan hacia tratamientos que dejen más por hora.';
+  $('gFill').style.width = Math.min(100, c.capacidad > 0 ? c.totHoras / c.capacidad * 100 : 0) + '%';
+  $('gA').textContent = fmtNum(c.totHoras,0) + ' h que pide';
+  $('gB').textContent = fmtNum(c.capacidad,0) + ' h abiertas';
+
+  var maxV = Math.max.apply(null, items.map(function(s){ return s.nec; }).concat([1]));
+  var plot = $('plot'), xl = $('xl');
+  plot.innerHTML = ''; xl.innerHTML = '';
+  items.forEach(function(s){
+    var col = document.createElement('div');
+    col.className = 'col';
+    col.innerHTML = '<span class="v">' + fmtNum(Math.ceil(s.nec),0) + '</span>' +
+      '<div class="b" style="height:' + (s.nec / maxV * 82) + '%"></div>';
+    plot.appendChild(col);
+    var d = document.createElement('div');
+    d.textContent = s.n;
+    xl.appendChild(d);
+  });
+
+  var vb = $('vBody'); vb.innerHTML = '';
+  items.forEach(function(s){
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + s.n + '</td><td>' + fmtNum(s.hoy,0) + '</td><td>' +
+      fmtNum(Math.ceil(s.nec),0) + '</td><td class="gap' + (s.falta < 0.5 ? ' zero' : '') + '">' +
+      (s.falta < 0.5 ? '—' : '+' + fmtNum(Math.ceil(s.falta),0)) + '</td><td>' +
+      fmtMoney(s.fact) + '</td>';
+    vb.appendChild(tr);
+  });
+  $('vFoot').innerHTML = '<td>Total</td><td>' + fmtNum(c.totHoy,0) + '</td><td>' +
+    fmtNum(Math.ceil(c.totNec),0) + '</td><td>' +
+    (c.totNec - c.totHoy < 0.5 ? '—' : '+' + fmtNum(Math.ceil(c.totNec - c.totHoy),0)) +
+    '</td><td>' + fmtMoney(c.meta) + '</td>';
+
+  var mb = $('mBody'); mb.innerHTML = '';
+  items.forEach(function(s){
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + s.n + '</td><td>' + fmtNum(Math.ceil(s.nec),0) + '</td><td>' +
+      fmtNum(Math.round(s.recur),0) + '</td><td>' + fmtNum(Math.ceil(s.nuevos),0) +
+      '</td><td class="hi">' + fmtNum(Math.ceil(s.leads),0) + '</td><td>' +
+      fmtMoney(s.cpl) + '</td><td>' + fmtMoney(s.pauta) + '</td>';
+    mb.appendChild(tr);
+  });
+  $('mFoot').innerHTML = '<td>Total</td><td>' + fmtNum(Math.ceil(c.totNec),0) + '</td><td>' +
+    fmtNum(Math.round(c.totRec),0) + '</td><td>' + fmtNum(Math.ceil(c.totNue),0) +
+    '</td><td class="hi">' + fmtNum(Math.ceil(c.totLeads),0) + '</td><td>' +
+    fmtMoney(c.cplProm) + '</td><td>' + fmtMoney(c.totPauta) + '</td>';
+
+  $('mLeads').textContent = fmtNum(Math.ceil(c.totLeads),0);
+  $('mPauta').textContent = fmtMoney(c.totPauta);
+}
+
+document.addEventListener('input', function(e){
+  if (!e.target.matches('input, select')) return;
+  if (e.target.closest('#leadForm')) return;
+  if (finished) compute();
+  else if (e.target.id === 'moneda' || e.target.id === 'meta'){
+    state.moneda = $('moneda').value;
+    var s = fmtMoney(0).replace(/[\d.,\s]/g,'') || '$';
+    $('cur1').textContent = s; $('cur2').textContent = s;
+  }
+});
+go(0);
+
+/* =============== PDF de una página, sin librerías =============== */
+var MAPX = {'–':'-','—':'-','‘':"'",'’':"'",'“':'"','”':'"','…':'...','€':'EUR','≈':'~',' ':' '};
+function esc(s){
+  s = String(s); var o = '';
+  for (var i = 0; i < s.length; i++){
+    var ch = s[i];
+    if (MAPX[ch]) ch = MAPX[ch];
+    for (var j = 0; j < ch.length; j++){
+      var d = ch[j], c = d.charCodeAt(0);
+      if (c > 255){ o += '?'; continue; }
+      if (d === '(' || d === ')' || d === '\\') o += '\\' + d;
+      else if (c < 32) o += ' ';
+      else if (c > 126) o += '\\' + ('000' + c.toString(8)).slice(-3);
+      else o += d;
+    }
+  }
+  return o;
+}
+var W = 595.28, H = 841.89;
+function Page(){
+  this.s = '';
+  this.wid = function(t, size, bold){
+    t = String(t); var u = 0;
+    for (var i = 0; i < t.length; i++){
+      var ch = t[i];
+      if (ch === ' ' || ch === ',' || ch === '.') u += 278;
+      else if (ch === '-') u += 333;
+      else if (ch === '+') u += 584;
+      else if ((ch >= '0' && ch <= '9') || ch === '$') u += 556;
+      else if (ch >= 'A' && ch <= 'Z') u += bold ? 722 : 680;
+      else u += bold ? 570 : 530;
+    }
+    return u / 1000 * size;
+  };
+  this.txt = function(x, y, t, size, bold, rgb){
+    var c = rgb || [0.13,0.11,0.07];
+    this.s += 'BT /' + (bold ? 'F2' : 'F1') + ' ' + size + ' Tf ' +
+      c[0].toFixed(3) + ' ' + c[1].toFixed(3) + ' ' + c[2].toFixed(3) + ' rg ' +
+      x.toFixed(2) + ' ' + (H - y).toFixed(2) + ' Td (' + esc(t) + ') Tj ET\n';
+    return this;
+  };
+  this.txtR = function(xr, y, t, size, bold, rgb){
+    return this.txt(xr - this.wid(t, size, bold), y, t, size, bold, rgb);
+  };
+  this.rect = function(x, y, w, h, rgb){
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' rg ' +
+      x.toFixed(2) + ' ' + (H - y - h).toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) +
+      ' re f\n';
+    return this;
+  };
+  this.rrect = function(x, y, w, h, r, rgb){
+    var k = r * 0.5523, Y = function(v){ return H - v; };
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' rg\n' +
+      (x + r).toFixed(2) + ' ' + Y(y).toFixed(2) + ' m ' +
+      (x + w - r).toFixed(2) + ' ' + Y(y).toFixed(2) + ' l ' +
+      (x + w - r + k).toFixed(2) + ' ' + Y(y).toFixed(2) + ' ' +
+      (x + w).toFixed(2) + ' ' + Y(y + r - k).toFixed(2) + ' ' +
+      (x + w).toFixed(2) + ' ' + Y(y + r).toFixed(2) + ' c ' +
+      (x + w).toFixed(2) + ' ' + Y(y + h - r).toFixed(2) + ' l ' +
+      (x + w).toFixed(2) + ' ' + Y(y + h - r + k).toFixed(2) + ' ' +
+      (x + w - r + k).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' ' +
+      (x + w - r).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' c ' +
+      (x + r).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' l ' +
+      (x + r - k).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' ' +
+      x.toFixed(2) + ' ' + Y(y + h - r + k).toFixed(2) + ' ' +
+      x.toFixed(2) + ' ' + Y(y + h - r).toFixed(2) + ' c ' +
+      x.toFixed(2) + ' ' + Y(y + r).toFixed(2) + ' l ' +
+      x.toFixed(2) + ' ' + Y(y + r - k).toFixed(2) + ' ' +
+      (x + r - k).toFixed(2) + ' ' + Y(y).toFixed(2) + ' ' +
+      (x + r).toFixed(2) + ' ' + Y(y).toFixed(2) + ' c f\n';
+    return this;
+  };
+  this.curve = function(p, wd, rgb){
+    var Y = function(v){ return H - v; };
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' RG ' +
+      wd + ' w 1 J 1 j ' + p[0].toFixed(2) + ' ' + Y(p[1]).toFixed(2) + ' m ' +
+      p[2].toFixed(2) + ' ' + Y(p[3]).toFixed(2) + ' ' +
+      p[4].toFixed(2) + ' ' + Y(p[5]).toFixed(2) + ' ' +
+      p[6].toFixed(2) + ' ' + Y(p[7]).toFixed(2) + ' c S\n';
+    return this;
+  };
+  this.poly = function(pts, wd, rgb){
+    var Y = function(v){ return H - v; };
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' RG ' +
+      wd + ' w 1 J 1 j ' + pts[0].toFixed(2) + ' ' + Y(pts[1]).toFixed(2) + ' m';
+    for (var i = 2; i < pts.length; i += 2){
+      this.s += ' ' + pts[i].toFixed(2) + ' ' + Y(pts[i+1]).toFixed(2) + ' l';
+    }
+    this.s += ' S\n';
+    return this;
+  };
+  this.mark = function(mx, my, size, ink, acc){
+    var k = size / 64, X = function(u){ return mx + u * k; }, YY = function(v){ return my + v * k; };
+    this.curve([X(8), YY(35), X(12), YY(21), X(26), YY(12), X(43), YY(11)], 4.6 * k, ink);
+    this.poly([X(35), YY(5.5), X(45.5), YY(11), X(36), YY(17)], 4.6 * k, ink);
+    this.rrect(X(6),  YY(39), 13 * k, 18 * k, 4 * k, ink);
+    this.rrect(X(25), YY(30), 13 * k, 27 * k, 4 * k, ink);
+    this.rrect(X(44), YY(20), 13 * k, 37 * k, 4 * k, acc);
+    return this;
+  };
+  this.line = function(x1, y1, x2, y2, wd, rgb){
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' RG ' +
+      wd + ' w ' + x1.toFixed(2) + ' ' + (H - y1).toFixed(2) + ' m ' + x2.toFixed(2) + ' ' +
+      (H - y2).toFixed(2) + ' l S\n';
+    return this;
+  };
+}
+function pdfBytes(content){
+  var o = [];
+  o[1] = '<< /Type /Catalog /Pages 2 0 R >>';
+  o[2] = '<< /Type /Pages /Kids [3 0 R] /Count 1 >>';
+  o[3] = '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + W.toFixed(2) + ' ' + H.toFixed(2) +
+    '] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>';
+  o[4] = '<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream';
+  o[5] = '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>';
+  o[6] = '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>';
+  var out = '%PDF-1.4\n', offs = [];
+  for (var i = 1; i <= 6; i++){ offs[i] = out.length; out += i + ' 0 obj\n' + o[i] + '\nendobj\n'; }
+  var xr = out.length;
+  out += 'xref\n0 7\n0000000000 65535 f \n';
+  for (var k = 1; k <= 6; k++) out += ('0000000000' + offs[k]).slice(-10) + ' 00000 n \n';
+  out += 'trailer\n<< /Size 7 /Root 1 0 R >>\nstartxref\n' + xr + '\n%%EOF';
+  var a = new Uint8Array(out.length);
+  for (var m = 0; m < out.length; m++) a[m] = out.charCodeAt(m) & 0xFF;
+  return a;
+}
+
+function makePdf(clinica){
+  var c = state.c, p = new Page();
+  var YEL = [0.961,0.761,0.188], YSOFT = [1,0.945,0.80],
+      TEA = [0.055,0.431,0.420], TSOFT = [0.894,0.953,0.941],
+      INK = [0.13,0.11,0.07], GRY = [0.45,0.42,0.35], LIN = [0.85,0.82,0.72],
+      TLIN = [0.72,0.86,0.84], RED = [0.72,0.29,0.17];
+  var L = 44, R = W - 44;
+
+  p.rect(0, 0, W, 74, YEL);
+  p.mark(L, 18, 38, INK, INK);
+  p.txt(L + 50, 33, 'Plan de ventas y marketing', 19, true, INK);
+  p.txt(L + 50, 54, 'Yinet Jiménez  ·  yinetjimenez.com', 9, false, INK);
+  p.txtR(R, 54, new Date().toLocaleDateString('es-MX',{day:'2-digit',month:'long',year:'numeric'}),
+    9, false, INK);
+
+  var y = 100;
+  p.txt(L, y, (clinica || 'Tu clínica'), 13, true, INK); y += 16;
+  p.txt(L, y, 'Meta mensual: ' + fmtMoney(c.meta) + '   ·   Hoy: ' + fmtMoney(c.factHoy) +
+    '   ·   Falta: ' + fmtMoney(Math.max(0, c.meta - c.factHoy)), 9.5, false, GRY); y += 14;
+  var cabe = c.totHoras <= c.capacidad;
+  p.txt(L, y, (cabe ? 'Tu plan cabe en la agenda: ' : 'Tu plan NO cabe en la agenda: ') +
+    fmtNum(c.totHoras,0) + ' h de ' + fmtNum(c.capacidad,0) + ' h abiertas al mes' +
+    (cabe ? '' : '  (techo actual: ' + fmtMoney(c.techo) + ')'), 9.5, true, cabe ? TEA : RED);
+
+  /* ---- 1. VENTAS (amarillo) ---- */
+  y += 28;
+  p.rect(L, y - 11, 84, 16, YEL);
+  p.txt(L + 8, y, 'PARTE 1', 8, true, INK);
+  p.txt(L + 96, y, 'Tu plan de ventas', 13, true, INK);
+  y += 8; p.line(L, y, R, y, 1.6, YEL); y += 15;
+  var a1 = L + 150 + 66, a2 = a1 + 76, a3 = a2 + 66;
+  p.txt(L, y, 'Tratamiento', 7.5, true, GRY);
+  p.txtR(a1, y, 'Pacientes hoy', 7.5, true, GRY);
+  p.txtR(a2, y, 'Los que necesitas', 7.5, true, GRY);
+  p.txtR(a3, y, 'Te faltan', 7.5, true, GRY);
+  p.txtR(R, y, 'Facturación', 7.5, true, GRY);
+  y += 5; p.line(L, y, R, y, 0.6, LIN); y += 12;
+  c.items.forEach(function(s){
+    p.txt(L, y, s.n, 9, false, INK);
+    p.txtR(a1, y, fmtNum(s.hoy,0), 9, false, INK);
+    p.txtR(a2, y, fmtNum(Math.ceil(s.nec),0), 9, true, INK);
+    p.txtR(a3, y, s.falta < 0.5 ? '-' : '+' + fmtNum(Math.ceil(s.falta),0), 9, true,
+      s.falta < 0.5 ? GRY : RED);
+    p.txtR(R, y, fmtMoney(s.fact), 9, false, INK);
+    y += 8; p.line(L, y, R, y, 0.4, LIN); y += 12;
+  });
+  p.txt(L, y, 'Total', 9, true, INK);
+  p.txtR(a1, y, fmtNum(c.totHoy,0), 9, true, INK);
+  p.txtR(a2, y, fmtNum(Math.ceil(c.totNec),0), 9, true, INK);
+  p.txtR(a3, y, c.totNec - c.totHoy < 0.5 ? '-' : '+' + fmtNum(Math.ceil(c.totNec - c.totHoy),0), 9, true, INK);
+  p.txtR(R, y, fmtMoney(c.meta), 9, true, INK);
+
+  /* ---- 2. MARKETING (verde azulado) ---- */
+  y += 30;
+  var mkTop = y - 16;
+  p.rect(L - 8, mkTop, R - L + 16, 30 + 16 * (c.items.length + 2) + 16, TSOFT);
+  p.rect(L, y - 11, 84, 16, TEA);
+  p.txt(L + 8, y, 'PARTE 2', 8, true, [1,1,1]);
+  p.txt(L + 96, y, 'Tu plan de marketing', 13, true, TEA);
+  y += 8; p.line(L, y, R, y, 1.6, TEA); y += 15;
+  var b1 = L + 104 + 56, b2 = b1 + 60, b3 = b2 + 54, b4 = b3 + 72, b5 = b4 + 76;
+  p.txt(L, y, 'Tratamiento', 7.2, true, TEA);
+  p.txtR(b1, y, 'Pacientes', 7.2, true, TEA);
+  p.txtR(b2, y, 'Ya son tuyos', 7.2, true, TEA);
+  p.txtR(b3, y, 'Nuevos', 7.2, true, TEA);
+  p.txtR(b4, y, 'Mensajes', 7.2, true, TEA);
+  p.txtR(b5, y, 'Costo/mensaje', 7.2, true, TEA);
+  p.txtR(R, y, 'Inversión', 7.2, true, TEA);
+  y += 5; p.line(L, y, R, y, 0.6, TLIN); y += 12;
+  c.items.forEach(function(s){
+    p.txt(L, y, s.n, 9, false, INK);
+    p.txtR(b1, y, fmtNum(Math.ceil(s.nec),0), 9, false, INK);
+    p.txtR(b2, y, fmtNum(Math.round(s.recur),0), 9, false, INK);
+    p.txtR(b3, y, fmtNum(Math.ceil(s.nuevos),0), 9, true, INK);
+    p.txtR(b4, y, fmtNum(Math.ceil(s.leads),0), 9, true, TEA);
+    p.txtR(b5, y, fmtMoney(s.cpl), 9, false, INK);
+    p.txtR(R, y, fmtMoney(s.pauta), 9, false, INK);
+    y += 8; p.line(L, y, R, y, 0.4, TLIN); y += 12;
+  });
+  p.txt(L, y, 'Total', 9, true, INK);
+  p.txtR(b1, y, fmtNum(Math.ceil(c.totNec),0), 9, true, INK);
+  p.txtR(b2, y, fmtNum(Math.round(c.totRec),0), 9, true, INK);
+  p.txtR(b3, y, fmtNum(Math.ceil(c.totNue),0), 9, true, INK);
+  p.txtR(b4, y, fmtNum(Math.ceil(c.totLeads),0), 9, true, TEA);
+  p.txtR(b5, y, fmtMoney(c.cplProm), 9, false, INK);
+  p.txtR(R, y, fmtMoney(c.totPauta), 9, true, INK);
+
+  /* resumen */
+  y += 30;
+  p.rect(L, y - 14, R - L, 44, YSOFT);
+  p.txt(L + 14, y + 2, 'En una línea: necesitas ' + fmtNum(Math.ceil(c.totNec),0) +
+    ' pacientes al mes, de los cuales ' + fmtNum(Math.ceil(c.totNue),0) + ' son nuevos.',
+    9.5, true, INK);
+  p.txt(L + 14, y + 17, 'Para conseguirlos, ' + fmtNum(Math.ceil(c.totLeads),0) +
+    ' personas deben escribirte cada mes, con ' + fmtMoney(c.totPauta) + ' de publicidad.',
+    9.5, false, INK);
+
+  /* referencias */
+  y += 52;
+  p.txt(L, y, 'De dónde salen los supuestos', 9, true, TEA); y += 13;
+  p.txt(L, y, 'El costo por mensaje que usa este plan es ' + fmtMoney(c.cplProm) +
+    '. Tu número real está en el administrador de anuncios de Meta, en la columna', 7.4, false, GRY);
+  y += 10;
+  p.txt(L, y, '"Costo por resultado" de tus campañas de mensajes. Los porcentajes de pacientes nuevos y las tasas de agendamiento son valores', 7.4, false, GRY);
+  y += 10;
+  p.txt(L, y, 'de arranque editables: no son promedios del mercado ni de tu clínica. Herramienta de planeación, no una proyección garantizada.', 7.4, false, GRY);
+
+  p.line(L, H - 44, R, H - 44, 0.6, LIN);
+  p.txt(L, H - 30, 'Yinet Jiménez  ·  Consultora en ventas y marketing',
+    8, false, GRY);
+  return pdfBytes(p.s);
+}
+
+/* ---------- descarga del PDF ---------- */
+var dlBtn = $('dl');
+dlBtn.addEventListener('click', function(){
+  var bytes = makePdf($('lNegocio').value.trim());
+  var blob = new Blob([bytes], {type:'application/pdf'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url; a.download = 'plan-de-ventas-y-marketing.pdf';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+});
+
+/* ---------- lead: flujo de una pregunta a la vez ---------- */
+var LT = 4, lstep = 0;
+var ldots = $('ldots');
+for (var li = 0; li < LT; li++){
+  var lb = document.createElement('button');
+  lb.type = 'button'; lb.dataset.i = li;
+  lb.setAttribute('aria-label', 'Pregunta ' + (li + 1) + ' de ' + LT);
+  ldots.appendChild(lb);
+}
+ldots.addEventListener('click', function(e){
+  var b = e.target.closest('button');
+  if (b && !b.disabled) lgo(parseInt(b.dataset.i, 10));
+});
+function lpaint(){
+  Array.prototype.forEach.call(ldots.children, function(b, i){
+    b.className = i === lstep ? 'on' : (i < lstep ? 'done' : '');
+    b.disabled = i >= lstep;
+  });
+}
+function lgo(n){
+  lstep = Math.max(0, Math.min(LT - 1, n));
+  Array.prototype.forEach.call(document.querySelectorAll('.lstep'), function(el){
+    el.hidden = parseInt(el.dataset.l, 10) !== lstep;
+  });
+  $('lback').hidden = lstep === 0;
+  $('lnext').hidden = lstep === LT - 1;
+  lpaint();
+}
+
+function money(v){ return fmtMoney(v); }
+
+$('startLead').addEventListener('click', function(){
+  var c = state.c;
+  var sign = c.sign || '$';
+  Array.prototype.forEach.call(document.querySelectorAll('.lcur'), function(el){
+    el.textContent = sign;
+  });
+  var rec = Math.round(c.totPauta);
+  $('qHintPauta').textContent = 'Tu plan pide ' + money(rec) + ' al mes para conseguir los ' +
+    fmtNum(Math.ceil(c.totLeads), 0) + ' mensajes que necesitas. ¿Qué tan cerca puedes estar?';
+  $('qInvPuede').value = rec;
+  var ch = $('qPautaChips');
+  ch.innerHTML = '';
+  [[Math.round(rec * 0.5), 'La mitad'], [rec, 'Lo que pide el plan'],
+   [Math.round(rec * 1.5), 'Un poco más']].forEach(function(pair){
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip';
+    b.dataset.v = pair[0];
+    b.textContent = pair[1] + ' · ' + money(pair[0]);
+    ch.appendChild(b);
+  });
+  $('qResumen').textContent = 'Ya tenemos tus números —meta de ' + money(c.meta) + ' y ' +
+    fmtNum(Math.ceil(c.totNec), 0) + ' pacientes al mes—, solo faltan tus datos.';
+  $('leadIntro').hidden = true;
+  $('leadFlow').hidden = false;
+  lgo(0);
+  $('leadCard').scrollIntoView({behavior:'smooth', block:'start'});
+});
+
+$('lnext').addEventListener('click', function(){ lgo(lstep + 1); });
+$('lback').addEventListener('click', function(){ lgo(lstep - 1); });
+
+document.addEventListener('click', function(e){
+  var chip = e.target.closest('.lchips .chip');
+  if (!chip) return;
+  var g = chip.closest('[data-ltarget]');
+  if (!g) return;
+  if (g.classList.contains('one')){
+    Array.prototype.forEach.call(g.children, function(x){ x.classList.remove('on'); });
+    chip.classList.add('on');
+  }
+  $(g.dataset.ltarget).value = chip.dataset.v;
+  if (lstep < LT - 1) setTimeout(function(){ lgo(lstep + 1); }, 220);
+});
+
+/* ---------- envío ---------- */
+var form = $('leadForm'), doneEl = $('leadDone'), stt = $('lStatus'), sendBtn = $('lSend');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  var correo = $('lCorreo');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo.value.trim())){
+    stt.hidden = false; stt.className = 'lstatus err';
+    stt.textContent = 'Revisa el correo, parece que le falta algo.';
+    correo.focus(); return;
+  }
+  var c = state.c;
+  var invHoy   = Math.max(0, parseFloat($('qInvHoy').value) || 0);
+  var invPuede = Math.max(0, parseFloat($('qInvPuede').value) || 0);
+  var rec = c.totPauta;
+  var nivel = (rec > 0 && invPuede >= rec * 0.75) ? 'alta'
+            : ((rec > 0 && invPuede >= rec * 0.35) ? 'media' : 'baja');
+
+  var payload = {
+    nombre:$('lNombre').value.trim(), clinica:$('lNegocio').value.trim(),
+    ciudad:$('lCiudad').value.trim(), whatsapp:$('lTel').value.trim(),
+    correo:correo.value.trim(), moneda:state.moneda,
+    invierteHoy:Math.round(invHoy), dispuestoAInvertir:Math.round(invPuede),
+    inversionQuePideElPlan:Math.round(rec), quienLlevaLaPublicidad:$('qQuien').value || 'Sin responder',
+    nivel:nivel,
+    meta:Math.round(c.meta), facturacionHoy:Math.round(c.factHoy),
+    diasMes:c.dias, horasDia:c.horasdia, sillones:c.puestos,
+    pacientesMes:Math.ceil(c.totNec), pacientesHoy:Math.round(c.totHoy),
+    pacientesNuevosMes:Math.ceil(c.totNue), pacientesRecurrentes:Math.round(c.totRec),
+    mensajesMes:Math.ceil(c.totLeads), costoPorMensaje:Math.round(c.cplProm),
+    horasNecesarias:Math.round(c.totHoras), horasDisponibles:Math.round(c.capacidad),
+    leCabe:c.totHoras <= c.capacidad, facturacionMaxima:Math.round(c.techo),
+    plan:c.items.map(function(s){
+      return {tratamiento:s.n, ganancia:Math.round(s.deja), pacientesHoy:s.hoy,
+        pacientesNecesarios:Math.ceil(s.nec), faltan:Math.ceil(s.falta),
+        nuevos:Math.ceil(s.nuevos), mensajes:Math.ceil(s.leads),
+        costoPorMensaje:Math.round(s.cpl), pctNuevos:Math.round(s.pctNue*100),
+        tasaAgenda:Math.round(s.cierre*100)};
+    }),
+    recibido:new Date().toISOString()
+  };
+
+  sendBtn.disabled = true;
+  stt.hidden = false; stt.className = 'lstatus'; stt.textContent = 'Enviando…';
+
+  function finish(saved){
+    $('leadFlow').hidden = true;
+    doneEl.hidden = false;
+    if (!saved){
+      $('leadDoneT').textContent = 'Casi.';
+      $('leadDoneMsg').textContent = 'No pudimos registrar el envío. Descarga tu plan en PDF ' +
+        'con el botón de arriba y mándanoslo por correo para que lo revisemos.';
+    } else if (nivel === 'baja'){
+      $('leadDoneT').textContent = '¡Listo!';
+      $('leadDoneMsg').textContent = 'Te mandamos tu plan completo y material para que ' +
+        'empieces por tu cuenta. Cuando tengas presupuesto para publicidad, escríbenos y ' +
+        'lo vemos juntos.';
+    } else {
+      $('leadDoneT').textContent = '¡Listo!';
+      $('leadDoneMsg').textContent = 'Guardamos tu plan. Te escribimos en menos de 24 horas ' +
+        'hábiles para agendar la revisión.';
+    }
+    doneEl.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+  var flat = {'form-name':'plan-clinica', 'bot-field':''};
+  Object.keys(payload).forEach(function(k){
+    var v = payload[k];
+    flat[k] = (v !== null && typeof v === 'object') ? JSON.stringify(v) : String(v);
+  });
+  fetch(window.location.pathname, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:new URLSearchParams(flat).toString()})
+    .then(function(r){ sendBtn.disabled = false; finish(r.ok); })
+    .catch(function(){ sendBtn.disabled = false; finish(false); });
+});
+
+window.__makePdf = makePdf;
+})();
+</script>
+
+
+
+
+<script>
+(function(){var S='calculadora-para-clinicas';function h(){var v=Math.ceil(document.documentElement.getBoundingClientRect().height);parent.postMessage({hz:S,h:v},"*")}
+if(window.ResizeObserver)new ResizeObserver(h).observe(document.documentElement);addEventListener("load",h);setInterval(h,1200);h();
+window.scrollTo=function(){parent.postMessage({hz:S,top:1},"*")};
+var F=window.fetch;window.fetch=function(u,o){if(o&&o.method==="POST"&&typeof o.body==="string"&&String(u).indexOf("enviar.php")<0){
+var p=new URLSearchParams(o.body),d={};p.forEach(function(v,k){d[k]=v});d.email=d.email||d.correo||"";d.tipo="herramienta";d.herramienta=S;d.pagina=(document.referrer||"").replace(/^https?:\/\/[^\/]+/,"")||location.pathname;
+return F("/enviar.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return{ok:!!j.ok}})})}return F.apply(this,arguments)};
+})();
+</script></body></html>

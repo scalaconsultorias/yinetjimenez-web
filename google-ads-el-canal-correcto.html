@@ -1608,17 +1608,206 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 .mp{grid-template-columns:minmax(0,1fr);gap:6px;padding:16px 18px}
 .mp .ar{display:none}
 }
+
+/* ---------- blog editorial ---------- */
+.ed-prog{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#B5532B,#E8A27F);z-index:200;transition:width .1s linear}
+.ed-top{background:#fff;padding:128px 20px 34px;text-align:center}
+.ed-k{display:inline-block;font:600 12px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin:0 0 22px;text-decoration:none}
+.ed-k:hover{color:#B5532B}
+.ap .ed-top h1{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(34px,5.2vw,62px);line-height:1.06;letter-spacing:-0.04em;max-width:18ch;margin:0 auto;color:var(--ink);text-wrap:balance}
+.ap .ed-top .ed-sub{max-width:60ch;margin:22px auto 0 !important;font-size:clamp(17px,1.6vw,19px);line-height:1.55;color:var(--gray);font-style:italic;text-wrap:balance}
+.ed-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:22px 0 0;font:500 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8a817a}
+.ed-meta a{color:var(--ink);text-decoration:none;border-bottom:1px solid #E8A27F}
+.ed-hero{max-width:1120px;margin:0 auto;padding:0 20px}
+.ed-hero figure{margin:0}
+.ed-hero img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:22px}
+.ed-hero figcaption{font-size:12.5px;color:#9a918a;text-align:right;margin-top:8px}
+.ed-art{background:#fff;padding:46px 20px 90px}
+.ed-w{max-width:700px;margin:0 auto;font-size:18.5px;line-height:1.72;color:#2b2b2e}
+.ed-w>p,.ed-w .ed-body p{margin:0 0 20px;text-wrap:pretty}
+.ed-resp{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:22px 0 24px;margin:0 0 36px}
+.ed-resp b{display:block;font:600 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+.ed-resp p{margin:0 !important;font-size:17px;line-height:1.65;color:#4a4a4e}
+.ed-ind{margin:0 0 46px}
+.ed-ind>b{display:block;font:600 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.ed-ind ol{list-style:none;margin:0;padding:0 !important;counter-reset:i !important;display:block !important}
+.ed-ind li{counter-increment:i !important;border-bottom:1px solid var(--rule);padding:0 !important}
+.ed-ind li::before{display:none !important}
+.ed-w .ed-ind a{border:0;font-weight:400;display:flex;gap:16px;align-items:baseline;padding:11px 0;text-decoration:none;color:#2b2b2e !important;font-size:16px;line-height:1.4;transition:color .2s,padding .2s}
+.ed-ind a::before{content:counter(i,decimal-leading-zero);font:500 11.5px "JetBrains Mono",monospace;color:#B5532B;flex:none;width:22px}
+.ed-ind a:hover{color:#B5532B !important;padding-left:6px}
+.ap .ed-w h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(27px,3vw,36px);letter-spacing:-0.03em;line-height:1.15;margin:62px 0 18px;color:var(--ink);text-wrap:balance;scroll-margin-top:96px}
+.ap .ed-w h3{font-family:"Inter Tight",sans-serif;font-size:clamp(20px,2vw,23px);font-weight:600;letter-spacing:-0.02em;line-height:1.3;margin:34px 0 10px;color:var(--ink);text-wrap:balance}
+.ed-w b{color:var(--ink);font-weight:600}
+.ed-w a{color:var(--ink);text-decoration:none;border-bottom:1px solid #E8A27F;font-weight:500}
+.ed-w a:hover{color:#B5532B}
+.ed-w ul,.ed-w ol{margin:0 0 24px;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.ed-w li{position:relative;padding-left:28px;max-width:none;text-wrap:pretty}
+.ed-w ul li::before{content:"";position:absolute;left:4px;top:.68em;width:8px;height:8px;border-radius:50%;background:#B5532B}
+.ed-w ol{counter-reset:n}
+.ed-w ol li{counter-increment:n}
+.ed-w ol li::before{content:counter(n);position:absolute;left:0;top:.18em;width:21px;height:21px;border-radius:50%;border:1px solid var(--ink);color:var(--ink);font:600 11.5px/19px "Inter Tight",sans-serif;text-align:center;box-sizing:border-box}
+.ed-w blockquote{margin:40px 0;padding:6px 0 6px 26px;border-left:3px solid #B5532B;font-family:"Inter Tight",sans-serif;font-size:clamp(22px,2.4vw,27px);line-height:1.35;letter-spacing:-0.02em;color:var(--ink);text-wrap:balance}
+.ed-w blockquote b{font-weight:600}
+.ed-w .a-tab{border:0;border-radius:0;margin:26px 0 34px}
+.ed-w .a-tab table{font-size:15.5px}
+.ed-w .a-tab th{background:none;border-bottom:1px solid var(--ink);font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px 12px 0}
+.ed-w .a-tab td{padding:14px 14px 14px 0;border-top:0;border-bottom:1px solid var(--rule)}
+.ed-w .a-tab td:last-child{white-space:normal}
+.ed-w figure.cap{margin:30px 0 36px}
+.ed-body{counter-reset:sec}
+.ap .ed-body>h2{counter-increment:sec}
+.ap .ed-body>h2::before{content:counter(sec,decimal-leading-zero);display:block;width:max-content;font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;color:#B5532B;background:#FBF2EC;border:1px solid #F0D9CB;padding:6px 9px;border-radius:999px;margin-bottom:14px}
+.ap .ed-body>h2[data-s=mal]::before{color:#C2410C;background:#FFF1EC;border-color:#FBCFBF}
+.ap .ed-body>h2[data-s=bien]::before{color:#15803D;background:#ECFDF3;border-color:#BBF0CF}
+.ed-resp{border:0 !important;border-radius:22px;padding:24px 26px 26px !important;background:linear-gradient(135deg,#FBF2EC,#FFF8F3);box-shadow:inset 0 0 0 1px #F0D9CB}
+.ed-resp b{display:flex !important;align-items:center;gap:8px;color:#B5532B !important}
+.ed-resp b::before{content:"";width:16px;height:16px;background:#B5532B;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linejoin='round'%3E%3Cpath d='M13 2 3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linejoin='round'%3E%3Cpath d='M13 2 3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E") center/contain no-repeat}
+.ed-w blockquote{background:#FBF2EC;border-radius:0 18px 18px 0;padding:22px 26px !important}
+.ed-w .a-tab thead th,.ed-w .a-tab tr:first-child th{color:#B5532B !important;border-bottom:2px solid #B5532B !important}
+.ed-w .a-tab tbody tr:nth-child(even){background:#FCF8F5}
+.ed-w ul.ed-mal li::before,.ed-w ol.ed-mal li::before,.ed-w ul.ed-bien li::before,.ed-w ol.ed-bien li::before,.ed-vs li::before{content:"" !important;position:absolute;left:0 !important;top:.2em !important;width:22px !important;height:22px !important;border-radius:50% !important;border:0 !important;background-repeat:no-repeat;background-position:center;background-size:13px}
+.ed-w .ed-mal li,.ed-w .ed-bien li,.ed-vs li{padding-left:34px !important}
+.ed-w .ed-mal li::before,.ed-vs-no li::before{background-color:#FDE7E1 !important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C2410C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") !important}
+.ed-w .ed-bien li::before,.ed-vs-si li::before{background-color:#DCF5E6 !important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315803D' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") !important}
+.ed-w ul.ed-mal,.ed-w ol.ed-mal{background:#FFF7F4;border:1px solid #FBDDD2;border-radius:20px;padding:20px 20px 20px 18px !important;gap:14px !important}
+.ed-w ul.ed-bien,.ed-w ol.ed-bien{background:#F3FCF6;border:1px solid #CDEFD9;border-radius:20px;padding:20px 20px 20px 18px !important;gap:14px !important}
+.ed-vs{margin:48px 0;padding:0}
+.ap .ed-w .ed-vs-t{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,26px);letter-spacing:-.025em;color:var(--ink);margin:0 0 14px}
+.ed-vs-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ed-vs-g>div{border-radius:20px;padding:20px 20px 8px}
+.ed-vs-no{background:#FFF7F4;border:1px solid #FBDDD2}
+.ed-vs-si{background:#F3FCF6;border:1px solid #CDEFD9}
+.ed-vs-g b{display:inline-block;font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;border-radius:999px;margin-bottom:14px}
+.ed-vs-no b{color:#C2410C;background:#FDE7E1}
+.ed-vs-si b{color:#15803D;background:#DCF5E6}
+.ed-w .ed-vs ul{gap:12px !important;font-size:16px;line-height:1.5}
+@media(max-width:620px){.ed-vs-g{grid-template-columns:1fr}}
+
+.ed-ind{border:1px solid var(--rule);border-radius:16px;padding:0 18px}
+.ed-ind summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:15px 0}
+.ed-ind summary::-webkit-details-marker{display:none}
+.ed-ind summary b{margin:0 !important}
+.ed-ind summary span{font-size:13.5px;color:#9a918a}
+.ed-ind[open] summary span{visibility:hidden}
+.ed-ind ol{padding-bottom:10px !important}
+.ed-ind li:last-child{border-bottom:0}
+.ed-ban{position:relative;margin:56px 0;padding:34px 30px 30px;border-radius:24px;color:#fff;overflow:hidden;background:#141416;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),radial-gradient(120% 90% at 100% 0%,rgba(181,83,43,.55),transparent 60%);background-size:28px 28px,28px 28px,auto}
+.ed-ban small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#E8A27F;margin-bottom:12px}
+.ap .ed-w .ed-ban p{color:rgba(255,255,255,.78);font-size:16.5px;line-height:1.55;margin:0 0 18px;max-width:52ch}
+.ap .ed-w .ed-ban .ed-ban-t,.ap .ed-w .ed-ban2 .ed-ban-t{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(24px,3vw,31px);line-height:1.15;letter-spacing:-.03em;color:#fff;margin:0 0 12px;text-wrap:balance}
+.ed-w .ed-ban-n{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px !important;margin:0 0 22px !important}
+.ed-w .ed-ban-n li{padding:12px 14px !important;border:1px solid rgba(255,255,255,.14);border-radius:14px;font-size:12.5px;line-height:1.3;color:rgba(255,255,255,.7)}
+.ed-w .ed-ban-n li::before{display:none}
+.ed-w .ed-ban-n b{display:block;color:#E8A27F;font:600 22px/1.1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin-bottom:4px}
+.ed-ban-b{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.ed-w .ed-ban .lnk{color:#fff;border-bottom:1px solid rgba(255,255,255,.4);font-size:15px}
+.ap .ed-w .ed-ban .btn{border-bottom:0;background:#E8A27F;color:#1D1D1F !important}.ap .ed-w .ed-ban .btn:hover{background:#fff}.ap .ed-w .ed-ban2 .btn{border-bottom:0;background:#1D1D1F;color:#fff !important}
+.ed-w .ed-ban2 ul.ed-bien{background:#fff}
+.ed-w .ed-ban-n b{white-space:nowrap}
+.ed-ban2{margin:56px 0;padding:30px;border-radius:24px;background:#FBF2EC;border:1px solid #F0D9CB}
+.ap .ed-w .ed-ban2 .ed-ban-t{color:var(--ink)}
+.ed-ban2>p{margin:0 0 10px !important;font-size:16.5px}
+.ed-ban2 ul{margin:0 0 22px !important}
+@media(max-width:620px){.ed-ban,.ed-ban2{padding:26px 20px;margin:44px 0}.ed-w .ed-ban-n{gap:8px !important}.ed-w .ed-ban-n li{padding:10px !important;font-size:11.5px}.ed-w .ed-ban-n b{font-size:15.5px}}
+
+.ed-w figure.cap a{display:block;border:1px solid #E8DED7;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(60,30,15,.35);background:#fff;border-bottom:1px solid #E8DED7}
+.ed-w figure.cap img{display:block;width:100%;height:auto}
+.ed-w figure.cap figcaption{font-size:13.5px;line-height:1.5;color:#6b625d;margin-top:10px;padding-left:12px;border-left:2px solid #B5532B}
+.ed-w .a-tab tr{transition:background .2s}
+.ed-w .a-tab tbody tr:hover{background:#FBF2EC}
+.ed-w .a-num{gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:30px 0 34px}
+.ed-w .a-num div{animation:none !important;opacity:1 !important;border:0;border-radius:0;padding:20px 18px 20px 0;background:none}
+.ed-w .a-num div+div{border-left:1px solid var(--rule);padding-left:18px}
+.ed-w .a-num b{font-weight:500;color:#B5532B;font-size:clamp(30px,3.4vw,40px)}
+.ed-caso{margin:36px 0;padding:28px 28px 26px;border-radius:22px;background:#14110F;color:#E9E4DF;position:relative;overflow:hidden}
+.ed-caso::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,#B5532B55,transparent 70%)}
+.ed-caso small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#E8A27F;margin-bottom:12px}
+.ap .ed-caso h3{color:#fff;margin:0 0 10px}
+.ed-caso p{color:rgba(233,228,223,.82) !important;font-size:16.5px;line-height:1.6;margin:0 0 12px !important}
+.ed-caso ul{margin:6px 0 4px}
+.ed-caso li{font-size:16px;color:rgba(233,228,223,.9)}
+.ed-caso li::before{background:#E8A27F !important}
+.ed-caso b{color:#fff !important}
+.ed-caso a{color:#E8A27F !important;border-color:#E8A27F55 !important}
+.ed-faq{margin:64px 0 0}
+.ed-faq details{border-bottom:1px solid var(--rule)}
+.ed-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 2px;font:500 17.5px/1.4 "Inter",sans-serif;color:var(--ink)}
+.ed-faq summary::-webkit-details-marker{display:none}
+.ed-faq summary i{flex:none;font-style:normal;font-size:22px;color:#B5532B;transition:rotate .3s}
+.ed-faq details[open] summary i{rotate:45deg}
+.ed-faq details>div{padding:0 2px 20px;font-size:16.5px;line-height:1.65;color:#4a4a4e}
+.ed-faq details>div p{margin:0 0 10px !important}
+.ed-pilar{margin:56px 0 0;padding:30px;border:1px solid #EED9CC;border-radius:24px;background:#FCF8F5}
+.ed-pilar small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin-bottom:10px}
+.ed-pilar p{font-size:16.5px !important;line-height:1.6;margin:0 0 18px !important;color:#3a3a3e}
+.ed-pilar .btn{font-size:15px}
+.ed-pilar .lnk{margin-left:14px;font-size:15px}
+.ed-autor{display:flex;gap:20px;align-items:center;margin:40px 0 0;padding:24px 0 0;border-top:1px solid var(--rule)}
+.ed-autor img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+.ed-autor p{margin:0 !important;font-size:15px !important;line-height:1.55;color:var(--gray)}
+.ed-autor b{display:block;font-size:16px;color:var(--ink)}
+.ed-rel{background:#FCF8F5;padding:80px 20px}
+.ed-rel-w{max-width:1120px;margin:0 auto}
+.ap .ed-rel h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(30px,3.6vw,46px);letter-spacing:-0.035em;margin:0 0 30px}
+/* portada del blog */
+.eb-top{background:#fff;padding:128px 20px 30px;text-align:center}
+.ap .eb-top h1{font-family:"Inter Tight",sans-serif;font-weight:400;font-size:clamp(40px,6vw,78px);letter-spacing:-0.045em;line-height:1.02;margin:0}
+.eb-top h1 em{font-style:italic;font-weight:500;color:#B5532B}
+.eb-top p{max-width:56ch;margin:20px auto 0;font-size:17.5px;line-height:1.6;color:var(--gray);font-style:italic}
+.eb-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:980px;margin:30px auto 0;padding:0 20px}
+.eb-chips button{font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);background:#fff;border-radius:999px;padding:12px 18px;cursor:pointer;color:var(--ink);transition:background .25s,color .25s,border-color .25s}
+.eb-chips button sup{font-size:9.5px;margin-left:3px;color:#B5532B}
+.eb-chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.eb-chips button[aria-pressed=true] sup{color:#E8A27F}
+.eb{max-width:1160px;margin:0 auto;padding:40px 20px 90px}
+.eb-dest{display:grid;grid-template-columns:1.25fr 1fr;gap:42px;align-items:center;text-decoration:none;color:inherit;padding:0 0 46px;border-bottom:1px solid var(--ink);margin-bottom:46px}
+.eb-f{overflow:hidden;border-radius:20px;background:#F4E6DD;aspect-ratio:3/2}
+.eb-f img{width:100%;height:100%;object-fit:cover;display:block;transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+a:hover .eb-f img{scale:1.035}
+.eb-k{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin:0 0 12px}
+.ap .eb-dest h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(30px,3.6vw,46px);letter-spacing:-0.035em;line-height:1.08;margin:0 0 16px;text-wrap:balance}
+.eb-dest p{font-size:17px;line-height:1.6;color:var(--gray);margin:0 0 18px}
+.eb-ir{font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.eb-ir i{font-style:normal;display:inline-block;transition:translate .3s}
+a:hover .eb-ir i{translate:5px 0}
+.eb-blq{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;padding:0 0 46px;margin:0 0 46px;border-bottom:1px solid var(--rule)}
+.eb-blq.der{grid-template-columns:1fr 1.35fr}
+.eb-blq.der .eb-may{order:2}
+.eb-may,.eb-men{text-decoration:none;color:inherit;display:block}
+.ap .eb-may h3{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);letter-spacing:-0.03em;line-height:1.15;margin:18px 0 10px;text-wrap:balance}
+.eb-may p{font-size:16px;line-height:1.55;color:var(--gray);margin:0 0 14px}
+.eb-mens{display:flex;flex-direction:column;gap:26px}
+.eb-men{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
+.eb-men .eb-f{border-radius:14px}
+.ap .eb-men h3{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:19px;letter-spacing:-0.02em;line-height:1.25;margin:0 0 8px;text-wrap:balance}
+.eb-men p{font-size:14.5px;line-height:1.5;color:var(--gray);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.eb-men .eb-k{margin-bottom:6px;font-size:10.5px}
+.eb-lista{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
+.eb-lista .eb-may h3{font-size:21px}
+.eb.filtrado .eb-dest,.eb.filtrado .eb-blq{display:none}
+.eb.filtrado .eb-lista{display:grid}
+@media (max-width:860px){
+.eb-dest,.eb-blq,.eb-blq.der{grid-template-columns:minmax(0,1fr);gap:22px}
+.eb-blq.der .eb-may{order:0}
+.eb-lista{grid-template-columns:minmax(0,1fr)}
+.eb-men{grid-template-columns:110px 1fr}
+.ed-top,.eb-top{padding-top:108px}
+.ed-w{font-size:17.5px}
+.ed-caso,.ed-pilar{padding:22px 20px}
+.ed-w .a-num div+div{border-left:0;border-top:1px solid var(--rule);padding-left:0}
+}
 </style>
-<style id="crumb-css">.crumbs{position:absolute;top:64px;left:0;right:0;z-index:4;max-width:1200px;margin:0 auto;padding:0 32px;pointer-events:none;text-align:left}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:30px}.crumbs ol{pointer-events:auto;list-style:none;margin:0;padding:6px 14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);border-radius:999px;font:500 13px/1.3 "Inter",system-ui,sans-serif;color:#6E6E73;max-width:100%}.crumbs li{display:inline-flex;align-items:center;gap:8px;min-width:0}.crumbs li+li::before{content:"›";color:#B5532B}.crumbs a{color:#1D1D1F;text-decoration:none}.crumbs a:hover{color:#B5532B;text-decoration:underline}.crumbs [aria-current]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}.crumbs.st{position:static;padding:12px 18px;max-width:1240px}@media (max-width:734px){.crumbs{top:58px;padding:0 18px}.crumbs ol{font-size:12px;padding:5px 12px}.crumbs [aria-current]{max-width:46vw}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:44px}}.crumbs.pie{position:static;pointer-events:auto;max-width:1200px;margin:0 auto;padding:22px 32px 4px}.crumbs.pie ol{background:none;border:0;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;font:400 11.5px/1.4 "Inter",system-ui,sans-serif;color:#9a918a;gap:2px 6px}.crumbs.pie li{gap:6px}.crumbs.pie li+li::before{color:#c9bfb7}.crumbs.pie a{color:#8a817a}@media (max-width:734px){.crumbs.pie{padding:18px 18px 2px}.crumbs.pie ol{font-size:11px;padding:0}}</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/img/favicon-180.png"><meta name="theme-color" content="#14110F"><link rel="canonical" href="https://yinetjimenez.com/google-ads-el-canal-correcto"><meta property="og:type" content="article"><meta property="og:site_name" content="Yinet Jiménez"><meta property="og:locale" content="es_MX"><meta property="og:title" content="¿Es Google Ads el canal correcto para tu empresa?"><meta property="og:description" content="Google Ads puede ser rentable… o no. Descubre cómo saber si es el canal correcto para tu empresa antes de invertir un solo dólar."><meta property="og:url" content="https://yinetjimenez.com/google-ads-el-canal-correcto"><meta property="og:image" content="https://yinetjimenez.com/img/blog-busqueda-google-laptop.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "¿Es Google Ads el canal correcto para tu empresa?", "description": "Google Ads puede ser rentable… o no. Descubre cómo saber si es el canal correcto para tu empresa antes de invertir un solo dólar.", "url": "https://yinetjimenez.com/google-ads-el-canal-correcto", "mainEntityOfPage": "https://yinetjimenez.com/google-ads-el-canal-correcto", "image": ["https://yinetjimenez.com/img/blog-busqueda-google-laptop.jpg"], "inLanguage": "es", "author": {"@type": "Person", "@id": "https://yinetjimenez.com/#yinet", "name": "Yinet Jiménez", "url": "https://yinetjimenez.com/quien-es-yinet-jimenez"}, "publisher": {"@type": "Person", "@id": "https://yinetjimenez.com/#yinet", "name": "Yinet Jiménez"}, "datePublished": "2025-11-29", "dateModified": "2025-11-29"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://yinetjimenez.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yinetjimenez.com/blog"}, {"@type": "ListItem", "position": 3, "name": "¿Es Google Ads el canal correcto para tu empresa?"}]}]}</script></head>
+<style id="crumb-css">.crumbs{position:absolute;top:64px;left:0;right:0;z-index:4;max-width:1200px;margin:0 auto;padding:0 32px;pointer-events:none;text-align:left}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:30px}.crumbs ol{pointer-events:auto;list-style:none;margin:0;padding:6px 14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);border-radius:999px;font:500 13px/1.3 "Inter",system-ui,sans-serif;color:#6E6E73;max-width:100%}.crumbs li{display:inline-flex;align-items:center;gap:8px;min-width:0}.crumbs li+li::before{content:"›";color:#B5532B}.crumbs a{color:#1D1D1F;text-decoration:none}.crumbs a:hover{color:#B5532B;text-decoration:underline}.crumbs [aria-current]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}.crumbs.st{position:static;padding:12px 18px;max-width:1240px}@media (max-width:734px){.crumbs{top:58px;padding:0 18px}.crumbs ol{font-size:12px;padding:5px 12px}.crumbs [aria-current]{max-width:46vw}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:44px}}.crumbs.pie{position:static;pointer-events:auto;max-width:1200px;margin:0 auto;padding:22px 32px 4px}.crumbs.pie ol{background:none;border:0;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;font:400 11.5px/1.4 "Inter",system-ui,sans-serif;color:#9a918a;gap:2px 6px}.crumbs.pie li{gap:6px}.crumbs.pie li+li::before{color:#c9bfb7}.crumbs.pie a{color:#8a817a}@media (max-width:734px){.crumbs.pie{padding:18px 18px 2px}.crumbs.pie ol{font-size:11px;padding:0}}</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/img/favicon-180.png"><meta name="theme-color" content="#14110F"><link rel="canonical" href="https://yinetjimenez.com/google-ads-el-canal-correcto"><meta property="og:type" content="article"><meta property="og:site_name" content="Yinet Jiménez"><meta property="og:locale" content="es_MX"><meta property="og:title" content="¿Es Google Ads el canal correcto para tu empresa?"><meta property="og:description" content="Google Ads puede ser rentable… o no. Descubre cómo saber si es el canal correcto para tu empresa antes de invertir un solo dólar."><meta property="og:url" content="https://yinetjimenez.com/google-ads-el-canal-correcto"><meta property="og:image" content="https://yinetjimenez.com/img/blog-busqueda-google-laptop.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "¿Es Google Ads el canal correcto para tu empresa?", "description": "Google Ads puede ser rentable… o no. Descubre cómo saber si es el canal correcto para tu empresa antes de invertir un solo dólar.", "url": "https://yinetjimenez.com/google-ads-el-canal-correcto", "mainEntityOfPage": "https://yinetjimenez.com/google-ads-el-canal-correcto", "image": ["https://yinetjimenez.com/img/blog-busqueda-google-laptop.jpg"], "inLanguage": "es", "author": {"@type": "Person", "@id": "https://yinetjimenez.com/#yinet", "name": "Yinet Jiménez", "url": "https://yinetjimenez.com/quien-es-yinet-jimenez"}, "publisher": {"@type": "Person", "@id": "https://yinetjimenez.com/#yinet", "name": "Yinet Jiménez"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://yinetjimenez.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yinetjimenez.com/blog"}, {"@type": "ListItem", "position": 3, "name": "¿Es Google Ads el canal correcto para tu empresa?"}]}]}</script></head>
 <body>
 <div class="ap" style="--dark: #14110F; --paper: #FCF8F5; --stone: #F4E6DD; --acc: #E8A27F; --acc2: #B5532B; --tint: #FBF2EC; --muted: #5E4A40; --line: #EED9CC">
 <nav class="nav sn" aria-label="Principal"><a href="/" class="logo" aria-label="Yinet Jiménez, consultora en ventas y marketing"><span class="lw2">yinet jiménez<i>.</i></span><small class="lt">Consultora en ventas y marketing</small></a>
 <button class="hb" type="button" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
 <div class="menu"><div class="dd"><button class="mi dd-b" type="button" aria-expanded="false">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="dd-p"><div class="dd-g"><a href="/agencia-de-marketing"><b>Agencia de marketing</b><span>Todo bajo una sola dirección</span></a><a href="/experta-google-ads"><b>Experta en Google Ads</b><span>Aparece cuando te buscan</span></a><a href="/experta-meta-ads"><b>Experta en Meta Ads</b><span>Facebook e Instagram que venden</span></a><a href="/consultoria-de-ventas"><b>Consultoría en ventas</b><span>Equipos que cierran más</span></a><a href="/consultora-ia-empresas"><b>IA y administración de empresas</b><span>Números claros y control</span></a><a href="/gestion-ecommerce"><b>Gestión de ecommerce</b><span>Más ventas en tu tienda online</span></a><a href="/paginas-web"><b>Páginas web y landing pages</b><span>Webs que convierten</span></a><a href="/posicionamiento-seo"><b>Posicionamiento SEO</b><span>Te encuentran en Google sin pagar clics</span></a><a href="/marketing-medico"><b>Marketing médico</b><span>Pacientes nuevos cada mes</span></a></div><div class="dd-f"><a href="/servicios">Ver todos los servicios →</a><a href="/planes">Planes</a></div></div></div><a class="mi" href="/portafolio">Portafolio</a><a class="mi" href="/blog" aria-current="page">Blog</a><a class="mi" href="/newsletter">Newsletter</a><a class="mi" href="/contacto">Contacto</a></div></nav>
-<section class="top"><div class="halo" aria-hidden="true"></div><div class="top-w"><p class="crumb in d1"><i></i><a href="/blog?cat=google-ads" style="color:inherit;text-decoration:none">Google Ads</a></p><h1 class="in d1">¿Es Google Ads el canal correcto para tu empresa?</h1><div class="meta in d2"><span>Por <b>Yinet Jiménez</b></span><span>29 de noviembre de 2025</span><span>3 min de lectura</span></div></div></section><div class="fo-hd"><figure class="fo fob" style="--t:#B5532B"><img src="/img/blog-busqueda-google-laptop.jpg" alt="Persona haciendo una búsqueda en Google desde su laptop" width="1200" height="801" fetchpriority="high"><span>Google Ads</span></figure></div><article class="art"><div class="art-w"><p>Muchas empresas se preguntan si es Google Ads el canal correcto para adquirir clientes.</p>
+<div class="ed-prog" aria-hidden="true"></div><header class="ed-top"><a class="ed-k" href="/blog?cat=google-ads">Google Ads</a><h1>¿Es Google Ads el canal correcto para tu empresa?</h1><p class="ed-sub">Google Ads puede ser rentable… o no. Descubre cómo saber si es el canal correcto para tu empresa antes de invertir un solo dólar.</p><p class="ed-meta"><span>Por <a href="/quien-es-yinet-jimenez">Yinet Jiménez</a></span><span>29 de noviembre de 2025</span><span>3 min de lectura</span></p></header><div class="ed-hero"><figure><img src="/img/blog-busqueda-google-laptop.jpg" alt="Persona haciendo una búsqueda en Google desde su laptop" width="1200" height="801" fetchpriority="high"></figure></div><article class="ed-art"><div class="ed-w"><details class="ed-ind"><summary><b>Índice</b><span>5 temas · toca para abrir</span></summary><ol><li><a href="#pregunta-1-existe-suficiente-volumen-de-busqueda-para-lo-que">Pregunta #1: ¿Existe suficiente volumen de búsqueda para lo que vendes?</a></li><li><a href="#pregunta-2-tu-servicio-es-de-demanda-inmediata-o-de-consider">Pregunta #2: ¿Tu servicio es de demanda inmediata o de consideración más larga?</a></li><li><a href="#pregunta-3-tus-clientes-deciden-por-precio-por-confianza-o-p">Pregunta #3: ¿Tus clientes deciden por precio, por confianza o por urgencia?</a></li><li><a href="#por-que-este-analisis-importa-tanto">¿Por qué este análisis importa tanto?</a></li><li><a href="#quieres-que-evalue-tu-caso-gratis">¿Quieres que evalúe tu caso gratis?</a></li></ol></details><div class="ed-body"><p>Muchas empresas se preguntan si es Google Ads el canal correcto para adquirir clientes.</p>
 <p>Y aunque muchos negocios activan este canal publicitario porque “es lo que hacen todos”, la verdad es que es una decisión que conlleva un análisis previo.</p>
 <p>A continuación te explico <b>los tres filtros que uso</b> para tomar la mejor decisión de invertir dinero en Google Ads, para minimizar riesgos de quema de presupuesto.</p>
-<h2>Pregunta #1: ¿Existe suficiente volumen de búsqueda para lo que vendes?</h2>
+<h2 id="pregunta-1-existe-suficiente-volumen-de-busqueda-para-lo-que">Pregunta #1: ¿Existe suficiente volumen de búsqueda para lo que vendes?</h2>
 <p>Google Ads funciona cuando la gente <b>ya está buscando</b> tu servicio.</p>
 <p>Si tu palabra clave tiene 40, 70 o incluso 100 búsquedas mensuales, no alcanza para generar ventas constantes.</p>
 <p>Un ejemplo claro: “abogados de herencias en Mérida, Yucatán” tiene un volumen bajísimo.</p>
@@ -1629,7 +1818,7 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 <li>Te conviene crear demanda primero (Meta Ads, contenido, reels, TikTok, influencers, SEO local).</li>
 </ul>
 <blockquote><b>Regla de oro:</b> si tu mercado tiene menos de 200–300 búsquedas mensuales, Google no será tu motor de ventas principal. Si tiene 500–5.000 búsquedas al mes, Google es extremadamente rentable.</blockquote>
-<h2>Pregunta #2: ¿Tu servicio es de demanda inmediata o de consideración más larga?</h2>
+<h2 id="pregunta-2-tu-servicio-es-de-demanda-inmediata-o-de-consider">Pregunta #2: ¿Tu servicio es de demanda inmediata o de consideración más larga?</h2>
 <p>No todos los servicios se buscan y se compran igual.</p>
 <h3>Servicios de urgencia (decisión inmediata)</h3>
 <p>Ejemplos:</p>
@@ -1660,7 +1849,7 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 <li><b>Email y WhatsApp</b> para nutrir el interés.</li>
 </ul>
 <blockquote><b>Conclusión:</b> si tu servicio se compra con impulso, Google. Si tu servicio requiere investigación, estrategia multicanal.</blockquote>
-<h2>Pregunta #3: ¿Tus clientes deciden por precio, por confianza o por urgencia?</h2>
+<aside class="ed-ban"><small>Sin ventas no hay negocio</small><p class="ed-ban-t">¿Tu publicidad en Google vende o solo gasta?</p><p>Reviso tu caso y te digo qué haría yo con tus números, tu ciudad y tu presupuesto. Respuesta en 48 horas.</p><ul class="ed-ban-n"><li><b>hasta 12,3x</b>retorno en negocios que acompaño</li><li><b>6</b>países</li><li><b>+10</b>años vendiendo</li></ul><div class="ed-ban-b"><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="/experta-google-ads">Ver Google Ads</a></div></aside><h2 id="pregunta-3-tus-clientes-deciden-por-precio-por-confianza-o-p">Pregunta #3: ¿Tus clientes deciden por precio, por confianza o por urgencia?</h2>
 <p>La motivación principal del cliente define el canal ideal.</p>
 <h3>Cuando deciden por precio</h3>
 <p>Ejemplos: “vuelos baratos a Cancún”, “tienda de laptops baratas”. El cliente busca la mejor oferta.</p>
@@ -1682,7 +1871,7 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 <h3>Cuando deciden por urgencia</h3>
 <p>Ejemplos: “ambulancia privada CDMX”, “cerrajero Palermo Montevideo”.</p>
 <p><b>Google Search domina por completo</b>, porque captura la urgencia en tiempo real.</p>
-<h2>¿Por qué este análisis importa tanto?</h2>
+<h2 id="por-que-este-analisis-importa-tanto">¿Por qué este análisis importa tanto?</h2>
 <p>Porque sin este diagnóstico, las empresas caen en el error más común:</p>
 <blockquote>“Invertir en Google Ads sin intención, sin volumen y sin estrategia.”</blockquote>
 <p>¿El resultado?</p>
@@ -1700,7 +1889,7 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 <li>Lograr ventas sostenidas.</li>
 <li>Construir una estrategia rentable, no un gasto.</li>
 </ul>
-<h2>¿Quieres que evalúe tu caso gratis?</h2>
+<aside class="ed-ban2"><p class="ed-ban-t">Esto, aplicado a tu negocio.</p><p>En un diagnóstico revisamos contigo:</p><ul class="ed-bien"><li>Cuánto te cuesta hoy cada cliente</li><li>En qué paso se pierden tus ventas</li><li>Qué conviene automatizar primero</li></ul><a href="#solicitud" class="btn btn-a">Quiero mi diagnóstico</a></aside><h2 id="quieres-que-evalue-tu-caso-gratis">¿Quieres que evalúe tu caso gratis?</h2>
 <p>Si estás invirtiendo, o pensando en invertir, en Google Ads, Meta Ads o cualquier canal de adquisición, no tienes por qué adivinar.</p>
 <p>Puedo analizar tu industria, tu ciudad, tu competencia y tu ciclo de venta para decirte exactamente:</p>
 <ul>
@@ -1711,7 +1900,7 @@ a.mp:hover{translate:0 -2px;box-shadow:0 18px 40px -28px rgba(20,17,15,.35)}
 <li>Si tu problema está en marketing o en ventas.</li>
 <li>Cómo mejorar tu costo por cliente sin gastar de más.</li>
 </ul>
-<p>Es una consultoría corta, directa y enfocada en darte claridad antes de mover un solo dólar.</p><div class="cta-a tech"><h2>¿Lo vemos en tu negocio?</h2><p>Te digo qué haría yo con tus números, tu ciudad y tu presupuesto. Sin compromiso.</p><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a> <a class="lnk" href="/experta-google-ads" style="margin-left:14px">Ver Google Ads</a></div></div></article><section class="rel"><div class="rel-w"><h2>Sigue leyendo</h2><div class="cards"><a class="card fc" href="/publicidad-en-aguascalientes" data-cat="google-ads"><figure class="fo" style="--t:#B5532B"><img src="/img/blog-publicidad-en-aguascalientes.jpg" alt="Búsqueda en Google con un pin de ubicación en Aguascalientes en el mapa" width="1200" height="800" loading="lazy" decoding="async"><span>Google Ads</span></figure><small>Google Ads</small><h3>Publicidad en Aguascalientes: dónde anunciar tu negocio y cuánto invertir</h3><p>Publicidad en Aguascalientes: qué se busca en Google, qué redes usan tus clientes y cómo invertir sin desperdiciar.</p><em>28 de noviembre de 2026 · 2 min de lectura</em></a><a class="card fc" href="/publicidad-en-irapuato" data-cat="google-ads"><figure class="fo" style="--t:#B5532B"><img src="/img/blog-publicidad-en-irapuato.jpg" alt="Búsqueda en Google con un pin de ubicación en Irapuato en el mapa" width="1200" height="800" loading="lazy" decoding="async"><span>Google Ads</span></figure><small>Google Ads</small><h3>Publicidad en Irapuato: qué funciona para vender en 2027</h3><p>Publicidad en Irapuato explicada en simple: qué busca la gente, qué canal vende y en qué no gastar.</p><em>28 de noviembre de 2026 · 2 min de lectura</em></a><a class="card fc" href="/publicidad-en-san-miguel-de-allende" data-cat="google-ads"><figure class="fo" style="--t:#B5532B"><img src="/img/blog-publicidad-en-san-miguel-de-allende.jpg" alt="Búsqueda en Google con un pin de ubicación en San Miguel de Allende en el mapa" width="1200" height="800" loading="lazy" decoding="async"><span>Google Ads</span></figure><small>Google Ads</small><h3>Publicidad en San Miguel de Allende: cómo atraer turistas y clientes</h3><p>Publicidad en San Miguel de Allende: la búsqueda con más volumen del Bajío, cómo anunciar hoteles, bodas y restaurantes.</p><em>28 de noviembre de 2026 · 2 min de lectura</em></a></div></div></section>
+<p>Es una consultoría corta, directa y enfocada en darte claridad antes de mover un solo dólar.</p></div><aside class="ed-pilar"><small>¿Lo vemos en tu negocio?</small><p>Te digo qué haría yo con tus números, tu ciudad y tu presupuesto. Sin compromiso y con respuesta en 48 horas.</p><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="/experta-google-ads">Ver Google Ads</a></aside><div class="ed-autor"><img src="/img/yinet-retrato.jpg" alt="Yinet Jiménez, consultora en ventas y marketing" width="76" height="76" decoding="async"><p><b>Yinet Jiménez</b>Consultora integral en ventas y CEO de Scala Consultorías. Ordeno publicidad, ventas y números de negocios en México, Estados Unidos, Canadá, España y Uruguay. <a href="/quien-es-yinet-jimenez">Conóceme</a></p></div></div></article><section class="ed-rel"><div class="ed-rel-w"><h2>Sigue leyendo</h2><div class="cards"><a class="card fc" href="/cuanto-cuesta-google-ads" data-cat="google-ads"><figure class="fo" style="--t:#B5532B"><img src="/img/blog-calculadora-presupuesto-publicidad.jpg" alt="Persona calculando el presupuesto de publicidad con una calculadora en el escritorio" width="1200" height="801" loading="lazy" decoding="async"><span>Google Ads</span></figure><small>Google Ads</small><h3>¿Cuánto cuesta Google Ads?</h3><p>Descubre cuánto cuesta Google Ads para tu negocio, cuál es el costo por clic y cuánto deberías invertir según tu industria.</p><em>29 de noviembre de 2025 · 3 min de lectura</em></a><a class="card fc" href="/como-publicar-mi-negocio-en-google" data-cat="estrategias google-ads"><figure class="fo" style="--t:#B5532B"><img src="/img/blog-como-publicar-mi-negocio-en-google.jpg" alt="Mano sosteniendo un celular con Google Maps abierto" width="1400" height="931" loading="lazy" decoding="async"><span>Google Ads</span></figure><small>Estrategias · Google Ads</small><h3>Cómo publicar tu negocio en Google gratis: guía 2026</h3><p>Cómo dar de alta tu negocio en Google Maps y el buscador gratis con el Perfil de Empresa: verificación, reglas oficiales, reseñas y cómo subir en el mapa.</p><em>28 de noviembre de 2026 · 19 min de lectura</em></a><a class="card fc" href="/cuanto-vender-para-que-la-publicidad-sea-rentable" data-cat="herramientas google-ads"><figure class="fo" style="--t:#B5532B"><img src="/img/blog-cuanto-vender-para-que-la-publicidad-sea-rentable.jpg" alt="Gráfica de resultados de ventas subiendo en la pantalla de una laptop" width="1400" height="933" loading="lazy" decoding="async"><span>Google Ads</span></figure><small>Herramientas · Google Ads</small><h3>Cuánto vender para que tu publicidad sea rentable (ROAS)</h3><p>Calcula tu punto de equilibrio en publicidad: cuántas ventas necesitas, qué ROAS mínimo te sirve y cuánto puedes pagar por cliente o mensaje. Con ejemplos.</p><em>28 de noviembre de 2026 · 15 min de lectura</em></a></div></div></section>
 <!-- Ventana de solicitud -->
 <div id="solicitud" class="modal" role="dialog" aria-modal="true" aria-label="Solicitud de diagnóstico">
 <a href="#cerrar" class="mbg" aria-label="Cerrar"></a>
@@ -1850,7 +2039,7 @@ bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.setAttribut
 var cc=document.querySelector('.cpx-code');if(cc){cc.style.animationPlayState='paused';var ls=cc.querySelectorAll('.ln');ls.forEach(function(l){l.style.animationPlayState='paused'});
 new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){ls.forEach(function(l){l.style.animationPlayState='running'});o.disconnect()}})},{threshold:.3}).observe(cc)}
 })();</script>
-<script>
+<script>(function(){var b=document.querySelector(".ed-prog"),a=document.querySelector(".ed-art");if(b&&a)addEventListener("scroll",function(){var r=a.getBoundingClientRect(),h=r.height-innerHeight;b.style.width=Math.max(0,Math.min(100,-r.top/h*100))+"%"},{passive:true})})();</script><script>
 /* Envío real de formularios a /enviar.php (llega a contacto@scalaconsultorias.com) */
 (function(){
 function datos(f,tipo){var o={},q=new URLSearchParams(location.search),u=[];
