@@ -41,6 +41,7 @@ for f in pages:
     h=h.replace('<p class="fine">Toma 2 minutos. Tus datos son confidenciales.</p>','<p class="fine">Toma 2 minutos. Tus datos son confidenciales: lee el <a href="/politica-de-privacidad" style="color:inherit;text-decoration:underline">aviso de privacidad</a>.</p>')
     if '<form' in h:
         k=h.rindex('</body>'); h=h[:k]+ENVIO_JS+h[k:]
+    h=h.replace('2026 Yinet Jiménez · CEO de Scala Consultorías. Todos los derechos reservados.','2026 Yinet Jiménez · CEO de <a href="https://scalaconsultorias.com/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Scala Consultorías</a>. Todos los derechos reservados.')
     k=h.rfind('</body>'); h=h+PUSH if k==-1 else h[:k]+PUSH+h[k:]
     h=seo_pass.aplicar(h, slug, canon, f in NOINDEX)
     open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
