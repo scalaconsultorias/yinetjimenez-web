@@ -4,7 +4,7 @@
 #   Guanajuato 68 476 / 270 040 = 25 %; Querétaro 43 602 / 97 696 = 45 %; Aguascalientes 27 296 / 64 549 = 42 %.
 # Uso de redes: GWI Q2 2025 vía We Are Social/Meltwater (usuarios de internet 16+ en México).
 # Búsquedas: Planificador de Google Ads, nov 2026 (/mnt/project-files/web-yinet/palabras-clave/).
-EDO_NET = {'Guanajuato': (25, '1 de cada 4'), 'Querétaro': (45, 'menos de la mitad'), 'Aguascalientes': (42, 'menos de la mitad')}
+EDO_NET = {'Guanajuato': (25, 'solo 1 de cada 4'), 'Querétaro': (45, 'menos de la mitad'), 'Aguascalientes': (42, 'menos de la mitad')}
 # slug: (habitantes, tamaño, (nivel de búsquedas 0-3, texto))
 MERC = {
  'leon': (1721215, 'grande', (3, '“marketing digital”: de 100 a mil al mes')),
@@ -56,7 +56,7 @@ def b_numeros(c):
     n = c['nom']; pob, t, (bq, bqt) = MERC[c['slug']]; pct, frase = EDO_NET[c['edo']]
     return (f'<section class="blk"><div class="blk-w"><p class="tag">Estudio de mercado · {n}</p><h2>{n}<br><span class="gt">en números.</span></h2><div class="kn">'
             f'<div class="kn-i">{svg("users","","1.6")}<b class="cntp" data-to="{pob}">{fmt(pob)}</b><span>habitantes en el municipio.</span></div>'
-            f'<div class="kn-i" style="--i:1"><svg class="mkring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="rg" cx="22" cy="22" r="18" pathLength="100" style="--p:{pct}"/></svg><b>{pct}%</b><span>de los negocios de {c["edo"]} usa internet: solo {frase}.</span></div>'
+            f'<div class="kn-i" style="--i:1"><svg class="mkring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="rg" cx="22" cy="22" r="18" pathLength="100" style="--p:{pct}"/></svg><b>{pct}%</b><span>de los negocios de {c["edo"]} usa internet: {frase}.</span></div>'
             f'<div class="kn-i" style="--i:2">{svg("search","","1.6")}<b>{NIV[bq]}</b>{niveles(bq)}<span>búsquedas de marketing en Google: {bqt}.</span></div>'
             '</div><p class="fnt">Fuentes: INEGI, Censo 2020 y Censos Económicos 2024. Planificador de Google Ads, noviembre de 2026.</p></div></section>')
 
