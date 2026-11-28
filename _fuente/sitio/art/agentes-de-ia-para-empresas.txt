@@ -14,7 +14,7 @@ Anthropic, la empresa que desarrolla Claude, lo explica con una distinción que 
 - **Flujo de trabajo (workflow):** la IA y las herramientas siguen un camino que alguien definió de antemano. Paso 1, paso 2, paso 3, siempre igual.
 - **Agente:** la IA dirige su propio proceso y decide qué herramienta usar en cada momento, según lo que va encontrando.
 En la misma guía, Anthropic recomienda buscar **la solución más simple posible** y agregar complejidad solo cuando demuestra mejores resultados. Incluso dice que eso puede significar no construir un agente. Viniendo de quien los desarrolla, es un buen punto de partida.
-!captura cap-agentes-ia-1.jpg|Guía de Anthropic “Building effective agents”: la diferencia entre flujos de trabajo y agentes
+!captura cap-agentes-ia-1.jpg|La guía de Anthropic “Building effective agents”, con sus capítulos sobre qué son los agentes y cuándo conviene usarlos
 ### Las cuatro piezas de cualquier agente
 1. **Un objetivo claro:** “clasificar las facturas que llegan al correo y guardarlas en la carpeta de cada cliente”.
 1. **Herramientas:** acceso al correo, a la carpeta, al CRM o a la hoja de cálculo.

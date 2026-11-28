@@ -22,7 +22,7 @@ Claude, el asistente de Anthropic, analiza archivos CSV y Excel escribiendo cód
 Además, si tu información vive en una hoja de cálculo, hay dos opciones dentro de la misma hoja:
 - **Claude para Excel:** complemento para los planes Pro, Max, Team y Enterprise. Responde preguntas sobre el libro abierto con citas a la celda, arma tablas dinámicas y aplica formato condicional.
 - **Claude en Google Sheets:** barra lateral en beta desde octubre de 2026 para planes de pago. Escribe fórmulas, crea tablas dinámicas y gráficas nativas de Sheets.
-!captura cap-ventas-ia-6.jpg|Ayuda de Claude en Google Docs, Sheets y Slides: cómo instalar la barra lateral y límites de la beta
+!captura cap-ventas-ia-6.jpg|Ayuda oficial de Claude para Google Docs, Sheets y Slides: la barra lateral en beta y lo que puede hacer dentro de tus hojas
 Y si vendes por WhatsApp o Instagram con Kommo, su **modo Analista** permite preguntar en lenguaje natural sobre los datos del CRM. Según la ayuda de Kommo, requiere el plan Pro y permisos de administrador, y consume créditos de IA.
 ## Paso 1: arma la tabla de ventas correcta
 Todo el análisis depende de esto. **Una fila por venta, una columna por dato.** Sin celdas combinadas, sin totales a la mitad, sin colores que signifiquen algo.

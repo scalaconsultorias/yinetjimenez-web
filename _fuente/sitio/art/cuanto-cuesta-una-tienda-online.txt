@@ -39,7 +39,7 @@ Precios publicados en su página de México, en pesos, con pago anual. Si pagas 
 ### Tiendanube México
 Precios publicados en su página de planes. Si cobras con Pago Nube, su pasarela, no pagas costo por transacción externa; si cobras con otra pasarela, sí.
 !tabla Plan|Precio al mes|Comisión con Pago Nube|Costo si usas otra pasarela||Gratis|0 MXN|desde 3.99 % + 3 MXN + IVA|No disponible (solo Pago Nube)||Básico|149 MXN|desde 3.49 % + 3 MXN + IVA|2 %||Tiendanube|374 MXN|desde 3.39 % + 3 MXN + IVA|1 %||Avanzado|999 MXN|desde 3.29 % + 3 MXN + IVA|0.7 %||Evolución|A consultar|Negociable|Negociable
-!captura cap-tienda-3.jpg|La página de planes y precios de Tiendanube México: del plan Gratis al Avanzado, con la comisión de Pago Nube y el costo por transacción externa.
+!captura cap-tienda-3.jpg|La página de planes y precios de Tiendanube México: Gratis, Básico de 149, Tiendanube de 374 y Avanzado de 999 pesos al mes.
 ### Mercado Pago como pasarela
 Si cobras con el Checkout de Mercado Pago, la comisión depende de **cuándo quieres tu dinero**. Según su página oficial: 3.49 % + IVA si lo quieres al instante, 3.19 % a 14 días, 2.95 % a 30 días, 3.79 % en efectivo y 3.49 % por SPEI. A eso se suman **4 pesos por venta**.
 !captura cap-tienda-4.jpg|Las comisiones del Checkout de Mercado Pago en México según el plazo en que recibes el dinero: al instante, a 14 y a 30 días.

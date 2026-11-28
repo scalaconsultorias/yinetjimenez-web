@@ -33,7 +33,7 @@ Estos son los pasos oficiales de Instagram para promocionar desde la app:
 1. Agrega o elige tu **forma de pago**.
 1. Toca **Promocionar publicación**. Meta lo revisa y te avisa cuando lo aprueba.
 !captura cap-pagar-ig-2.jpg|Pantalla de Promocionar en la app de Instagram: objetivo, público, presupuesto diario y duración antes de pagar.
-!captura cap-pagar-ig-3.jpg|Ayuda oficial de Instagram con los pasos para promocionar una publicación desde la app y desde instagram.com.
+!captura cap-pagar-ig-3.jpg|Ayuda oficial de Instagram con los seis pasos para promocionar una publicación desde la app y la nota para pagar desde instagram.com.
 Si no ves el botón Promocionar, casi siempre es una de estas tres: la cuenta no es profesional, la publicación no es apta (por ejemplo, un reel con elementos interactivos o un video de baja resolución) o tu cuenta no tiene la configuración de anuncios completa.
 ## La comisión de Apple: cómo no pagar 30 % de más
 Esto es lo que más dinero le ahorra a quien tiene iPhone. La ayuda de Instagram lo dice así: cuando promocionas en la app de Instagram para iOS, **pagas a través de la App Store y Apple agrega una comisión de servicio**. Esa comisión se la queda Apple, no Meta.

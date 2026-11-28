@@ -19,7 +19,7 @@ Es la misma fórmula que usa Amazon Ads en su guía de matemáticas de la public
 ROAS es el retorno de la inversión publicitaria: **lo que vendes dividido entre lo que inviertes en anuncios**. Un ROAS de 4x significa que por cada peso en publicidad vendiste cuatro.
 Google Ads lo define así para su estrategia de puja de ROAS objetivo: el valor de conversión medio que esperas obtener por cada unidad que inviertes en anuncios. Meta lo muestra como "ROAS de compras" cuando mides ventas con el píxel o la API de Conversiones.
 El problema es que el ROAS mide **ventas, no ganancia**. Un ROAS de 4x puede ser buenísimo para una tienda con 50 % de margen y una pérdida para una agencia de viajes que se queda con 15 %. **No existe un ROAS "bueno" en abstracto. El bueno es el que está por encima de tu mínimo**, y tu mínimo depende de tu margen. En los negocios que acompaño he llegado a un retorno de hasta 12,3x, y siempre empezamos por esta cuenta.
-!captura cap-publicidad-rentable-2.jpg|Ayuda oficial de Google Ads sobre la estrategia de ROAS objetivo y su definición
+!captura cap-publicidad-rentable-2.jpg|Ayuda oficial de Google Ads sobre la estrategia de puja ROAS objetivo
 ### ROAS, ROI y CPA: tres números distintos
 - **ROAS**: ventas ÷ inversión en anuncios. Te dice cuánto vendes por cada peso.
 - **ROI**: (ganancia − inversión) ÷ inversión. Te dice cuánto ganas, ya descontados los costos.

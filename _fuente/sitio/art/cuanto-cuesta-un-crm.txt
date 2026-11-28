@@ -18,11 +18,11 @@ Cuando pagas un CRM, en realidad pagas cuatro cosas:
 Si todavía no tienes claras tus etapas, empieza por la guía del [embudo de ventas](embudo-de-ventas.html). Un CRM sin embudo definido es una libreta cara.
 ## ¿Cuánto cuesta un CRM? Precios oficiales 2026
 Casi todos cobran **por usuario al mes, en dólares**, y casi todos dan descuento si pagas el año por adelantado. Estos son los precios publicados hoy en sus páginas oficiales, antes de impuestos.
-!tabla CRM|Plan gratis|Plan de entrada|Plan intermedio|Notas||Kommo|No (prueba)|Básico: 20 USD|Avanzado: 30 USD · Pro: 45 USD|Solo USD, pago mínimo de 6 meses; WhatsApp e Instagram incluidos desde el Básico||HubSpot Sales Hub|Sí, hasta 2 usuarios|Starter: desde 7 USD (20 tachado)|Professional: desde 90 USD|Professional pide onboarding obligatorio de 1 500 USD; Enterprise desde 150 USD + 3 500 USD||Pipedrive|No (prueba 14 días)|Lite: 14 USD|Growth: 39 USD · Premium: 59 USD|Precios con facturación anual; Ultimate 79 USD||Salesforce|No (prueba 30 días)|Suite Starter: 25 USD|Suite Pro: 100 USD|Pro se factura anual con contrato||Zoho CRM|Sí, hasta 3 usuarios|Estándar|Profesional|Precio según moneda en su calculadora; acepta pesos; hasta 34 % menos pagando anual
+!tabla CRM|Plan gratis|Plan de entrada|Plan intermedio|Notas||Kommo|No (prueba)|Básico: 20 USD|Avanzado: 30 USD · Pro: 45 USD|Pago mínimo de 6 meses; su página también muestra el precio en pesos (393, 590 y 884 MXN); WhatsApp e Instagram incluidos desde el Básico||HubSpot Sales Hub|Sí, hasta 2 usuarios|Starter: desde 7 USD (20 tachado)|Professional: desde 90 USD|Professional pide onboarding obligatorio de 1 500 USD; Enterprise desde 150 USD + 3 500 USD||Pipedrive|No (prueba 14 días)|Lite: 14 USD|Growth: 39 USD · Premium: 59 USD|Precios con facturación anual; Ultimate 79 USD||Salesforce|No (prueba 30 días)|Suite Starter: 25 USD|Suite Pro: 100 USD|Pro se factura anual con contrato||Zoho CRM|Sí, hasta 3 usuarios|Estándar|Profesional|Precio según moneda en su calculadora; acepta pesos; hasta 34 % menos pagando anual
 Precios por usuario al mes, consultados el 28 de noviembre de 2026 en las páginas de cada marca. Cambian seguido: revísalos antes de contratar.
-!captura cap-crm-1.jpg|La página oficial de planes de Kommo: Básico, Avanzado y Pro por usuario al mes, en dólares y con suscripción mínima de seis meses.
+!captura cap-crm-1.jpg|La página oficial de planes de Kommo en pesos mexicanos con pago semestral: Básico, Avanzado y Pro por usuario al mes, con leads y créditos de IA de cada uno.
 ### Lo que dicen las letras chiquitas
-- **Kommo** subió sus planes Básico y Avanzado 5 dólares por usuario para clientes nuevos desde el 1 de septiembre de 2026. Factura solo en dólares y hoy no ofrece pago mensual: el mínimo es de seis meses.
+- **Kommo** subió sus planes Básico y Avanzado 5 dólares por usuario para clientes nuevos desde el 1 de septiembre de 2026. Su página deja ver los precios en dólares o en pesos, y hoy no ofrece pago mensual: el mínimo es de seis meses.
 - **HubSpot** muestra precios “desde” y, en el plan Professional, aclara que el costo no incluye el **onboarding obligatorio de 1 500 dólares**. En Enterprise, 3 500 dólares.
 - **Pipedrive** muestra sus precios con facturación anual. Si pagas mes a mes, sale más caro.
 - **Salesforce** pide contrato anual en su Suite Pro.
@@ -140,7 +140,7 @@ WhatsApp no cobra por el CRM, pero Meta cobra por mensaje cuando usas la platafo
 ### ¿Cuánto cuesta implementar un CRM?
 Depende del alcance. Algunos lo cobran obligatoriamente, como HubSpot Professional con 1 500 dólares. Si lo haces con alguien externo, pide una cotización con alcance escrito: etapas, canales, automatizaciones y capacitación.
 ### ¿El precio de los CRM es en dólares o en pesos?
-La mayoría cobra en dólares. Kommo factura solo en dólares. Zoho muestra precios en varias monedas, incluido el peso mexicano. Revisa el tipo de cambio y si te emiten factura.
+La mayoría cobra en dólares. Kommo y Zoho muestran precios también en pesos mexicanos. Revisa el tipo de cambio y si te emiten factura.
 ### ¿Un CRM sirve si trabajo solo?
 Sí, si te llegan más de 50 contactos al mes o vendes por varios canales de chat. Si no, empieza con una hoja de cálculo bien hecha o un plan gratis.
 ### ¿CRM para escuelas, clínicas o inmobiliarias es distinto?

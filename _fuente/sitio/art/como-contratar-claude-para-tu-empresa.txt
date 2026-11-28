@@ -12,7 +12,7 @@ Revisé cada precio y cada regla en la página de planes y en el centro de ayuda
 !tabla Tu situación|Plan que conviene|Costo de referencia (sin impuestos)||Quieres probar|Free|0 dólares||Una persona que lo usa todos los días|Pro|20 dólares al mes, o 17 con pago anual||Una persona que choca con el límite seguido|Max|100 dólares al mes||2 o 3 personas sin datos sensibles|Pro para cada una|40 a 60 dólares al mes||3 o más personas que comparten Proyectos o manejan datos de clientes|Team estándar|25 dólares por persona al mes, o 20 con pago anual||Alguien del equipo lo usa todo el día|Team premium para esa persona|125 dólares al mes, o 100 con pago anual||20 personas o más con requisitos de seguridad|Enterprise|20 dólares por persona al mes con pago anual, más uso
 Si solo te quedas con una idea: **la licencia se compra cuando alguien la usa todos los días, no cuando alguien tiene curiosidad.**
 ## Los planes de Claude, explicados sin tecnicismos
-!captura cap-contratar-claude-1.jpg|Página oficial de planes de Claude con las opciones individuales y de equipo
+!captura cap-contratar-claude-1.jpg|Página oficial de precios de Claude, pestaña Team y Enterprise: el plan Team para equipos de 2 a 150 personas y el Enterprise para empresas que operan a escala
 ### Free: para probar
 Cuesta 0 dólares. Incluye Proyectos (hasta cinco), Artifacts, conectores, búsqueda web y memoria, con límites de uso. No incluye Claude Code, Claude en Chrome ni Research, según la tabla oficial de planes.
 Sirve para que tú, como dueño, pruebes una tarea antes de pagar. No sirve para trabajar a diario ni para subir información de clientes sin revisar tu configuración de privacidad.

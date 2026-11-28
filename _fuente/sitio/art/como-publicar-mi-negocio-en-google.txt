@@ -13,7 +13,7 @@ Es la ficha de tu negocio que aparece en **Google Maps y en el buscador**: nombr
 **Cuesta cero pesos.** No hay plan premium que te suba de lugar. Google lo dice directo en su ayuda: **no hay forma de solicitar ni pagar por un mejor posicionamiento local.** Lo que sí existe es Google Ads, que pone anuncios arriba del mapa; eso es otra cosa y te lo explico en [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).
 !cifras 2.7x|más probable que te consideren confiable con un perfil completo|70 %|más probable que te visiten|42 %|más solicitudes de cómo llegar para negocios con fotos|$0|cuesta crear y mantener tu perfil
 Las tres primeras cifras son datos internos de Google, publicados en su ayuda y en su guía oficial de buenas prácticas 2026.
-!captura cap-perfil-google-1.jpg|Ayuda de Google “Completa tu Perfil de Empresa”: los clientes son 2.7 veces más propensos a considerar confiable un negocio con perfil completo y 70 % más propensos a visitarlo.
+!captura cap-perfil-google-1.jpg|Ayuda de Google “Completa tu Perfil de Negocio”: los clientes son 2.7 veces más propensos a considerar confiable un negocio con perfil completo y 70 % más propensos a visitarlo.
 ## ¿Mi negocio puede tener Perfil de Empresa?
 Casi cualquier negocio que **atiende a clientes en persona** puede tenerlo. Hay dos tipos:
 - **Negocio con local:** recibes clientes en una dirección con horario. Una clínica, un restaurante, una escuela, una tienda, un hotel.

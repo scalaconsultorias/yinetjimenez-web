@@ -75,7 +75,7 @@ En la práctica:
 !captura cap-ia-inmobiliarias-7.jpg|Artículo 15 de la LFPDPPP en el sitio de la Cámara de Diputados: lo mínimo que debe decir tu aviso de privacidad.
 ### Si anuncias para compradores de Estados Unidos o Canadá
 En San Miguel de Allende y Querétaro muchas inmobiliarias venden a extranjeros. Ojo: Meta exige declarar la **categoría especial de vivienda** cuando tus anuncios se dirigen a personas en Estados Unidos, Canadá o Europa. Eso limita la segmentación: no puedes elegir sexo, la edad queda fija de 18 a 65+ y no puedes usar públicos similares.
-!captura cap-ia-inmobiliarias-4.jpg|Documentación oficial de Meta sobre categorías especiales de anuncios: fechas y regiones donde es obligatorio declarar vivienda, y las restricciones de segmentación.
+!captura cap-ia-inmobiliarias-4.jpg|Documentación oficial de Meta sobre categorías de anuncios especiales: las restricciones de público para vivienda (HOUSING), empleo y servicios financieros.
 La IA te ayuda a escribir los anuncios en inglés, pero la segmentación la defines tú dentro de esas reglas. Si quieres aprender a estructurar esas campañas, revisa [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html) y mi página de [experta en Meta Ads](experta-meta-ads.html).
 ## Lo que la IA no debe hacer en una inmobiliaria
 - **Prometer plusvalía** o rendimientos de inversión.

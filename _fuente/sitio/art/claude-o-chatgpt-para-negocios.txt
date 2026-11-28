@@ -22,7 +22,7 @@ Estos son los precios oficiales en dólares, sin impuestos. En los dos casos, el
 !tabla Nivel|Claude|ChatGPT||Gratis|Free: 0 dólares|Free: 0 dólares||Entrada económica|no tiene|Go: 8 dólares al mes||Plan estándar|Pro: 20 dólares al mes, o 17 al mes con pago anual|Plus: 20 dólares al mes||Uso intensivo|Max: 100 dólares al mes|Pro: desde 100 dólares al mes||Uso muy intensivo|Ultra: 200 dólares al mes|Pro: niveles de 200 y 500 dólares al mes
 Fuentes: página oficial de planes de Claude; artículo de ayuda de OpenAI sobre ChatGPT Plus y página oficial de precios de OpenAI para Codex, que lista Go, Plus y Pro.
 !captura cap-claude-chatgpt-1.jpg|Página oficial de planes de Claude con Free, Pro, Max y Ultra
-!captura cap-claude-chatgpt-2.jpg|Página oficial de precios de OpenAI con los planes Free, Go, Plus, Pro, Business y Enterprise
+!captura cap-claude-chatgpt-2.jpg|Página oficial de precios de ChatGPT para México en pesos: Gratis, Go, Plus y Pro
 ### Planes para equipos
 Aquí está la sorpresa: en precio, **los planes de equipo son prácticamente idénticos**.
 !tabla Concepto|Claude Team|ChatGPT Business||Asiento estándar, pago mensual|25 dólares por persona|25 dólares por persona||Asiento estándar, pago anual|20 dólares por persona al mes|20 dólares por persona al mes||Asiento premium, pago mensual|125 dólares por persona|125 dólares por persona||Asiento premium, pago anual|100 dólares por persona al mes|100 dólares por persona al mes||Tamaño|de 2 a 150 personas|desde pequeños equipos; Enterprise para más control||¿Entrena con tus datos?|no, por defecto|no, según su ayuda oficial

@@ -38,7 +38,7 @@ Fíjate en el orden más que en las cifras: **un restaurante consigue contactos 
 La cifra que de verdad vale es la tuya. Si ya anunciaste, entra al Administrador de anuncios, filtra los últimos 90 días y mira el costo por resultado de tus campañas de mensajes o formularios. Ese es tu punto de partida.
 ## ¿Cuál es el presupuesto mínimo para anunciarse en Facebook?
 Meta lo dice en su página de precios: **la práctica recomendada es empezar con al menos 5 dólares y una duración de más de seis días**, para que el sistema encuentre a las personas correctas. En pesos, unos 98 al día. Una semana, unos 690 pesos.
-!captura cap-costo-meta-3.jpg|Página oficial de precios de Meta: recomienda empezar con al menos 5 dólares de presupuesto y una duración de más de seis días.
+!captura cap-costo-meta-3.jpg|Página oficial de Meta sobre presupuestos, precios y programación de anuncios en Facebook e Instagram
 Pero ojo con esto: **ese es el mínimo para que el anuncio salga, no para que te traiga clientes.** Meta también aclara en su ayuda que el mínimo cambia por país, por objetivo y por estrategia de puja, y que el Administrador te avisa si tu presupuesto es muy bajo.
 Hay una regla oficial que casi nadie conoce: **si usas un objetivo de costo por resultado, tu presupuesto diario debe ser al menos cinco veces ese objetivo.** Si quieres pagar 45 pesos por mensaje, tu presupuesto diario debería ser de al menos 225 pesos.
 ### La regla de los 50 resultados
@@ -57,7 +57,7 @@ Según la ayuda de Meta:
 - Nunca pasa del **175 %** de tu presupuesto en un día.
 - En la semana (de domingo a sábado) nunca pasa de **7 veces** tu presupuesto diario.
 - Si activas compartir presupuesto entre conjuntos, puede mover hasta un 20 % más entre ellos.
-!captura cap-costo-meta-5.jpg|Ejemplo oficial de Meta con un presupuesto diario de 100: hasta 175 en un día y nunca más de 700 en la semana.
+!captura cap-costo-meta-5.jpg|Meta responde en su página oficial “¿Cuánto cuestan los anuncios en las plataformas de Meta?”, con el ejemplo de presupuesto diario
 !tabla Si pones al día…|Máximo en un solo día|Máximo en la semana||$100|$175|$700||$200|$350|$1,400||$300|$525|$2,100||$500|$875|$3,500
 Si necesitas un tope que no se mueva, usa **presupuesto total** (de por vida) en lugar de diario, o pon un **límite de gasto de la cuenta** en la configuración de pagos. Ese límite lo pones tú y, cuando se alcanza, los anuncios se detienen.
 ### ¿Cuándo me cobran?

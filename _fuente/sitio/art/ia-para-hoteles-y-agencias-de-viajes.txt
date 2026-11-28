@@ -75,7 +75,7 @@ Si quieres mejorar tus propias instrucciones, lee [cómo pedirle las cosas a Cla
 Las reseñas venden habitaciones. La IA ayuda a responder todas, rápido, en el idioma del huésped. Pero hay reglas.
 ### Lo que dice Google
 Para responder reseñas en tu Perfil de Empresa necesitas tener el perfil verificado, y Google revisa cada respuesta antes de publicarla: suele tardar unos 10 minutos, aunque puede llevar hasta 30 días.
-!captura cap-ia-turismo-6.jpg|Ayuda oficial de Google Perfil de Empresa con los pasos para responder reseñas y la nota sobre la revisión de cada respuesta.
+!captura cap-ia-turismo-6.jpg|Ayuda oficial de Google Perfil de Negocio “Cómo administrar las opiniones de los clientes”: para responder reseñas primero debes verificar tu negocio.
 La política de contribuciones de Google considera participación falsa:
 - **Ofrecer incentivos** (pagos, descuentos, noches o servicios gratis) a cambio de reseñas.
 - **Exigir al personal** que consiga cierto número de reseñas.
