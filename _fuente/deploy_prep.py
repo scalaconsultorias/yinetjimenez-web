@@ -1,0 +1,52 @@
+# Copia landings/out a deploy/ lista para Hostinger (Apache): URLs sin .html, canónicas, sitemap, robots, .htaccess con 301 desde WordPress
+import os, re, shutil, json, datetime
+SRC='landings/out'; DST='deploy'; BASE='https://yinetjimenez.com'
+if os.path.exists(DST):
+    for f in os.listdir(DST):
+        if f=='.git': continue
+        p=os.path.join(DST,f); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+else: os.makedirs(DST)
+shutil.copytree(SRC+'/img', DST+'/img')
+NOINDEX={'mapa.html','gracias.html','newsletter-gracias.html','inicio.html'}
+pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html'))
+def clean(slug): return '/' if slug=='index' else '/'+slug
+for f in pages:
+    h=open(os.path.join(SRC,f),encoding='utf-8').read()
+    slug=f[:-5]
+    # enlaces internos a URLs limpias
+    h=re.sub(r'href="(?!https?:|#|mailto:|tel:|/)([a-z0-9\-]+)\.html([?#][^"]*)?"', lambda m: f'href="{clean(m.group(1))}{m.group(2) or ""}"', h)
+    h=re.sub(r'(src|href)="img/', r'\1="/img/', h)
+    canon = BASE+'/' if slug in ('index','inicio') else BASE+clean(slug)
+    extra=f'<link rel="canonical" href="{canon}">'
+    if f in NOINDEX: extra+='<meta name="robots" content="noindex,follow">'
+    h=h.replace('</head>', extra+'</head>',1)
+    open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
+# sitemap
+hoy=datetime.date.today().isoformat()
+urls=[BASE+'/' if p=='index.html' else BASE+clean(p[:-5]) for p in pages if p not in NOINDEX]
+open(DST+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>{hoy}</lastmod></url>\n' for u in urls)+'</urlset>\n')
+open(DST+'/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
+# .htaccess
+red=json.load(open(SRC+'/_redir.json'))
+L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
+   '# https y sin www','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} ^www\\. [NC]','RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]','',
+   '# URLs viejas de WordPress -> paginas nuevas (301)']
+for vieja,dest in red:
+    pat='^'+re.escape(vieja.strip('/')).replace('\\-','-')+'/?$'
+    if '?' in dest:
+        path,q=dest.split('?',1); L.append(f'RewriteRule {pat} {path}?{q} [L,R=301]')
+    else: L.append(f'RewriteRule {pat} {dest} [L,R=301,QSD]')
+L+=['RewriteRule ^masterclass/?$ / [L,R=301]','RewriteRule ^styles/?$ / [L,R=301]','RewriteRule ^feed/?$ /blog [L,R=301]','',
+    '# /pagina.html -> /pagina','RewriteCond %{THE_REQUEST} \\s/([^.\\s?]+)\\.html[\\s?]','RewriteRule ^ /%1 [L,R=301]','RewriteRule ^index$ / [L,R=301]','',
+    '# /pagina -> pagina.html','RewriteCond %{REQUEST_FILENAME} !-f','RewriteCond %{REQUEST_FILENAME} !-d','RewriteCond %{DOCUMENT_ROOT}/$1.html -f','RewriteRule ^([a-z0-9\\-]+)/?$ $1.html [L]','',
+    'ErrorDocument 404 /404.html','',
+    '<IfModule mod_expires.c>','ExpiresActive On','ExpiresByType image/jpeg "access plus 1 year"','ExpiresByType image/png "access plus 1 year"','ExpiresByType image/webp "access plus 1 year"','ExpiresByType text/html "access plus 0 seconds"','</IfModule>',
+    '<IfModule mod_deflate.c>','AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml','</IfModule>']
+open(DST+'/.htaccess','w').write('\n'.join(L)+'\n')
+# 404
+idx=open(DST+'/index.html',encoding='utf-8').read()
+m=re.search(r'<body[^>]*>',idx)
+p404=idx[:m.end()]+'<main style="min-height:70vh;display:grid;place-items:center;text-align:center;padding:120px 24px"><div><h1 style="font:600 clamp(40px,6vw,72px)/1 \'Inter Tight\',sans-serif;letter-spacing:-.04em">Esta página no existe.</h1><p style="font:18px/1.5 Inter,sans-serif;color:#5b5550">Pero tu negocio sí. <a href="/" style="color:#B5532B">Vuelve al inicio</a>.</p></div></main></body></html>'
+p404=p404.replace('</head>','<meta name="robots" content="noindex"></head>',1)
+open(DST+'/404.html','w',encoding='utf-8').write(p404)
+print(len(pages),'paginas',len(urls),'en sitemap',len(red),'redirecciones')

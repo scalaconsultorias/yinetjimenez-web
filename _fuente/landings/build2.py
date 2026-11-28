@@ -1,0 +1,5 @@
+import os
+D=os.path.dirname(os.path.abspath(__file__))
+g=globals()
+for f in ('base_head.py','../sitio/ajustes.py','disenos.py','../sitio/seo.py','base_tail.py','../sitio/sitio.py','../sitio/mapa.py','../sitio/quien.py'):
+    exec(compile(open(os.path.join(D,f)).read(),f,'exec'),g)

@@ -1,0 +1,41 @@
+TITULO: De barrio a boom: cómo una «simple» campaña de anuncios generó 51x de retorno en solo 5 días
+CATEGORIA: Análisis de casos · Meta Ads
+FECHA: 19 de septiembre de 2025
+DESC: Los resultados de una campaña de temporada de ramos florales de una tienda de barrio. Descubre cómo disparamos las ventas con un mínimo de presupuesto.
+VIEJA: /analisis-de-casos/campana-anuncios-meta-floreria/
+---
+¿Se puede vender 75 veces un mismo producto en solo **5 días** invirtiendo apenas **USD 55** en una campaña de anuncios en Meta? Sí, y este es el caso real de una **tienda de barrio** que, gracias a una de mis estrategias de publicidad digital, multiplicó por **51 su inversión publicitaria** y convirtió el producto «ramos amarillos» en su éxito de temporada.
+!cifras 51x|retorno de la inversión publicitaria|75|ramos vendidos en 5 días|USD 55|de inversión
+Hoy te cuento esta historia en construcción.
+## Estrategia de marketing digital que usamos para disparar las ventas
+Estas son algunas de las técnicas que usamos en la campaña de anuncios en Meta para lograr nuestro gran objetivo: «disparar» las ventas de ramos amarillos.
+### Contenido atractivo que convierte en ventas
+En primer lugar, creamos pequeñas piezas de **videos y gráficas simples pero efectivas**, enfocadas en el destino final de esos ramos.
+### Testeo de audiencias: segmentación manual contra Advantage+
+Arrancamos con **dos grupos de anuncios** para acelerar la curva de aprendizaje:
+- Remarketing con la base de clientes históricos de la tienda.
+- Advantage+ (automatizada por Meta).
+En menos de **48 horas detectamos la audiencia ganadora**, con el **costo por compra** como criterio definitivo (los ramos tenían precios muy similares, desde $600 UYU, unos USD 15, hasta $1.500 UYU, unos USD 37).
+El objetivo de la temporada es bajar cada día más los costos por venta.
+### Optimización creativa para mejorar resultados
+Con el grupo ganador definido:
+- Sumamos nuevos anuncios en **formato foto y video**.
+- La métrica sorpresa: el **costo por compra**, más bajo de lo esperado.
+Resultado: **menos inversión, más ventas**. El anuncio ganador de la campaña tuvo un costo de $29,59 y 65 entregas.
+### Escalamiento progresivo del presupuesto publicitario
+Escalamos la inversión un **15% por día**, sin romper la rentabilidad.
+## Resultados en tiempo récord
+- **Al tercer día**, los clientes no daban crédito a las ventas.
+- **Al quinto día**, ya habíamos vendido **75 ramos amarillos**.
+Con una inversión de **$2.200 UYU (unos USD 55)** y un **ticket promedio de $1.500 UYU (unos USD 37)**, los números hablan solos:
+!cifras USD 2.812|ingresos generados (unos $112.500 UYU)|5.011%|ROI|51x|ROAS
+### El poder de un solo producto en temporada
+Aunque la tienda tenía otras campañas activas, el movimiento de los **ramos amarillos** fue tan fuerte que decidió **apostar todo a este producto**. Concentrar la energía en un solo objetivo simplificó la operación y maximizó los resultados.
+### Proyección a fechas clave
+La campaña sigue corriendo. Con inyecciones diarias de presupuesto (+15%), apuntamos al **23 de septiembre, Día de la Primavera**, la fecha más fuerte para el sector.
+Si el ritmo se mantiene, estimo que podamos superar las **400 a 450 ventas de ramos amarillos** al cierre de la temporada.
+## Lo que este caso demuestra
+- No se necesitan millones para lograr impacto con la inversión publicitaria en Meta.
+- No importa si eres una pyme, un negocio chico o una gran empresa.
+- Con una **estrategia clara y medición constante**, puedes escalar tus ventas online de forma real.
+Si tienes una pyme o comercio y quieres **aumentar tus ventas online en fechas clave**, mi equipo puede ayudarte a diseñar e implementar una **campaña rentable** con resultados medibles desde el primer día.

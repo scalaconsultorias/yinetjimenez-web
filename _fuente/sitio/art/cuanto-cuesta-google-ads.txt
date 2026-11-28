@@ -1,0 +1,55 @@
+TITULO: ¿Cuánto cuesta Google Ads?
+CATEGORIA: Google Ads
+FECHA: 29 de noviembre de 2025
+DESC: Descubre cuánto cuesta Google Ads para tu negocio, cuál es el costo por clic y cuánto deberías invertir según tu industria.
+VIEJA: /google-ads/cuanto-cuesta-google-ads/
+---
+Muchas empresas desconocen cuánto cuesta Google Ads, pero necesitan comenzar a anunciarse.
+La verdad es que **Google no tiene un precio fijo**: lo que determina el costo es tu mercado, tu competencia y el costo promedio del clic (Cost Per Click, CPC).
+En esta guía te explico cuánto cuesta Google Ads, cuál es el CPC promedio en 2025, cuánto deberías invertir y cómo estimar un presupuesto realista para tu negocio.
+## ¿Cuánto cuesta cada clic en Google Ads?
+El precio promedio del clic en Google Ads Search en 2025, considerando todas las industrias, es de:
+!cifras USD 2,69|por clic, promedio global de Google Ads Search en 2025
+Esto significa que cada vez que una persona hace clic en tu anuncio, Google te cobra aproximadamente ese monto. Pero ojo: **ese es el promedio global**. Cada rubro tiene costos muy distintos.
+## ¿Por qué varía el costo del clic?
+Google Ads funciona con un **sistema de subastas**, donde los anunciantes compiten por aparecer cuando alguien busca un servicio.
+El costo sube cuando:
+- Tu industria tiene mucha competencia.
+- La intención de compra es alta (por ejemplo: odontología, abogados, seguros, servicios urgentes).
+- El cliente está cerca de tomar una decisión.
+- Los anuncios tienen baja relevancia o calidad.
+El costo baja cuando:
+- El mercado es pequeño.
+- La competencia es baja.
+- El CPC histórico es barato.
+- Hay más espacio publicitario disponible.
+## CPC promedio por industria (referencia 2025)
+Estos son valores aproximados basados en tendencias del mercado:
+!tabla Industria|Costo por clic||B2C servicios generales|USD 1 – 3||E-commerce y retail|USD 0,50 – 2,50||Salud y estética (clínicas, tratamientos, odontología)|USD 2 – 8||Inmobiliaria|USD 2 – 6||Abogados y legal (la industria más cara)|USD 5 – 25||Emergencias (cerrajería, ambulancias, plomería)|USD 4 – 12||B2B, software y SaaS|USD 3 – 10
+## ¿Cuánto deberías invertir al mes en Google Ads?
+Una regla simple para no perder dinero es:
+> **Invertir al menos 30 a 50 veces el costo del clic** para obtener datos suficientes y tomar decisiones.
+Ejemplo con el promedio general: con un CPC de USD 2,69, el presupuesto mínimo recomendado es de **USD 80 a 135 por día**, o **USD 600 a 900 por mes** (mínimo realista).
+Si tu industria tiene un CPC más alto, el presupuesto mínimo también sube.
+!tabla CPC promedio|Presupuesto mensual recomendado||USD 1|USD 300 – 500||USD 2|USD 400 – 600||USD 3|USD 600 – 900||USD 5|USD 900 – 1.500||USD 10|USD 1.500 – 3.000||USD 20 o más|USD 3.000 o más
+## ¿Google Ads cobra por clic, por día o por mes?
+Google Ads solo cobra por clic cuando usas campañas de Search. Pero el gasto total se calcula así:
+1. Estableces un presupuesto diario.
+1. Google gasta un poco más o menos según la demanda.
+1. A fin de mes, nunca supera el presupuesto diario multiplicado por 30,4.
+Ejemplo: si tienes USD 10 diarios, el máximo mensual es de USD 304.
+## ¿Cuánto cuesta contratar a un experto en Google Ads?
+Además de lo que le pagas a Google, tienes el costo de la gestión profesional. En 2025, los rangos del mercado son:
+!tabla Quién gestiona|Rango del mercado||Freelancers|USD 150 – 500 al mes||Consultores especializados (según país y rubro)|USD 500 – 2.000 al mes||Agencias|USD 1.000 – 5.000 al mes o un % de la inversión administrada
+## ¿Cuál es una buena inversión inicial para tu negocio?
+Depende totalmente de tu rubro:
+- **Servicios locales económicos** (peluquerías, fitness, cursos, estética básica): USD 300 – 600 al mes.
+- **Servicios profesionales** (dentistas, abogados, talleres, agencias): USD 700 – 1.500 al mes.
+- **Mercados competitivos** (inmobiliaria, estética premium, emergencias, B2B, SaaS): USD 1.500 – 3.000 o más.
+## ¿Quieres que calcule el presupuesto ideal para tu negocio?
+Puedo analizar tu industria, volumen de búsquedas y costo por clic real para decirte:
+- Cuánto deberías invertir.
+- Cuántos leads podrías obtener.
+- Qué campaña te conviene.
+- Si Google Ads es rentable en tu caso.
+Cuéntame sobre tu negocio y hacemos una estimación gratis.

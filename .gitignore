@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+_fuente/landings/out/
+_fuente/deploy/

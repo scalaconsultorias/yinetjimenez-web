@@ -1,0 +1,72 @@
+# Web nueva de yinetjimenez.com (generada; no editar a mano)
+Options -MultiViews
+RewriteEngine On
+
+# Carpetas internas que no deben verse
+RewriteRule ^(_fuente|\.git)(/|$) - [F,L]
+RewriteRule ^README\.md$ - [F,L]
+
+# https y sin www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]
+
+# URLs viejas de WordPress -> paginas nuevas (301)
+RewriteRule ^servicios/?$ /servicios [L,R=301,QSD]
+RewriteRule ^experto-google-ads/?$ /experta-google-ads [L,R=301,QSD]
+RewriteRule ^experto-meta-ads/?$ /experta-meta-ads [L,R=301,QSD]
+RewriteRule ^marketing-medico/?$ /marketing-medico [L,R=301,QSD]
+RewriteRule ^publicidad-para-tiendas-online/?$ /gestion-ecommerce [L,R=301,QSD]
+RewriteRule ^precios/?$ /planes [L,R=301,QSD]
+RewriteRule ^contacto/?$ /contacto [L,R=301,QSD]
+RewriteRule ^blog-marketing-para-ventas/?$ /blog [L,R=301,QSD]
+RewriteRule ^category/analisis-de-casos/?$ /blog?cat=analisis-de-casos [L,R=301]
+RewriteRule ^category/google-ads/?$ /blog?cat=google-ads [L,R=301]
+RewriteRule ^category/meta-ads/?$ /blog?cat=meta-ads [L,R=301]
+RewriteRule ^category/estrategias/?$ /blog?cat=estrategias [L,R=301]
+RewriteRule ^category/marketing-b2b/?$ /blog?cat=marketing-b2b [L,R=301]
+RewriteRule ^newsletter/?$ /newsletter [L,R=301,QSD]
+RewriteRule ^ventas-por-whatsapp-para-negocios/?$ /comunidad [L,R=301,QSD]
+RewriteRule ^google-ads/evaluar-agencias-google-ads/?$ /evaluar-agencias-google-ads [L,R=301,QSD]
+RewriteRule ^google-ads/cuanto-cuesta-google-ads/?$ /cuanto-cuesta-google-ads [L,R=301,QSD]
+RewriteRule ^google-ads/google-ads-el-canal-correcto/?$ /google-ads-el-canal-correcto [L,R=301,QSD]
+RewriteRule ^analisis-de-casos/retargeting-en-meta/?$ /retargeting-en-meta [L,R=301,QSD]
+RewriteRule ^estrategias/como-retener-clientes-1-estrategia-simple-para-aumentar-la-retencion-y-tus-ventas/?$ /como-retener-clientes [L,R=301,QSD]
+RewriteRule ^analisis-de-casos/como-vender-servicios-urgencias/?$ /como-vender-servicios-urgencias [L,R=301,QSD]
+RewriteRule ^analisis-de-casos/landing-web-bilingue-en-eeuu/?$ /landing-web-bilingue-en-eeuu [L,R=301,QSD]
+RewriteRule ^analisis-de-casos/campana-anuncios-meta-floreria/?$ /campana-anuncios-meta-floreria [L,R=301,QSD]
+RewriteRule ^estrategias/5-preguntas-clave-para-adquirir-nuevos-clientes-cada-mes-plantilla/?$ /5-preguntas-clave-nuevos-clientes [L,R=301,QSD]
+RewriteRule ^marketing-b2b/marketing-de-atraccion-b2b-como-lograr-nuevos-clientes-de-manera-recurrente-y-predecible/?$ /marketing-de-atraccion-b2b [L,R=301,QSD]
+RewriteRule ^analisis-de-casos/caso-medica-impaciente/?$ /caso-medica-impaciente [L,R=301,QSD]
+RewriteRule ^gracias-form/?$ /gracias [L,R=301,QSD]
+RewriteRule ^newsletter-gracias/?$ /newsletter-gracias [L,R=301,QSD]
+RewriteRule ^aviso-legal/?$ /aviso-legal [L,R=301,QSD]
+RewriteRule ^politica-de-privacidad/?$ /politica-de-privacidad [L,R=301,QSD]
+RewriteRule ^politica-de-cookies/?$ /politica-de-cookies [L,R=301,QSD]
+RewriteRule ^masterclass/?$ / [L,R=301]
+RewriteRule ^styles/?$ / [L,R=301]
+RewriteRule ^feed/?$ /blog [L,R=301]
+
+# /pagina.html -> /pagina
+RewriteCond %{THE_REQUEST} \s/([^.\s?]+)\.html[\s?]
+RewriteRule ^ /%1 [L,R=301]
+RewriteRule ^index$ / [L,R=301]
+
+# /pagina -> pagina.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([a-z0-9\-]+)/?$ $1.html [L]
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml
+</IfModule>

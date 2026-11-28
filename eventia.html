@@ -1,0 +1,447 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eventia · Panel de control</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: tablero blanco de una sola columna; pestañas arriba, resumen antes que detalle. Un solo tema claro a propósito (tableros en blanco). */
+:root{
+  --bg:#FFFFFF; --ink:#1D1D1F; --gray:#6E6E73; --soft:#F5F5F7; --rule:#E5E5EA;
+  --acc:#E8A27F; --acc2:#B5532B; --tint:#FBF2EC; --acc3:#EBC3AD;
+  --good:#1E8E3E; --goodbg:#E8F5EC; --warn:#A35A00; --warnbg:#FDF1E1; --bad:#C5221F; --badbg:#FCE8E6;
+  --f-d:"Inter Tight",-apple-system,system-ui,sans-serif; --f-t:"Inter",-apple-system,system-ui,sans-serif; --f-m:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-t);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;letter-spacing:-0.008em}
+*{box-sizing:border-box}
+h1,h2,h3,p{margin:0;text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.num{font-variant-numeric:tabular-nums}
+/* aviso demo */
+.demo{background:var(--ink);color:#fff;font-size:13px}
+.demo .wrap{display:flex;gap:10px;align-items:center;justify-content:center;padding-block:9px;text-align:center}
+.demo b{color:var(--acc)}
+/* cabecera */
+header.top{padding-block:28px 0}
+.brand{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap}
+.eyebrow{font-family:var(--f-m);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
+.brand h1{font-family:var(--f-d);font-weight:600;font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;line-height:1.05;margin-top:6px}
+.brand h1 span{color:var(--acc2)}
+.brand p.sub{color:var(--gray);margin-top:6px}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--soft);border-radius:999px;padding:4px}
+.seg button{border:0;background:none;font:600 13px var(--f-t);padding:8px 14px;border-radius:999px;color:var(--gray);cursor:pointer}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+select{font:600 13px var(--f-t);border:1px solid var(--rule);border-radius:999px;padding:8px 14px;background:#fff;color:var(--ink)}
+button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+/* pestañas */
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);margin-top:22px}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs button{flex:none;border:0;background:none;font:600 14px var(--f-t);color:var(--gray);padding:14px 12px;border-bottom:2px solid transparent;cursor:pointer;display:flex;gap:8px;align-items:center}
+nav.tabs button svg{width:16px;height:16px}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--acc2)}
+main{padding-block:26px 64px}
+section.view{display:grid;gap:18px}
+/* tarjetas */
+.grid{display:grid;gap:14px}
+.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.k2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.k6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.c{border:1px solid var(--rule);border-radius:20px;padding:18px;background:#fff;min-width:0}
+.c.hl{background:var(--tint);border-color:#F1DACB}
+.kpi small{display:flex;gap:7px;align-items:center;font-family:var(--f-m);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray)}
+.kpi small svg{width:15px;height:15px;color:var(--acc2);flex:none}
+.kpi b{display:block;font-family:var(--f-d);font-weight:600;font-size:clamp(26px,2.6vw,34px);letter-spacing:-.04em;line-height:1.1;margin-top:10px;font-variant-numeric:tabular-nums}
+.kpi p{font-size:13px;color:var(--gray);margin-top:6px}
+.kpi p em{font-style:normal;font-weight:600}
+.up{color:var(--good)}.dn{color:var(--bad)}
+.h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.h h2{font-family:var(--f-d);font-weight:600;font-size:19px;letter-spacing:-.02em}
+.h span{font-size:12.5px;color:var(--gray)}
+.sec{display:flex;align-items:center;gap:10px;margin-top:10px}
+.sec h2{font-family:var(--f-d);font-weight:600;font-size:22px;letter-spacing:-.03em}
+.sec span{font-size:13px;color:var(--gray)}
+.sec::after{content:"";flex:1;height:1px;background:var(--rule)}
+/* tipos */
+.tipo{display:flex;gap:12px;align-items:center}
+.tipo i{width:38px;height:38px;border-radius:12px;background:var(--tint);color:var(--acc2);display:flex;align-items:center;justify-content:center;flex:none}
+.tipo i svg{width:19px;height:19px}
+.tipo b{font-family:var(--f-d);font-size:20px;letter-spacing:-.03em}
+.tipo span{display:block;font-size:12.5px;color:var(--gray)}
+/* tablas */
+.tw{overflow-x:auto;margin:0 -4px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th{font-family:var(--f-m);font-weight:500;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:11px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+tfoot td{font-weight:700;border-top:1px solid var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.p-ok{background:var(--goodbg);color:var(--good)}
+.p-w{background:var(--warnbg);color:var(--warn)}
+.p-b{background:var(--badbg);color:var(--bad)}
+.p-n{background:var(--soft);color:var(--gray)}
+.p-a{background:var(--tint);color:var(--acc2)}
+/* alertas */
+.al{display:grid;gap:8px}
+.al>div{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--soft)}
+.al>div.w{background:var(--warnbg)}
+.al>div.ok{background:var(--goodbg)}
+.al svg{width:18px;height:18px}
+.al .w svg{color:var(--warn)}.al .ok svg{color:var(--good)}
+.al b{font-size:14px}
+.al span{display:block;font-size:12.5px;color:var(--gray);white-space:normal}
+.al em{font-style:normal;font-family:var(--f-d);font-weight:600;font-size:17px;text-align:right;white-space:nowrap}
+/* gráficos */
+svg.ch{display:block;width:100%;height:auto;overflow:visible}
+svg.ch text{font-family:var(--f-m);font-size:10px;fill:var(--gray)}
+svg.ch .gl{stroke:var(--rule);stroke-width:1}
+.lg{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--gray);margin-top:8px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.dn-w{display:grid;grid-template-columns:180px 1fr;gap:18px;align-items:center}
+.dl{display:grid;gap:8px;font-size:13.5px}
+.dl div{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
+.dl i{width:10px;height:10px;border-radius:3px}
+.dl b{font-variant-numeric:tabular-nums}
+/* barras de reparto */
+.bar{height:10px;border-radius:999px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--acc2),var(--acc))}
+/* calendario */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal .dh{font-family:var(--f-m);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);padding:4px 6px}
+.cal .d{min-height:92px;border:1px solid var(--rule);border-radius:12px;padding:6px;display:flex;flex-direction:column;gap:4px;background:#fff}
+.cal .d.o{background:var(--soft);border-color:transparent}
+.cal .d.t{border-color:var(--acc2);box-shadow:inset 0 0 0 1px var(--acc2)}
+.cal .d>small{font-size:12px;font-weight:600;color:var(--gray)}
+.cal .ev{border:0;text-align:left;font:600 11.5px var(--f-t);padding:5px 7px;border-radius:8px;background:var(--tint);color:var(--acc2);cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cal .ev.sl{background:var(--goodbg);color:var(--good)}
+.cal .ev[aria-pressed="true"]{outline:2px solid var(--acc2)}
+.ficha dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;font-size:14px}
+.ficha dt{color:var(--gray)}
+.ficha dd{margin:0;font-weight:600;text-align:right}
+/* entregas */
+.prog{display:flex;align-items:center;gap:10px;min-width:140px}
+.prog .bar{flex:1}
+.prog span{font-size:12px;font-weight:600;width:36px;text-align:right}
+footer.f{border-top:1px solid var(--rule);padding-block:20px 32px;color:var(--gray);font-size:12.5px}
+@media (max-width:900px){.k4,.k6{grid-template-columns:repeat(2,minmax(0,1fr))}.k3{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:560px){
+ .k3,.k2{grid-template-columns:minmax(0,1fr)}
+ .c{padding:14px;border-radius:16px}
+ .dn-w{grid-template-columns:minmax(0,1fr);justify-items:center}
+ .dl{width:100%}
+ .cal{gap:3px}.cal .d{min-height:58px;padding:4px;border-radius:8px}
+ .cal .ev{font-size:0;padding:0;height:8px;border-radius:4px}
+ .cal .dh{font-size:9px;padding:2px}
+ .al>div{grid-template-columns:auto 1fr}.al em{grid-column:2;text-align:left}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style><style id="crumb-css">.crumbs{position:absolute;top:64px;left:0;right:0;z-index:4;max-width:1200px;margin:0 auto;padding:0 32px;pointer-events:none;text-align:left}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:30px}.crumbs ol{pointer-events:auto;list-style:none;margin:0;padding:6px 14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);border-radius:999px;font:500 13px/1.3 "Inter",system-ui,sans-serif;color:#6E6E73;max-width:100%}.crumbs li{display:inline-flex;align-items:center;gap:8px;min-width:0}.crumbs li+li::before{content:"›";color:#B5532B}.crumbs a{color:#1D1D1F;text-decoration:none}.crumbs a:hover{color:#B5532B;text-decoration:underline}.crumbs [aria-current]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}.crumbs.st{position:static;padding:12px 18px;max-width:1240px}@media (max-width:734px){.crumbs{top:58px;padding:0 18px}.crumbs ol{font-size:12px;padding:5px 12px}.crumbs [aria-current]{max-width:46vw}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:44px}}</style>
+<nav class="crumbs st" aria-label="Migas de pan"><ol><li><a href="/">Inicio</a></li><li><a href="/servicios">Servicios</a></li><li><a href="/consultora-ia-empresas">IA y administración</a></li><li><span aria-current="page">Tablero Eventia de muestra</span></li></ol></nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="demo"><div class="wrap"><span>Copia de muestra de un tablero real. <b>Todos los nombres y números son ficticios.</b></span></div></div>
+
+<header class="top"><div class="wrap">
+  <div class="brand">
+    <div>
+      <p class="eyebrow">Eventia · Estudio de fotografía y video para eventos</p>
+      <h1>Todo el negocio, <span>en una pantalla.</span></h1>
+      <p class="sub" id="hoy">Datos al viernes 27 de noviembre de 2026 · Importes en pesos (MXN)</p>
+    </div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Vista">
+        <button id="v-anio" aria-pressed="true">Año 2026</button>
+        <button id="v-mes" aria-pressed="false">Mes</button>
+      </div>
+      <label class="sr" for="mes" style="position:absolute;left:-9999px">Mes</label>
+      <select id="mes"></select>
+    </div>
+  </div>
+</div></header>
+
+<nav class="tabs" aria-label="Secciones"><div class="wrap" role="tablist" id="tabs"></div></nav>
+
+<main class="wrap" id="main"></main>
+
+<footer class="f"><div class="wrap">Eventia conecta clientes y contratos, cobros, gastos, equipo, entregas y publicidad en un mismo archivo. Esta copia usa datos inventados para mostrar cómo funciona.</div></footer>
+
+<script>
+(function(){
+// ---------- datos ficticios (semilla fija: siempre los mismos) ----------
+let s=20261127; const rnd=()=>{s=(s*1103515245+12345)%2147483648;return s/2147483648};
+const pick=a=>a[Math.floor(rnd()*a.length)];
+const HOY=new Date(2026,10,27);
+const MESES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const M3=MESES.map(m=>m.slice(0,3));
+const fmt=n=>(n<0?'-':'')+'$'+Math.round(Math.abs(n)).toLocaleString('es-MX');
+const pct=n=>(n*100).toFixed(n<.1?2:0).replace('.',',')+'%';
+const dd=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
+const DIA=['dom','lun','mar','mié','jue','vie','sáb'];
+
+const NOV=['Andrea y Luis','Paola y Diego','Karla y Mauricio','Sofía y Iván','Daniela y Raúl','Mariana y José','Fernanda y Óscar','Ximena y Rodrigo','Lucía y Emilio','Regina y Pablo','Alejandra y Tomás','Natalia y Hugo','Camila y Arturo','Renata y Bruno','Valeria y Andrés','Montserrat y Gael','Itzel y Sergio','Abril y Joaquín','Elena y Marco','Paulina y Adrián','Brenda y César','Julieta y Iker','Mónica y Saúl','Diana y Ernesto','Carolina y Leo','Fátima y Alan','Lorena y Rubén','Gabriela y Omar'];
+const XV=['XV de Valentina','XV de Ximena','XV de Romina','XV de Danna','XV de Aitana','XV de Mía','XV de Arantza','XV de Zoe','XV de Renata','XV de Hanna','XV de Alondra','XV de Melany'];
+const SES=['Sesión familiar Ortiz','Sesión de embarazo','Sesión de compromiso','Sesión de graduación','Sesión familiar Ruiz','Sesión de marca personal','Sesión preboda'];
+const OTR=['Bautizo','Evento corporativo','Primera comunión'];
+const LUG=['Celaya','Querétaro','San Miguel de Allende','León','Apaseo el Alto','Salamanca','Irapuato','Guanajuato','Silao','Tequisquiapan'];
+const CAN=[['Meta Ads',.46],['Referido',.24],['Instagram orgánico',.12],['Google',.1],['Salones y proveedores',.08]];
+const canal=()=>{let r=rnd(),a=0;for(const [c,p] of CAN){a+=p;if(r<a)return c}return 'Meta Ads'};
+const TIPOS={boda:{n:'Bodas',e:'Boda',ic:'ring'},xv:{n:'XV años',e:'XV años',ic:'crown'},ses:{n:'Sesiones',e:'Sesión',ic:'cam'},otr:{n:'Otros',e:'Otro',ic:'spark'}};
+// eventos por mes 2026 (más carga en el segundo semestre)
+const porMes=[2,2,3,2,3,4,4,5,6,7,6,8];
+const ev=[];let iN=0,iX=0,iS=0,iO=0;
+porMes.forEach((n,m)=>{for(let k=0;k<n;k++){
+  const r=rnd();const t=r<.56?'boda':r<.8?'xv':r<.94?'ses':'otr';
+  const day=Math.min(28,1+Math.floor(rnd()*27));let f=new Date(2026,m,day);
+  if(t!=='ses'){const w=f.getDay();f.setDate(f.getDate()+((6-w+7)%7));if(f.getMonth()!==m)f.setDate(f.getDate()-7)}
+  const pq=t==='boda'?pick([22000,24000,26000,28000,32000,35000,38000]):t==='xv'?pick([16000,18000,20000,22000,25000]):t==='ses'?pick([3500,4500,5500,6500]):pick([8000,9500,12000]);
+  const nm=t==='boda'?NOV[iN++%NOV.length]:t==='xv'?XV[iX++%XV.length]:t==='ses'?SES[iS++%SES.length]:OTR[iO++%OTR.length];
+  const pas=f<=HOY;
+  let cob=pas?pq:Math.round(pq*pick([.3,.4,.5,.5,.6,1])/500)*500; if(pas&&rnd()<.08)cob=pq-pick([1500,2750,3000]);
+  const eq=t==='ses'?(rnd()<.5?1:0):pas?pick([2,3,3,4,5]):(rnd()<.7?pick([2,3,4,5]):0);
+  const firma=new Date(f);firma.setMonth(firma.getMonth()-Math.floor(2+rnd()*7));
+  const gastoEq=t==='boda'?pick([7500,8500,9500,11000]):t==='xv'?pick([5500,6500,7500]):t==='ses'?pick([0,800,1200]):pick([2500,3500]);
+  const avance=pas?Math.min(100,Math.round((HOY-f)/86400000/1.2+rnd()*30)):0;
+  ev.push({id:ev.length+1,f,nm,t,lug:pick(LUG),pq,cob,saldo:pq-cob,can:canal(),eq,firma,gastoEq,pagadoEq:pas&&rnd()<.82,avance:Math.min(100,avance)});
+}});
+ev.sort((a,b)=>a.f-b.f);
+// eventos 2027 ya apartados
+const ev27=Array.from({length:23},(_,i)=>{const pq=pick([22000,26000,28000,32000,35000,18000,20000]);return {pq,cob:Math.round(pq*pick([.3,.4,.5])/500)*500}});
+// gastos generales por mes (renta, equipo, software, publicidad, impuestos)
+const gastosMes=[6800,6200,7400,6900,7100,7900,8300,12400,18600,31200,27900,22400];
+const cob25=[3500,9000,6500,4000,8000,12000,16500,14000,22000,24500,19000,11000];
+const MK=[[6900,168,1],[5700,121,0],[9900,172,1],[6300,128,1],[6000,104,1],[7500,131,2],[8400,146,2],[8100,412,4],[9300,366,3],[16800,518,7],[10500,402,6],[0,0,0]];
+const LIQ=241300;
+
+// ---------- estado ----------
+const st={tab:'panel',vista:'anio',mes:10};
+try{const h=location.hash.slice(1);if(h)st.tab=h}catch(e){}
+const enPeriodo=e=>e.f.getFullYear()===2026&&(st.vista==='anio'||e.f.getMonth()===st.mes);
+const etqPeriodo=()=>st.vista==='anio'?'Año 2026':MESES[st.mes]+' 2026';
+
+// ---------- iconos (Lucide) ----------
+const IC={
+ cal:'<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+ cash:'<rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>',
+ clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+ users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+ trend:'<path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/>',
+ pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"/>',
+ tag:'<path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r=".5"/>',
+ mega:'<path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+ ring:'<circle cx="12" cy="15" r="6"/><path d="m9 3 3 4 3-4"/>',
+ crown:'<path d="M11.6 3.3a.5.5 0 0 1 .9 0l2.9 5.6a1 1 0 0 0 1.5.3l4.3-3.6a.5.5 0 0 1 .8.5l-2.8 10.4a1 1 0 0 1-1 .7H5.8a1 1 0 0 1-1-.7L2 6.1a.5.5 0 0 1 .8-.5l4.3 3.6a1 1 0 0 0 1.5-.3z"/><path d="M5 21h14"/>',
+ cam:'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/>',
+ spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/>',
+ alert:'<path d="m21.7 18-8-14a2 2 0 0 0-3.5 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3"/><path d="M12 9v4M12 17h.01"/>',
+ check:'<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+ grid:'<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>',
+ chart:'<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M8 17v-3M13 17V9M18 17V5"/>',
+ wallet:'<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',
+ box:'<path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/>',
+ lock:'<rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+ msg:'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>'
+};
+const I=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
+const kpi=(ic,t,v,p,hl)=>`<div class="c kpi${hl?' hl':''}"><small>${I(ic)}${t}</small><b>${v}</b>${p?`<p>${p}</p>`:''}</div>`;
+const sec=(t,s)=>`<div class="sec"><h2>${t}</h2>${s?`<span>${s}</span>`:''}</div>`;
+
+// ---------- gráficos SVG ----------
+function barras(series,labels,{h=220,colors,stack=true,fmtY=fmt,line}={}){
+  const W=640,P={l:56,r:8,t:14,b:26},n=labels.length,iw=W-P.l-P.r,ih=h-P.t-P.b;
+  const tot=labels.map((_,i)=>stack?series.reduce((a,s)=>a+Math.max(0,s[i]),0):Math.max(...series.map(s=>s[i])));
+  const mx0=Math.max(...tot,1),step=Math.pow(10,Math.floor(Math.log10(mx0)));const mx=Math.ceil(mx0/step)*step;
+  const y=v=>P.t+ih-(v/mx)*ih,bw=iw/n*.62;let g='';
+  for(let k=0;k<=4;k++){const v=mx*k/4;g+=`<line class="gl" x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${P.l-8}" y="${y(v)+3}" text-anchor="end">${fmtY(v).replace('$','$').replace(/,000$/,'k').replace(/(\d),(\d{3})$/,'$1.$2')}</text>`}
+  labels.forEach((l,i)=>{const cx=P.l+iw/n*(i+.5);let acc=0;
+    series.forEach((s,j)=>{const v=Math.max(0,s[i]);if(!v)return;const x=stack?cx-bw/2:cx-bw/2+j*bw/series.length,w=stack?bw:bw/series.length;const y0=stack?y(acc+v):y(v),hh=stack?y(acc)-y(acc+v):y(0)-y(v);g+=`<rect x="${x.toFixed(1)}" y="${y0.toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(0,hh).toFixed(1)}" rx="3" fill="${colors[j]}"><title>${l}: ${fmtY(v)}</title></rect>`;if(stack)acc+=v});
+    g+=`<text x="${cx}" y="${h-8}" text-anchor="middle">${l}</text>`});
+  if(line){let d='';line.forEach((v,i)=>{if(v==null)return;const cx=P.l+iw/n*(i+.5);d+=(d?'L':'M')+cx.toFixed(1)+' '+y(v).toFixed(1)});g+=`<path d="${d}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;line.forEach((v,i)=>{if(v==null)return;const cx=P.l+iw/n*(i+.5);g+=`<circle cx="${cx}" cy="${y(v)}" r="3.5" fill="#fff" stroke="var(--ink)" stroke-width="2"/>`})}
+  return `<svg class="ch" viewBox="0 0 ${W} ${h}" role="img" aria-label="Gráfico de barras">${g}</svg>`;
+}
+function dona(items){const R=70,r=44,C=90;let a=-Math.PI/2,g='';const t=items.reduce((s,x)=>s+x.v,0)||1;
+  items.forEach(x=>{if(!x.v)return;const b=a+x.v/t*Math.PI*2,L=b-a>Math.PI?1:0;const p=(rr,an)=>[C+rr*Math.cos(an),C+rr*Math.sin(an)];const [x1,y1]=p(R,a),[x2,y2]=p(R,b),[x3,y3]=p(r,b),[x4,y4]=p(r,a);
+    g+=`<path d="M${x1} ${y1}A${R} ${R} 0 ${L} 1 ${x2} ${y2}L${x3} ${y3}A${r} ${r} 0 ${L} 0 ${x4} ${y4}Z" fill="${x.c}"><title>${x.n}: ${fmt(x.v)}</title></path>`;a=b});
+  return `<svg viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Venta por canal">${g}<text x="90" y="86" text-anchor="middle" style="font:600 18px var(--f-d);fill:var(--ink)">${t>=1e6?'$'+(t/1e6).toFixed(2).replace('.',',')+' M':'$'+Math.round(t/1000)+'k'}</text><text x="90" y="104" text-anchor="middle" style="font:10px var(--f-m);fill:var(--gray)">VENTA</text></svg>`}
+const CC=['#B5532B','#E8A27F','#1D1D1F','#8E8E93','#EBC3AD'];
+
+// ---------- vistas ----------
+const V={};
+V.panel=()=>{
+  const e=ev.filter(enPeriodo);const cob=e.reduce((a,x)=>a+x.cob,0),sal=e.reduce((a,x)=>a+x.saldo,0),gq=e.reduce((a,x)=>a+x.gastoEq,0),gp=e.filter(x=>!x.pagadoEq&&x.f<=HOY).reduce((a,x)=>a+x.gastoEq,0);
+  const meta=st.vista==='anio'?52:4;
+  const tipos=Object.keys(TIPOS).map(k=>{const xs=e.filter(x=>x.t===k);return `<div class="c tipo"><i>${I(TIPOS[k].ic)}</i><div><b class="num">${xs.length}</b> <span>${TIPOS[k].n} · ${xs.filter(x=>x.f>HOY).length} con fecha apartada</span></div></div>`}).join('');
+  const fir=ev.filter(x=>x.firma.getFullYear()===2026&&(st.vista==='anio'||x.firma.getMonth()===st.mes));const vc=fir.reduce((a,x)=>a+x.pq,0);
+  const inv=st.vista==='anio'?MK.reduce((a,m)=>a+m[0],0):MK[st.mes][0];
+  // barras mes a mes
+  const cm=MESES.map((_,m)=>ev.filter(x=>x.f.getMonth()===m).reduce((a,x)=>a+x.cob,0)),sm=MESES.map((_,m)=>ev.filter(x=>x.f.getMonth()===m).reduce((a,x)=>a+x.saldo,0));
+  const porCan=CAN.map(([n],i)=>({n,c:CC[i],v:e.filter(x=>x.can===n).reduce((a,x)=>a+x.pq,0)}));const tc=porCan.reduce((a,x)=>a+x.v,0)||1;
+  // atención
+  const prox14=ev.filter(x=>x.f>HOY&&(x.f-HOY)/864e5<=14&&x.saldo>0),sinEq=ev.filter(x=>x.f>HOY&&(x.f-HOY)/864e5<=30&&!x.eq),porPagar=ev.filter(x=>x.f<=HOY&&!x.pagadoEq),pasSal=ev.filter(x=>x.f<=HOY&&x.saldo>0);
+  const al=[[prox14.length?'w':'ok','Saldos por liquidar en los próximos 14 días',prox14.map(x=>x.nm+' ('+dd(x.f)+')').join(' · ')||'Todo en orden',fmt(prox14.reduce((a,x)=>a+x.saldo,0))],
+   [sinEq.length?'w':'ok','Eventos en 30 días sin equipo asignado',sinEq.map(x=>x.nm+' ('+dd(x.f)+')').join(' · ')||'Todo en orden',sinEq.length+(sinEq.length===1?' evento':' eventos')],
+   [porPagar.length?'w':'ok','Por pagar al equipo de eventos ya realizados',porPagar.length+' eventos',fmt(porPagar.reduce((a,x)=>a+x.gastoEq,0))],
+   [pasSal.length?'w':'ok','Eventos pasados con saldo pendiente',pasSal.map(x=>x.nm).join(' · ')||'Todo en orden',fmt(pasSal.reduce((a,x)=>a+x.saldo,0))]];
+  const prox=ev.filter(x=>x.f>=HOY).slice(0,8);
+  return `${sec('Eventos y cobros',etqPeriodo())}
+  <div class="grid k4">${kpi('cal','Eventos',e.length,e.length>=meta?`<em class="up">✓ Meta de ${meta} cumplida</em>`:`Meta: ${meta} · faltan ${meta-e.length}`,1)}${kpi('cash','Cobrado',fmt(cob),'Lo ya cobrado de los eventos del periodo')}${kpi('clock','Por cobrar',fmt(sal),'Saldo pendiente de los eventos del periodo')}${kpi('users','Equipo y proveedores',fmt(gq),'Pendiente de pagar: <em class="dn">'+fmt(gp)+'</em>')}</div>
+  <div class="grid k4">${tipos}</div>
+  ${sec('Ventas','Según la fecha de firma del contrato')}
+  <div class="grid k4">${kpi('pen','Venta cerrada',fmt(vc),'Apartados cobrados: '+fmt(fir.reduce((a,x)=>a+Math.min(x.cob,x.pq*.3),0)))}${kpi('tag','Contratos firmados',fir.length,'Clientes que apartaron fecha')}${kpi('chart','Ticket promedio',fmt(fir.length?vc/fir.length:0),'Venta cerrada ÷ contratos')}${kpi('mega','Inversión publicitaria',fmt(inv),inv?'Retorno: <em class="up">'+(vc/inv).toFixed(1).replace('.',',')+'x</em> por cada $1':'Sin inversión este mes')}</div>
+  ${sec('Cómo va el negocio','Barras: año completo · Anillo: periodo elegido')}
+  <div class="grid split" style="grid-template-columns:1.5fr 1fr">
+   <div class="c"><div class="h"><h2>Cobrado y por cobrar, mes a mes</h2><span>Por mes del evento</span></div>${barras([cm,sm],M3,{colors:['var(--acc2)','var(--acc3)']})}<div class="lg"><span><i style="background:var(--acc2)"></i>Cobrado</span><span><i style="background:var(--acc3)"></i>Por cobrar</span></div></div>
+   <div class="c"><div class="h"><h2>¿De dónde vienen los eventos?</h2><span>Venta por canal</span></div><div class="dn-w">${dona(porCan)}<div class="dl">${porCan.map(x=>`<div><i style="background:${x.c}"></i><span>${x.n}</span><b>${Math.round(x.v/tc*100)}%</b></div>`).join('')}</div></div></div>
+  </div>
+  <div class="grid split" style="grid-template-columns:1fr 1.5fr">
+   <div class="c"><div class="h"><h2>Requiere atención</h2><span>Siempre al día de hoy</span></div><div class="al">${al.map(([c,t,s,v])=>`<div class="${c}">${I(c==='ok'?'check':'alert')}<div><b>${t}</b><span>${s}</span></div><em class="num">${v}</em></div>`).join('')}</div></div>
+   <div class="c"><div class="h"><h2>Próximos eventos</h2><span>Los 8 más cercanos</span></div><div class="tw"><table><thead><tr><th>Fecha</th><th>Cliente</th><th>Tipo</th><th>Lugar</th><th class="r">Paquete</th><th>Saldo</th><th>Equipo</th></tr></thead><tbody>${prox.map(x=>`<tr><td>${DIA[x.f.getDay()]} ${dd(x.f)}</td><td>${x.nm}</td><td>${TIPOS[x.t].e}</td><td>${x.lug}</td><td class="r">${fmt(x.pq)}</td><td>${x.saldo?`<span class="pill p-w">${fmt(x.saldo)}</span>`:'<span class="pill p-ok">Saldado</span>'}</td><td>${x.eq?`<span class="pill p-ok">✓ ${x.eq}</span>`:'<span class="pill p-b">Sin asignar</span>'}</td></tr>`).join('')}</tbody></table></div></div>
+  </div>`;
+};
+V.finanzas=()=>{
+  const c26=MESES.map((_,m)=>ev.filter(x=>x.f.getMonth()===m&&x.f<=HOY).reduce((a,x)=>a+x.cob,0)+ (m<11?0:0));
+  // cobrado por mes de pago: apartados repartidos antes del evento
+  const pago=Array(12).fill(0);ev.forEach(x=>{const ap=Math.min(x.cob,Math.round(x.pq*.3));const fm=x.firma.getFullYear()===2026?x.firma.getMonth():0;if(fm<=10)pago[fm]+=ap;const rest=x.cob-ap;if(rest>0){const m=Math.min(10,x.f.getMonth());pago[m]+=rest}});
+  const gast=MESES.map((_,m)=>gastosMes[m]+ev.filter(x=>x.f.getMonth()===m&&x.f<=HOY).reduce((a,x)=>a+x.gastoEq,0));
+  for(let m=11;m<12;m++){pago[m]=0}
+  const gan=pago.map((v,m)=>v-gast[m]);const tc=pago.reduce((a,b)=>a+b,0),tg=gast.reduce((a,b)=>a+b,0),t25=cob25.reduce((a,b)=>a+b,0);
+  const com=Math.round(tc*.022/100)*100;const pc=ev.reduce((a,x)=>a+x.saldo,0);
+  return `${sec('Tablero financiero','Año 2026 · cobrado = dinero que entró en el mes')}
+  <div class="grid k6" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${kpi('cash','Cobrado del año',fmt(tc),'Eventos, sesiones y extras',1)}${kpi('wallet','Gastos del año',fmt(tg),'Equipo, renta, software, publicidad')}${kpi('trend','Ganancia neta',fmt(tc-tg-com),'Cobrado − gastos − comisiones ('+fmt(com)+')')}${kpi('clock','Por cobrar',fmt(pc),'Saldo pendiente de eventos')}${kpi('lock','Liquidez',fmt(LIQ),'Efectivo y bancos, hoy')}</div>
+  <div class="grid split" style="grid-template-columns:1.3fr 1fr">
+   <div class="c"><div class="h"><h2>Cobrado por mes</h2><span>2025 contra 2026</span></div>${barras([cob25,pago],M3,{stack:false,colors:['var(--acc3)','var(--acc2)']})}<div class="lg"><span><i style="background:var(--acc3)"></i>2025</span><span><i style="background:var(--acc2)"></i>2026</span></div></div>
+   <div class="c"><div class="h"><h2>Ganancia neta por mes</h2><span>Cobrado − gastos</span></div>${barras([gan.map(v=>Math.max(0,v))],M3,{colors:['var(--good)']})}<p style="font-size:12.5px;color:var(--gray);margin-top:8px">Los meses en negativo se ven en la tabla: son meses sin eventos que igual pagan renta y software.</p></div>
+  </div>
+  <div class="c"><div class="h"><h2>Mes a mes</h2><span>Todo en pesos</span></div><div class="tw"><table><thead><tr><th>Mes</th><th class="r">Cobrado 2025</th><th class="r">Cobrado 2026</th><th class="r">Variación</th><th class="r">Gastos 2026</th><th class="r">Ganancia neta</th></tr></thead><tbody>${MESES.map((m,i)=>{const v=cob25[i]?(pago[i]-cob25[i])/cob25[i]:0;return `<tr><td>${m}</td><td class="r">${fmt(cob25[i])}</td><td class="r">${fmt(pago[i])}</td><td class="r ${v>=0?'up':'dn'}">${pago[i]||i<11?(v>=0?'+':'')+Math.round(v*100)+'%':'—'}</td><td class="r">${fmt(gast[i])}</td><td class="r ${gan[i]>=0?'up':'dn'}">${fmt(gan[i])}</td></tr>`}).join('')}</tbody><tfoot><tr><td>Total</td><td class="r">${fmt(t25)}</td><td class="r">${fmt(tc)}</td><td class="r up">+${Math.round((tc-t25)/t25*100)}%</td><td class="r">${fmt(tg)}</td><td class="r">${fmt(tc-tg)}</td></tr></tfoot></table></div></div>`;
+};
+V.caja=()=>{
+  const cong=ev27.reduce((a,x)=>a+x.cob,0),res=38500,libre=LIQ-cong-res+92000;const rest=ev.filter(x=>x.f>HOY);
+  const rep=[['Equipo de trabajo','Fotógrafos, camarógrafos y edición',.30],['Impuestos','Reserva para el SAT',.16],['Para vivir','Sueldo del dueño',.24],['Reinversión','Cámaras, equipo y publicidad',.18],['Ganancia','Ahorro del negocio',.12]];
+  const totRest=rest.reduce((a,x)=>a+x.pq,0);
+  return `${sec('Flujo de caja','De hoy a fin de abril 2027')}
+  <div class="grid k3">${kpi('lock','Saldo congelado · eventos 2027',fmt(cong),ev27.length+' eventos ya adelantados · no se toca',1)}${kpi('users','Reserva para el equipo',fmt(res),'Días dobles y sencillos hasta el 31/12')}${kpi('wallet','Dinero hoy · caja y bancos',fmt(LIQ),'Efectivo, dólares y bancos')}</div>
+  <div class="grid k2">${kpi('cash','Libre para el dueño hoy',fmt(libre),'Dinero hoy − congelado − reserva del equipo')}${kpi('trend','Sueldo parejo al mes',fmt(libre/5),'Si lo reparte en los próximos 5 meses')}</div>
+  <div class="c"><div class="h"><h2>Cómo se reparte cada peso</h2><span>De los eventos que faltan: ${fmt(totRest)}</span></div><div class="tw"><table><thead><tr><th>Concepto</th><th>Para qué es</th><th style="width:32%">Parte</th><th class="r">%</th><th class="r">Total</th></tr></thead><tbody>${rep.map(([a,b,p])=>`<tr><td><b>${a}</b></td><td style="white-space:normal;color:var(--gray)">${b}</td><td><div class="bar"><i style="width:${p/.3*100}%"></i></div></td><td class="r">${Math.round(p*100)}%</td><td class="r">${fmt(totRest*p)}</td></tr>`).join('')}</tbody></table></div><p style="font-size:12.5px;color:var(--gray);margin-top:10px">Lo ya cobrado de cada evento se libera en el mes del evento. Equipo e impuestos no se tocan.</p></div>`;
+};
+V.calendario=()=>{
+  const m=st.vista==='mes'?st.mes:10;const y=2026,f1=new Date(y,m,1),off=(f1.getDay()+6)%7,dim=new Date(y,m+1,0).getDate();
+  const em=ev.filter(x=>x.f.getMonth()===m);let cells='';['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].forEach(d=>cells+=`<div class="dh">${d}</div>`);
+  for(let i=0;i<off;i++)cells+='<div class="d o"></div>';
+  for(let d=1;d<=dim;d++){const xs=em.filter(x=>x.f.getDate()===d);const t=(m===10&&d===27)?' t':'';cells+=`<div class="d${t}"><small>${d}</small>${xs.map(x=>`<button class="ev${x.saldo?'':' sl'}" data-ev="${x.id}" aria-pressed="false" title="${x.nm}">${x.nm}</button>`).join('')}</div>`}
+  const comp=em.filter(x=>x.eq).length;
+  return `${sec('Calendario',MESES[m]+' 2026 · toca un evento para ver su ficha')}
+  <div class="grid k4">${kpi('cal','Eventos del mes',em.length,em.length>=4?'<em class="up">✓ Meta de 4 cumplida</em>':'Meta: 4',1)}${kpi('users','Equipo completo',comp,'Con todo el equipo confirmado')}${kpi('alert','Equipo por confirmar',em.length-comp,'Sin equipo cargado')}${kpi('clock','Por cobrar del mes',fmt(em.reduce((a,x)=>a+x.saldo,0)),'Saldo de los eventos del mes')}</div>
+  <div class="grid split" style="grid-template-columns:2fr 1fr"><div class="c"><div class="cal">${cells}</div><div class="lg"><span><i style="background:var(--tint)"></i>Con saldo</span><span><i style="background:var(--goodbg)"></i>Saldado</span></div></div>
+  <div class="c ficha" id="ficha"><div class="h"><h2>Ficha del evento</h2></div><p style="color:var(--gray)">Elige un evento en el calendario y aquí aparecen sus datos.</p></div></div>`;
+};
+V.marketing=()=>{
+  const inv=MK.reduce((a,m)=>a+m[0],0),conv=MK.reduce((a,m)=>a+m[1],0),cli=MK.reduce((a,m)=>a+m[2],0);const meta=ev.filter(x=>x.can==='Meta Ads');const vm=meta.reduce((a,x)=>a+x.pq,0);
+  return `${sec('Inversión en marketing','Meta Ads frente a los clientes que llegaron por publicidad')}
+  <div class="grid k6" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${kpi('mega','Inversión 2026',fmt(inv),'Enero a la fecha',1)}${kpi('users','Clientes ganados',cli,'Con pago o evento terminado')}${kpi('tag','Costo por cliente',fmt(inv/cli),'Inversión ÷ clientes')}${kpi('cash','Venta por publicidad',fmt(vm),'Paquetes de esos clientes')}${kpi('trend','Retorno',(vm/inv).toFixed(1).replace('.',',')+'x','Venta ÷ inversión')}${kpi('msg','Tasa de cierre',pct(cli/conv),'1 cierre cada '+Math.round(conv/cli)+' conversaciones')}</div>
+  <div class="grid split" style="grid-template-columns:1.3fr 1fr">
+   <div class="c"><div class="h"><h2>Conversaciones e inversión por mes</h2><span>Barras: conversaciones · línea: inversión</span></div>${(()=>{const k=Math.max(...MK.map(m=>m[1]))/Math.max(...MK.map(m=>m[0]))*.9;return barras([MK.map(m=>m[1])],M3,{colors:['var(--acc2)'],fmtY:v=>String(Math.round(v)),line:MK.map(m=>m[0]?m[0]*k:null)})})()}<div class="lg"><span><i style="background:var(--acc2)"></i>Conversaciones</span><span><i style="background:var(--ink);height:3px;vertical-align:3px"></i>Inversión (sube y baja con la línea)</span></div></div>
+   <div class="c"><div class="h"><h2>Mes a mes</h2></div><div class="tw"><table><thead><tr><th>Mes</th><th class="r">Inversión</th><th class="r">Conv.</th><th class="r">Clientes</th><th class="r">Cierre</th></tr></thead><tbody>${MK.slice(0,11).map((m,i)=>`<tr><td>${MESES[i]}</td><td class="r">${fmt(m[0])}</td><td class="r">${m[1]}</td><td class="r">${m[2]}</td><td class="r">${m[1]?pct(m[2]/m[1]):'—'}</td></tr>`).join('')}</tbody><tfoot><tr><td>Total</td><td class="r">${fmt(inv)}</td><td class="r">${conv.toLocaleString('es-MX')}</td><td class="r">${cli}</td><td class="r">${pct(cli/conv)}</td></tr></tfoot></table></div></div>
+  </div>`;
+};
+V.entregas=()=>{
+  const pas=ev.filter(x=>x.f<=HOY);const ok=pas.filter(x=>x.avance>=100).length;const venc=pas.filter(x=>x.avance<100&&(HOY-x.f)/864e5>90);
+  const list=pas.slice().sort((a,b)=>a.avance-b.avance).slice(0,12);
+  return `${sec('Entregas a clientes','Fotos, videos e impresos')}
+  <div class="grid k4">${kpi('box','Avance de entregas',Math.round(ok/pas.length*100)+'%',ok+' de '+pas.length+' eventos al 100%',1)}${kpi('clock','Con algo pendiente',pas.length-ok,'Eventos sin entrega completa')}${kpi('alert','Entregas vencidas',venc.length,'Más de 90 días sin completar')}${kpi('cam','Entregables por entregar',(pas.length-ok)*3,'Fotos, videos, álbumes…')}</div>
+  <div class="c"><div class="h"><h2>Lo que falta entregar</h2><span>Primero lo más atrasado</span></div><div class="tw"><table><thead><tr><th>Cliente</th><th>Tipo</th><th>Fecha</th><th>Entrega vence</th><th>Avance</th><th>Estado</th></tr></thead><tbody>${list.map(x=>{const v=new Date(x.f);v.setDate(v.getDate()+(x.t==='ses'?15:90));const late=v<HOY&&x.avance<100;return `<tr><td>${x.nm}</td><td>${TIPOS[x.t].e}</td><td>${dd(x.f)}</td><td>${dd(v)}</td><td><div class="prog"><div class="bar"><i style="width:${x.avance}%"></i></div><span>${x.avance}%</span></div></td><td>${x.avance>=100?'<span class="pill p-ok">Entregado</span>':late?'<span class="pill p-b">Vencida</span>':'<span class="pill p-a">En edición</span>'}</td></tr>`}).join('')}</tbody></table></div></div>`;
+};
+V.equipo=()=>{
+  const ROL=[['Fotógrafo líder',.42],['Camarógrafo',.33],['Editor de video',.15],['Drone',.10]];const N=['Erik','Luis','Dairon','Mau','Fer','Karlos'];
+  const rows=ev.filter(enPeriodo).filter(x=>x.gastoEq).slice(-10).reverse();
+  const tot=ev.filter(enPeriodo).reduce((a,x)=>a+x.gastoEq,0),pend=ev.filter(enPeriodo).filter(x=>!x.pagadoEq&&x.f<=HOY).reduce((a,x)=>a+x.gastoEq,0);
+  const cob=ev.filter(enPeriodo).reduce((a,x)=>a+x.pq,0);
+  return `${sec('Equipo y gastos por evento',etqPeriodo())}
+  <div class="grid k4">${kpi('users','Pagos al equipo',fmt(tot),'Colaboradores y proveedores',1)}${kpi('alert','Pendiente de pagar',fmt(pend),'De eventos ya realizados')}${kpi('chart','Costo sobre venta',pct(tot/(cob||1)),'Equipo ÷ paquetes vendidos')}${kpi('cash','Utilidad por evento',fmt((cob-tot)/(ev.filter(enPeriodo).length||1)),'Promedio después de pagar al equipo')}</div>
+  <div class="c"><div class="h"><h2>Últimos pagos por evento</h2><span>Quién trabajó, cuánto y si ya se le pagó</span></div><div class="tw"><table><thead><tr><th>Fecha</th><th>Evento</th><th>Colaborador</th><th>Rol</th><th class="r">Pago</th><th>Estado</th></tr></thead><tbody>${rows.map((x,i)=>{const [r,p]=ROL[i%ROL.length];return `<tr><td>${dd(x.f)}</td><td>${x.nm}</td><td>${N[(x.id+i)%N.length]}</td><td>${r}</td><td class="r">${fmt(Math.round(x.gastoEq*p/100)*100)}</td><td>${x.pagadoEq||x.f>HOY?(x.f>HOY?'<span class="pill p-n">Programado</span>':'<span class="pill p-ok">Pagado</span>'):'<span class="pill p-w">Pendiente</span>'}</td></tr>`}).join('')}</tbody></table></div></div>`;
+};
+
+const TABS=[['panel','Panel','grid'],['finanzas','Finanzas','chart'],['caja','Flujo de caja','wallet'],['calendario','Calendario','cal'],['marketing','Marketing','mega'],['entregas','Entregas','box'],['equipo','Equipo','users']];
+if(!TABS.some(t=>t[0]===st.tab))st.tab='panel';
+const $=id=>document.getElementById(id);
+$('tabs').innerHTML=TABS.map(([k,n,ic])=>`<button role="tab" id="t-${k}" aria-selected="${k===st.tab}" data-k="${k}">${I(ic)}${n}</button>`).join('');
+$('mes').innerHTML=MESES.map((m,i)=>`<option value="${i}"${i===st.mes?' selected':''}>${m}</option>`).join('');
+function render(){
+  $('main').innerHTML=`<section class="view" role="tabpanel" aria-labelledby="t-${st.tab}">${V[st.tab]()}</section>`;
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===st.tab));
+  $('v-anio').setAttribute('aria-pressed',st.vista==='anio');$('v-mes').setAttribute('aria-pressed',st.vista==='mes');
+  $('mes').disabled=st.vista!=='mes';$('mes').style.opacity=st.vista==='mes'?1:.5;
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.tab=b.dataset.k;try{history.replaceState(null,'','#'+st.tab)}catch(_){location.hash=st.tab}render();window.scrollTo({top:0})});
+$('v-anio').onclick=()=>{st.vista='anio';render()};
+$('v-mes').onclick=()=>{st.vista='mes';render()};
+$('mes').onchange=e=>{st.mes=+e.target.value;st.vista='mes';render()};
+$('main').addEventListener('click',e=>{const b=e.target.closest('.ev');if(!b)return;const x=ev.find(v=>v.id==b.dataset.ev);document.querySelectorAll('.ev').forEach(z=>z.setAttribute('aria-pressed',z===b));
+  $('ficha').innerHTML=`<div class="h"><h2>${x.nm}</h2><span>${TIPOS[x.t].e}</span></div><dl><dt>Fecha</dt><dd>${DIA[x.f.getDay()]} ${dd(x.f)}/2026</dd><dt>Lugar</dt><dd>${x.lug}</dd><dt>Paquete</dt><dd>${fmt(x.pq)}</dd><dt>Cobrado</dt><dd>${fmt(x.cob)}</dd><dt>Saldo</dt><dd>${x.saldo?`<span class="pill p-w">${fmt(x.saldo)}</span>`:'<span class="pill p-ok">Saldado</span>'}</dd><dt>Equipo</dt><dd>${x.eq?x.eq+' asignados':'<span class="pill p-b">Sin asignar</span>'}</dd><dt>Llegó por</dt><dd>${x.can}</dd><dt>Contrato firmado</dt><dd>${dd(x.firma)}/${x.firma.getFullYear()}</dd></dl>`});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(V[h]&&h!==st.tab){st.tab=h;render()}});
+render();
+})();
+</script>

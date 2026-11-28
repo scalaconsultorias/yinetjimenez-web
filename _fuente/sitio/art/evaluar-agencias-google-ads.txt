@@ -1,0 +1,92 @@
+TITULO: ¿Cómo evaluar agencias de Google Ads? Checklist rápido
+CATEGORIA: Google Ads
+FECHA: 29 de noviembre de 2025
+DESC: Aprende cómo evaluar agencias de Google Ads y si la gestión de tus anuncios es correcta. Checklist rápido para dueños de negocio.
+VIEJA: /google-ads/evaluar-agencias-google-ads/
+---
+Si ya contrataste una agencia o un experto en Google Ads, es normal preguntarse si realmente están haciendo un buen trabajo… o si solo están gastando tu presupuesto sin una estrategia clara.
+La buena noticia es que **no necesitas ser experto en Google Ads para evaluar su trabajo**.
+Con este checklist puedes saber, en minutos, si la gestión es profesional o si debes prender las alarmas.
+## 1. ¿Te explican claramente qué están haciendo y por qué?
+La agencia que contrataste debe poder responder cosas como:
+- Qué campañas están activas y por qué eligieron ese tipo.
+- Qué objetivos están persiguiendo.
+- Qué cambios hicieron este mes.
+- Qué aprendieron de los datos.
+- Qué se va a optimizar el mes que viene.
+Si solo te muestran pantallas sin explicarte nada, es mala señal.
+## 2. ¿Tienes acceso a la cuenta de Google Ads?
+> **Regla de oro:** la cuenta de Google Ads debe estar a tu nombre, no al de la agencia.
+Si la agencia no te da acceso:
+- No puedes ver cuánto se está gastando realmente.
+- No puedes cambiar de proveedor sin perder tus datos.
+- No puedes tener el control sobre tu propia inversión.
+Si no te dieron acceso, pídelo hoy.
+## 3. ¿Hay una estructura de campañas lógica?
+Una buena cuenta de Google Ads no es un caos. Debe haber:
+- Campañas separadas por intención (marca, no marca, remarketing).
+- Anuncios que coinciden con las palabras clave.
+- Estructuras simples y no duplicadas.
+- Performance Max con señales claras (no mezclada con todo).
+Si ves 10 campañas duplicadas o sin sentido, es mala señal.
+## 4. ¿La agencia mira algo más que el “clic barato”?
+**Un clic barato no significa un cliente barato.** Tu agencia debe centrarse en:
+- Costo por lead (CPL).
+- Costo por conversión.
+- Tasa de conversión.
+- Retorno de la inversión publicitaria (ROAS).
+- Calidad del lead.
+Si solo te hablan de clics, CPC o impresiones… no están midiendo lo importante.
+## 5. ¿Hay seguimiento de conversiones correctamente instalado?
+**Sin conversiones, Google Ads es adivinanza.** Tu agencia debe instalar:
+- Conversiones desde el sitio web.
+- Conversiones de llamadas.
+- Conversiones de WhatsApp.
+- Conversiones offline (si aplica).
+Si no hay conversiones, no pueden optimizar nada.
+## 6. ¿Hacen pruebas A/B reales o usan siempre los mismos anuncios?
+Una agencia profesional prueba constantemente:
+- Distintos títulos.
+- Textos.
+- Creatividades.
+- Extensiones.
+- Páginas de destino.
+Si tus anuncios no cambian nunca, no están experimentando.
+## 7. ¿Te presentan un informe claro cada mes?
+Un informe profesional debe incluir:
+- Qué se logró.
+- Qué se aprendió.
+- Qué se va a cambiar.
+- Datos claros (no solo pantallas).
+Si cada informe es igual o no hay explicación, están trabajando en automático.
+## 8. ¿Hay mejoras mes a mes?
+Google Ads debe mejorar con el tiempo:
+- Menor costo por adquisición.
+- Mejor tasa de conversión.
+- Mejores posiciones.
+- Leads más calificados.
+Si todo sigue igual después de 3 meses, revisa la estrategia.
+## 9. ¿La agencia te pregunta cosas sobre tu negocio?
+Una buena gestión de Ads requiere entender:
+- Tus márgenes.
+- Tu ticket promedio.
+- Tus objetivos.
+- La calidad de los leads.
+- Tus procesos de ventas.
+Si nunca te preguntan nada… están trabajando a ciegas.
+## 10. ¿Puedes ver el trabajo real detrás de escena?
+Se nota cuando hay estrategia:
+- Búsquedas negativas activas.
+- Señales de Performance Max actualizadas.
+- Audiencias creadas.
+- Extensiones configuradas.
+- Experimentos activos.
+- Campañas ordenadas.
+Si tu cuenta parece abandonada, probablemente lo esté.
+## ¿Quieres que revise tu cuenta gratis?
+Puedo analizar tu cuenta de Google Ads, el tipo de campañas que usas y los KPI clave para decirte:
+- Qué está bien.
+- Qué está mal.
+- Dónde estás perdiendo dinero.
+- Cómo mejorar tu rendimiento desde este mes.
+Cuéntame tu caso y lo revisamos juntos.
