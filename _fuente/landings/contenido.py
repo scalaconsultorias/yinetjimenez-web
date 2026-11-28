@@ -153,7 +153,7 @@ dict(
  desc='Posicionamiento orgánico SEO para empresas: palabras clave con volumen real, contenido útil, SEO técnico, datos estructurados, ficha de Google y YouTube.',
  h1=('Posicionamiento SEO.', 'Te encuentran sin pagar cada clic.'),
  sub='Apareces en Google cuando buscan lo que vendes.<br><b class="sb">Y ese lugar trabaja para ti todos los días.</b>',
- dolor=['Tienes una web.','Pero en Google no existes.','Tu competencia sí aparece.','Y cada cliente te cuesta un clic.','Hagamos que te encuentren.'],
+ dolor=['En Google no existes.','Tu competencia sí aparece.','Hagamos que te encuentren.'],
  eq_t=('Todo lo que Google mira,', 'trabajado con método.'),
  eq_p='Sigo la guía oficial de Google. Primero, contenido útil para personas. Después, la parte técnica para que Google lo encuentre y lo entienda. Con IA para avanzar más rápido y revisión humana en cada página.',
  cards=[('search','Palabras clave con volumen real','Lo que escribe tu cliente, medido en el Planificador de Google con mi Método Mil Puertas.'),('layout','Una página por servicio','URLs claras y una estructura que Google entiende.'),('msg','Blog que responde preguntas','Guías útiles que atraen a quien está por comprar.'),('zap','SEO técnico','Indexación, sitemap, canónicas, velocidad y Core Web Vitals.'),('spark','Datos estructurados','Tu negocio, tus servicios y tus videos explicados a Google.'),('target','Ficha de Google y Maps','Apareces en el mapa cuando te buscan cerca.'),('mic','YouTube optimizado','Títulos, descripciones y palabras clave para que tus videos también te traigan clientes.'),('chart','Search Console','Consultas, clics y posiciones, mes a mes.')],

@@ -419,7 +419,9 @@ def hero(p, d):
 
 def b_dolor(p, d):
     dolor = ''.join(f'<span{" class=\"ac\"" if i == len(p["dolor"]) - 1 else ""}>{t}</span>' for i, t in enumerate(p['dolor']))
-    return f'<section class="scr tech" style="align-items: stretch"><div class="say"><p class="mono-l rv"><i></i>Diagnóstico</p>{dolor}</div></section>'
+    sm = ' say-sm' if len(p['dolor']) <= 3 else ''
+    css = '<style>.say-sm span{font-size:clamp(26px,3.6vw,48px)!important;line-height:1.12}</style>' if sm else ''
+    return f'<section class="scr tech" style="align-items: stretch">{css}<div class="say{sm}"><p class="mono-l rv"><i></i>Diagnóstico</p>{dolor}</div></section>'
 
 def b_incluye(p, d):
     estilo = d.get('incluye', 'bento')
