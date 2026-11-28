@@ -1,0 +1,14 @@
+<div class="wg" data-calc><p class="wg-t">Calculadora de seguimiento</p><h3>¿Cuánto dinero se queda en contactos sin seguimiento?</h3><p>Cambia los números por los de tu negocio.</p>
+<div class="wg-in">
+<label>Contactos nuevos al mes<input type="number" data-k="c" value="150" min="0"></label>
+<label>De cada 100, ¿cuántos se quedan sin seguimiento?<input type="number" data-k="s" value="30" min="0" max="100"></label>
+<label>De cada 100 con seguimiento, ¿cuántos compran?<input type="number" data-k="v" value="12" min="0" max="100"></label>
+<label>Lo que te deja una venta<input type="number" data-k="g" value="4000" min="0"></label>
+<label>Minutos que toma cada seguimiento a mano<input type="number" data-k="m" value="6" min="0"></label>
+</div>
+<div class="wg-out">
+<div class="hi"><b data-f="c*s/100*v/100*g" data-fmt="din"></b><span>ganancia que se queda en la mesa cada mes</span></div>
+<div><b data-f="c*s/100*v/100" data-fmt="dec"></b><span>ventas perdidas al mes</span></div>
+<div><b data-f="c*3*m/60" data-fmt="num"></b><span>horas al mes para dar 3 seguimientos a mano</span></div>
+</div>
+<p class="wg-msg">Con un CRM y mensajes automáticos, esas horas se vuelven minutos y ningún contacto se queda sin respuesta.</p></div>

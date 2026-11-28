@@ -1,0 +1,39 @@
+TITULO: Cuánto cuesta una página web y qué debe tener
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Cuánto cuesta una página web para tu negocio, qué gastos fijos tiene y la lista de lo que debe tener para traer clientes.
+RESP: Una página web cuesta una vez su diseño, textos y fotos, y cada año su dominio (10 a 30 dólares) y su hosting (3 a 20 dólares al mes). El precio cambia según cuántas páginas tiene, si vende en línea y si es a medida. Lo que importa es que traiga clientes.
+ALT: Laptop con código de una página web sobre un escritorio blanco
+---
+Una página web bonita que no trae clientes es **el gasto más caro de tu negocio**, porque lo pagas y además te hace creer que ya tienes presencia.
+El precio de una web va desde casi cero hasta mucho dinero. Lo que importa no es cuánto cuesta, sino si te trae clientes. Aquí te explico qué pagas y qué tiene que tener.
+## Lo que pagas por una página web
+### Una vez
+- **El diseño y la construcción.** Depende de cuántas páginas, si vende en línea y si se hace a medida o con plantilla.
+- **Los textos y las fotos.** Casi nadie lo presupuesta y es lo que más vende.
+### Cada año o cada mes
+!tabla Gasto|Rango aproximado||Dominio (.com o .com.mx)|de 10 a 30 dólares al año||Hosting|de 3 a 20 dólares al mes||Correo con tu dominio|de 6 a 12 dólares por usuario al mes||Mantenimiento y cambios|según quién lo haga
+Revisa los precios vigentes de cada proveedor: cambian seguido.
+## De qué depende el precio
+- **Cuántas páginas**: una sola página de aterrizaje cuesta menos que un sitio con servicios, blog y portafolio.
+- **Si vende en línea**: una tienda lleva pagos, envíos e inventario. Lo explico en [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+- **Si es a medida o con plantilla**.
+- **Si incluye textos, fotos y posicionamiento en Google**.
+## Un ejemplo práctico
+Piensa en una inmobiliaria de Querétaro con una web bonita de una sola página y un número de teléfono. La gente entra desde los anuncios y se va. Lo que necesita es **una página por desarrollo**, con fotos reales, mapa, precio desde, un formulario de tres campos y un botón para agendar recorrido en cada pantalla. No hace falta otro color: hace falta que la web trabaje.
+## Revisa tu web hoy
+Marca lo que ya tiene tu página. Lo que falte es por donde se te van los clientes.
+!lista Lo que debe tener tu página web|Se entiende qué haces **en los primeros 5 segundos**.;Carga en menos de 3 segundos en el celular.;Se ve bien en el celular, que es donde te buscan.;Tiene un botón claro para pedir cotización o cita en cada pantalla.;El formulario es corto: nombre, contacto y qué necesita.;Muestra pruebas reales: casos, reseñas, fotos de tu trabajo.;Tiene una página por cada servicio importante.;Dice en qué ciudad o zona trabajas.;Tiene aviso de privacidad.;Está conectada a Google Search Console y a tu medición.;Cada formulario te llega al correo y lo contestas el mismo día.;La actualizas al menos una vez al mes.
+## Lo que no debe tener
+- Música o videos que arrancan solos.
+- Textos de relleno como “somos líderes en el mercado”.
+- Diez opciones en el menú.
+- Un solo número de teléfono como única forma de contacto.
+> **Sin ventas no hay negocio.** Tu web es un vendedor: tiene que trabajar todos los días.
+## Preguntas frecuentes
+### ¿Me sirve una página gratis?
+Para empezar, sí. Pero si vas a invertir en anuncios, necesitas una página rápida, con tu dominio y que puedas medir.
+### ¿Cuánto tarda en estar lista?
+Una página de aterrizaje, días. Un sitio completo, unas semanas. Lo que más tarda casi siempre son los textos y las fotos.
+### ¿Necesito web si ya tengo Instagram?
+Sí. Instagram es prestado; tu web es tuya. Y Google te encuentra por tu web y por tu [Perfil de Empresa](como-publicar-mi-negocio-en-google.html).

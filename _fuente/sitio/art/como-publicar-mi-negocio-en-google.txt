@@ -1,0 +1,42 @@
+TITULO: Cómo publicar tu negocio en Google gratis
+CATEGORIA: Estrategias · Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Paso a paso para dar de alta tu negocio en Google Maps y en el buscador con el Perfil de Empresa, gratis, y la lista para que te encuentren primero.
+RESP: Para publicar tu negocio en Google gratis entra a google.com/business, registra el nombre real, elige la categoría correcta, indica tu dirección o tu área de servicio, verifica el negocio y completa horario, fotos y servicios. Las reseñas y la actividad te suben en el mapa.
+ALT: Mano sosteniendo un celular con Google Maps abierto
+---
+Cuando alguien escribe “dentista cerca de mí” o “escuela en Celaya”, lo primero que ve no es una web. **Es el mapa de Google con tres negocios. Si no estás ahí, no existes para ese cliente.**
+Aparecer es gratis. Se hace con el **Perfil de Empresa de Google** (antes Google My Business). Aquí tienes el paso a paso.
+## Paso a paso
+1. Entra a **google.com/business** con la cuenta de Google de tu negocio.
+1. Escribe el **nombre de tu negocio**, tal como lo conoce la gente. Sin agregarle palabras clave.
+1. Elige la **categoría principal**: la que mejor describe lo que haces. Es lo que más pesa.
+1. Indica si tienes **local que recibe clientes** o si vas tú a ellos. Si vas tú, marca tu **área de servicio** y oculta la dirección.
+1. Agrega **teléfono y sitio web**.
+1. **Verifica** tu negocio. Google te dirá cómo: puede ser por video, llamada, mensaje o correo.
+1. Completa todo: horario, servicios, descripción, fotos y atributos.
+## Un ejemplo práctico
+Un despacho contable de Celaya atiende en las oficinas de sus clientes y no recibe gente en su domicilio. Lo da de alta como **negocio de área de servicio**, con Celaya, Apaseo y Villagrán como zonas, y oculta la dirección. Categoría principal: “Contador”. Sube fotos del equipo y de una capacitación, escribe cada servicio (declaraciones, nómina, contabilidad electrónica) y pide reseña a sus 15 clientes de siempre.
+## Lo que te sube en el mapa
+!cifras 1|Que tu categoría sea la correcta|2|Estar cerca de quien busca|3|Reseñas y actividad del perfil
+La cercanía no la controlas. Lo demás, sí.
+## Revisa tu perfil
+!lista Tu Perfil de Empresa de Google|Está verificado.;La categoría principal es la correcta y tiene dos o tres secundarias.;El nombre es el real, sin palabras clave agregadas.;Tiene horario completo, incluidos días festivos.;Tiene al menos 10 fotos reales: fachada, equipo, trabajo terminado.;Cada servicio está escrito con una descripción corta.;Tiene al menos 10 reseñas y todas tienen respuesta.;Publicas una novedad o una oferta cada semana.;El teléfono y la web son los mismos que en tu página y tus redes.;Las preguntas frecuentes están respondidas.
+## Cómo conseguir reseñas sin incomodar
+- **Pídela al terminar**, cuando el cliente está contento.
+- **Manda el enlace directo**: lo encuentras en tu perfil, en “Pedir reseñas”.
+- **Responde todas**, las buenas y las malas, con calma y con nombre.
+- **Nunca compres reseñas**: Google las detecta y puede suspender tu perfil.
+## Errores que te esconden
+- Poner palabras clave en el nombre (“Clínica Dental Sonrisa Dentista Celaya Barato”).
+- Tener dos perfiles del mismo negocio.
+- Cambiar el horario y no actualizarlo.
+- Dejar reseñas negativas sin respuesta.
+> **Sin ventas no hay negocio.** Y en tu ciudad, muchas ventas empiezan en el mapa.
+## Preguntas frecuentes
+### ¿Cuánto cuesta aparecer en Google Maps?
+Nada. El Perfil de Empresa es gratis. Si quieres salir arriba en los resultados pagados, eso es [Google Ads](cuanto-cuesta-google-ads.html).
+### ¿Puedo aparecer si trabajo desde casa?
+Sí. Lo das de alta como negocio de área de servicio y ocultas tu dirección.
+### ¿Cuánto tarda en aparecer?
+Después de verificar, suele aparecer en pocos días. Subir en el mapa depende de las reseñas y de la actividad.

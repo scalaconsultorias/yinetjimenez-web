@@ -8,7 +8,9 @@ if os.path.exists(DST):
 else: os.makedirs(DST)
 shutil.copytree(SRC+'/img', DST+'/img')
 NOINDEX={'mapa.html','gracias.html','newsletter-gracias.html','inicio.html','eventia.html'}
-pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html')  # mapa.html = revisión interna viejo→nuevo, no se publica
+pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html' and not f.startswith('herramienta-'))
+for _f in os.listdir(SRC):
+    if _f.startswith('herramienta-'): shutil.copy(os.path.join(SRC,_f), os.path.join(DST,_f))  # calculadoras: van tal cual (noindex), se muestran dentro de los posts  # mapa.html = revisión interna viejo→nuevo, no se publica
 import sys; sys.path.insert(0,'sitio/seo_final'); import seo_pass
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')

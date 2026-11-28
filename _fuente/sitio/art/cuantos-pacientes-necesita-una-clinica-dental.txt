@@ -1,0 +1,44 @@
+TITULO: Cuántos pacientes necesita tu clínica dental al mes
+CATEGORIA: Herramientas
+FECHA: 28 de noviembre de 2026
+DESC: Calcula cuántos pacientes de cada tratamiento necesita tu clínica dental para llegar a tu meta y cuánta publicidad hace falta para conseguirlos.
+RESP: Los pacientes que necesita una clínica dental salen de su meta de facturación dividida entre la ganancia por paciente de cada tratamiento, no entre el precio de lista. Después hay que restar los pacientes que regresan y calcular cuántos mensajes nuevos y cuánta publicidad hacen falta.
+ALT: Consultorio dental con sillón color naranja y equipo de odontología
+---
+“Quiero facturar más” no es una meta. **Una meta es un número de pacientes por tratamiento, con fecha.**
+Cuando una clínica dental me dice que quiere crecer, la primera pregunta es: ¿cuántos pacientes necesitas al mes? Casi nadie lo sabe. Y sin ese número, la publicidad se vuelve un gasto a ciegas.
+Aquí te enseño a sacarlo, y abajo tienes la calculadora que lo hace por ti.
+## De la meta al paciente
+El camino tiene cuatro pasos:
+1. **Tu meta de facturación del mes.**
+1. **La ganancia por paciente de cada tratamiento**, no el precio de lista.
+1. **Cuántos pacientes atiendes hoy**, para saber cuánto te falta.
+1. **Las horas de sillón que tienes**, para saber si la meta cabe en tu agenda.
+## Por qué la ganancia y no el precio
+Un implante y una limpieza no dejan lo mismo. Si calculas con el precio, la cuenta parece fácil. Si calculas con lo que queda después del laboratorio, el material y las comisiones, aparece el número real.
+!tabla Tratamiento|Lo que suele quedar de cada peso||Limpieza y consulta|la mayor parte||Resinas|más de la mitad||Ortodoncia|depende del plan de pagos||Implantes y prótesis|menos de lo que parece, por el laboratorio
+## No todos los que escriben agendan
+Los pacientes que ya son tuyos regresan. Los nuevos hay que salir a buscarlos. Y de cada 100 personas que escriben, solo una parte agenda y llega.
+Por eso la calculadora traduce tu plan en **mensajes que necesitas al mes** y en **presupuesto de publicidad**. Así sabes cuánto invertir antes de gastar.
+## Calcula tu plan de pacientes
+Cinco preguntas. Al final tienes tu plan de ventas por tratamiento, tu plan de marketing y un PDF para compartir con tu equipo.
+!herramienta calculadora-para-clinicas|1150
+!caso Caso práctico · Kommo|Cuando faltan pacientes, primero se revisa el chat
+En una clínica dental que acompaño, el plan decía que faltaban pacientes nuevos. Antes de subir la publicidad abrimos Kommo y miramos las conversaciones.
+- La mitad de los mensajes de la noche se contestaban al día siguiente. Pusimos **un bot que responde en segundos** y pregunta tratamiento, zona y horario.
+- Las valoraciones se agendaban, pero muchas no llegaban. Agregamos **recordatorio automático** un día antes y el mismo día.
+- Cada anuncio deja **su etiqueta de origen**, así sabemos qué campaña trae valoraciones y cuál solo trae curiosos.
+La primera palanca no fue el presupuesto: fue el chat. Por eso la calculadora pide tu tasa de cierre.
+!fin
+## Cómo leer tu resultado
+- **Si la meta no cabe en tus horas de sillón**, no necesitas más publicidad: necesitas más horas, otro sillón o tratamientos de más valor.
+- **Si te faltan muchos pacientes nuevos**, revisa primero cuánto tardas en contestar. Responder en minutos vale más que duplicar el presupuesto.
+- **Si el presupuesto de publicidad sale alto**, mejora la tasa de cierre: confirmaciones, seguimiento y recordatorios.
+> **Sin ventas no hay negocio.** En una clínica, la venta empieza en el primer mensaje.
+## Preguntas frecuentes
+### ¿Los números que trae la calculadora son promedios del mercado?
+No. Son un punto de partida. Cámbialos por los tuyos en cuanto los tengas: tu administrador de anuncios y tu agenda te los dan.
+### ¿Sirve para estética o fisioterapia?
+La lógica sirve para cualquier clínica que vende tratamientos. Para el precio de cada cita, usa la [calculadora de hora clínica](cuanto-cobrar-una-consulta.html).
+### ¿Cada cuánto conviene recalcular?
+Una vez al mes, con los pacientes reales del mes anterior.

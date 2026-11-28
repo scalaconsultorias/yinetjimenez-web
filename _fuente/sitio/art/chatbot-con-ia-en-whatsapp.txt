@@ -1,0 +1,45 @@
+TITULO: Chatbot con IA en WhatsApp: cómo hacerlo sin perder clientes
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Cómo poner un chatbot con inteligencia artificial en WhatsApp que conteste rápido, califique y agende, sin sonar a robot ni perder ventas.
+RESP: Un buen chatbot de WhatsApp saluda en segundos, hace pocas preguntas para entender qué busca la persona, responde lo frecuente y pasa a una persona cuando hay intención de compra. Debe estar conectado a un CRM para que cada conversación tenga seguimiento. Nunca debe inventar precios ni prometer lo que no puede cumplir.
+ALT: Mano sosteniendo un celular con el menú de WhatsApp en pantalla
+---
+Te escriben a las 11 de la noche. Contestas a las 9 de la mañana. **Para entonces, ya le escribieron a tres más.**
+El chatbot no está para reemplazar a tu equipo. Está para que **nadie espere** y para que tu equipo hable solo con quien quiere comprar.
+## ¿Te conviene?
+!quiz chatbot-whatsapp
+## Cómo se ve una buena conversación
+Ejemplo con una **escuela de natación**:
+1. **Saludo en segundos:** “¡Hola! Soy el asistente de la escuela. ¿Buscas clases para niños o adultos?”
+1. **Dos o tres preguntas:** edad, nivel, horario preferido.
+1. **Respuesta útil:** horarios disponibles y qué incluye la clase muestra.
+1. **Paso a una persona:** “Te comunico con Laura para apartar tu lugar.”
+Cuatro pasos. Sin menús de diez opciones ni respuestas de tres párrafos.
+!caso Caso práctico · Kommo|El salesbot que separa curiosos de compradores
+En un negocio de servicios que vende por WhatsApp armamos el bot dentro de Kommo, no como herramienta aparte:
+- **El bot pregunta y etiqueta:** qué servicio busca, en qué ciudad y para cuándo. Cada respuesta queda en la ficha del contacto.
+- **Calificación automática:** quien responde con fecha y presupuesto pasa a la etapa de “interesado” y se asigna a una asesora.
+- **Fuera de horario**, el bot toma los datos y deja la tarea para la primera hora del día siguiente.
+- **Origen del anuncio** guardado en cada conversación, para saber qué campaña trajo a quien compró.
+Las asesoras dejaron de contestar “¿cuánto cuesta?” cincuenta veces al día. Ahora hablan con quien ya dijo qué necesita.
+!fin
+## Lo que un chatbot nunca debe hacer
+- **Inventar precios** o promociones que no existen.
+- **Dar diagnósticos** médicos, legales o fiscales.
+- **Atrapar** a la persona sin opción de hablar con alguien.
+- **Mandar mensajes masivos** sin permiso: WhatsApp puede bloquear tu número.
+## Lo que necesitas para armarlo
+- **WhatsApp Business** conectado por la API oficial a tu CRM.
+- **Preguntas frecuentes escritas** con respuestas aprobadas.
+- **Reglas de paso a persona**: cuándo, a quién y en cuánto tiempo.
+- **Plantillas aprobadas** por Meta para escribir después de 24 horas.
+Si todavía no tienes CRM, empieza por [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+> El mejor bot **es el que sabe cuándo callarse** y pasar a una persona.
+## Preguntas frecuentes
+### ¿El cliente se molesta si le contesta un bot?
+Se molesta si el bot no le resuelve o no lo deja hablar con nadie. Si responde rápido y pasa a una persona, lo agradece.
+### ¿Puedo usar mi WhatsApp de siempre?
+Para un bot conectado a un CRM necesitas la API oficial de WhatsApp Business. Se configura con tu número o con uno nuevo.
+### ¿Cuánto tarda en armarse?
+Un bot sencillo de bienvenida y calificación, unos días. Lo que más toma es escribir y aprobar las respuestas.

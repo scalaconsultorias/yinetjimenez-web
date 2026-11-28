@@ -1,0 +1,41 @@
+TITULO: Agentes de IA para empresas: qué son y cuándo te convienen
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Qué es un agente de inteligencia artificial, en qué se diferencia de un asistente y cómo saber si tu negocio está listo para usar uno, con ejemplos reales.
+RESP: Un agente de IA no solo responde: hace tareas en tus sistemas, como leer correos, actualizar una hoja o mover un contacto en el CRM. Conviene para tareas repetidas, escritas y de bajo riesgo, con datos en un solo lugar. Si tu proceso está en la cabeza de alguien, primero escríbelo.
+ALT: Robot humanoide blanco junto a una mesa con una pantalla
+---
+Un asistente te da un borrador. **Un agente hace el trabajo**: abre el sistema, busca el dato, actualiza el registro y te avisa.
+Suena perfecto. Pero un agente sobre un proceso desordenado solo hace **desorden más rápido**.
+## Asistente, automatización y agente
+!tabla Tipo|Qué hace|Ejemplo||Asistente|te ayuda cuando le pides|redactar una propuesta||Automatización|repite un paso fijo, siempre igual|mandar un mensaje al cambiar de etapa||Agente|decide pasos dentro de reglas|leer un correo, clasificarlo y registrar el pedido
+## ¿Tu negocio necesita uno?
+!quiz agente-o-no
+## Ejemplos de agentes en negocios
+- **Escuela:** lee los formularios de inscripción, revisa que estén los documentos y avisa a la familia qué falta.
+- **Despacho contable:** clasifica las facturas que llegan por correo y las acomoda en la carpeta de cada cliente.
+- **Tienda online:** revisa los pedidos con dirección incompleta y prepara el mensaje para confirmar.
+- **Agencia de viajes:** compara la reservación con lo que pagó el cliente y marca diferencias.
+En todos, **una persona aprueba** lo que sale hacia el cliente.
+!caso Caso práctico · Eventia|Avisos que llegan solos
+Eventia, el sistema de David Roche Photography, no espera a que alguien revise la hoja. Con Apps Script corre tareas automáticas:
+- **Avisos push** al celular cuando se acerca un evento, una entrega o un cobro.
+- **Calendario conectado** con la agenda de eventos y las sesiones.
+- **Registro de trabajo** que se actualiza con lo que hizo cada persona del equipo.
+No es magia: son reglas claras sobre datos ordenados. Por eso funcionan.
+!fin
+## Cómo empezar sin riesgos
+1. **Escribe el proceso** paso a paso, con quién decide qué.
+1. Empieza con **un asistente** que prepara y una persona que aprueba.
+1. Cuando funcione un mes sin errores, **automatiza un paso**.
+1. Define lo que **nunca** hace solo: cobrar, prometer, dar diagnósticos.
+1. Revisa los registros cada semana el primer mes.
+!lista Antes de poner un agente a trabajar|El proceso está **escrito** y probado;Los datos están en **un solo lugar**;Sabes **qué puede hacer solo** y qué pasa por una persona;Hay **registro** de cada acción que toma;Alguien revisa los resultados cada semana;Tienes forma de **apagarlo** si algo sale mal
+> Un agente **no arregla un proceso: lo multiplica**.
+## Preguntas frecuentes
+### ¿Un agente puede atender a mis clientes solo?
+Puede responder preguntas frecuentes y agendar. Lo delicado (precios especiales, quejas, diagnósticos) siempre pasa a una persona.
+### ¿Necesito un programador?
+Para agentes conectados a tus sistemas, normalmente sí, o una herramienta que ya los traiga, como un CRM con bots.
+### ¿Cuánto cuesta?
+Depende de las herramientas y del tiempo de armado. Empieza por una tarea y mide cuántas horas libera antes de crecer.

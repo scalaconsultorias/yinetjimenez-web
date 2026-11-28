@@ -1,0 +1,14 @@
+<div class="wg wg-crm"><p class="wg-t">Elige tu CRM en 4 preguntas</p><h3>¿Qué tipo de CRM necesitas?</h3><p>Marca lo que se parece a tu negocio hoy.</p>
+<div class="wg-q">
+<fieldset><legend>¿Cuántas personas venden o atienden clientes?</legend><div class="op"><label><input type="radio" name="crm1" value="0" checked>Solo yo</label><label><input type="radio" name="crm1" value="1">2 a 5</label><label><input type="radio" name="crm1" value="2">Más de 5</label></div></fieldset>
+<fieldset><legend>¿Por dónde te escriben la mayoría?</legend><div class="op"><label><input type="radio" name="crm2" value="0" checked>Correo y teléfono</label><label><input type="radio" name="crm2" value="2">WhatsApp, Instagram y Facebook</label></div></fieldset>
+<fieldset><legend>¿Cuántos contactos nuevos llegan al mes?</legend><div class="op"><label><input type="radio" name="crm3" value="0" checked>Menos de 50</label><label><input type="radio" name="crm3" value="1">50 a 300</label><label><input type="radio" name="crm3" value="2">Más de 300</label></div></fieldset>
+<fieldset><legend>¿Haces anuncios en Meta o Google?</legend><div class="op"><label><input type="radio" name="crm4" value="0" checked>No</label><label><input type="radio" name="crm4" value="1">Sí</label></div></fieldset>
+</div>
+<p class="wg-msg" id="crm-r"></p></div>
+<script>(function(){var w=document.querySelector(".wg-crm"),r=document.getElementById("crm-r");
+var T=["<b>Empieza con una hoja de cálculo bien hecha.</b> Con pocos contactos y una sola persona, una tabla con nombre, origen, etapa, monto y fecha del próximo paso alcanza. Cuando pases de 50 contactos al mes, salta a un CRM.",
+"<b>Te conviene un CRM simple, con plan gratis o de entrada.</b> Busca embudo por etapas, recordatorios y reportes de origen. Prueba dos o tres antes de pagar.",
+"<b>Necesitas un CRM conectado a WhatsApp y a tus anuncios.</b> Que junte todos los chats en un embudo, reparta los contactos entre tu equipo, mande recordatorios y te diga qué anuncio trajo cada venta. Aquí está el mayor retorno."];
+function f(){var s=0;w.querySelectorAll("input:checked").forEach(function(i){s+=+i.value});r.innerHTML=T[s<=1?0:s<=3?1:2]}
+w.addEventListener("change",f);f()})();</script>

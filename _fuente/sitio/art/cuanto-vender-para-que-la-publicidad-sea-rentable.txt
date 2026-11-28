@@ -1,0 +1,41 @@
+TITULO: Cuánto tienes que vender para que tu publicidad sea rentable
+CATEGORIA: Herramientas · Google Ads
+FECHA: 28 de noviembre de 2026
+DESC: Calcula tu punto de equilibrio en publicidad: cuántas ventas necesitas, qué retorno mínimo (ROAS) te sirve y cuánto puedes pagar por cada cliente.
+RESP: Para que la publicidad sea rentable divide lo que inviertes en anuncios (y en su gestión) entre lo que te deja cada venta, no entre el precio. Ese es tu punto de equilibrio. El retorno mínimo (ROAS) es 100 dividido entre tu margen: con 25 % necesitas 4x.
+ALT: Gráfica de resultados de ventas subiendo en la pantalla de una laptop
+---
+“Gasté 10 000 pesos en anuncios y vendí 15 000. ¿Gané?” **Casi seguro que no.** Y esa confusión es la razón número uno por la que los negocios dejan de anunciarse.
+Vender 15 000 no es ganar 15 000. De cada venta se va el costo del producto, el material, las comisiones. La publicidad se paga con **lo que queda**, no con lo que entra.
+## La cuenta que casi nadie hace
+!cifras 1|Lo que te deja cada venta|2|Lo que inviertes en publicidad|3|Las ventas que necesitas para cubrirla
+**Ventas para no perder = inversión en publicidad ÷ lo que te deja cada venta.**
+## Un ejemplo con números
+Una agencia de viajes invierte 8 000 pesos al mes en Google Ads. Su paquete promedio cuesta 12 000 pesos y le deja 15 %:
+!tabla Cálculo|Resultado||Le queda por venta (12 000 × 15 %)|$1 800||Ventas para cubrir la publicidad (8 000 ÷ 1 800)|5||Facturación mínima de esas campañas|$53 333||Retorno mínimo (ROAS)|6,7x
+Con un margen de 15 %, **necesita vender casi siete pesos por cada peso de publicidad** solo para no perder. Una tienda con margen de 50 % lo logra con dos.
+## Calcula tu punto de equilibrio
+!widget punto-equilibrio
+## ¿Qué es el ROAS?
+ROAS es el retorno de la inversión publicitaria: **lo que vendes dividido entre lo que inviertes en anuncios**. Un ROAS de 4x significa que por cada peso en publicidad vendiste cuatro.
+Pero un ROAS “bueno” no existe en abstracto. **El bueno es el que está por encima de tu mínimo**, y tu mínimo depende de tu margen. En los negocios que acompaño he llegado a un retorno de hasta 12,3x, y siempre empezamos por esta cuenta.
+!caso Caso práctico · Eventia|Cuánto cuesta conseguir cada cliente, por canal
+En Eventia, el sistema de administración que construimos para David Roche Photography, el módulo de **inversión en marketing** cruza lo que se gasta en cada canal con los contratos que entran.
+- **Meta, Google, recomendados y clientes que vuelven**, cada uno con su número de eventos y su costo por cliente.
+- Los **anticipos de eventos futuros se congelan**, para no gastar en publicidad dinero que todavía no es ganancia.
+- Cada evento muestra su **ganancia real**, y con ella se decide cuánto se puede pagar por el siguiente cliente.
+Con esa vista, subir o bajar la inversión es una decisión con números. Mira el [tablero de muestra](eventia.html).
+!fin
+## Si no te da el número
+- **Sube el margen** antes de subir el presupuesto: precio, paquetes, costo del producto.
+- **Mejora el cierre**: contestar rápido y dar seguimiento vale más que más clics.
+- **Cuenta la segunda compra**: un cliente que vuelve paga la publicidad dos veces.
+- **Corta lo que no vende**: palabras clave, anuncios y públicos que gastan sin cerrar.
+> **Sin ventas no hay negocio.** Y sin margen, las ventas no pagan la publicidad.
+## Preguntas frecuentes
+### ¿Cuento la gestión de la agencia en el cálculo?
+Sí. La calculadora tiene un campo para eso. Lo que pagas por gestionar la publicidad también sale de tus ventas.
+### ¿Cada cuánto reviso esta cuenta?
+Cada mes, con las ventas reales que trajo cada campaña.
+### ¿Y si vendo servicios y no productos?
+Funciona igual. Lo que te deja cada venta es el precio menos el costo de entregarlo. Si no lo tienes claro, empieza por [calcular el precio de tu servicio](como-calcular-el-precio-de-un-servicio.html).

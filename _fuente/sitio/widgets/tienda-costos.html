@@ -1,0 +1,17 @@
+<div class="wg" data-calc><p class="wg-t">Calculadora de tienda online</p><h3>¿Cuánto te cuesta tu tienda al mes y cuánto debes vender?</h3><p>Pon tus montos en pesos. Los que vienen son un ejemplo, no precios de ninguna plataforma.</p>
+<div class="wg-in">
+<label>Plataforma de la tienda al mes<input type="number" data-k="plat" value="700" min="0"></label>
+<label>Apps, dominio y correo al mes<input type="number" data-k="apps" value="400" min="0"></label>
+<label>Publicidad al mes<input type="number" data-k="pub" value="6000" min="0"></label>
+<label>Otros fijos al mes<small>fotos, sueldo de quien atiende, empaque fijo</small><input type="number" data-k="otros" value="3000" min="0"></label>
+<label>Precio promedio de un pedido<input type="number" data-k="ticket" value="900" min="1"></label>
+<label>Costo del producto en cada pedido<input type="number" data-k="costo" value="380" min="0"></label>
+<label>Comisión de cobro por venta<small>en %, la de tu pasarela de pago</small><input type="number" data-k="com" value="4" min="0" max="30"></label>
+<label>Envío que pagas tú por pedido<small>0 si lo paga el cliente</small><input type="number" data-k="env" value="0" min="0"></label>
+</div>
+<div class="wg-out">
+<div><b data-f="plat+apps+pub+otros" data-fmt="din"></b><span>gastos fijos del mes</span></div>
+<div><b data-f="ticket-costo-ticket*com/100-env" data-fmt="din"></b><span>te queda de cada pedido</span></div>
+<div class="hi"><b data-f="Math.ceil((plat+apps+pub+otros)/(ticket-costo-ticket*com/100-env))"></b><span>pedidos al mes para no perder</span></div>
+<div><b data-f="Math.ceil((plat+apps+pub+otros)/(ticket-costo-ticket*com/100-env))/30" data-fmt="dec"></b><span>pedidos por día</span></div>
+</div></div>

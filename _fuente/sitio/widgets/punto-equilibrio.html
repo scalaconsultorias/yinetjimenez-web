@@ -1,0 +1,14 @@
+<div class="wg" data-calc><p class="wg-t">Calculadora de punto de equilibrio</p><h3>¿Cuánto tienes que vender para no perder?</h3><p>Pon lo que inviertes en publicidad y lo que te deja cada venta. Te digo cuántas ventas necesitas y el retorno mínimo.</p>
+<div class="wg-in">
+<label>Inversión en publicidad al mes<small>lo que le pagas a Google o Meta</small><input type="number" data-k="inv" value="8000" min="0"></label>
+<label>Gestión de la publicidad al mes<small>agencia, freelance o tu tiempo; si no hay, pon 0</small><input type="number" data-k="ges" value="0" min="0"></label>
+<label>Precio promedio de una venta<input type="number" data-k="ticket" value="2000" min="1"></label>
+<label>De cada 100 que cobras, ¿cuánto te queda?<small>después de costo, material y comisiones</small><input type="number" data-k="margen" value="40" min="1" max="100"></label>
+</div>
+<div class="wg-out">
+<div class="hi"><b data-f="Math.ceil((inv+ges)/(ticket*margen/100))"></b><span>ventas al mes para cubrir la publicidad</span></div>
+<div><b data-f="(inv+ges)/(ticket*margen/100)*ticket" data-fmt="din"></b><span>facturación mínima de esas campañas</span></div>
+<div><b data-f="100/margen*(inv+ges)/Math.max(inv,1)" data-fmt="x"></b><span>retorno mínimo (ROAS) para no perder</span></div>
+<div><b data-f="ticket*margen/100" data-fmt="din"></b><span>lo máximo que puedes pagar por cada venta</span></div>
+</div>
+<p class="wg-msg">Por encima de esas ventas, la publicidad <b>deja ganancia</b>. Por debajo, la estás pagando de tu bolsillo.</p></div>

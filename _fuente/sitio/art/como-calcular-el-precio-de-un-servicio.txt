@@ -1,0 +1,46 @@
+TITULO: Cómo calcular el precio de un servicio sin perder dinero
+CATEGORIA: Herramientas
+FECHA: 28 de noviembre de 2026
+DESC: Calcula el precio de tu servicio con tus propios números: lo que necesitas ganar, lo que cuesta tener el negocio abierto y la ganancia que quieres dejar.
+RESP: Para calcular el precio de un servicio suma lo que necesitas ganar al mes y tus gastos fijos, divídelo entre las horas que de verdad cobras (entre 50 y 75 % de tu jornada) y agrega tu ganancia. Ese es tu precio mínimo por hora; multiplícalo por las horas de cada trabajo.
+ALT: Manos usando una calculadora sobre un escritorio para sacar el precio de un servicio
+---
+Casi todos ponen el precio igual: miran a la competencia y cobran un poco menos. **Ese es el error que más dinero cuesta en un negocio de servicios.**
+Tu competencia no paga tu renta, no tiene tus horas ni tus gastos. Si copias su precio, copias un número que no es tuyo. Y cuando el mes cierra, no entiendes por qué trabajaste tanto y quedó tan poco.
+Aquí te enseño a sacar el precio con tus números. Y abajo tienes la calculadora para hacerlo en cinco minutos.
+## La fórmula en una línea
+!cifras 1|Lo que necesitas ganar para vivir|2|Lo que cuesta tener el negocio abierto|3|La ganancia que le dejas al negocio
+**Precio = (tu sueldo + gastos fijos) ÷ horas que de verdad cobras + ganancia.**
+Parece simple. El problema está en el divisor.
+## El error de las horas
+Trabajas ocho horas, pero no cobras ocho horas. Contestas mensajes, haces propuestas, persigues pagos, llevas la contabilidad. Ese tiempo también hay que pagarlo, y lo paga el tiempo que sí se cobra.
+En la mayoría de los negocios de servicios **solo se cobra entre el 50 y el 75 % de la jornada**. Si divides tus gastos entre todas las horas que trabajas, tu precio sale bajo y pierdes dinero sin darte cuenta.
+## Un ejemplo real de cálculo
+Un despacho contable de una sola persona:
+!tabla Concepto|Al mes||Lo que necesita para vivir|$30 000||Renta, internet, software y contador|$12 000||Horas trabajadas (20 días × 8 h)|160 h||Horas que se cobran (60 %)|96 h||Costo por hora cobrada|$438||Con 30 % de ganancia|$569 por hora
+Si una declaración anual le lleva cinco horas, **su precio mínimo es de unos $2 850**. Si hoy cobra $1 800, cada declaración le cuesta dinero.
+## Calcula el tuyo
+Elige **El precio de un servicio** y contesta una pregunta a la vez. También calcula cuánto puedes pagarte, el precio de un producto, cuánto cuesta contratar a alguien y hasta dónde puedes descontar.
+!herramienta calculadora-de-precios|1250
+!caso Caso práctico · Eventia|Precios con el margen a la vista
+En David Roche Photography, un estudio de fotografía y video del Bajío, construimos **Eventia**: su sistema de administración en Google Sheets con Apps Script e IA. Uno de sus 16 módulos es el **esquema de precios**.
+- Cada paquete del año (boda, XV años, sesión) tiene su precio y, al lado, **el margen calculado** con el costo real del equipo, la edición y los traslados.
+- Cuando sube un costo, el margen baja en rojo antes de que se venda un paquete más.
+- Al cerrar cada evento, Eventia muestra **lo que cobró, lo que gastó y lo que dejó**.
+Así el precio deja de ser una corazonada. Puedes ver el [tablero de muestra de Eventia](eventia.html), con datos ficticios.
+!fin
+## Tres reglas para que el precio se sostenga
+### 1. El mínimo no se negocia
+Por debajo del precio mínimo trabajas gratis. Si un cliente no puede pagarlo, ofrécele menos servicio, no menos precio.
+### 2. Los descuentos salen de la ganancia
+Un descuento de 20 % no te quita 20 %: te quita casi toda la ganancia. Calcula hasta dónde puedes bajar antes de decir que sí.
+### 3. Revisa el precio cada seis meses
+La renta sube, el software sube, tu tiempo vale más. Si el precio no se mueve, tu ganancia se achica sola.
+> **Sin ventas no hay negocio.** Y sin un buen precio, las ventas no alcanzan.
+## Preguntas frecuentes
+### ¿Cómo saco el precio si vendo por proyecto y no por hora?
+Divide el proyecto en tareas, estima las horas de cada una y multiplícalas por tu costo por hora. La calculadora lo hace tarea por tarea.
+### ¿Debo cobrar igual que mi competencia?
+No. Usa a tu competencia para saber si tu precio se entiende en el mercado, no para decidirlo. Si tu mínimo sale más alto, el trabajo es explicar por qué vales más.
+### ¿Sirve para clínicas y consultorios?
+Sí, aunque para salud conviene la [calculadora de hora clínica](cuanto-cobrar-una-consulta.html), que suma material, laboratorio y comisiones por cada cita.

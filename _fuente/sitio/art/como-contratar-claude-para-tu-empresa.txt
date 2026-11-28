@@ -1,0 +1,41 @@
+TITULO: Cómo contratar Claude para tu empresa sin pagar de más
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Qué plan de Claude conviene a tu empresa según el tamaño del equipo, qué revisar de privacidad y cómo empezar sin pagar licencias que nadie usa.
+RESP: Para empezar, una o dos personas con un plan individual pagado bastan. Cuando más de tres personas lo usan con información de clientes, conviene un plan de equipo: administras usuarios, compartes Proyectos y, según Anthropic, tus datos no se usan para entrenar sus modelos. Revisa siempre los precios actuales en la página oficial.
+ALT: Equipo de oficina reunido en una mesa con computadoras portátiles
+---
+El error más común: comprar licencias para todo el equipo el primer día. **A los tres meses, la mitad no las abre.** Pagaste herramienta, no resultados.
+Así lo hago con mis clientes: primero se prueba con pocas personas y una tarea; luego se crece.
+## Los planes, explicados sin tecnicismos
+!tabla Plan|Para quién||Gratis|probar con tareas sencillas, con límites de uso||Individual pagado|una persona que lo usa todos los días||Equipo|varias personas que comparten Proyectos e instrucciones||Empresa|organizaciones con requisitos de seguridad, administración y volumen
+Los nombres, límites y precios cambian. **Consulta siempre la página de precios de Anthropic** antes de comprar.
+## ¿Cuántas licencias necesitas?
+Ejemplo: un **despacho contable** de 8 personas.
+- Las 2 personas que redactan reportes y revisan documentos lo usan todos los días: **licencia**.
+- Las 3 de captura lo usan una vez por semana: **empiezan compartiendo instrucciones** que prepara alguien con licencia.
+- Los socios lo usan para revisar escenarios: **licencia** cuando lo pidan dos semanas seguidas.
+Empiezan con 2 o 3 licencias, no con 8. A los 60 días se revisa quién lo usa de verdad.
+!lista Antes de pagar, revisa esto|Elegiste **una tarea** con la que vas a medir el ahorro;Sabes **quiénes** la van a usar todos los días;Revisaste el plan en la página oficial de Anthropic;Leíste la **política de privacidad** y la configuración de datos;Decidiste **qué información no se sube** (contraseñas, datos bancarios, expedientes sin permiso);Tienes **un responsable** de las instrucciones guardadas;Pusiste fecha para revisar el uso a los 60 días
+## Privacidad: lo que tienes que saber
+- En los planes de **equipo y empresa**, Anthropic indica que no usa tus conversaciones para entrenar sus modelos.
+- En los planes personales, **revisa la configuración de privacidad** y decide si compartes tus datos.
+- Aunque el plan sea seguro, **define reglas internas**: qué se puede subir y qué no.
+- En clínicas y despachos, quita nombres y datos sensibles cuando no hagan falta.
+## Cómo saber si está pagando su costo
+Usa la [calculadora de tiempo](que-es-claude-para-empresas.html) con tus números. Si una licencia le regresa a una persona **más horas al mes de lo que cuesta una hora de su sueldo multiplicada por el precio**, se paga sola. Si no, todavía no.
+!caso Ejemplo práctico|Empezar con dos licencias, no con seis
+Imagina una inmobiliaria de Querétaro con 6 asesores que quiere “IA para todos”. Mi recomendación sería empezar con dos licencias: la coordinadora y el asesor con más propiedades.
+- **Tarea elegida:** fichas de propiedades y respuestas a los interesados.
+- **Instrucción guardada** con el tono de la marca, la zona y los datos que nunca se prometen.
+- **Revisión a los 60 días:** se suman licencias solo para quienes la piden cada semana.
+Así el gasto crece con el uso, no con el entusiasmo del primer día.
+!fin
+> Una licencia que nadie abre **es un gasto, no una herramienta**.
+## Preguntas frecuentes
+### ¿Puedo facturar el plan a mi empresa?
+Los planes pagados se cobran con tarjeta y emiten recibo. Consulta con tu contador cómo deducirlo en tu país.
+### ¿Qué pasa con la información si cancelo?
+Revisa en la página oficial cómo exportar y borrar tus datos antes de cancelar.
+### ¿Me conviene contratar a alguien que lo implemente?
+Si tu equipo no tiene tiempo de escribir las instrucciones y entrenarse, sí. La herramienta es barata; el tiempo de armarla bien no.

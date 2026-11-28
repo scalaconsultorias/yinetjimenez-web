@@ -1,0 +1,35 @@
+TITULO: Cómo pedirle las cosas a Claude para que responda bien
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: La fórmula para escribirle a Claude y obtener respuestas útiles en tu negocio: contexto, tarea, ejemplo y formato, con un generador de instrucciones interactivo.
+RESP: Una buena instrucción tiene cuatro partes: quién eres y para quién es, qué necesitas exactamente, un ejemplo de lo que te gusta y el formato de la respuesta. Con eso, Claude deja de responder en genérico y escribe como tu negocio. Si la respuesta falla, corrige la instrucción, no solo el texto.
+ALT: Manos escribiendo en una computadora portátil sobre una mesa de madera
+---
+“No me sirvió, me dio algo genérico.” Es lo que más escucho. Casi siempre, el problema no es la herramienta: **es que le pidieron algo genérico**.
+## La fórmula de las cuatro partes
+!cifras 1|Contexto: quién eres|2|Tarea: qué necesitas|3|Ejemplo: cómo te gusta|4|Formato: cómo entregarlo
+## Antes y después
+Una **clínica dental** quiere responder a quien pregunta por blanqueamiento.
+!tabla Instrucción floja|Instrucción que funciona||Escribe una respuesta sobre blanqueamiento.|Soy la recepción de una clínica dental en Celaya. Un paciente pregunta si el blanqueamiento duele. Respóndele en 4 líneas, cálido y sin tecnicismos, explica que primero hay una valoración y ofrece dos horarios esta semana. No des precios por chat.
+La segunda tiene contexto, tarea, límites y formato. **El resultado casi no se corrige.**
+## Arma tu instrucción
+!widget arma-instruccion
+## Cinco trucos que cambian el resultado
+- **Dale un papel:** “actúa como mi asesor comercial” o “como la recepción de la clínica”.
+- **Pega un ejemplo real** de un texto que te gustó.
+- **Di lo que no quieres:** sin emojis, sin precios, sin prometer resultados.
+- **Pide que te pregunte:** “antes de responder, hazme las preguntas que necesites”.
+- **Corrige con detalle:** no “hazlo mejor”, sino “más corto, menos formal, sin la última frase”.
+!prompts Instrucciones base para guardar|Que te pregunte primero::Necesito [tarea]. Antes de hacerla, hazme hasta 5 preguntas sobre mi negocio, mi cliente y lo que espero. Después escribe la primera versión.;;Que revise su trabajo::Revisa tu respuesta anterior como si fueras un cliente exigente de [rubro]. Dime qué no se entiende, qué suena exagerado y qué falta. Luego escribe la versión corregida.;;Que hable como tu marca::Este es un texto que nos representa bien [pega]. Analiza el tono, el largo de las frases y las palabras que usamos. Escribe [nuevo texto] con ese mismo estilo.
+## Ejemplo completo: una inmobiliaria
+En lugar de escribir “Hazme un anuncio de una casa”, una asesora de Querétaro puede escribir:
+!prompts La instrucción de la asesora|Descripción de una casa::Soy asesora inmobiliaria en Querétaro. Escribe la descripción de una casa en venta en Juriquilla para una familia joven: 3 recámaras, jardín, cerca de escuelas. Máximo 90 palabras, primero el beneficio y después los datos. Sin palabras como “espectacular” ni “de lujo”.
+Lo que antes tomaba tres intentos, sale en uno.
+Guarda las instrucciones que funcionan en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) para que todo tu equipo las use.
+## Preguntas frecuentes
+### ¿Tengo que escribirle en inglés?
+No. Claude entiende y escribe muy bien en español.
+### ¿Mientras más larga la instrucción, mejor?
+Mejor no: más clara. Lo que importa es que tenga contexto, tarea, ejemplo y formato.
+### ¿Qué hago si inventa datos?
+Dale la información en la instrucción y pídele que diga “no lo sé” cuando no esté en lo que le diste.

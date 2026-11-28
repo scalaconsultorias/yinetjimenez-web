@@ -1,0 +1,38 @@
+TITULO: IA para tiendas online: fichas, atención y ventas que vuelven
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Cómo usar la inteligencia artificial en una tienda online: descripciones de productos, atención al cliente, carritos abandonados, correos y análisis de ventas.
+RESP: En una tienda online, la IA escribe fichas de producto que venden, contesta dudas de talla, envío y cambios, prepara los correos de carrito abandonado y de recompra, y analiza qué productos y clientes dejan más. Tú decides el precio, el inventario y las promociones.
+ALT: Persona usando una computadora portátil con una tienda online en pantalla
+---
+Una tienda online no cierra a las 7. **Las dudas llegan a cualquier hora**, y cada duda sin respuesta es un carrito que se queda a medias.
+## Dónde ayuda la IA en tu tienda
+!tabla Momento|Qué hace la IA||Antes de comprar|fichas de producto, guía de tallas, respuestas a dudas||Al comprar|mensajes de confirmación claros||Carrito abandonado|correos y mensajes que resuelven la duda, no solo recuerdan||Después de comprar|instrucciones de uso, pedido de reseña||Para volver|recomendaciones según lo que compró||Para decidir|análisis de ventas por producto y por canal
+!prompts Instrucciones para tu tienda|Ficha de producto::Escribe la ficha de [producto] para [cliente ideal]. Primero para qué le sirve, luego materiales, medidas y cuidados. Máximo 100 palabras, con 3 viñetas de beneficios. Tono: [tono de tu marca].;;Duda de talla::Con esta guía de tallas [pega], escribe una respuesta para una clienta que mide [x] y duda entre M y L en [prenda]. Breve y segura, con la política de cambio [pega].;;Carrito abandonado::Escribe un correo para alguien que dejó [producto] en el carrito. No ofrezcas descuento. Resuelve las tres dudas más comunes: envío, tallas y cambios.;;Recompra::Escribe un mensaje para clientes que compraron [producto] hace 60 días, con una recomendación que lo complemente y por qué.
+## Ejemplo: cómo lo aplica una tienda de ropa
+Imagina una tienda de Querétaro que vende por su web y por Instagram. Con IA puede:
+1. **Reescribir sus 80 fichas** con el mismo formato en una tarde, revisadas por la dueña.
+1. **Guardar respuestas** para tallas, envíos y cambios, que el equipo usa en el chat.
+1. **Mandar un correo de carrito abandonado** que responde dudas en vez de regalar descuentos.
+1. **Revisar cada mes** qué producto se agota, cuál no se mueve y qué clientas vuelven.
+!caso Caso práctico · Kommo|Pedidos por Instagram que ya no se pierden
+Muchas tiendas venden más por mensaje que por el carrito de la web. Para tiendas que venden por Instagram y WhatsApp, así lo armo en Kommo:
+- **Embudo de pedidos:** consulta, talla confirmada, pago pendiente, pagado, enviado.
+- **Recordatorio de pago** cuando el pedido pasa un día en “pago pendiente”.
+- **Etiqueta por producto** para avisar cuando vuelve una talla agotada.
+- **Mensaje de seguimiento** a los días de la entrega para pedir la reseña.
+Los pedidos dejan de vivir en los chats de cada vendedora.
+!fin
+## Cuidados en una tienda online
+- **Las promociones las decides tú**, nunca la IA en automático.
+- **Revisa medidas y materiales**: un error en la ficha es una devolución.
+- **No inventes reseñas** ni testimonios.
+Para saber cuánto te cuesta montar y sostener la tienda, usa la calculadora de [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+> En una tienda online, **la ficha es el vendedor que nunca descansa**.
+## Preguntas frecuentes
+### ¿Sirve con Shopify?
+Sí. Puedes escribir fichas y correos con Claude y pegarlos en Shopify. Algunas funciones de IA vienen dentro de la misma plataforma.
+### ¿Me conviene un chatbot en la web?
+Si recibes muchas dudas repetidas, sí. Lee [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html): las reglas son las mismas.
+### ¿Puede crear fotos de producto?
+Hay herramientas que lo hacen, pero para ropa y productos físicos, las fotos reales generan más confianza y menos devoluciones.

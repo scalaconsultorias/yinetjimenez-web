@@ -52,6 +52,13 @@ def md(body):
                 lis = ''.join(f'<li><span>{a.split(": ")[0]}</span><b>{a.split(": ")[1]}</b></li>' for a in items.split(';'))
                 g += f'<div><h4>{t}</h4><ul>{lis}</ul></div>'
             out.append(f'<div class="a-cic">{g}</div>')
+        elif l.startswith('!herramienta '):
+            x = l[13:].split('|')
+            out.append(iframe(x[0], int(x[1]) if len(x) > 1 else 900))
+        elif l.startswith('!widget '): out.append(widget(l[8:].strip()))
+        elif l.startswith('!lista '): out.append(lista(l[7:]))
+        elif l.startswith('!prompts '): out.append(prompts(l[9:]))
+        elif l.startswith('!quiz '): out.append(QUIZ[l[6:].strip()])
         elif l.startswith('!boton '):
             lab, url, txt = l[7:].split('|')
             out.append(f'<div class="a-dl"><p>{txt}</p><a class="btn btn-a" href="{url}" target="_blank" rel="noopener">{lab}</a></div>')
@@ -223,10 +230,13 @@ arts = [leer(ART + f) for f in sorted(os.listdir(ART)) if f.endswith('.txt')]
 ORDEN = ['marketing-digital-en-celaya', 'marketing-digital-en-leon', 'agencia-de-marketing-en-queretaro', 'publicidad-en-aguascalientes', 'publicidad-en-irapuato', 'como-conseguir-clientes-en-salamanca', 'como-vender-mas-en-salvatierra', 'marketing-para-empresas-en-san-juan-del-rio', 'publicidad-en-san-miguel-de-allende', 'evaluar-agencias-google-ads', 'cuanto-cuesta-google-ads', 'google-ads-el-canal-correcto', 'retargeting-en-meta', 'como-retener-clientes',
          'como-vender-servicios-urgencias', 'landing-web-bilingue-en-eeuu', 'campana-anuncios-meta-floreria', '5-preguntas-clave-nuevos-clientes',
          'marketing-de-atraccion-b2b', 'caso-medica-impaciente']
+NUEVOS = [l.strip() for l in open(SB + 'orden_nuevos.txt') if l.strip() and not l.startswith('#')]
+ORDEN = NUEVOS + ORDEN
+arts = [a for a in arts if a['slug'] in ORDEN]
 arts.sort(key=lambda a: ORDEN.index(a['slug']))
-CAT_SLUG = {'Google Ads': 'google-ads', 'Meta Ads': 'meta-ads', 'Análisis de casos': 'analisis-de-casos', 'Estrategias': 'estrategias', 'Marketing B2B': 'marketing-b2b'}
+CAT_SLUG = {'IA aplicada': 'ia-aplicada', 'Herramientas': 'herramientas', 'Google Ads': 'google-ads', 'Meta Ads': 'meta-ads', 'Análisis de casos': 'analisis-de-casos', 'Estrategias': 'estrategias', 'Marketing B2B': 'marketing-b2b'}
 def cats(a): return [c.strip() for c in a['CATEGORIA'].split('·')]
-SERV_REL = {'google-ads': ('experta-google-ads.html', 'Google Ads'), 'meta-ads': ('experta-meta-ads.html', 'Meta Ads'), 'estrategias': ('consultoria-de-ventas.html', 'consultoría de ventas'),
+SERV_REL = {'ia-aplicada': ('consultora-ia-empresas.html', 'IA y administración'), 'herramientas': ('consultoria-de-ventas.html', 'consultoría de ventas'), 'google-ads': ('experta-google-ads.html', 'Google Ads'), 'meta-ads': ('experta-meta-ads.html', 'Meta Ads'), 'estrategias': ('consultoria-de-ventas.html', 'consultoría de ventas'),
             'marketing-b2b': ('agencia-de-marketing.html', 'marketing para empresas'), 'analisis-de-casos': ('servicios.html', 'mis servicios')}
 
 from PIL import Image as _Im
@@ -251,8 +261,10 @@ FOTO_ART = {
  'publicidad-en-san-miguel-de-allende': ('blog-publicidad-en-san-miguel-de-allende.jpg', 'Búsqueda en Google con un pin de ubicación en San Miguel de Allende en el mapa'),
  'marketing-digital-en-celaya': ('blog-busqueda-marketing-digital-celaya.jpg', 'Búsqueda de marketing digital en Celaya en Google con un pin de ubicación en el mapa'),
  'caso-medica-impaciente': ('blog-medica-atencion-pacientes.jpg', 'Médica atendiendo una llamada de un paciente mientras revisa su laptop')}
+for _a in arts:
+    if _a['slug'] not in FOTO_ART and os.path.exists(OUT + 'img/blog-' + _a['slug'] + '.jpg'): FOTO_ART[_a['slug']] = ('blog-' + _a['slug'] + '.jpg', _a.get('ALT', _a['TITULO']))
 _DIM = {k: _Im.open(OUT + 'img/' + v[0]).size for k, v in FOTO_ART.items()}
-TINTE = {'google-ads': '#B5532B', 'meta-ads': '#D9785A', 'analisis-de-casos': '#8C4A2F', 'estrategias': '#C9963F', 'marketing-b2b': '#5E4636'}
+TINTE = {'ia-aplicada': '#6E3A24', 'herramientas': '#A8552E', 'google-ads': '#B5532B', 'meta-ads': '#D9785A', 'analisis-de-casos': '#8C4A2F', 'estrategias': '#C9963F', 'marketing-b2b': '#5E4636'}
 def portada(a, cls='fo', lazy=True):
     c0 = CAT_SLUG[cats(a)[-1]]
     f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
@@ -271,7 +283,10 @@ for i, a in enumerate(arts):
     cuerpo = top(f'<a href="blog.html?cat={c0}" style="color:inherit;text-decoration:none">{a["CATEGORIA"]}</a>', a['TITULO'], sub='', extra=meta)
     cuerpo += f'<div class="fo-hd">{portada(a, "fo fob", lazy=False)}</div><article class="art"><div class="art-w">{md(a["body"])}{cta}</div></article>'
     cuerpo += f'<section class="rel"><div class="rel-w"><h2>Sigue leyendo</h2><div class="cards">{"".join(card(b) for b in rel)}</div></div></section>'
-    open(OUT + a['slug'] + '.html', 'w').write(pagina2(a['slug'], a['TITULO'] + ' | Yinet Jiménez', a['DESC'], cuerpo, 'blog.html'))
+    _h = pagina2(a['slug'], a['TITULO'] + ' | Yinet Jiménez', a['DESC'], cuerpo, 'blog.html')
+    if 'data-hz=' in _h: _h = _h.replace('</body>', HZ_JS + '</body>')
+    if 'class="wg"' in _h: _h = _h.replace('</style>', WG_CSS + '</style>', 1).replace('</body>', WG_JS + '</body>')
+    open(OUT + a['slug'] + '.html', 'w').write(_h)
 
 # ---------------- blog ----------------
 chips = '<button type="button" aria-pressed="true" data-f="">Todo</button>' + ''.join(f'<button type="button" aria-pressed="false" data-f="{s}">{c}</button>' for c, s in CAT_SLUG.items())

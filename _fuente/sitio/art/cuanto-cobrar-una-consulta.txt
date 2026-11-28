@@ -1,0 +1,39 @@
+TITULO: Cuánto cobrar una consulta en tu consultorio
+CATEGORIA: Herramientas
+FECHA: 28 de noviembre de 2026
+DESC: Calcula cuánto vale una hora de tu consultorio y cuánto cobrar cada cita para que la clínica deje ganancia, con una calculadora gratis.
+RESP: Para saber cuánto cobrar una consulta divide tus gastos del mes entre las horas que de verdad vendes, suma lo que gastas en cada cita y divide el resultado entre lo que queda después de honorarios, impuestos, comisiones y ganancia. Sumar porcentajes en vez de dividir deja corta a la clínica.
+ALT: Médico atendiendo a una paciente en su consultorio
+---
+Si tu agenda está llena y aun así no alcanza, **el problema no es cuántos pacientes atiendes. Es cuánto vale cada hora.**
+La mayoría de los consultorios fijan el precio de la consulta mirando al colega de enfrente. Pero el colega no paga tu renta, ni tu asistente, ni tus horas vacías.
+Aquí te explico cómo sacar el precio de la consulta con tus números. Sirve para clínica dental, estética, fisioterapia, psicología, consulta médica y veterinaria.
+## Lo que de verdad cuesta una hora de consultorio
+Una hora de atención carga con tres cosas:
+1. **Los gastos fijos**: renta, sueldos, luz, software, contador. Se pagan aunque no llegue nadie.
+1. **Lo que se gasta en cada cita**: material, insumos, desechables, esterilización.
+1. **Lo que se lleva quien atiende**: un porcentaje o un monto fijo por hora.
+Y encima van los impuestos, las comisiones de la terminal y la ganancia que quieres que quede.
+## El error que deja a la clínica corta
+El error típico es **sumar** porcentajes al costo. Lo correcto es **dividir**.
+Si quien atiende se lleva 35 %, entre impuestos y comisiones se va otro 8,5 % y quieres que quede 20 %, de cada peso que cobras solo quedan 36,5 centavos para pagar la hora. Por eso el precio es el costo dividido entre 0,365, no el costo más 63,5 %.
+!tabla Forma de calcular|Precio de una hora que cuesta $500||Sumando porcentajes (lo que hace casi todo el mundo)|$818||Dividiendo (lo correcto)|$1 370
+La diferencia sale de tu bolsillo todos los meses.
+## Las horas vacías también se pagan
+Los gastos del mes se reparten entre las horas que **vendes**, no entre las que abres. Con la agenda a la mitad, cada hora carga el doble de renta. Un paciente que no llega cuesta lo mismo que uno que sí llega.
+Por eso, antes de subir el precio, revisa la agenda: confirmaciones, reagendas y huecos.
+## Calcula el precio de tu consulta
+Seis pasos. Al final ves cuánto te cuesta cada hora, cuánto cobrarla, el precio según la duración de la cita y un informe en PDF.
+!herramienta calculadora-de-hora-clinica|1150
+## Qué hacer con el resultado
+- **Si tu precio está por debajo**: súbelo por tratamiento, empezando por los que más tiempo te toman.
+- **Si el precio sale muy alto**: el problema es la agenda. Llena primero las horas vacías.
+- **Si ya estás bien**: usa el número para saber cuánto puedes invertir en traer pacientes nuevos.
+> **Sin ventas no hay negocio.** En salud, vender es llenar la agenda con pacientes que sí llegan.
+## Preguntas frecuentes
+### ¿Cobro por consulta o por hora?
+Por consulta, pero calculado desde la hora. Si una limpieza dura 45 minutos, su precio sale de la hora multiplicada por 0,75, más el material.
+### ¿Cada cuánto actualizo el precio?
+Cada seis meses o cuando suba un gasto fijo grande, como la renta o un sueldo.
+### ¿Y cuántos pacientes necesito al mes?
+Eso lo resuelve la [calculadora de pacientes para clínicas dentales](cuantos-pacientes-necesita-una-clinica-dental.html), que parte de tu meta de facturación.

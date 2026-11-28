@@ -1,0 +1,38 @@
+TITULO: IA para inmobiliarias: más visitas con el mismo equipo
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Cómo usar la inteligencia artificial en una inmobiliaria: fichas de propiedades, respuesta a interesados, calificación, seguimiento y reportes para propietarios.
+RESP: En una inmobiliaria, la IA escribe fichas de propiedades a partir de las notas del asesor, contesta rápido a los interesados, ayuda a calificar quién puede comprar, prepara el seguimiento y arma el reporte para el propietario. El asesor dedica su tiempo a las visitas, que es donde se cierra.
+ALT: Casa de juguete con llaves sobre una mesa de madera
+---
+Un asesor inmobiliario gana dinero **en las visitas**. Pero pasa medio día escribiendo fichas, contestando “¿sigue disponible?” y mandando reportes.
+La IA le regresa ese medio día.
+## Cinco usos que se notan en la semana
+1. **Fichas de propiedades** a partir de las notas y las medidas.
+1. **Respuesta al interesado** en minutos, con la ficha y una pregunta para calificarlo.
+1. **Calificación:** zona, presupuesto, forma de pago y fecha para mudarse.
+1. **Seguimiento** con opciones parecidas si la primera no le gustó.
+1. **Reporte al propietario** con visitas, comentarios y siguiente paso.
+!prompts Instrucciones para tu inmobiliaria|Ficha de propiedad::Con estas notas [pega medidas, recámaras, zona, amenidades], escribe la ficha de una casa en venta en [colonia, ciudad]. Primero el beneficio para quien la va a vivir, después los datos. Máximo 120 palabras, sin “espectacular” ni “de lujo”.;;Calificar al interesado::Escribe 4 preguntas amables para entender si un interesado puede comprar: zona, presupuesto, forma de pago (contado, crédito bancario, Infonavit) y cuándo quiere mudarse.;;Reporte al propietario::Con estos datos de la semana [visitas, comentarios, ofertas], escribe un reporte breve al propietario: qué pasó, qué dicen los interesados y qué recomiendo.;;Comparar opciones::Te paso 3 propiedades [pega fichas]. Haz una tabla para una familia con dos hijos que busca cerca de escuelas: precio, metros, distancia a escuelas y lo mejor de cada una.
+!caso Ejemplo práctico|200 interesados al mes, sin perder ninguno
+Imagina una inmobiliaria de Querétaro que recibe unos 200 interesados al mes por anuncios en Meta, y cada asesor responde cuando puede. Así se ordena con un CRM e IA:
+- **Respuesta inmediata** con la ficha y la pregunta de presupuesto.
+- **Etiqueta por zona y tipo de crédito**, para mandar opciones que sí puede pagar.
+- **Resumen de cada conversación** antes de la llamada, para que el asesor no pregunte dos veces lo mismo.
+- **Reporte semanal** por propiedad para mostrarle al propietario el trabajo hecho.
+El asesor llega a la visita sabiendo qué busca la familia y cuánto puede pagar.
+!fin
+## Lo que la IA no debe hacer en bienes raíces
+- **Prometer plusvalía** o rendimientos.
+- **Dar datos legales** de la escritura sin revisión.
+- **Publicar fotos editadas** que cambien la propiedad.
+!lista Antes de usar IA en tu inmobiliaria|Tienes **plantilla de ficha** con los datos obligatorios;Las respuestas automáticas **no prometen** plusvalía ni crédito;Cada interesado queda en un **CRM con su etiqueta**;Un asesor revisa **toda ficha** antes de publicarla;El propietario recibe **reporte** cada semana
+Para no perder interesados entre visitas, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+> En bienes raíces **no gana quien tiene más propiedades: gana quien responde primero**.
+## Preguntas frecuentes
+### ¿La IA puede calcular el precio de una propiedad?
+Puede ayudarte a ordenar comparables que tú le das. El valor lo define un avalúo o tu análisis de mercado.
+### ¿Sirve para rentas también?
+Sí. Las preguntas de calificación cambian: ingresos, aval o póliza jurídica, fecha de entrada y mascotas.
+### ¿Puedo usarla para anuncios en portales?
+Sí, para escribir las descripciones. Revisa las reglas de cada portal sobre textos y fotos.

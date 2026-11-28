@@ -1,0 +1,40 @@
+TITULO: Cuánto cuesta una tienda online de verdad
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Todos los costos de una tienda online, los que se ven y los que no, y cuántos pedidos necesitas al mes para no perder dinero. Con calculadora.
+RESP: Una tienda online cuesta la plataforma, el dominio y las apps cada mes, más la comisión de cobro de cada venta, los envíos que absorbes y, sobre todo, la publicidad. Para no perder, divide tus gastos fijos del mes entre lo que te deja cada pedido.
+ALT: Mujer empacando pedidos de su tienda online en cajas de cartón
+---
+Abrir una tienda online es barato. **Mantenerla vendiendo es lo que cuesta.** Y la mayoría de las tiendas cierran porque nadie hizo esta cuenta antes de empezar.
+Aquí tienes todos los costos de un e-commerce, los que se ven y los que no, y una calculadora para saber cuántos pedidos necesitas al mes.
+## Los costos que se ven
+- **La plataforma**: Shopify, Tiendanube, WooCommerce u otra. Casi todas cobran una mensualidad.
+- **El dominio**: tu tienda.com.
+- **Las apps**: reseñas, correos, facturación, envíos.
+- **El diseño**: plantilla o a medida.
+## Los costos que no se ven
+- **La comisión de cobro**: cada venta con tarjeta paga un porcentaje a la pasarela de pago.
+- **Los envíos** que absorbes para competir.
+- **Las devoluciones.**
+- **La publicidad**: sin ella, nadie llega. Es casi siempre el gasto más grande.
+- **Las fotos y los textos** de cada producto.
+- **El tiempo** de quien contesta, empaca y envía.
+## Un ejemplo con números
+Una tienda de regalos con pedido promedio de 900 pesos:
+!tabla Concepto|Al mes||Plataforma, apps y dominio|$1 100||Publicidad|$6 000||Otros fijos|$3 000||Te queda por pedido (900 − 380 de producto − 4 % de comisión)|$484||Pedidos para no perder|21
+**21 pedidos al mes es menos de uno al día.** Ese es su piso. Todo lo que venda arriba es ganancia.
+## Haz tu cuenta
+!widget tienda-costos
+## Cómo bajar el número de pedidos que necesitas
+- **Sube el pedido promedio**: paquetes, envío gratis desde cierto monto, productos complementarios.
+- **Recupera carritos abandonados** con correos automáticos.
+- **Haz que vuelvan**: una clienta que repite no te cuesta publicidad.
+- **Mide qué anuncio vende**, no cuál tiene más clics.
+> **Sin ventas no hay negocio.** Una tienda bonita sin pedidos es un catálogo caro.
+## Preguntas frecuentes
+### ¿Shopify o Tiendanube?
+Depende de tu país, tus pagos y cuánto quieres crecer. Lo importante es que puedas medir cada venta y conectarla con tu publicidad.
+### ¿Puedo vender solo por Instagram?
+Puedes, pero dependes de una red que no controlas. La tienda te da datos, carritos y clientes que son tuyos.
+### ¿Cuánto invierto en publicidad al empezar?
+Calcúlalo con la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html): parte de lo que te deja cada pedido.

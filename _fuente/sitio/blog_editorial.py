@@ -1,0 +1,243 @@
+# Blog con diseño editorial (pedido de Yinet, 28 nov 2026: "como el de David Roche, bien bonito").
+# Se ejecuta después de sitio.py y vuelve a escribir blog.html y cada artículo con:
+# título centrado, "En pocas palabras", índice numerado, barra de lectura, tablas limpias,
+# preguntas frecuentes desplegables, caja final, autora y portada por bloques (1 grande + 2 chicas).
+import re, html as H, json
+
+ED_CSS = '''
+/* ---------- blog editorial ---------- */
+.ed-prog{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#B5532B,#E8A27F);z-index:200;transition:width .1s linear}
+.ed-top{background:#fff;padding:128px 20px 34px;text-align:center}
+.ed-k{display:inline-block;font:600 12px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin:0 0 22px;text-decoration:none}
+.ed-k:hover{color:#B5532B}
+.ap .ed-top h1{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(34px,5.2vw,62px);line-height:1.06;letter-spacing:-0.04em;max-width:18ch;margin:0 auto;color:var(--ink);text-wrap:balance}
+.ap .ed-top .ed-sub{max-width:60ch;margin:22px auto 0 !important;font-size:clamp(17px,1.6vw,19px);line-height:1.55;color:var(--gray);font-style:italic;text-wrap:balance}
+.ed-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:22px 0 0;font:500 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8a817a}
+.ed-meta a{color:var(--ink);text-decoration:none;border-bottom:1px solid #E8A27F}
+.ed-hero{max-width:1120px;margin:0 auto;padding:0 20px}
+.ed-hero figure{margin:0}
+.ed-hero img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:22px}
+.ed-hero figcaption{font-size:12.5px;color:#9a918a;text-align:right;margin-top:8px}
+.ed-art{background:#fff;padding:46px 20px 90px}
+.ed-w{max-width:700px;margin:0 auto;font-size:18.5px;line-height:1.72;color:#2b2b2e}
+.ed-w>p,.ed-w .ed-body p{margin:0 0 20px;text-wrap:pretty}
+.ed-resp{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:22px 0 24px;margin:0 0 36px}
+.ed-resp b{display:block;font:600 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+.ed-resp p{margin:0 !important;font-size:17px;line-height:1.65;color:#4a4a4e}
+.ed-ind{margin:0 0 46px}
+.ed-ind>b{display:block;font:600 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.ed-ind ol{list-style:none;margin:0;padding:0 !important;counter-reset:i !important;display:block !important}
+.ed-ind li{counter-increment:i !important;border-bottom:1px solid var(--rule);padding:0 !important}
+.ed-ind li::before{display:none !important}
+.ed-w .ed-ind a{border:0;font-weight:400;display:flex;gap:16px;align-items:baseline;padding:11px 0;text-decoration:none;color:#2b2b2e !important;font-size:16px;line-height:1.4;transition:color .2s,padding .2s}
+.ed-ind a::before{content:counter(i,decimal-leading-zero);font:500 11.5px "JetBrains Mono",monospace;color:#B5532B;flex:none;width:22px}
+.ed-ind a:hover{color:#B5532B !important;padding-left:6px}
+.ap .ed-w h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(27px,3vw,36px);letter-spacing:-0.03em;line-height:1.15;margin:62px 0 18px;color:var(--ink);text-wrap:balance;scroll-margin-top:96px}
+.ap .ed-w h3{font-family:"Inter Tight",sans-serif;font-size:clamp(20px,2vw,23px);font-weight:600;letter-spacing:-0.02em;line-height:1.3;margin:34px 0 10px;color:var(--ink);text-wrap:balance}
+.ed-w b{color:var(--ink);font-weight:600}
+.ed-w a{color:var(--ink);text-decoration:none;border-bottom:1px solid #E8A27F;font-weight:500}
+.ed-w a:hover{color:#B5532B}
+.ed-w ul,.ed-w ol{margin:0 0 24px;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.ed-w li{position:relative;padding-left:28px;max-width:none;text-wrap:pretty}
+.ed-w ul li::before{content:"";position:absolute;left:4px;top:.68em;width:8px;height:8px;border-radius:50%;background:#B5532B}
+.ed-w ol{counter-reset:n}
+.ed-w ol li{counter-increment:n}
+.ed-w ol li::before{content:counter(n);position:absolute;left:0;top:.18em;width:21px;height:21px;border-radius:50%;border:1px solid var(--ink);color:var(--ink);font:600 11.5px/19px "Inter Tight",sans-serif;text-align:center;box-sizing:border-box}
+.ed-w blockquote{margin:40px 0;padding:6px 0 6px 26px;border-left:3px solid #B5532B;font-family:"Inter Tight",sans-serif;font-size:clamp(22px,2.4vw,27px);line-height:1.35;letter-spacing:-0.02em;color:var(--ink);text-wrap:balance}
+.ed-w blockquote b{font-weight:600}
+.ed-w .a-tab{border:0;border-radius:0;margin:26px 0 34px}
+.ed-w .a-tab table{font-size:15.5px}
+.ed-w .a-tab th{background:none;border-bottom:1px solid var(--ink);font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px 12px 0}
+.ed-w .a-tab td{padding:14px 14px 14px 0;border-top:0;border-bottom:1px solid var(--rule)}
+.ed-w .a-tab td:last-child{white-space:normal}
+.ed-w .a-tab tr{transition:background .2s}
+.ed-w .a-tab tbody tr:hover{background:#FBF2EC}
+.ed-w .a-num{gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:30px 0 34px}
+.ed-w .a-num div{animation:none !important;opacity:1 !important;border:0;border-radius:0;padding:20px 18px 20px 0;background:none}
+.ed-w .a-num div+div{border-left:1px solid var(--rule);padding-left:18px}
+.ed-w .a-num b{font-weight:500;color:#B5532B;font-size:clamp(30px,3.4vw,40px)}
+.ed-caso{margin:36px 0;padding:28px 28px 26px;border-radius:22px;background:#14110F;color:#E9E4DF;position:relative;overflow:hidden}
+.ed-caso::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,#B5532B55,transparent 70%)}
+.ed-caso small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#E8A27F;margin-bottom:12px}
+.ap .ed-caso h3{color:#fff;margin:0 0 10px}
+.ed-caso p{color:rgba(233,228,223,.82) !important;font-size:16.5px;line-height:1.6;margin:0 0 12px !important}
+.ed-caso ul{margin:6px 0 4px}
+.ed-caso li{font-size:16px;color:rgba(233,228,223,.9)}
+.ed-caso li::before{background:#E8A27F !important}
+.ed-caso b{color:#fff !important}
+.ed-caso a{color:#E8A27F !important;border-color:#E8A27F55 !important}
+.ed-faq{margin:64px 0 0}
+.ed-faq details{border-bottom:1px solid var(--rule)}
+.ed-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 2px;font:500 17.5px/1.4 "Inter",sans-serif;color:var(--ink)}
+.ed-faq summary::-webkit-details-marker{display:none}
+.ed-faq summary i{flex:none;font-style:normal;font-size:22px;color:#B5532B;transition:rotate .3s}
+.ed-faq details[open] summary i{rotate:45deg}
+.ed-faq details>div{padding:0 2px 20px;font-size:16.5px;line-height:1.65;color:#4a4a4e}
+.ed-faq details>div p{margin:0 0 10px !important}
+.ed-pilar{margin:56px 0 0;padding:30px;border:1px solid #EED9CC;border-radius:24px;background:#FCF8F5}
+.ed-pilar small{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin-bottom:10px}
+.ed-pilar p{font-size:16.5px !important;line-height:1.6;margin:0 0 18px !important;color:#3a3a3e}
+.ed-pilar .btn{font-size:15px}
+.ed-pilar .lnk{margin-left:14px;font-size:15px}
+.ed-autor{display:flex;gap:20px;align-items:center;margin:40px 0 0;padding:24px 0 0;border-top:1px solid var(--rule)}
+.ed-autor img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+.ed-autor p{margin:0 !important;font-size:15px !important;line-height:1.55;color:var(--gray)}
+.ed-autor b{display:block;font-size:16px;color:var(--ink)}
+.ed-rel{background:#FCF8F5;padding:80px 20px}
+.ed-rel-w{max-width:1120px;margin:0 auto}
+.ap .ed-rel h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(30px,3.6vw,46px);letter-spacing:-0.035em;margin:0 0 30px}
+/* portada del blog */
+.eb-top{background:#fff;padding:128px 20px 30px;text-align:center}
+.ap .eb-top h1{font-family:"Inter Tight",sans-serif;font-weight:400;font-size:clamp(40px,6vw,78px);letter-spacing:-0.045em;line-height:1.02;margin:0}
+.eb-top h1 em{font-style:italic;font-weight:500;color:#B5532B}
+.eb-top p{max-width:56ch;margin:20px auto 0;font-size:17.5px;line-height:1.6;color:var(--gray);font-style:italic}
+.eb-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:980px;margin:30px auto 0;padding:0 20px}
+.eb-chips button{font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);background:#fff;border-radius:999px;padding:12px 18px;cursor:pointer;color:var(--ink);transition:background .25s,color .25s,border-color .25s}
+.eb-chips button sup{font-size:9.5px;margin-left:3px;color:#B5532B}
+.eb-chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.eb-chips button[aria-pressed=true] sup{color:#E8A27F}
+.eb{max-width:1160px;margin:0 auto;padding:40px 20px 90px}
+.eb-dest{display:grid;grid-template-columns:1.25fr 1fr;gap:42px;align-items:center;text-decoration:none;color:inherit;padding:0 0 46px;border-bottom:1px solid var(--ink);margin-bottom:46px}
+.eb-f{overflow:hidden;border-radius:20px;background:#F4E6DD;aspect-ratio:3/2}
+.eb-f img{width:100%;height:100%;object-fit:cover;display:block;transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+a:hover .eb-f img{scale:1.035}
+.eb-k{display:block;font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8C4A2F;margin:0 0 12px}
+.ap .eb-dest h2{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(30px,3.6vw,46px);letter-spacing:-0.035em;line-height:1.08;margin:0 0 16px;text-wrap:balance}
+.eb-dest p{font-size:17px;line-height:1.6;color:var(--gray);margin:0 0 18px}
+.eb-ir{font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.eb-ir i{font-style:normal;display:inline-block;transition:translate .3s}
+a:hover .eb-ir i{translate:5px 0}
+.eb-blq{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;padding:0 0 46px;margin:0 0 46px;border-bottom:1px solid var(--rule)}
+.eb-blq.der{grid-template-columns:1fr 1.35fr}
+.eb-blq.der .eb-may{order:2}
+.eb-may,.eb-men{text-decoration:none;color:inherit;display:block}
+.ap .eb-may h3{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);letter-spacing:-0.03em;line-height:1.15;margin:18px 0 10px;text-wrap:balance}
+.eb-may p{font-size:16px;line-height:1.55;color:var(--gray);margin:0 0 14px}
+.eb-mens{display:flex;flex-direction:column;gap:26px}
+.eb-men{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
+.eb-men .eb-f{border-radius:14px}
+.ap .eb-men h3{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:19px;letter-spacing:-0.02em;line-height:1.25;margin:0 0 8px;text-wrap:balance}
+.eb-men p{font-size:14.5px;line-height:1.5;color:var(--gray);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.eb-men .eb-k{margin-bottom:6px;font-size:10.5px}
+.eb-lista{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
+.eb-lista .eb-may h3{font-size:21px}
+.eb.filtrado .eb-dest,.eb.filtrado .eb-blq{display:none}
+.eb.filtrado .eb-lista{display:grid}
+@media (max-width:860px){
+.eb-dest,.eb-blq,.eb-blq.der{grid-template-columns:minmax(0,1fr);gap:22px}
+.eb-blq.der .eb-may{order:0}
+.eb-lista{grid-template-columns:minmax(0,1fr)}
+.eb-men{grid-template-columns:110px 1fr}
+.ed-top,.eb-top{padding-top:108px}
+.ed-w{font-size:17.5px}
+.ed-caso,.ed-pilar{padding:22px 20px}
+.ed-w .a-num div+div{border-left:0;border-top:1px solid var(--rule);padding-left:0}
+}
+'''
+
+ED_JS = '''<script>(function(){var b=document.querySelector(".ed-prog"),a=document.querySelector(".ed-art");if(b&&a)addEventListener("scroll",function(){var r=a.getBoundingClientRect(),h=r.height-innerHeight;b.style.width=Math.max(0,Math.min(100,-r.top/h*100))+"%"},{passive:true})})();</script>'''
+
+def _slug_h(t):
+    t = re.sub(r'<[^>]+>', '', t).lower()
+    for a, b in (('á', 'a'), ('é', 'e'), ('í', 'i'), ('ó', 'o'), ('ú', 'u'), ('ñ', 'n'), ('ü', 'u')): t = t.replace(a, b)
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:60]
+
+def _caso(bloque):
+    # !caso Etiqueta|Título  + líneas siguientes hasta "!fin"
+    cab, cuerpo = bloque.split('\n', 1)
+    et, ti = (cab.split('|') + [''])[:2]
+    return f'<div class="ed-caso"><small>{et}</small><h3>{inl(ti)}</h3>{md(cuerpo)}</div>'
+
+def md_ed(body):
+    # casos prácticos (bloques)
+    partes = re.split(r'^!caso (.*?)\n(.*?)^!fin\s*$', body, flags=re.S | re.M)
+    out = []
+    for i, p in enumerate(partes):
+        if i % 3 == 0: out.append(md(p) if p.strip() else '')
+        elif i % 3 == 1: cab = p
+        else: out.append(_caso(cab + '\n' + p))
+    h = '\n'.join(out)
+    idx = []
+    def _h2(m):
+        t = m.group(1); s = _slug_h(t)
+        idx.append((s, t)); return f'<h2 id="{s}">{t}</h2>'
+    h = re.sub(r'<h2>(.*?)</h2>', _h2, h)
+    return h, idx
+
+def faq_de(body):
+    if '\n## Preguntas frecuentes' not in '\n' + body: return body, []
+    k = ('\n' + body).index('\n## Preguntas frecuentes')
+    pre, faq = body[:max(0, k - 1)], ('\n' + body)[k:]
+    qs = re.findall(r'^### (.+?)\n(.*?)(?=^### |\Z)', faq, flags=re.S | re.M)
+    return pre, [(q.strip(), a.strip()) for q, a in qs]
+
+AUTORA = '''<div class="ed-autor"><img src="img/yinet-retrato.jpg" alt="Yinet Jiménez, consultora en ventas y marketing" width="76" height="76" decoding="async"><p><b>Yinet Jiménez</b>Consultora integral en ventas y CEO de Scala Consultorías. Ordeno publicidad, ventas y números de negocios en México, Estados Unidos, Canadá, España y Uruguay. <a href="quien-es-yinet-jimenez.html">Conóceme</a></p></div>'''
+
+def articulo_ed(a):
+    c0 = CAT_SLUG[cats(a)[-1]]
+    href, nom = SERV_REL['meta-ads' if 'Meta Ads' in cats(a) else c0]
+    rel = [b for b in arts if b is not a and set(cats(b)) & set(cats(a))][:3]
+    rel += [b for b in arts if b is not a and b not in rel][:3 - len(rel)]
+    pre, faqs = faq_de(a['body'])
+    cuerpo_h, idx = md_ed(pre)
+    f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
+    top_h = (f'<div class="ed-prog" aria-hidden="true"></div><header class="ed-top"><a class="ed-k" href="blog.html?cat={c0}">{" · ".join(cats(a))}</a>'
+             f'<h1>{a["TITULO"]}</h1><p class="ed-sub">{a["DESC"]}</p>'
+             f'<p class="ed-meta"><span>Por <a href="quien-es-yinet-jimenez.html">Yinet Jiménez</a></span><span>{a["FECHA"]}</span><span>{a["min"]} min de lectura</span></p></header>'
+             f'<div class="ed-hero"><figure><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" fetchpriority="high"></figure></div>')
+    resp = f'<div class="ed-resp"><b>En pocas palabras</b><p>{inl(a["RESP"])}</p></div>' if a.get('RESP') else ''
+    ind = ''
+    if len(idx) >= 3:
+        ind = '<nav class="ed-ind" aria-label="Índice"><b>Índice</b><ol>' + ''.join(f'<li><a href="#{s}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for s, t in idx) + '</ol></nav>'
+    faq_h = ''
+    if faqs:
+        faq_h = '<section class="ed-faq" id="preguntas-frecuentes"><h2>Preguntas frecuentes</h2>' + ''.join(
+            f'<details><summary>{q}<i aria-hidden="true">+</i></summary><div>{md(r)}</div></details>' for q, r in faqs) + '</section>'
+    pilar = (f'<aside class="ed-pilar"><small>¿Lo vemos en tu negocio?</small><p>Te digo qué haría yo con tus números, tu ciudad y tu presupuesto. '
+             f'Sin compromiso y con respuesta en 48 horas.</p><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a><a class="lnk" href="{href}">Ver {nom}</a></aside>')
+    cuerpo = top_h + f'<article class="ed-art"><div class="ed-w">{resp}{ind}<div class="ed-body">{cuerpo_h}</div>{faq_h}{pilar}{AUTORA}</div></article>'
+    cuerpo += f'<section class="ed-rel"><div class="ed-rel-w"><h2>Sigue leyendo</h2><div class="cards">{"".join(card(b) for b in rel)}</div></div></section>'
+    t = pagina2(a['slug'], a['TITULO'] + ' | Yinet Jiménez', a['DESC'], cuerpo, 'blog.html')
+    t = t.replace('</style>', ED_CSS + '</style>', 1)
+    extra = ED_JS
+    if 'data-hz=' in t: extra += HZ_JS
+    if 'class="wg' in t: t = t.replace('</style>', WG_CSS + '</style>', 1); extra += WG_JS
+    if faqs:
+        fq = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'<[^>]+>', '', md(r))}} for q, r in faqs]}
+        extra += '<script type="application/ld+json">' + json.dumps(fq, ensure_ascii=False) + '</script>'
+    open(OUT + a['slug'] + '.html', 'w').write(t.replace('</body>', extra + '</body>'))
+
+for a in arts: articulo_ed(a)
+
+# ---------------- portada del blog ----------------
+def _img(a, lazy=True):
+    f, alt = FOTO_ART[a['slug']]; w, h = _DIM[a['slug']]
+    ld = ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"'
+    return f'<div class="eb-f"><img src="img/{f}" alt="{alt}" width="{w}" height="{h}"{ld}></div>'
+def _dc(a): return ' '.join(CAT_SLUG[c] for c in cats(a))
+def _k(a): return f'<span class="eb-k">{cats(a)[0]}</span>'
+def eb_may(a, lazy=True):
+    return f'<a class="eb-may" href="{a["slug"]}.html" data-cat="{_dc(a)}">{_img(a, lazy)}<h3>{a["TITULO"]}</h3><p>{a["DESC"]}</p><span class="eb-ir">Leer la guía <i>→</i></span></a>'
+def eb_men(a):
+    return f'<a class="eb-men" href="{a["slug"]}.html">{_img(a)}<div>{_k(a)}<h3>{a["TITULO"]}</h3><p>{a["DESC"]}</p></div></a>'
+
+from collections import Counter
+cnt = Counter(c for a in arts for c in cats(a))
+chips = f'<button type="button" aria-pressed="true" data-f="">Todo<sup>{len(arts)}</sup></button>' + ''.join(
+    f'<button type="button" aria-pressed="false" data-f="{s}">{c}<sup>{cnt[c]}</sup></button>' for c, s in CAT_SLUG.items() if cnt[c])
+d = arts[0]
+eb = (f'<header class="eb-top"><h1>El blog de <em>Yinet Jiménez.</em></h1><p>Precios, publicidad, ventas, números e IA aplicada a negocios, con calculadoras '
+      f'y casos reales. Para escuelas, clínicas, inmobiliarias, despachos, tiendas online, turismo y eventos.</p></header>'
+      f'<div class="eb-chips" role="group" aria-label="Filtrar por tema">{chips}</div><div class="eb" id="eb">'
+      f'<a class="eb-dest" href="{d["slug"]}.html">{_img(d, False)}<div>{_k(d)}<h2>{d["TITULO"]}</h2><p>{d["DESC"]}</p><span class="eb-ir">Leer la guía <i>→</i></span></div></a>')
+resto = arts[1:]
+for i in range(0, len(resto), 3):
+    _gr = resto[i:i + 3]
+    eb += f'<section class="eb-blq{" der" if (i // 3) % 2 else ""}">{eb_may(_gr[0])}<div class="eb-mens">{"".join(eb_men(x) for x in _gr[1:])}</div></section>'
+eb += '<div class="eb-lista">' + ''.join(eb_may(a) for a in arts) + '</div></div>'
+EB_JS = '''<script>(function(){var q=new URLSearchParams(location.search).get('cat')||'';var bs=document.querySelectorAll('.eb-chips button'),w=document.getElementById('eb'),cs=w.querySelectorAll('.eb-lista .eb-may');
+function f(v){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===v)});w.classList.toggle('filtrado',!!v);cs.forEach(function(c){c.style.display=!v||c.dataset.cat.split(' ').indexOf(v)>-1?'':'none'})}
+bs.forEach(function(b){b.onclick=function(){f(b.dataset.f);history.replaceState(null,'',b.dataset.f?'?cat='+b.dataset.f:location.pathname)}});f(q)})();</script>'''
+t = pagina2('blog', 'Blog de ventas, marketing e IA para negocios | Yinet Jiménez', 'Calculadoras, guías y casos reales de publicidad, ventas, administración e IA aplicada a negocios. El blog de Yinet Jiménez.', eb, 'blog.html')
+open(OUT + 'blog.html', 'w').write(t.replace('</style>', ED_CSS + '</style>', 1).replace('</body>', EB_JS + '</body>'))
+print('blog editorial ok', len(arts))

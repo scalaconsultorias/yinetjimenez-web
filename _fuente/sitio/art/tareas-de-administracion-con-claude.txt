@@ -1,0 +1,44 @@
+TITULO: 10 tareas de administración que Claude te ahorra cada semana
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Diez tareas administrativas que puedes pasarle a Claude desde hoy: cobros, conciliaciones, reportes, gastos y procesos, con instrucciones listas para copiar.
+RESP: Claude puede preparar recordatorios de cobro, ordenar gastos, conciliar pagos contra facturas, resumir estados de cuenta, armar reportes para socios y escribir procesos. Tú revisas y apruebas. En un negocio pequeño, eso suele liberar varias horas a la semana de la persona que lleva la administración.
+ALT: Documentos administrativos y una pluma sobre un escritorio claro
+---
+La administración no se ve, pero se come el día. **Cada hora que alguien pasa copiando datos de un lado a otro es una hora que no pasa cobrando.**
+Estas son las diez tareas que más le paso a Claude en los negocios que acompaño. Todas se revisan antes de enviarse.
+## Las 10 tareas
+1. **Recordatorios de cobro** con el tono justo: amable la primera vez, firme la tercera.
+1. **Ordenar gastos** de un estado de cuenta por categoría.
+1. **Conciliar pagos** contra la lista de facturas emitidas.
+1. **Resumir un estado de cuenta** en cinco líneas para el dueño.
+1. **Reporte mensual para socios** con ventas, gastos y pendientes.
+1. **Escribir un proceso** a partir de lo que cuenta la persona que lo hace.
+1. **Revisar fórmulas** de una hoja de cálculo que da resultados raros.
+1. **Comparar cotizaciones** de proveedores en una tabla.
+1. **Preparar la agenda** de la semana con entregas y vencimientos.
+1. **Contestar correos** de proveedores con datos de tu sistema.
+!prompts Copia, pega y cambia lo que está entre corchetes|Cobro amable::Escribe un mensaje de recordatorio de pago para [cliente] por [monto] con vencimiento el [fecha]. Es el primer aviso: tono amable, breve, con los datos para pagar [datos] y sin sonar a amenaza.;;Gastos por categoría::Te paso mi estado de cuenta [pega o sube]. Ordena cada gasto en estas categorías: nómina, renta, publicidad, proveedores, impuestos, otros. Dame el total por categoría y marca los cargos que no reconozcas.;;Conciliación::Aquí están los pagos recibidos [pega] y las facturas emitidas [pega]. Dime qué facturas están pagadas, cuáles están pendientes y qué pagos no coinciden con ninguna factura.;;Proceso escrito::Te voy a contar cómo hacemos [proceso]. Conviértelo en pasos numerados, con quién hace cada paso, qué herramienta usa y qué revisar al final. Pregúntame lo que no quede claro.
+!caso Caso práctico · Eventia|Los anticipos que ya no se gastan por error
+En un negocio de eventos, el anticipo de una boda de junio llega en enero. Si entra a la misma cuenta que todo, **se gasta antes de tiempo**. En Eventia, el sistema que armamos con David Roche Photography, lo resolvimos así:
+- **Cuentas congeladas:** cada anticipo queda apartado hasta la fecha del evento y no cuenta como dinero disponible.
+- **Flujo de caja real:** el tablero muestra lo que se puede gastar hoy, no lo que entró en el banco.
+- **Suscripciones y gastos fijos** registrados con su fecha de cobro, para que nada sorprenda.
+- **Fórmulas revisadas con IA:** Claude ayudó a escribir y probar cada cálculo, y a explicarlo en lenguaje simple.
+David dejó de preguntarse “¿cuánto tengo?”. El tablero se lo dice.
+!fin
+## Reglas para que salga bien
+- **Datos limpios primero.** Si tu estado de cuenta llega en foto borrosa, el resultado será borroso.
+- **Una persona revisa** todo lo que sale a un cliente o a hacienda.
+- **Guarda las instrucciones** que funcionan en un Proyecto de Claude. Te explico cómo en [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
+- **No subas contraseñas** ni datos bancarios completos.
+## Ejemplo: una escuela con 300 alumnos
+Si la administradora de una escuela pasa los lunes revisando quién pagó la colegiatura, puede exportar los pagos del banco y la lista de alumnos y pedirle a Claude la conciliación. Ella **revisa los casos dudosos** y manda los recordatorios con el texto que Claude preparó para cada nivel de atraso.
+> Los números ordenados **no son contabilidad: son control**.
+## Preguntas frecuentes
+### ¿Claude puede hacer mi contabilidad?
+No sustituye a tu contador. Ordena, resume y prepara; el contador valida y declara.
+### ¿Puede leer mis facturas en PDF?
+Sí, puedes subir PDF e imágenes. Revisa siempre los montos, sobre todo si el archivo está escaneado.
+### ¿Y si mi información está en Excel?
+Sube el archivo o pega la tabla. Para algo que se repite cada mes, conviene un sistema como Eventia en Google Sheets.

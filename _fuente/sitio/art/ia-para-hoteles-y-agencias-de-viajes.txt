@@ -1,0 +1,39 @@
+TITULO: IA para hoteles y agencias de viajes: responder, cotizar y vender más
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Usos prácticos de la inteligencia artificial en hoteles, hostales y agencias de viajes: cotizaciones, itinerarios, respuestas en varios idiomas y reseñas.
+RESP: En turismo, la IA ayuda a cotizar más rápido, armar itinerarios día por día, responder en varios idiomas, escribir las descripciones de habitaciones y paquetes, y contestar reseñas. El equipo gana tiempo para lo que más vende: atender bien y dar seguimiento a quien está por reservar.
+ALT: Recepción de hotel moderna con sillones y paredes de madera
+---
+En turismo, **gana quien responde primero con una propuesta clara**. El viajero cotiza con tres opciones a la vez y se queda con la que le hizo fácil decidir.
+## Usos que se notan desde el primer día
+- **Cotizaciones** con todo incluido, en una sola página.
+- **Itinerarios día por día** con horarios, traslados y recomendaciones.
+- **Respuestas en inglés** y otros idiomas, con el tono de tu marca.
+- **Descripciones** de habitaciones, tours y paquetes.
+- **Respuestas a reseñas** en Google, Booking o Tripadvisor.
+- **Seguimiento** a quien cotizó y no reservó.
+!prompts Instrucciones para hoteles y agencias|Itinerario::Arma un itinerario de [días] días en [destino] para [tipo de viajero]. Por día: mañana, tarde y noche, con traslados y tiempos. Usa solo estos servicios incluidos [pega lista]. Al final, lo que no incluye.;;Cotización clara::Con estos datos [vuelo, hotel, traslados, tours y precios], escribe una cotización de una página: resumen, qué incluye, qué no, formas de pago y fecha límite para reservar.;;Respuesta en inglés::Translate and adapt this reply for an American guest asking about [tema]. Keep it warm, short and clear, with our check-in policy: [pega].;;Reseña negativa::Un huésped dejó esta reseña [pega]. Escribe una respuesta pública que agradezca, reconozca lo que falló sin culpar a nadie y diga qué cambiamos. Máximo 80 palabras.
+!caso Ejemplo práctico|De cotizar en dos días a hacerlo en horas
+Piensa en una agencia de viajes de León que arma cada cotización a mano, copiando de varios proveedores, y tarda hasta dos días en responder. Con una instrucción guardada:
+- **La asesora pega** los datos de vuelo, hotel y traslados.
+- **La IA arma** la cotización con el formato de la agencia y el itinerario día por día.
+- **La asesora revisa** precios y condiciones antes de enviarla.
+- **El CRM agenda** el seguimiento a los 2 días si el cliente no responde.
+La respuesta pasa de días a horas, con la misma revisión de siempre.
+!fin
+## Ejemplo: un hotel boutique en San Miguel de Allende
+Recibe preguntas en inglés de noche. Con respuestas preparadas y aprobadas por la gerencia, el equipo nocturno contesta **en minutos y en el idioma del huésped**: horarios, estacionamiento, mascotas y cómo llegar.
+## Lo que siempre se revisa
+- **Precios, fechas y disponibilidad:** la IA no los conoce; los pones tú.
+- **Políticas de cancelación** copiadas de la fuente, no resumidas de memoria.
+- **Requisitos de viaje** (pasaportes, visas): verificar siempre en el sitio oficial.
+Para el anuncio de tus paquetes, revisa [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html).
+> En turismo, **la propuesta que llega primero es la que se lee completa**.
+## Preguntas frecuentes
+### ¿La IA puede buscar vuelos y hoteles?
+Algunas herramientas navegan la web, pero los precios cambian cada hora. Usa tus sistemas de reservación y deja a la IA el armado de la propuesta.
+### ¿Sirve para un hostal pequeño?
+Sí. Con respuestas en varios idiomas y respuestas a reseñas, un hostal pequeño atiende como uno grande.
+### ¿Puede responder reseñas sola?
+Mejor que prepare la respuesta y alguien la apruebe, sobre todo las negativas.

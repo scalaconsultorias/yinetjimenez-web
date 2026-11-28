@@ -1,0 +1,20 @@
+<div class="wg" data-calc><p class="wg-t">Simulador de embudo</p><h3>¿Cuántos contactos necesitas para tu meta?</h3><p>Cambia los números por los de tu negocio. El resultado se mueve solo.</p>
+<div class="wg-in">
+<label>Ventas que quieres al mes<input type="number" data-k="meta" value="20" min="1"></label>
+<label>Precio promedio de una venta<small>en pesos</small><input type="number" data-k="ticket" value="3500" min="0"></label>
+<label>De cada 100 contactos, ¿cuántos responden y conversan?<input type="number" data-k="pc" value="60" min="1" max="100"></label>
+<label>De cada 100 que conversan, ¿cuántos agendan o piden cotización?<input type="number" data-k="pa" value="40" min="1" max="100"></label>
+<label>De cada 100 que agendan, ¿cuántos compran?<input type="number" data-k="pv" value="35" min="1" max="100"></label>
+</div>
+<div class="wg-bar">
+<div><i data-w data-f="100"></i><em><span data-f="meta/(pc/100)/(pa/100)/(pv/100)"></span> contactos</em></div>
+<div><i data-w data-f="pc"></i><em><span data-f="meta/(pa/100)/(pv/100)"></span> conversaciones</em></div>
+<div><i data-w data-f="pc*pa/100"></i><em><span data-f="meta/(pv/100)"></span> citas o cotizaciones</em></div>
+<div><i data-w data-f="pc*pa*pv/10000"></i><em><span data-f="meta"></span> ventas</em></div>
+</div>
+<div class="wg-out">
+<div class="hi"><b data-f="meta/(pc/100)/(pa/100)/(pv/100)"></b><span>contactos nuevos al mes</span></div>
+<div><b data-f="meta/(pc/100)/(pa/100)/(pv/100)/30" data-fmt="dec"></b><span>contactos por día</span></div>
+<div><b data-f="meta*ticket" data-fmt="din"></b><span>facturación del mes</span></div>
+<div><b data-f="pc*pa*pv/10000" data-fmt="pct"></b><span>de los contactos terminan comprando</span></div>
+</div></div>

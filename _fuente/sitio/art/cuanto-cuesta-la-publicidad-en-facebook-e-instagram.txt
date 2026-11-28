@@ -1,0 +1,38 @@
+TITULO: Cuánto cuesta anunciarse en Facebook e Instagram
+CATEGORIA: Meta Ads
+FECHA: 28 de noviembre de 2026
+DESC: Cuánto cuesta la publicidad en Facebook e Instagram, cómo cobra Meta y cómo calcular tu presupuesto según los clientes que quieres conseguir.
+RESP: La publicidad en Facebook e Instagram no tiene precio fijo: funciona por subasta y tú eliges el presupuesto. Para calcularlo, divide los clientes que quieres entre el porcentaje de mensajes que compran y multiplícalo por lo que te cuesta cada mensaje.
+ALT: Logotipo de Instagram en 3D sobre fondo azul oscuro
+---
+“¿Cuánto cuesta anunciarse en Facebook?” La respuesta honesta es: **lo que tú decidas. El problema es que casi todos deciden al revés.**
+Ponen 500 pesos, esperan a ver qué pasa y, cuando no pasa nada, dicen que Facebook no funciona. Aquí te explico cómo cobra Meta y cómo sacar un presupuesto que sí tenga sentido.
+## Cómo cobra Meta
+Meta (Facebook e Instagram) **no tiene precio fijo**. Funciona por subasta: tú pones un presupuesto diario o total y Meta lo gasta mostrando tu anuncio.
+Lo que pagas depende de:
+- **A quién le hablas**: una audiencia pequeña y muy buscada cuesta más.
+- **Qué le pides**: un mensaje cuesta más que una vista; una compra, más que un mensaje.
+- **La temporada**: en noviembre y diciembre todos anuncian y el costo sube.
+- **Tu anuncio**: uno que la gente mira y responde te sale más barato.
+## Los tres números que importan
+!cifras 1|Costo por mensaje o contacto|2|Cuántos de esos mensajes compran|3|Lo que te deja cada cliente
+Con esos tres números sabes cuánto invertir. No con lo que gastó tu vecino.
+## Un ejemplo con números
+Una clínica de estética quiere 15 pacientes nuevos al mes. Cada mensaje le cuesta 45 pesos y de cada 100 mensajes, 8 terminan en tratamiento:
+!tabla Cálculo|Resultado||Mensajes que necesita (15 ÷ 8 %)|188||Presupuesto al mes (188 × $45)|$8 460||Presupuesto por día|$278||Costo por paciente nuevo|$563
+Si cada paciente le deja más de 563 pesos, la campaña es rentable. Si le deja menos, tiene que subir su tasa de cierre antes de subir el presupuesto.
+## Calcula tu presupuesto
+!widget presupuesto-meta
+## Errores que encarecen tu publicidad
+- **Boostear publicaciones** sin objetivo. Promocionar no es lo mismo que una campaña.
+- **Cambiar todo cada dos días.** Meta necesita unos días para aprender.
+- **No contestar rápido.** Pagas por el mensaje y lo dejas enfriar.
+- **Anunciar a todo México** cuando tus clientes están en una ciudad.
+> **Sin ventas no hay negocio.** La publicidad se mide en clientes, no en likes.
+## Preguntas frecuentes
+### ¿Cuánto es lo mínimo para empezar?
+Meta te deja empezar con muy poco, pero con muy poco no aprendes nada. Calcula el presupuesto desde tu meta de clientes.
+### ¿Es más barato Instagram que Facebook?
+Depende de tu público. Lo mejor es dejar que la campaña use las dos y mirar dónde salen los clientes.
+### ¿Cómo pago la publicidad desde el celular?
+Te lo explico paso a paso en [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html).

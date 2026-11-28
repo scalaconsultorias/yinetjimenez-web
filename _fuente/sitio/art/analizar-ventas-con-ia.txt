@@ -1,0 +1,41 @@
+TITULO: Cómo analizar tus ventas con IA sin ser experto en datos
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Guía práctica para analizar tus ventas con Claude: qué datos exportar, qué preguntas hacerle y cómo convertir la respuesta en decisiones para tu negocio.
+RESP: Exporta tus ventas a una hoja con fecha, cliente, producto, monto y origen. Súbela a Claude y hazle preguntas concretas: qué creció, qué cayó, qué canal trae los mejores clientes y en qué mes se vende menos. La IA te da hipótesis; tú decides qué probar.
+ALT: Computadora portátil con un tablero de ventas y gráficas en pantalla
+---
+Tienes los datos. Están en tu sistema, en tu banco y en tu CRM. Lo que falta es **tiempo para mirarlos**. Ahí la IA hace su mejor trabajo.
+## Paso 1: exporta una tabla limpia
+Necesitas, como mínimo, estas columnas:
+!tabla Columna|Ejemplo||Fecha|14/10/2026||Cliente o número|C-0231||Producto o servicio|Limpieza dental||Monto|$850||Origen|Google, Instagram, recomendación||Vendedor|Ana
+Una fila por venta. Sin celdas combinadas ni totales en medio. **Si el origen no está, ese es tu primer problema**, y vale más resolverlo que cualquier análisis.
+## Paso 2: hazle las preguntas correctas
+!prompts Preguntas que convierten datos en decisiones|Lo que crece y lo que cae::Te paso mis ventas de los últimos 12 meses [sube el archivo]. Dime qué producto creció más, cuál cayó, y compara este trimestre contra el mismo del año pasado. Usa una tabla.;;El mejor canal::Con la columna de origen, dime qué canal trae más ventas, cuál trae el ticket promedio más alto y cuál trae clientes que vuelven a comprar.;;Los meses flojos::Dime en qué meses vendo menos y qué productos se mantienen en esos meses. Sugiere tres acciones para esos meses, sin bajar precios.;;Clientes dormidos::Haz una lista de clientes que compraron dos o más veces y no han vuelto en 6 meses. Ordénalos por lo que gastaron.
+## Paso 3: de la respuesta a la acción
+Claude te va a dar hallazgos. Tú eliges **uno** y lo pruebas un mes. Ejemplo con una **tienda online de ropa**:
+- **Hallazgo:** las clientas que llegan por Instagram compran menos la primera vez, pero vuelven más.
+- **Decisión:** no medir Instagram solo por la primera venta.
+- **Prueba:** un correo a los 30 días con una recomendación según lo que compraron.
+!caso Caso práctico · Eventia|Un tablero que contesta antes de preguntar
+En Eventia, el sistema de David Roche Photography, el análisis no se hace a mano cada mes. Está armado:
+- **Registro de clientes** con el tipo de evento, el paquete y de dónde llegó cada uno.
+- **Dashboard** que cruza ventas, gastos por evento y entregas pendientes.
+- **Gastos por evento:** cada boda y cada XV años muestran lo que dejaron después de pagar todo.
+- **Claude** ayudó a diseñar los indicadores y a escribir cómo leer cada uno.
+Así David sabe qué tipo de evento le conviene promocionar, con números propios y no con intuición.
+!fin
+## Errores que te dan conclusiones falsas
+- **Pocos datos.** Con 20 ventas no hay tendencia, hay casualidad.
+- **Mezclar devoluciones** con ventas.
+- **Creerle todo.** Si Claude dice que marzo creció 300 %, revisa la tabla: puede ser un error de captura.
+- **Preguntar en general.** “Analiza mis ventas” da respuestas generales. Pregunta lo que vas a decidir.
+Si tu publicidad es parte de la pregunta, cruza los datos con [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+> Los datos no deciden. **Te dicen dónde mirar.**
+## Preguntas frecuentes
+### ¿Qué pasa si mis datos están en varios lados?
+Júntalos en una hoja antes de analizar, aunque sea a mano la primera vez. Si se repite cada mes, conviene un sistema.
+### ¿Claude hace gráficas?
+Sí, puede crear tablas y gráficas a partir de tus datos. Revisa que los ejes y los totales coincidan con tu archivo.
+### ¿Es seguro subir mis ventas?
+Quita nombres y teléfonos de clientes si no los necesitas. Usa un plan de empresa para información sensible.

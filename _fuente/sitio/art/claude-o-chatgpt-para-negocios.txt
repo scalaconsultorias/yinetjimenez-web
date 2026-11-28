@@ -1,0 +1,34 @@
+TITULO: Claude o ChatGPT: cuál conviene para tu negocio
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Comparación práctica de Claude y ChatGPT para negocios: en qué es mejor cada uno, cómo probarlos con una tarea real y cuál elegir según lo que hace tu equipo.
+RESP: Los dos sirven para un negocio. Claude destaca al escribir con buen tono, leer documentos largos y trabajar con el conocimiento de tu empresa en Proyectos. ChatGPT destaca en imágenes y voz. La forma correcta de elegir es darles la misma tarea real y quedarte con el que te pida menos correcciones.
+ALT: Equipo reunido alrededor de una computadora portátil revisando un trabajo
+---
+La pregunta no es cuál es la mejor inteligencia artificial del mundo. **Es cuál le ahorra más correcciones a tu equipo** en las tareas que hace todos los días.
+Uso las dos. Para el trabajo de consultoría, la que abro primero es Claude. Aquí te explico por qué, y cómo decidir tú sin creerle a nadie.
+## La diferencia, en una tabla
+!tabla Si necesitas…|Te conviene||Propuestas, contratos y correos con buen tono|Claude||Leer PDF largos y comparar documentos|Claude||Trabajar con manuales y políticas de tu empresa|Claude (Proyectos)||Crear imágenes para redes|ChatGPT||Hablarle por voz mientras manejas|ChatGPT||Analizar una hoja de cálculo|los dos, prueba con la tuya
+Las dos herramientas cambian cada pocos meses. Lo que hoy hace una, mañana lo hace la otra. Por eso **la prueba con tu caso** vale más que cualquier comparación.
+## Haz tu diagnóstico
+!quiz claude-o-chatgpt
+## Cómo probarlas con una tarea real
+Ejemplo: una **escuela de inglés** quiere responder a los papás que preguntan por precios y horarios.
+1. Junta 5 mensajes reales de papás, sin nombres.
+1. Escribe la misma instrucción en las dos: “Responde estos mensajes con el tono de nuestra escuela, usa esta lista de precios y termina invitando a una clase muestra”.
+1. Pega la lista de precios y el reglamento.
+1. Cuenta **cuántas correcciones** tuviste que hacer en cada respuesta.
+Gana la que te dejó el texto más cerca de poder enviarse. No la que suena más bonita.
+!prompts Tres pruebas que puedes hacer hoy|Propuesta comercial::Actúa como mi asesor comercial. Con estas notas de la reunión [pega notas], escribe una propuesta de una página para [tipo de cliente] con el problema, la solución, los pasos y el siguiente paso. Tono cercano y profesional, sin exagerar.;;Análisis de documento::Lee este contrato [pega o sube el archivo] y dime en una lista: qué me obliga a pagar, cuándo, qué pasa si cancelo y qué cláusulas debería revisar con mi abogado.;;Hoja de cálculo::Te paso las ventas de los últimos 6 meses [sube el archivo]. Dime qué producto creció, cuál cayó, en qué mes se vendió menos y tres hipótesis de por qué.
+## Lo que importa más que la herramienta
+- **El contexto que le das.** Una buena instrucción con una herramienta normal gana a una mala con la mejor.
+- **Que el equipo la use igual.** Instrucciones guardadas y compartidas, no cada quien a su manera.
+- **La privacidad.** Usa planes de empresa para información de clientes. Te explico cómo en [cómo contratar Claude](como-contratar-claude-para-tu-empresa.html).
+> No compres la herramienta de moda. **Compra horas libres para vender.**
+## Preguntas frecuentes
+### ¿Puedo usar las dos?
+Sí. Muchas empresas usan una para textos y análisis y otra para imágenes. Lo importante es que el equipo sepa cuál usar para qué.
+### ¿Cuál escribe mejor en español?
+Las dos escriben bien. En mi experiencia, Claude mantiene mejor el tono de la marca en textos largos. Pruébalo con los tuyos.
+### ¿Cuál es más barata?
+Los planes pagados para una persona cuestan parecido. Revisa la página oficial de cada una, porque los precios cambian.

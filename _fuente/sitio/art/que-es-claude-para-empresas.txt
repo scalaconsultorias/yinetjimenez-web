@@ -1,0 +1,49 @@
+TITULO: Qué es Claude y qué puede hacer por tu empresa
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Qué es Claude, la IA de Anthropic, y qué tareas reales resuelve en una empresa: administración, ventas, atención y análisis, con ejemplos por tipo de negocio.
+RESP: Claude es un asistente de inteligencia artificial creado por Anthropic. En una empresa sirve para escribir, leer documentos largos, analizar hojas de cálculo, preparar propuestas y ordenar procesos. No reemplaza a tu equipo: le quita el trabajo repetido para que dedique sus horas a vender y atender.
+ALT: Máquina de escribir con una hoja que dice Artificial Intelligence
+---
+Todos hablan de inteligencia artificial, pero pocos dueños saben **qué tarea concreta de su negocio puede hacer hoy**. Esa es la única pregunta que importa.
+Claude es la inteligencia artificial de Anthropic. Es mi herramienta favorita, la uso todos los días con mis clientes, y aquí te cuento qué hace bien, qué no y por dónde empezar.
+## Qué es Claude, en simple
+Es un asistente con el que hablas como con una persona. Le escribes, le subes archivos y te responde. La diferencia con un buscador es que **trabaja con tu información**: tu lista de precios, tu contrato, tu reporte de ventas.
+!cifras Escribe|propuestas, correos y guiones|Lee|contratos y PDF largos|Analiza|hojas de cálculo y reportes|Ordena|procesos y manuales
+## Qué puede hacer en una empresa
+!tabla Área|Lo que Claude deja listo para revisar||Administración|resúmenes de facturas, conciliaciones, recordatorios de cobro||Ventas|cotizaciones, respuestas a objeciones, seguimiento||Atención|respuestas a preguntas frecuentes, guiones para el equipo||Marketing|textos de anuncios, publicaciones, calendarios||Dirección|análisis de ventas, escenarios, reportes para socios
+## Ejemplos por tipo de negocio
+- **Escuela de idiomas:** Claude redacta los correos de inscripción y convierte el reglamento en preguntas frecuentes para recepción.
+- **Clínica:** prepara las indicaciones antes y después de cada tratamiento en lenguaje claro para el paciente.
+- **Inmobiliaria:** escribe la ficha de cada propiedad a partir de las notas del asesor y las fotos.
+- **Despacho contable:** resume el estado de cuenta del cliente y arma la lista de documentos que faltan.
+- **Agencia de viajes:** arma itinerarios día por día con los datos de cada proveedor.
+## ¿Cuánto tiempo le regresa a tu equipo?
+!widget ahorro-ia
+!caso Caso práctico · Eventia|Control absoluto de un negocio de eventos
+David Roche Photography vivía en planillas sueltas: cobros en una, agenda en otra, gastos en la libreta. Con David armamos **Eventia**, un sistema en Google Sheets con Apps Script e inteligencia artificial.
+- **16 módulos y 5 sistemas integrados:** clientes, agenda, cobros, gastos, inventario y entregas en un solo lugar.
+- **Cero planillas sueltas:** cada dato se escribe una vez y alimenta todos los reportes.
+- **IA aplicada a la administración:** para escribir las fórmulas, revisar errores y explicar qué dicen los números.
+Hoy David abre una pantalla y sabe cuánto entró, cuánto debe y qué evento le deja más. Eso es control absoluto.
+!fin
+## Lo que Claude no hace
+- **No conoce tu negocio** hasta que le das tu información. Sin contexto, responde en genérico.
+- **No reemplaza el criterio** de un médico, un abogado o un contador. Prepara el borrador; la persona firma.
+- **No es una base de datos.** Tus números viven en tu sistema; Claude los lee y los explica.
+## Por dónde empezar esta semana
+1. Elige **una tarea repetida** que te quite más de 3 horas por semana.
+1. Escribe cómo se hace hoy, paso a paso.
+1. Pídele a Claude que la haga con un ejemplo real y **corrige lo que falle**.
+1. Guarda la instrucción que funcionó para que todo el equipo la use.
+Si quieres aprender a escribirle bien, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+> La IA no vende por ti. **Te devuelve horas para vender.**
+## Preguntas frecuentes
+### ¿Claude es gratis?
+Tiene un plan gratis con límites de uso y planes pagados para personas y equipos. Revisa los precios actuales en la página oficial de Anthropic.
+### ¿Necesito saber programar?
+No. Le escribes en español, como a una persona. Programar solo hace falta para conectarlo con otros sistemas.
+### ¿Es seguro subir información de mi empresa?
+Usa un plan de empresa y revisa la configuración de privacidad. Nunca subas contraseñas ni datos que la ley te pide proteger sin autorización.
+### ¿En qué se diferencia de ChatGPT?
+Los dos son buenos. Te lo explico en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).

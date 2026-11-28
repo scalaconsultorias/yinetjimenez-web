@@ -1,0 +1,45 @@
+TITULO: Cuánto cuesta un CRM y cómo elegir el tuyo
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Qué es un CRM, cuánto cuesta y cómo elegir el adecuado para tu negocio según tu equipo, tus canales y tu volumen de clientes.
+RESP: Un CRM cuesta desde cero (plan gratis u hoja de cálculo) hasta unos 60 dólares por usuario al mes en los que conectan WhatsApp y automatizaciones; los de empresas grandes pasan de 100. A eso se suma la implementación. Lo que más cuesta es no tenerlo y perder contactos que ya pagaste.
+ALT: Equipo de trabajo frente a sus computadoras en una oficina
+---
+Tus ventas viven en tu cabeza, en tu WhatsApp y en tres libretas. **Cada contacto que se pierde ahí es una venta que pagaste y no cobraste.**
+Un CRM es el lugar donde guardas a cada cliente con su historia: de dónde llegó, qué pidió, en qué etapa va y cuándo le toca el próximo paso. Aquí te explico cuánto cuesta y cuál te conviene.
+## Cuánto cuesta un CRM
+Casi todos cobran **por usuario al mes**. Los rangos del mercado:
+!tabla Tipo|Rango aproximado||Hoja de cálculo|gratis||CRM con plan gratis|gratis, con límites||CRM de entrada|de 10 a 30 dólares por usuario al mes||CRM con WhatsApp y automatizaciones|de 15 a 60 dólares por usuario al mes||CRM grande para empresas|100 dólares o más por usuario al mes
+Los precios cambian seguido: revisa siempre la página de cada uno. Y suma la **implementación**: configurar el embudo, conectar los canales y entrenar al equipo.
+## Lo que de verdad cuesta: no tenerlo
+Una inmobiliaria recibe 200 contactos al mes por anuncios. Si pierde el 10 % por no darles seguimiento, son 20 personas que pagó y que se fueron con otra agencia. **Eso cuesta más que cualquier CRM.**
+## ¿Qué tipo de CRM necesitas?
+!widget crm
+!caso Caso práctico · Kommo|Del celular de la recepcionista a un sistema
+Una clínica recibía mensajes por Facebook, Instagram y WhatsApp, y cada recepcionista los contestaba desde su celular. Nadie sabía cuántos llegaban ni cuántos agendaban. Lo pasamos a Kommo:
+- **Todos los canales en una bandeja**, con el historial de cada paciente.
+- **Reparto automático** de los mensajes entre el equipo, para que ninguno se quede sin dueño.
+- **Plantillas y bots** para las preguntas de siempre: precios de valoración, ubicación, horarios.
+- **Reportes de origen**: qué anuncio trajo cada paciente que pagó.
+La pregunta de la dueña dejó de ser “¿quién contestó a esta persona?”. Ahora lo ve en una pantalla.
+!fin
+## Lo que tiene que tener tu CRM
+- **Embudo por etapas** que se vea de un vistazo.
+- **Todos tus canales en un lugar**: WhatsApp, Instagram, Facebook, correo y formularios.
+- **Origen de cada contacto**, para saber qué anuncio trae ventas.
+- **Tareas y recordatorios**, para que nadie se quede sin seguimiento.
+- **Reportes simples**: cuántos entraron, cuántos cerraron, cuánto tardas en responder.
+## Cómo implementarlo sin que el equipo lo abandone
+1. Empieza con **pocas etapas**: nuevo, en conversación, cotizado, ganado, perdido.
+1. Define **una regla**: ningún contacto sin próximo paso.
+1. Revisa el embudo **con el equipo cada lunes**.
+1. Conecta los anuncios **cuando el equipo ya lo use**, no antes.
+Yo trabajo con Kommo para negocios que venden por WhatsApp, porque junta los chats en un embudo y deja ver qué anuncio trajo cada venta.
+> **Sin ventas no hay negocio.** Y sin seguimiento, las ventas se enfrían.
+## Preguntas frecuentes
+### ¿Un CRM sirve si trabajo solo?
+Sí, si te llegan más de 50 contactos al mes o vendes por WhatsApp. Si no, empieza con una hoja de cálculo.
+### ¿CRM para escuelas, clínicas o inmobiliarias es distinto?
+La herramienta es la misma. Cambian las etapas del embudo: visita guiada, valoración, recorrido.
+### ¿Cuánto tarda en notarse?
+El orden se nota en la primera semana. Las ventas, cuando el equipo hace seguimiento todos los días.

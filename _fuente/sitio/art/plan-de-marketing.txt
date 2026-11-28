@@ -1,0 +1,43 @@
+TITULO: Plan de marketing en una sola hoja
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Cómo hacer un plan de marketing simple y útil en una sola hoja, con una plantilla gratis para llenar, imprimir o guardar en PDF.
+RESP: Un plan de marketing útil cabe en una hoja y responde ocho cosas: la meta con fecha, el cliente ideal, la oferta, máximo tres canales, cómo se convierte en venta, el presupuesto, los números que mides cada semana y quién hace qué.
+ALT: Agenda de planeación mensual abierta con marcadores de colores
+---
+Un plan de marketing de 40 páginas que nadie lee **vale menos que una hoja que tu equipo mira cada lunes.**
+No necesitas un documento enorme. Necesitas ocho respuestas claras: qué quieres lograr, a quién le vendes, qué le ofreces, dónde lo encuentras, cómo cierras, cuánto inviertes, qué mides y quién hace qué.
+## Las 8 partes del plan
+### 1. La meta
+Un número con fecha. “Crecer” no es meta. “45 inscripciones nuevas antes del 31 de marzo” sí.
+### 2. El cliente ideal
+Quién es, qué le preocupa y dónde busca. Cuanto más concreto, más barata tu publicidad.
+### 3. La oferta
+Qué vendes y por qué a ti. Si tu oferta es igual a la de tu competencia, compites por precio.
+### 4. Los canales
+Máximo tres. Un negocio local casi siempre empieza por el [Perfil de Empresa de Google](como-publicar-mi-negocio-en-google.html), Google Ads y una red social.
+### 5. El proceso de venta
+Quién contesta, en cuánto tiempo y qué sigue. Aquí se pierden la mayoría de las ventas. Lo explico en [proceso de ventas](proceso-de-ventas.html).
+### 6. El presupuesto
+Calculado desde la meta, no desde lo que sobra. Te ayuda la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+### 7. Los números que mides
+Cuatro o cinco, cada semana: contactos, citas, ventas, costo por venta.
+### 8. Quién hace qué
+Un nombre por tarea. Lo que es de todos no es de nadie.
+## Llena tu plan
+!widget plan-marketing
+## Un ejemplo: inmobiliaria en Querétaro
+- **Meta**: 6 casas vendidas en el trimestre.
+- **Cliente**: familias que se mudan a Querétaro por trabajo.
+- **Oferta**: recorrido virtual y asesoría de crédito sin costo.
+- **Canales**: Google Ads, Meta Ads y portales.
+- **Proceso**: respuesta en 10 minutos, visita en 72 horas, seguimiento semanal.
+- **Números**: contactos, visitas, apartados y costo por visita.
+> **Sin ventas no hay negocio.** Un plan solo sirve si se revisa.
+## Preguntas frecuentes
+### ¿Cada cuánto hago un plan nuevo?
+Cada trimestre. Y lo revisas cada semana.
+### ¿Qué hago si no llego a la meta?
+Mira el embudo. Si faltan contactos, es atracción. Si sobran contactos y faltan ventas, es el proceso.
+### ¿Necesito un plan si soy un negocio pequeño?
+Más que nadie. Con poco presupuesto, cada peso tiene que ir a un lugar que puedas medir.

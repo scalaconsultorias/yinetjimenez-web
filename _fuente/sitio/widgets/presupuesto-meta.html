@@ -1,0 +1,14 @@
+<div class="wg" data-calc><p class="wg-t">Calculadora de presupuesto</p><h3>¿Cuánto invertir en Facebook e Instagram?</h3><p>Parte de los clientes que quieres, no de lo que te sobra. Los números de ejemplo son de un negocio de servicios: cámbialos por los tuyos.</p>
+<div class="wg-in">
+<label>Clientes nuevos que quieres al mes<input type="number" data-k="clientes" value="15" min="1"></label>
+<label>Lo que te deja cada cliente<small>ganancia, no precio</small><input type="number" data-k="ganancia" value="2500" min="0"></label>
+<label>Costo por mensaje o contacto<small>en pesos; míralo en tu administrador de anuncios</small><input type="number" data-k="cpm" value="45" min="1"></label>
+<label>De cada 100 mensajes, ¿cuántos compran?<input type="number" data-k="cierre" value="8" min="1" max="100"></label>
+</div>
+<div class="wg-out">
+<div class="hi"><b data-f="clientes/(cierre/100)*cpm" data-fmt="din"></b><span>presupuesto al mes</span></div>
+<div><b data-f="clientes/(cierre/100)*cpm/30.4" data-fmt="din"></b><span>presupuesto por día</span></div>
+<div><b data-f="clientes/(cierre/100)"></b><span>mensajes que necesitas</span></div>
+<div><b data-f="cpm/(cierre/100)" data-fmt="din"></b><span>te cuesta cada cliente</span></div>
+<div><b data-f="clientes*ganancia-clientes/(cierre/100)*cpm" data-fmt="din"></b><span>ganancia después de la publicidad</span></div>
+</div></div>

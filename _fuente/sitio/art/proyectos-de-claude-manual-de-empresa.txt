@@ -1,0 +1,41 @@
+TITULO: Proyectos de Claude: el manual de tu empresa que sí se usa
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Cómo usar los Proyectos de Claude para guardar el conocimiento de tu empresa (precios, procesos, tono) y que todo el equipo responda igual de bien.
+RESP: Un Proyecto de Claude es un espacio donde guardas instrucciones y archivos de tu empresa: lista de precios, políticas, tono de marca, preguntas frecuentes. Cada conversación dentro del Proyecto los toma en cuenta, así el equipo no repite el contexto y todos responden con la misma información.
+ALT: Escritorio de madera con computadora portátil, café y hojas de notas
+---
+Todo negocio tiene un manual. El problema es que **vive en la cabeza del dueño** o en un PDF que nadie abre. Cuando falta esa persona, el equipo improvisa.
+Los Proyectos de Claude cambian eso: el manual deja de ser un documento y se vuelve **un asistente que responde con tus reglas**.
+## Qué guardar en un Proyecto
+!tabla Archivo|Para qué sirve||Lista de precios y paquetes|que nadie invente precios||Preguntas frecuentes|respuestas iguales para todos||Políticas (cancelación, garantía, pagos)|decir que no con elegancia||Tono de marca y palabras prohibidas|que suene a tu empresa||Ejemplos buenos|propuestas y respuestas que funcionaron
+## Arma tus instrucciones
+Este generador te deja un texto listo para pegar en las instrucciones del Proyecto. Cambia los datos por los de tu negocio.
+!widget instrucciones-proyecto
+## Un Proyecto por tarea, no uno para todo
+- **Ventas:** precios, objeciones, ejemplos de propuestas.
+- **Atención:** políticas, horarios, preguntas frecuentes.
+- **Administración:** proveedores, categorías de gastos, formatos de reportes.
+- **Marketing:** tono, clientes ideales, campañas pasadas.
+Un Proyecto con todo mezclado responde con todo mezclado.
+!caso Ejemplo práctico|Una agencia de viajes con un Proyecto por temporada
+Piensa en una agencia de viajes que arma paquetes distintos para verano, fin de año y Semana Santa. Cada temporada tiene su Proyecto con:
+- **Tarifas y fechas** de cada proveedor, actualizadas.
+- **Políticas de cambio y cancelación** de hoteles y aerolíneas.
+- **Ejemplos de itinerarios** que ya se vendieron bien.
+Cuando entra una asesora nueva, no aprende todo de memoria: consulta el Proyecto y **el líder revisa** antes de enviar la cotización.
+!fin
+## Cómo mantenerlo vivo
+1. **Un responsable** actualiza los archivos cuando cambia un precio o una política.
+1. **Fecha en cada archivo**, para saber qué tan nuevo es.
+1. Cuando una respuesta salga mal, **corrige la instrucción**, no solo la respuesta.
+1. Revisa una vez al mes **qué preguntas se repiten** y agrégalas.
+Para escribir mejores instrucciones, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+> Tu manual sirve **cuando responde, no cuando existe**.
+## Preguntas frecuentes
+### ¿Los Proyectos están en el plan gratis?
+La disponibilidad cambia según el plan. Revisa la página oficial de Anthropic. En los planes de equipo se pueden compartir.
+### ¿Cuántos archivos puedo subir?
+Hay un límite según el plan. Sube lo que de verdad se consulta: mejor diez archivos claros que cien desordenados.
+### ¿El equipo puede cambiar las instrucciones?
+Depende de los permisos. Lo ideal es que una persona las edite y el resto las use.

@@ -1,0 +1,45 @@
+TITULO: Proceso de ventas: los 5 pasos que tu equipo debe seguir
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Cómo armar un proceso de ventas que tu equipo siga todos los días, con los 5 pasos, ejemplos por rubro y una lista para revisar el tuyo.
+RESP: Un proceso de ventas tiene cinco pasos: responder en minutos, entender antes de ofrecer, proponer el siguiente paso con fecha, dar seguimiento y cerrar pidiendo la recomendación. Escrito y medido, deja de depender de quién conteste.
+ALT: Dos personas estrechando la mano al cerrar un acuerdo en una oficina
+---
+Si cada vendedor vende “a su manera”, **no tienes un equipo de ventas. Tienes varias personas con suerte distinta.**
+Un proceso de ventas es la forma en que tu negocio convierte un contacto en un cliente, siempre igual, sin depender de quién conteste. Aquí están los cinco pasos y una lista para revisar el tuyo.
+## Los 5 pasos
+### 1. Responder rápido
+El primer mensaje se contesta en minutos, no en horas. Quien responde primero suele quedarse con la venta.
+### 2. Entender antes de ofrecer
+Tres preguntas antes de dar un precio: qué necesita, para cuándo y qué ha probado. Así ofreces lo correcto.
+### 3. Proponer el siguiente paso
+Cada conversación termina con una cita, una visita, una cotización o una clase muestra. Nunca con “cualquier cosa me avisas”.
+### 4. Dar seguimiento
+La mayoría de las ventas se cierran después del segundo contacto. Define cuándo y cómo: a las 24 horas, a los 3 días, a la semana.
+### 5. Cerrar y pedir la recomendación
+Cuando paga, el proceso no termina. Pide la reseña, pide el referido y agenda la siguiente compra.
+## Ejemplos por rubro
+!tabla Rubro|Siguiente paso que se propone||Escuela|visita guiada o clase muestra||Clínica|valoración con fecha y hora||Inmobiliaria|recorrido de la propiedad||Despacho|llamada de diagnóstico de 20 minutos||Turismo|cotización con fecha de viaje||Eventos|reunión para ver fechas y paquetes
+## Revisa tu proceso
+!lista Tu proceso de ventas|Todos los contactos se contestan en menos de 15 minutos en horario laboral.;Hay un guion con las tres preguntas antes de dar precio.;Cada conversación termina con un siguiente paso y una fecha.;Hay un seguimiento definido a las 24 horas, a los 3 días y a la semana.;Cada contacto está anotado con su origen y su etapa.;Sabes cuántos contactos, citas y ventas hubo la semana pasada.;Hay respuestas preparadas para las cinco objeciones más comunes.;Se pide reseña o recomendación a cada cliente nuevo.;El equipo revisa los números juntos una vez por semana.;Alguien es responsable de cada etapa.
+!caso Caso práctico · Kommo|Un proceso que se cumple solo
+Escribir el proceso es la mitad. La otra mitad es que se cumpla aunque el día esté pesado. En Kommo lo dejamos así para un equipo de ventas:
+- **Al entrar un contacto**, el sistema lo asigna a un vendedor y le crea la tarea “responder en 15 minutos”.
+- **Al pasar a “cotizado”**, aparece sola la tarea de seguimiento a las 24 horas y a los 3 días.
+- **Al cerrar**, se manda el mensaje de agradecimiento con el enlace para dejar reseña.
+- **Cada lunes**, el reporte muestra cuántos contactos, citas y ventas tuvo cada vendedor.
+El proceso deja de depender de la memoria de alguien. Se ve, se mide y se corrige.
+!fin
+## Cuando tienes equipo
+- **Escríbelo**: si el proceso solo vive en tu cabeza, no es un proceso.
+- **Entrena con conversaciones reales**: revisa chats que se perdieron y por qué.
+- **Mide a cada vendedor** con los mismos números.
+- **Usa un [CRM](cuanto-cuesta-un-crm.html)** cuando el volumen pase de lo que una hoja aguanta.
+> **Sin ventas no hay negocio.** Y sin proceso, las ventas dependen del ánimo del día.
+## Preguntas frecuentes
+### ¿Cuánto tarda en notarse un proceso nuevo?
+La velocidad de respuesta se nota en la primera semana. El cierre, en un mes.
+### ¿Qué hago con los contactos que dejan de responder?
+Un último mensaje amable a la semana y otro al mes. Muchos regresan cuando están listos.
+### ¿Sirve si vendo solo por WhatsApp?
+Sí. Los cinco pasos son los mismos. Cambia el canal, no el método.

@@ -1,0 +1,1862 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de precios: cuánto cobrar por tu servicio o producto | Scala Consultorías</title>
+<meta name="description" content="Calcula gratis cuánto cobrar por un servicio, el precio de un producto, cuánto puedes pagarte de sueldo, cuánto cuesta realmente contratar a alguien y hasta dónde puedes descontar sin perder. Una pregunta a la vez, sin registro.">
+<link rel="canonical" href="https://scalaconsultorias.com/recursos/calculadora-de-precios/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Scala Consultorías">
+<meta name="theme-color" content="#F5C230">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Scala Consultorías">
+<meta property="og:url" content="https://scalaconsultorias.com/recursos/calculadora-de-precios/">
+<meta property="og:title" content="Calcula cualquier precio de tu negocio">
+<meta property="og:description" content="Cinco calculadoras en una: servicio, producto, tu sueldo, contratar y descuentos. Gratis y sin registro.">
+<meta property="og:image" content="https://scalaconsultorias.com/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/assets/scala.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scalaconsultorias.com/#organizacion",
+      "name": "Scala Consultorías",
+      "url": "https://scalaconsultorias.com/",
+      "email": "contacto@scalaconsultorias.com",
+      "description": "Grupo consultor de contenido, publicidad pagada y ventas para negocios de Latinoamérica, encabezado por Yinet Jiménez.",
+      "founder": {"@type": "Person", "name": "Yinet Jiménez", "url": "https://yinetjimenez.com"},
+      "sameAs": [
+        "https://yinetjimenez.com",
+        "https://www.instagram.com/yinetjimenezh",
+        "https://www.linkedin.com/in/yinetjimenezconsultora"
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://scalaconsultorias.com/recursos/calculadora-de-precios/#app",
+      "name": "Calculadora de precios para negocios",
+      "url": "https://scalaconsultorias.com/recursos/calculadora-de-precios/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Navegador web",
+      "inLanguage": "es-MX",
+      "isAccessibleForFree": true,
+      "description": "Calcula el precio de un servicio o de un producto, cuánto puedes pagarte, cuánto cuesta realmente contratar a alguien y hasta dónde puedes descontar sin perder dinero.",
+      "audience": {"@type": "Audience", "audienceType": "Dueños de negocios y profesionales independientes"},
+      "featureList": [
+        "Precio de un servicio por hora trabajada",
+        "Precio de un producto con margen real",
+        "Cuánto puedes pagarte de sueldo",
+        "Costo real de contratar a alguien",
+        "Hasta dónde puedes descontar"
+      ],
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"},
+      "provider": {"@id": "https://scalaconsultorias.com/#organizacion"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://scalaconsultorias.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Recursos para negocios", "item": "https://scalaconsultorias.com/recursos/"},
+        {"@type": "ListItem", "position": 3, "name": "Calculadora de precios", "item": "https://scalaconsultorias.com/recursos/calculadora-de-precios/"}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-title);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
+.wrap{max-width:760px;margin-inline:auto;padding-inline:20px}
+.num{font-variant-numeric:tabular-nums}
+input[type=number]{appearance:textfield;-moz-appearance:textfield}
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+
+.head{text-align:center;padding:clamp(24px,4vw,40px) 0 clamp(16px,2.5vw,22px)}
+.logo{display:inline-flex;align-items:center;gap:11px;margin-bottom:18px;color:var(--ink)}
+.logo .mk{width:30px;height:30px;display:block;flex:0 0 30px}
+.logo .wm{display:flex;flex-direction:column;gap:1px;text-align:left}
+.logo .wm b{font-family:'Poppins',var(--f-title),sans-serif;font-weight:700;font-size:1.06rem;
+  line-height:1;letter-spacing:-.02em;color:var(--ink)}
+.logo .wm i{font-family:'Poppins',var(--f-title),sans-serif;font-style:normal;font-weight:500;
+  font-size:.5rem;letter-spacing:.3em;color:var(--ink-3)}
+.head h1{font-size:clamp(1.7rem,4.6vw,2.5rem);max-width:19ch;margin-inline:auto;font-weight:600}
+.head p{margin-top:13px;color:var(--ink-2);font-size:1rem;max-width:44ch;margin-inline:auto}
+.monrow{margin-top:16px}
+select.cursel{font-family:var(--f-body);font-size:.88rem;font-weight:600;color:var(--ink-2);
+  background:var(--surface);border:1.5px solid var(--rule);border-radius:99px;padding:8px 15px;
+  cursor:pointer}
+
+.card{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);
+  border:1px solid var(--rule-soft);padding:clamp(24px,4vw,38px);margin-bottom:20px}
+
+/* menú */
+.hublab{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--ink-3);text-align:center;margin-bottom:16px}
+.hubgrid{display:grid;gap:12px}
+.hcard{display:flex;gap:14px;align-items:center;text-align:left;background:var(--surface);
+  border:2px solid var(--rule);border-radius:16px;padding:15px 17px;cursor:pointer;
+  color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.hcard:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hcard.big{background:var(--brand-soft);border-color:var(--brand)}
+.hcard .ic{flex:0 0 40px;width:40px;height:40px;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;color:var(--brand-deep)}
+.hcard.big .ic{background:var(--brand);color:var(--on-brand)}
+.hcard .ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
+.hcard b{display:block;font-family:var(--f-title);font-weight:600;font-size:1.05rem;line-height:1.25}
+.hcard span.d{display:block;margin-top:3px;font-size:.85rem;color:var(--ink-2);line-height:1.4}
+
+/* pasos */
+.dots{display:flex;gap:7px;justify-content:center;margin-bottom:clamp(22px,3.5vw,30px)}
+.dots button{width:28px;height:6px;border-radius:99px;border:0;background:var(--rule);padding:0;
+  cursor:pointer;transition:background .2s ease}
+.dots button.on{background:var(--brand)}
+.dots button.done{background:var(--brand-soft)}
+.dots button[disabled]{cursor:default}
+.q{text-align:center}
+.icon{width:52px;height:52px;margin:0 auto 18px;border-radius:17px;background:var(--brand-soft);
+  display:grid;place-items:center;color:var(--brand-deep)}
+.icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
+.q h2{font-size:clamp(1.35rem,3.6vw,1.95rem);font-weight:600;max-width:20ch;margin-inline:auto}
+.q .hint{margin-top:13px;color:var(--ink-2);font-size:.97rem;max-width:42ch;margin-inline:auto}
+
+.bignum{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;
+  flex-wrap:wrap}
+.bignum .cur{font-family:var(--f-title);font-size:1.8rem;color:var(--ink-3);font-weight:500}
+input.big{width:min(300px,100%);font-family:var(--f-title);font-weight:500;
+  font-size:clamp(2rem,7vw,2.7rem);text-align:center;color:var(--ink);background:var(--sunk);
+  border:2px solid var(--rule);border-radius:16px;padding:10px 14px;font-variant-numeric:tabular-nums}
+input.big:focus{border-color:var(--brand)}
+input.txtbig{width:min(420px,100%);font-family:var(--f-title);font-weight:500;font-size:1.3rem;
+  text-align:center;color:var(--ink);background:var(--sunk);border:2px solid var(--rule);
+  border-radius:16px;padding:12px 14px;margin-top:20px}
+input.txtbig:focus{border-color:var(--brand)}
+
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:16px}
+.chip{font-family:var(--f-body);font-size:.97rem;font-weight:600;color:var(--ink-2);
+  background:var(--surface);border:2px solid var(--rule);border-radius:99px;padding:10px 19px;
+  cursor:pointer;transition:all .15s ease}
+.chip:hover{border-color:var(--brand);color:var(--ink)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.chip.add{border-style:dashed;color:var(--ink-3)}
+.chip.add:hover{color:var(--brand-deep)}
+.chips.sm .chip{font-size:.89rem;padding:8px 15px}
+.grouplab{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:24px;text-align:center}
+
+.rows{margin-top:18px;text-align:left;max-width:520px;margin-inline:auto}
+.row{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:13px;
+  background:var(--sunk);margin-bottom:8px}
+.row input.nmi{flex:1 1 110px;min-width:0;font-family:var(--f-body);font-weight:600;
+  font-size:.93rem;color:var(--ink);background:var(--surface);border:1.5px dashed var(--rule);
+  border-radius:10px;padding:8px 10px}
+.row .un{font-size:.75rem;font-weight:700;color:var(--ink-3);white-space:nowrap}
+.row input.n{width:92px;flex:0 0 92px;font-family:var(--f-body);font-weight:700;font-size:1rem;
+  text-align:center;color:var(--ink);background:var(--surface);border:1.5px solid var(--rule);
+  border-radius:10px;padding:8px 5px;font-variant-numeric:tabular-nums}
+.row input.n.sm{width:64px;flex:0 0 64px}
+.row input:focus{border-color:var(--brand);border-style:solid}
+.row .del{flex:0 0 auto;border:0;background:transparent;color:var(--ink-3);font-size:1.05rem;
+  line-height:1;cursor:pointer;padding:6px 4px;border-radius:8px}
+.row .del:hover{color:var(--bad)}
+.subtot{display:flex;justify-content:space-between;align-items:baseline;padding:12px 15px;
+  border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);font-weight:700;
+  font-size:.92rem;margin:14px auto 0;max-width:520px}
+.subtot .v{font-family:var(--f-title);font-size:1.25rem;font-variant-numeric:tabular-nums}
+
+.nav{display:flex;justify-content:center;gap:12px;margin-top:clamp(26px,3.5vw,34px);flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--f-body);font-size:1rem;
+  font-weight:700;padding:13px 30px;border-radius:99px;border:2px solid transparent;cursor:pointer;
+  transition:transform .15s ease}
+.btn--go{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.btn--go:hover{transform:translateY(-2px)}
+.btn--mk{background:var(--mk);color:#fff;border-color:var(--mk)}
+.btn--mk:hover{transform:translateY(-2px)}
+.btn--back{background:transparent;border-color:var(--rule);color:var(--ink-2)}
+.btn--back:hover{border-color:var(--ink-3);color:var(--ink)}
+.btn--sm{font-size:.9rem;padding:11px 22px}
+.back{display:inline-flex;align-items:center;gap:7px;background:transparent;border:0;
+  color:var(--ink-2);font-size:.87rem;font-weight:700;cursor:pointer;padding:4px 0;
+  margin-bottom:14px}
+.back:hover{color:var(--brand)}
+
+/* resultado */
+.rlab{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);text-align:center}
+.rbig{font-family:var(--f-title);font-weight:600;font-size:clamp(2.6rem,10vw,4.2rem);line-height:1;
+  color:var(--brand);font-variant-numeric:tabular-nums;text-align:center;margin-top:8px}
+.rsub{text-align:center;margin-top:12px;color:var(--ink-2);font-size:1rem;max-width:44ch;
+  margin-inline:auto}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+@media (max-width:520px){.pair{grid-template-columns:1fr}}
+.pair > div{background:var(--sunk);border-radius:14px;padding:15px;text-align:center}
+.pair .k{font-size:.77rem;font-weight:700;color:var(--ink-2);line-height:1.35}
+.pair .v{font-family:var(--f-title);font-weight:600;font-size:1.45rem;margin-top:3px;
+  font-variant-numeric:tabular-nums}
+
+.strip{margin-top:22px;border-radius:14px;padding:16px 18px}
+.strip.ok{background:var(--ok-wash)}
+.strip.bad{background:var(--bad-wash)}
+.strip.neutral{background:var(--sunk)}
+.strip h3{font-size:1.05rem;font-weight:600}
+.strip.ok h3{color:var(--ok)} .strip.bad h3{color:var(--bad)}
+.strip p{font-size:.9rem;color:var(--ink-2);margin-top:5px}
+
+.chartbox{margin-top:26px}
+.charth{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);text-align:center;margin-bottom:14px}
+.plot{display:flex;align-items:flex-end;gap:clamp(6px,2vw,18px);height:170px}
+.col{flex:1 1 0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;
+  height:100%;min-width:0}
+.col .v{font-family:var(--f-title);font-weight:600;font-size:.88rem;margin-bottom:6px;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.col .b{width:100%;max-width:66px;border-radius:9px 9px 0 0;background:var(--brand-soft);
+  min-height:4px;transition:height .3s ease}
+.col.hi .b{background:var(--brand)}
+.col.bad .b{background:var(--bad)}
+.xl{display:flex;gap:clamp(6px,2vw,18px);margin-top:9px}
+.xl div{flex:1 1 0;text-align:center;font-size:.74rem;color:var(--ink-2);font-weight:600;
+  line-height:1.3;overflow-wrap:anywhere;min-width:0}
+
+details.more{margin-top:24px}
+details.more > summary{list-style:none;cursor:pointer;font-weight:700;font-size:.9rem;
+  color:var(--ink-2);padding:11px 18px;border-radius:99px;border:2px dashed var(--rule);
+  text-align:center}
+details.more > summary::-webkit-details-marker{display:none}
+details.more > summary:hover{color:var(--brand);border-color:var(--brand)}
+details.more[open] > summary{margin-bottom:18px}
+.tbl-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:420px;font-size:.9rem}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--rule-soft);
+  font-variant-numeric:tabular-nums}
+th{font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ink-3)}
+th:first-child,td:first-child{text-align:left}
+td.hi{font-weight:700;color:var(--brand-deep)}
+tfoot td{font-weight:700;border-bottom:0;border-top:1.5px solid var(--rule)}
+.tweak{display:grid;grid-template-columns:1fr;gap:6px}
+.tweak .tl{font-size:.78rem;font-weight:700;color:var(--ink-2);text-align:center;margin-top:10px}
+.note{margin-top:20px;font-size:.88rem;color:var(--ink-2);background:var(--sunk);
+  border-radius:13px;padding:15px 17px;line-height:1.6}
+.note strong{color:var(--ink)}
+.small{max-width:300px;margin:20px auto 0}
+.small label{display:block;font-size:.8rem;font-weight:700;color:var(--ink-2);margin-bottom:6px;
+  text-align:center}
+.small .wrapin{display:flex;align-items:center;gap:8px;justify-content:center}
+.small input{width:100%;font-family:var(--f-body);font-weight:700;font-size:1.05rem;
+  text-align:center;color:var(--ink);background:var(--sunk);border:2px solid var(--rule);
+  border-radius:12px;padding:10px;font-variant-numeric:tabular-nums}
+.small input:focus{border-color:var(--brand)}
+
+/* lead */
+.lead h2{font-family:var(--f-title);font-weight:600;font-size:clamp(1.2rem,3.2vw,1.5rem);
+  text-align:center;max-width:24ch;margin-inline:auto}
+.lead > p{color:var(--ink-2);text-align:center;margin-top:12px;max-width:46ch;margin-inline:auto;
+  font-size:.96rem}
+.lfields{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:20px;text-align:left}
+@media (max-width:520px){.lfields{grid-template-columns:1fr}}
+.lfull{grid-column:1/-1}
+.lfields label{display:block;font-size:.78rem;font-weight:700;color:var(--ink-2);margin-bottom:6px}
+.lfields input{width:100%;font-family:var(--f-body);font-size:1rem;color:var(--ink);
+  background:var(--sunk);border:1.5px solid var(--rule);border-radius:12px;padding:11px 12px}
+.lfields input:focus{border-color:var(--brand)}
+.lstatus{margin-top:14px;text-align:center;font-size:.9rem;font-weight:600}
+.lstatus.err{color:var(--bad)}
+.lead .tiny{text-align:center;margin-top:14px;font-size:.81rem;color:var(--ink-3);font-weight:600}
+.done{text-align:center}
+.done h3{font-family:var(--f-title);font-weight:600;font-size:1.35rem;color:var(--ok)}
+.done p{margin-top:10px;color:var(--ink-2);max-width:44ch;margin-inline:auto}
+
+.foot{text-align:center;padding:26px 20px 46px;color:var(--ink-3);font-size:.82rem;line-height:1.6}
+.foot strong{color:var(--ink-2)}
+.foot a{color:var(--brand);text-decoration:none;font-weight:700}
+.foot a:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms !important}}
+
+/* --- héroe compartido --- */
+.etiqueta{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-family:var(--f-body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;padding:7px 15px;border-radius:var(--r-p);margin-bottom:16px}
+.ventajas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
+  margin:18px 0 0;padding:0;list-style:none}
+.ventajas li{font-size:.84rem;font-weight:700;color:var(--ink-2);background:var(--surface);
+  border:1px solid var(--rule);border-radius:var(--r-p);padding:7px 14px}
+
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="sitebar-in">
+    <a class="brandmark" href="/"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M8 35C12 21 26 12 43 11" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><path d="M35 5.5 45.5 11 36 17" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="39" width="13" height="18" rx="4" fill="currentColor"/><rect x="25" y="30" width="13" height="27" rx="4" fill="currentColor"/><rect x="44" y="20" width="13" height="37" rx="4" fill="#F5C230"/></svg><span class="wm"><b>Scala</b><i>CONSULTORÍAS</i></span></a>
+    <nav class="sitenav" aria-label="Secciones">
+      <div class="navdrop is-cur">
+        <button type="button" class="navdd-btn" aria-haspopup="true">Recursos<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="navdd">
+          <a href="/recursos/para-clinicas-y-consultorios/"><b>Para clínicas</b><small>Calculadoras para consultorios y clínicas</small></a>
+          <a href="/recursos/" aria-current="page"><b>Para negocios</b><small>Precios, sueldos y contratos con influencers</small></a>
+          <a href="/estudios-de-mercado/"><b>Estudios de mercado</b><small>Demanda real medida en Google</small></a>
+        </div>
+      </div>
+      <a href="/kommo/">Kommo<span class="navpill">Partner</span></a>
+      <a class="navcta" href="/comenzar/">Comenzar</a>
+    </nav>
+    <details class="navmenu">
+      <summary aria-label="Abrir menú"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>Menú</summary>
+      <nav class="navpanel" aria-label="Secciones">
+        <span class="navlbl">Recursos</span>
+        <a href="/recursos/para-clinicas-y-consultorios/"><b>Para clínicas</b><small>Calculadoras para consultorios y clínicas</small></a>
+        <a href="/recursos/" aria-current="page"><b>Para negocios</b><small>Precios, sueldos y contratos con influencers</small></a>
+          <a href="/estudios-de-mercado/"><b>Estudios de mercado</b><small>Demanda real medida en Google</small></a>
+        <a href="/kommo/"><b>Kommo<span class="navpill">Partner</span></b><small>Embudos, bots y difusión por WhatsApp</small></a>
+        <a href="/kommo/funcionalidades/"><b>Funcionalidades de un CRM</b><small>Qué hace Kommo, paso a paso</small></a>
+        <a class="navcta" href="/comenzar/">Comenzar: ¿calificas?</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<p class="miga"><a href="/">Inicio</a> › <a href="/recursos/">Recursos para negocios</a> › Calculadora de precios</p>
+
+<div class="wrap">
+
+  <header class="head">
+    <span class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12.4 3.2H19a1.6 1.6 0 0 1 1.6 1.6v6.6a2 2 0 0 1-.6 1.4l-6.6 6.6a1.8 1.8 0 0 1-2.6 0L4.6 13.2a1.8 1.8 0 0 1 0-2.6L11.2 4a2 2 0 0 1 1.2-.8Z"/><circle cx="16.2" cy="7.8" r="1.3"/></svg></span>
+    <span class="etiqueta">Herramienta gratuita · sin registro</span>
+    <h1>Calcula cualquier precio de tu negocio</h1>
+    <p>Una pregunta a la vez. Elige qué necesitas saber y te lo calculamos.</p>
+    <ul class="ventajas"><li>Una pregunta a la vez</li><li>Servicios y productos</li><li>Tu sueldo</li><li>Contratar a alguien</li><li>Descuentos</li></ul>
+    <div class="monrow">
+      <select class="cursel" id="moneda" aria-label="Moneda">
+        <option value="MXN" selected>Pesos mexicanos</option>
+        <option value="UYU">Pesos uruguayos</option>
+        <option value="USD">Dólares</option>
+        <option value="COP">Pesos colombianos</option>
+        <option value="ARS">Pesos argentinos</option>
+        <option value="CLP">Pesos chilenos</option>
+        <option value="PEN">Soles</option>
+        <option value="EUR">Euros</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- ===== MENÚ ===== -->
+  <section class="card" id="hub">
+    <p class="hublab">¿Qué quieres calcular?</p>
+    <div class="hubgrid">
+      <button class="hcard big" type="button" data-open="servicio">
+        <span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="14" rx="3"/><path d="M8.5 6V4.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V6M3.5 12h17"/></svg></span>
+        <span><b>El precio de un servicio</b>
+          <span class="d">Cuánto cobrar por un trabajo, según lo que te lleva hacerlo.</span></span>
+      </button>
+      <button class="hcard" type="button" data-open="pagarme">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7h6.5a2.5 2.5 0 0 1 0 5h-5a2.5 2.5 0 0 0 0 5H16"/></svg></span>
+        <span><b>¿Cuánto debo pagarme?</b>
+          <span class="d">Con lo que factura tu negocio, cuánto puedes sacar para ti.</span></span>
+      </button>
+      <button class="hcard" type="button" data-open="producto">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></span>
+        <span><b>El precio de un producto</b>
+          <span class="d">Con comisiones incluidas, para que el margen sea de verdad.</span></span>
+      </button>
+      <button class="hcard" type="button" data-open="pago">
+        <span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c0-3.4 2.7-5.6 6-5.6s6 2.2 6 5.6"/><path d="M16.5 7.5h5M19 5v5"/></svg></span>
+        <span><b>Cuánto pagarle a alguien</b>
+          <span class="d">Lo que cuesta de verdad contratar, y cuánto tiene que producir.</span></span>
+      </button>
+      <button class="hcard" type="button" data-open="descuento">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M20.5 12 12 20.5l-8.5-8.5V3.5H12z"/><circle cx="8" cy="8" r="1.4"/></svg></span>
+        <span><b>Hasta dónde descontar</b>
+          <span class="d">Cuánto puedes bajar el precio antes de trabajar gratis.</span></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== PREGUNTAS ===== -->
+  <section class="card" id="flow" hidden>
+    <button class="back" type="button" data-back>← Elegir otra calculadora</button>
+    <div class="dots" id="dots"></div>
+
+    <!-- vivir -->
+    <div class="q" data-qq="vivir" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M3.5 20.5h17M5 20.5V9l7-5 7 5v11.5"/><path d="M9.5 20.5v-6h5v6"/></svg></div>
+      <h2>¿Cuánto necesitas para vivir cada mes?</h2>
+      <p class="hint">No lo que sueñas ganar: lo que pagas sí o sí. Si no lo tienes claro, lo
+        armamos juntos.</p>
+      <div class="chips sm" data-target="modoIngreso" data-only="1">
+        <button class="chip on" type="button" data-v="lista">Ayúdame a sumarlo</button>
+        <button class="chip" type="button" data-v="directo">Ya sé mi número</button>
+      </div>
+      <input type="hidden" id="modoIngreso" value="lista">
+      <div id="gastosBox">
+        <div class="rows" id="rowsGastos"></div>
+        <div class="chips sm"><button class="chip add" type="button" id="addGasto">+ Agregar</button></div>
+        <div class="subtot"><span>Necesitas al mes</span><span class="v num" id="subGastos">—</span></div>
+      </div>
+      <div id="ingresoBox" hidden>
+        <div class="bignum">
+          <span class="cur bcur">$</span>
+          <input class="big num money" type="text" id="ingreso" value="40000" min="0" step="1000"
+                 inputmode="numeric" aria-label="Lo que necesitas al mes">
+        </div>
+      </div>
+    </div>
+
+    <!-- jornada -->
+    <div class="q" data-qq="jornada" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+      <h2>¿Cuánto trabajas?</h2>
+      <p class="hint">Para saber entre cuántas horas se reparte todo lo que tienes que pagar.</p>
+      <p class="grouplab">Días por semana</p>
+      <div class="chips" data-target="diasSemana" data-only="1">
+        <button class="chip" type="button" data-v="3">3</button>
+        <button class="chip" type="button" data-v="4">4</button>
+        <button class="chip on" type="button" data-v="5">5</button>
+        <button class="chip" type="button" data-v="6">6</button>
+      </div>
+      <input type="hidden" id="diasSemana" value="5">
+      <p class="grouplab">Horas por día</p>
+      <div class="chips" data-target="horasDia" data-only="1">
+        <button class="chip" type="button" data-v="4">4</button>
+        <button class="chip" type="button" data-v="6">6</button>
+        <button class="chip on" type="button" data-v="8">8</button>
+        <button class="chip" type="button" data-v="10">10</button>
+      </div>
+      <input type="hidden" id="horasDia" value="8">
+      <p class="grouplab">Semanas de vacaciones al año</p>
+      <div class="chips" data-target="semVac" data-only="1">
+        <button class="chip" type="button" data-v="0">Ninguna</button>
+        <button class="chip on" type="button" data-v="2">2</button>
+        <button class="chip" type="button" data-v="4">4</button>
+      </div>
+      <input type="hidden" id="semVac" value="2">
+      <input type="hidden" id="aguinaldo" value="1">
+    </div>
+
+    <!-- costos -->
+    <div class="q" data-qq="costos" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.5h18"/><circle cx="7.5" cy="14.5" r="1.2"/></svg></div>
+      <h2>¿Qué pagas cada mes para tener el negocio abierto?</h2>
+      <p class="hint">Lo que se va aunque no entre un cliente. Borra lo que no uses y ajusta
+        los montos.</p>
+      <div class="rows" id="rowsCostos"></div>
+      <div class="chips sm"><button class="chip add" type="button" id="addCosto">+ Agregar</button></div>
+      <div class="subtot"><span>Se va cada mes</span><span class="v num" id="subCostos">—</span></div>
+    </div>
+
+    <!-- facturacion -->
+    <div class="q" data-qq="facturacion" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17.5 9 11l4 4 8-8.5"/><path d="M15 6.5h6v6"/></svg></div>
+      <h2>¿Cuánto factura tu negocio al mes?</h2>
+      <p class="hint">Todo lo que entra en un mes normal. Ni el mejor ni el peor.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="factura" value="120000" min="0" step="5000"
+               inputmode="numeric" aria-label="Facturación mensual"></div>
+    </div>
+
+    <!-- equipo -->
+    <div class="q" data-qq="equipo" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c0-3.4 2.7-5.6 6-5.6s6 2.2 6 5.6"/><path d="M16.5 7.5h5M19 5v5"/></svg></div>
+      <h2>¿Cuánto pagas de sueldos al mes?</h2>
+      <p class="hint">Todo tu equipo junto, sin contarte a ti. Si trabajas sola, deja cero.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="sueldosEq" value="0" min="0" step="1000"
+               inputmode="numeric" aria-label="Sueldos del equipo"></div>
+      <div class="chips sm" data-target="sueldosEq" data-only="1">
+        <button class="chip" type="button" data-v="0">Trabajo sola</button>
+      </div>
+    </div>
+
+    <!-- variables -->
+    <div class="q" data-qq="variables" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></div>
+      <h2>De cada 100 que facturas, ¿cuánto se va en material?</h2>
+      <p class="hint">Lo que compras o pagas solo cuando vendes: material, mercadería,
+        publicidad del cliente, comisiones.</p>
+      <div class="chips" data-target="pctVar" data-only="1">
+        <button class="chip" type="button" data-v="0">Nada</button>
+        <button class="chip" type="button" data-v="10">10</button>
+        <button class="chip on" type="button" data-v="20">20</button>
+        <button class="chip" type="button" data-v="35">35</button>
+        <button class="chip" type="button" data-v="50">50</button>
+      </div>
+      <input type="hidden" id="pctVar" value="20">
+    </div>
+
+    <!-- impuestos -->
+    <div class="q" data-qq="impuestos" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-3-2-3 2-3-2-3 2z"/><path d="M9.5 8h5M9.5 12h5"/></svg></div>
+      <h2>¿Cuánto se va en impuestos y contador?</h2>
+      <p class="hint">Sobre lo que facturas, más o menos. Si no lo sabes, deja el que viene.</p>
+      <div class="chips" data-target="pctImp" data-only="1">
+        <button class="chip" type="button" data-v="0">No pago</button>
+        <button class="chip" type="button" data-v="8">8 %</button>
+        <button class="chip on" type="button" data-v="16">16 %</button>
+        <button class="chip" type="button" data-v="25">25 %</button>
+      </div>
+      <input type="hidden" id="pctImp" value="16">
+    </div>
+
+    <!-- reserva -->
+    <div class="q" data-qq="reserva" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 8.5h16v11H4z"/><path d="M4 8.5 12 3l8 5.5M9 19.5v-5h6v5"/></svg></div>
+      <h2>¿Cuánto quieres dejar guardado en el negocio?</h2>
+      <p class="hint">El colchón para los meses flojos y para crecer. Del dinero que sobra
+        después de pagar todo.</p>
+      <div class="chips" data-target="pctRes" data-only="1">
+        <button class="chip" type="button" data-v="0">Nada</button>
+        <button class="chip on" type="button" data-v="10">10 %</button>
+        <button class="chip" type="button" data-v="20">20 %</button>
+        <button class="chip" type="button" data-v="30">30 %</button>
+      </div>
+      <input type="hidden" id="pctRes" value="10">
+    </div>
+
+    <!-- rubro -->
+    <div class="q" data-qq="rubro" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="14" rx="3"/><path d="M8.5 6V4.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V6"/></svg></div>
+      <h2>¿A qué te dedicas?</h2>
+      <p class="hint">Para dejarte listas las tareas típicas de tu trabajo. Después las cambias.</p>
+      <div class="chips" id="rubros"></div>
+    </div>
+
+    <!-- tareas -->
+    <div class="q" data-qq="tareas" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h10"/></svg></div>
+      <h2>¿Qué haces y cuánto te lleva?</h2>
+      <p class="hint">Cuenta todo, aunque no se vea: mensajes, viajes, revisiones. Media hora
+        se escribe 0.5.</p>
+      <input class="txtbig" type="text" id="servicio" value="Gestión de campañas al mes"
+             aria-label="Nombre del servicio">
+      <div class="rows" id="rowsTareas"></div>
+      <div class="chips sm"><button class="chip add" type="button" id="addTarea">+ Agregar</button></div>
+      <div class="subtot"><span>Te lleva en total</span><span class="v num" id="subHoras">—</span></div>
+    </div>
+
+    <!-- directos -->
+    <div class="q" data-qq="directos" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7.5h16v13H4z"/><path d="M8 7.5V5a4 4 0 0 1 8 0v2.5"/></svg></div>
+      <h2>¿Gastas algo aparte en este trabajo?</h2>
+      <p class="hint">Material, impresión, una licencia, alguien que te ayude solo en este
+        trabajo. Si no, déjalo en cero.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="directos" value="0" min="0" step="100"
+               inputmode="numeric" aria-label="Costos directos"></div>
+      <div class="chips sm" data-target="directos" data-only="1">
+        <button class="chip" type="button" data-v="0">No gasto nada</button>
+      </div>
+    </div>
+
+    <!-- costoUd -->
+    <div class="q" data-qq="costoUd" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></div>
+      <h2>¿Cuánto te cuesta cada unidad?</h2>
+      <p class="hint">Lo que pagas por fabricarla o comprarla. Solo el producto.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="costoUd" value="250" min="0" step="10"
+               inputmode="numeric" aria-label="Costo por unidad"></div>
+    </div>
+
+    <!-- envio -->
+    <div class="q" data-qq="envio" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M2.5 7.5h12v9h-12z"/><path d="M14.5 11h4l3 3v2.5h-7z"/><circle cx="6" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></div>
+      <h2>¿Pagas envío o empaque?</h2>
+      <p class="hint">Por unidad, solo lo que pagas tú. Si lo paga el cliente, deja cero.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="envioUd" value="0" min="0" step="10"
+               inputmode="numeric" aria-label="Envío o empaque"></div>
+      <div class="chips sm" data-target="envioUd" data-only="1">
+        <button class="chip" type="button" data-v="0">No pago envío</button>
+      </div>
+    </div>
+
+    <!-- comision -->
+    <div class="q" data-qq="comision" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12l4-4M4 12l4 4"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+      <h2>¿Te cobran comisión por vender?</h2>
+      <p class="hint">Mercado libre, tarjeta, un vendedor. Es lo que se descuenta del precio,
+        no de tu costo.</p>
+      <div class="chips" data-target="comision" data-only="1">
+        <button class="chip" type="button" data-v="0">No me cobran</button>
+        <button class="chip" type="button" data-v="5">5 %</button>
+        <button class="chip on" type="button" data-v="8">8 %</button>
+        <button class="chip" type="button" data-v="15">15 %</button>
+        <button class="chip" type="button" data-v="20">20 %</button>
+      </div>
+      <input type="hidden" id="comision" value="8">
+    </div>
+
+    <!-- margenProd -->
+    <div class="q" data-qq="margenProd" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 0 1 0 3.6h-3a1.8 1.8 0 0 0 0 3.6h4"/></svg></div>
+      <h2>¿Cuánto quieres ganar en cada venta?</h2>
+      <p class="hint">Sobre el precio final, no sobre el costo. Es lo que te queda limpio
+        de cada unidad.</p>
+      <div class="chips" data-target="margenProd" data-only="1">
+        <button class="chip" type="button" data-v="20">20 %</button>
+        <button class="chip on" type="button" data-v="35">35 %</button>
+        <button class="chip" type="button" data-v="50">50 %</button>
+        <button class="chip" type="button" data-v="60">60 %</button>
+      </div>
+      <input type="hidden" id="margenProd" value="35">
+    </div>
+
+    <!-- sueldo -->
+    <div class="q" data-qq="sueldo" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c0-3.4 2.7-5.6 6-5.6s6 2.2 6 5.6"/><path d="M16.5 7.5h5M19 5v5"/></svg></div>
+      <h2>¿Cuánto le vas a pagar en mano?</h2>
+      <p class="hint">Al mes, lo que la persona recibe. Sin cargas ni impuestos: eso lo
+        sumamos después.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="sueldo" value="18000" min="0" step="500"
+               inputmode="numeric" aria-label="Sueldo en mano"></div>
+    </div>
+
+    <!-- horasSem -->
+    <div class="q" data-qq="horasSem" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+      <h2>¿Cuántas horas por semana va a trabajar?</h2>
+      <p class="hint">Las que de verdad va a estar contigo.</p>
+      <div class="chips" data-target="horasSem" data-only="1">
+        <button class="chip" type="button" data-v="10">10</button>
+        <button class="chip" type="button" data-v="20">20</button>
+        <button class="chip" type="button" data-v="30">30</button>
+        <button class="chip on" type="button" data-v="40">40</button>
+      </div>
+      <input type="hidden" id="horasSem" value="40">
+    </div>
+
+    <!-- cargas -->
+    <div class="q" data-qq="cargas" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-3-2-3 2-3-2-3 2z"/><path d="M9.5 8h5M9.5 12h5"/></svg></div>
+      <h2>¿Qué se paga por encima de ese sueldo?</h2>
+      <p class="hint">Seguro social, impuestos de nómina, aguinaldo. Si es freelance y te
+        factura, elige la primera.</p>
+      <div class="chips" data-target="cargas" data-only="1">
+        <button class="chip" type="button" data-v="0">Nada, es freelance</button>
+        <button class="chip" type="button" data-v="20">20 %</button>
+        <button class="chip on" type="button" data-v="35">35 %</button>
+        <button class="chip" type="button" data-v="50">50 %</button>
+      </div>
+      <input type="hidden" id="cargas" value="35">
+    </div>
+
+    <!-- factEsperada -->
+    <div class="q" data-qq="factEsperada" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17.5 9 11l4 4 8-8.5"/><path d="M15 6.5h6v6"/></svg></div>
+      <h2>¿Cuánto esperas que produzca al mes?</h2>
+      <p class="hint">Lo que va a facturar tu negocio gracias a esa persona. Para saber si
+        se paga sola.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="factEsperada" value="60000" min="0" step="1000"
+               inputmode="numeric" aria-label="Facturación esperada"></div>
+    </div>
+
+    <!-- precioDesc -->
+    <div class="q" data-qq="precioDesc" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7h6.5a2.5 2.5 0 0 1 0 5h-5a2.5 2.5 0 0 0 0 5H16"/></svg></div>
+      <h2>¿Cuál es tu precio?</h2>
+      <p class="hint">El precio que tienes hoy, antes de descontar nada.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="dsPrecio" value="8000" min="0" step="100"
+               inputmode="numeric" aria-label="Precio actual"></div>
+    </div>
+
+    <!-- costoDesc -->
+    <div class="q" data-qq="costoDesc" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7.5h16v13H4z"/><path d="M8 7.5V5a4 4 0 0 1 8 0v2.5"/></svg></div>
+      <h2>¿Cuánto te cuesta entregarlo?</h2>
+      <p class="hint">Tu tiempo y lo que gastas en ese trabajo. Sin contar la renta ni los
+        gastos fijos del negocio.</p>
+      <div class="bignum"><span class="cur bcur">$</span>
+        <input class="big num money" type="text" id="dsCosto" value="4500" min="0" step="100"
+               inputmode="numeric" aria-label="Costo de entregarlo"></div>
+    </div>
+
+    <!-- pctDesc -->
+    <div class="q" data-qq="pctDesc" hidden>
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M20.5 12 12 20.5l-8.5-8.5V3.5H12z"/><circle cx="8" cy="8" r="1.4"/></svg></div>
+      <h2>¿Qué descuento te están pidiendo?</h2>
+      <p class="hint">El que te acaban de pedir, o el que estás pensando dar.</p>
+      <div class="chips" data-target="dsPct" data-only="1">
+        <button class="chip" type="button" data-v="5">5 %</button>
+        <button class="chip" type="button" data-v="10">10 %</button>
+        <button class="chip on" type="button" data-v="15">15 %</button>
+        <button class="chip" type="button" data-v="20">20 %</button>
+        <button class="chip" type="button" data-v="30">30 %</button>
+      </div>
+      <input type="hidden" id="dsPct" value="15">
+    </div>
+
+    <div class="nav">
+      <button class="btn btn--back" type="button" id="back" hidden>Atrás</button>
+      <button class="btn btn--go" type="button" id="next">Siguiente</button>
+    </div>
+  </section>
+
+  <!-- ===== RESULTADOS ===== -->
+
+  <section class="card res" id="r-servicio" hidden>
+    <button class="back" type="button" data-back>← Elegir otra calculadora</button>
+    <p class="rlab">Tu hora vale</p>
+    <p class="rbig num" id="sHora">—</p>
+    <p class="rsub">Sale de lo que necesitas ganar, de lo que cuesta tener el negocio abierto y
+      de la ganancia que quieres dejar. No es un número inventado: es el tuyo.</p>
+    <div class="chartbox">
+      <div class="charth">Las tres primeras suman la última</div>
+      <div class="plot" id="plotHora"></div>
+      <div class="xl" id="xlHora"></div>
+    </div>
+    <div class="strip neutral" style="margin-top:30px">
+      <h3 id="servT">—</h3>
+      <p id="servP"></p>
+    </div>
+    <p class="rlab" style="margin-top:30px" id="servLab">Cobra este servicio a</p>
+    <p class="rbig num" id="pSug">—</p>
+    <p class="rsub" id="pSubt">—</p>
+    <div class="small">
+      <label for="cobrasHoy">¿Cuánto cobras hoy por él?</label>
+      <div class="wrapin"><span class="bcur" style="font-weight:700;color:var(--ink-3)">$</span>
+        <input class="money" type="text" id="cobrasHoy" value="0" inputmode="numeric"></div>
+    </div>
+    <div class="strip neutral" id="cmpStrip"><h3 id="cmpT">—</h3><p id="cmpP"></p></div>
+    <details class="more"><summary>Ver el desglose tarea por tarea</summary>
+      <div class="tbl-scroll">
+        <table>
+          <thead><tr><th>Tarea</th><th>Horas</th><th>Tu hora</th><th>Vale</th></tr></thead>
+          <tbody id="tarBody"></tbody>
+          <tfoot><tr id="tarFoot"></tr></tfoot>
+        </table>
+      </div>
+      <p class="note">El precio mínimo, sin redondear, es <strong id="pMinTxt">—</strong>.
+        Por debajo de ahí el trabajo te cuesta dinero.</p>
+    </details>
+    <details class="more"><summary>Ajustar dos cosas finas</summary>
+      <div class="tweak">
+        <p class="tl">De tu jornada, ¿qué parte se le cobra a un cliente?</p>
+        <div class="chips sm" data-target="pctFact" data-only="1">
+          <button class="chip" type="button" data-v="40">40 %</button>
+          <button class="chip" type="button" data-v="50">50 %</button>
+          <button class="chip on" type="button" data-v="60">60 %</button>
+          <button class="chip" type="button" data-v="75">75 %</button>
+        </div>
+        <input type="hidden" id="pctFact" value="60">
+        <p class="tl">¿Cuánta ganancia quieres dejarle al negocio?</p>
+        <div class="chips sm" data-target="margen" data-only="1">
+          <button class="chip" type="button" data-v="15">15 %</button>
+          <button class="chip on" type="button" data-v="30">30 %</button>
+          <button class="chip" type="button" data-v="40">40 %</button>
+          <button class="chip" type="button" data-v="50">50 %</button>
+        </div>
+        <input type="hidden" id="margen" value="30">
+      </div>
+      <p class="note">Nadie cobra las ocho horas del día: hay propuestas, mensajes y
+        administración que alguien tiene que pagar, y los paga el tiempo que sí se cobra.
+        La ganancia va aparte de tu sueldo: es lo que le queda al negocio.</p>
+    </details>
+    <div class="nav">
+      <button class="btn btn--back btn--sm" type="button" data-redo="servicio">Cambiar mis respuestas</button>
+      <button class="btn btn--go btn--sm" type="button" data-back>Otra calculadora</button>
+    </div>
+  </section>
+
+  <section class="card res" id="r-pagarme" hidden>
+    <button class="back" type="button" data-back>← Elegir otra calculadora</button>
+    <p class="rlab">Puedes pagarte</p>
+    <p class="rbig num" id="pmSueldo">—</p>
+    <p class="rsub" id="pmSub">—</p>
+    <div class="chartbox">
+      <div class="charth">A dónde va lo que facturas</div>
+      <div class="plot" id="plotPagarme"></div>
+      <div class="xl" id="xlPagarme"></div>
+    </div>
+    <div class="strip neutral" id="pmStrip" style="margin-top:30px">
+      <h3 id="pmT">—</h3><p id="pmP"></p>
+    </div>
+    <p class="note" id="pmNota">—</p>
+    <div class="nav">
+      <button class="btn btn--back btn--sm" type="button" data-redo="pagarme">Cambiar mis respuestas</button>
+      <button class="btn btn--go btn--sm" type="button" data-back>Otra calculadora</button>
+    </div>
+  </section>
+
+  <section class="card res" id="r-producto" hidden>
+    <button class="back" type="button" data-back>← Elegir otra calculadora</button>
+    <p class="rlab">Véndelo a</p>
+    <p class="rbig num" id="prPrecio">—</p>
+    <p class="rsub" id="prSub">—</p>
+    <div class="pair">
+      <div><p class="k">Te queda limpio</p><p class="v num" id="prUtil">—</p></div>
+      <div><p class="k">Unidades al mes para cubrir tus gastos fijos</p><p class="v num" id="prUds">—</p></div>
+    </div>
+    <div class="chartbox">
+      <div class="charth">Cómo se reparte el precio</div>
+      <div class="plot" id="plotProd"></div>
+      <div class="xl" id="xlProd"></div>
+    </div>
+    <p class="note" id="prodNota">—</p>
+    <div class="nav">
+      <button class="btn btn--back btn--sm" type="button" data-redo="producto">Cambiar mis respuestas</button>
+      <button class="btn btn--go btn--sm" type="button" data-back>Otra calculadora</button>
+    </div>
+  </section>
+
+  <section class="card res" id="r-pago" hidden>
+    <button class="back" type="button" data-back>← Elegir otra calculadora</button>
+    <p class="rlab">Esa persona te cuesta</p>
+    <p class="rbig num" id="pgCosto">—</p>
+    <p class="rsub" id="pgSub">—</p>
+    <div class="pair">
+      <div><p class="k">Su hora te cuesta</p><p class="v num" id="pgHora">—</p></div>
+      <div><p class="k">Su hora deberías cobrarla a</p><p class="v num" id="pgVenta">—</p></div>
+    </div>
+    <div class="chartbox">
+      <div class="charth">Lo que recibe, lo que cuesta y lo que debe producir</div>
+      <div class="plot" id="plotPago"></div>
+      <div class="xl" id="xlPago"></div>
+    </div>
+    <div class="strip neutral" id="pagoStrip" style="margin-top:26px">
+      <h3 id="pagoT">—</h3><p id="pagoP"></p>
+    </div>
+    <p class="note" id="pagoNota">—</p>
+    <div class="nav">
+      <button class="btn btn--back btn--sm" type="button" data-redo="pago">Cambiar mis respuestas</button>
+      <button class="btn btn--go btn--sm" type="button" data-back>Otra calculadora</button>
+    </div>
+  </section>
+
+  <section class="card res" id="r-descuento" hidden>
+    <button class="back" type="button" data-back>← Elegir otra calculadora</button>
+    <p class="rlab">Tu descuento máximo es</p>
+    <p class="rbig num" id="dsMax">—</p>
+    <p class="rsub">Más allá de ahí no estás dando un descuento: estás poniendo dinero para
+      trabajar.</p>
+    <div class="pair">
+      <div><p class="k">Con el descuento que te piden ganas</p><p class="v num" id="dsGan">—</p></div>
+      <div><p class="k">Ventas extra para ganar lo mismo</p><p class="v num" id="dsExtra">—</p></div>
+    </div>
+    <div class="chartbox">
+      <div class="charth">Lo que te queda en cada caso</div>
+      <div class="plot" id="plotDesc"></div>
+      <div class="xl" id="xlDesc"></div>
+    </div>
+    <div class="strip neutral" id="dsStrip" style="margin-top:26px">
+      <h3 id="dsT">—</h3><p id="dsP"></p>
+    </div>
+    <p class="note" id="dsNota">—</p>
+    <div class="nav">
+      <button class="btn btn--back btn--sm" type="button" data-redo="descuento">Cambiar mis respuestas</button>
+      <button class="btn btn--go btn--sm" type="button" data-back>Otra calculadora</button>
+    </div>
+  </section>
+
+  <!-- ===== LEAD ===== -->
+  <section class="card lead" id="leadCard" hidden>
+    <div class="nav" style="margin-top:0;margin-bottom:20px">
+      <button class="btn btn--mk btn--sm" type="button" id="dl">Descargar en PDF</button>
+    </div>
+    <div id="leadIntro">
+      <h2>¿Lo revisamos contigo?</h2>
+      <p>Miramos tus números y te decimos qué mover para que el precio se sostenga frente al
+        cliente, no solo en la calculadora.</p>
+      <div class="nav">
+        <button class="btn btn--go" type="button" id="startLead">Sí, revisémoslo</button>
+      </div>
+      <p class="tiny">Gratis · sin compromiso</p>
+    </div>
+    <div id="leadFlow" hidden>
+      <h2>¿A dónde te escribimos?</h2>
+      <form id="leadForm" novalidate>
+        <div class="lfields">
+          <div><label for="lNombre">Tu nombre</label><input type="text" id="lNombre" autocomplete="name"></div>
+          <div><label for="lNegocio">Tu negocio</label><input type="text" id="lNegocio" autocomplete="organization"></div>
+          <div><label for="lRubro">A qué te dedicas</label><input type="text" id="lRubro"></div>
+          <div><label for="lTel">WhatsApp <span style="font-weight:400">(opcional)</span></label><input type="tel" id="lTel" autocomplete="tel"></div>
+          <div class="lfull"><label for="lCorreo">Tu correo</label><input type="email" id="lCorreo" required autocomplete="email"></div>
+        </div>
+        <div class="nav"><button class="btn btn--go" type="submit" id="lSend">Enviar mis números</button></div>
+        <p class="lstatus" id="lStatus" hidden></p>
+      </form>
+    </div>
+    <div class="done" id="leadDone" hidden>
+      <h3 id="leadDoneT">¡Listo!</h3>
+      <p id="leadDoneMsg">Guardamos tus números. Te escribimos en menos de 24 horas hábiles.</p>
+    </div>
+  </section>
+
+  </div>
+
+<form name="calculadora-precios" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="text" name="nombre"><input type="text" name="negocio">
+  <input type="text" name="rubro"><input type="text" name="whatsapp">
+  <input type="email" name="correo"><input type="text" name="calculadora">
+  <input type="text" name="moneda"><input type="text" name="necesita-al-mes">
+  <input type="text" name="valor-hora"><textarea name="resumen"></textarea>
+  <input type="text" name="bot-field">
+</form>
+
+<p class="notafin">Todo antes de impuestos sobre la venta. Los resultados dependen de los datos que escribas.</p>
+
+<footer class="sitefoot">
+  <div class="sitefoot-in">
+    <p><b>Scala Consultorías</b><br>
+      Grupo consultor encabezado por
+      <a href="https://yinetjimenez.com" target="_blank" rel="noopener">Yinet Jiménez</a><br>
+      <a href="mailto:contacto@scalaconsultorias.com">contacto@scalaconsultorias.com</a></p>
+    <p>
+      <a href="https://yinetjimenez.com" target="_blank" rel="noopener">yinetjimenez.com</a> ·
+      <a href="https://www.instagram.com/yinetjimenezh" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://www.linkedin.com/in/yinetjimenezconsultora" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+    <p class="copy">© <span id="anio">2026</span> Scala Consultorías</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+var $ = function(id){ return document.getElementById(id); };
+var qsa = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+/* ---------------- datos ---------------- */
+var GASTOS = [
+  {id:'g1', n:'Renta o casa',        v:12000},
+  {id:'g2', n:'Comida',              v:9000},
+  {id:'g3', n:'Luz, agua, internet', v:2500},
+  {id:'g4', n:'Transporte',          v:3000},
+  {id:'g5', n:'Salud',               v:2500},
+  {id:'g6', n:'Escuela',             v:3000},
+  {id:'g7', n:'Deudas',              v:3000},
+  {id:'g8', n:'Ahorro',              v:3000},
+  {id:'g9', n:'Gustos y salidas',    v:2000}
+];
+var COSTOS = [
+  {id:'c1', n:'Programas y apps',  v:1500},
+  {id:'c2', n:'Contador',          v:1800},
+  {id:'c3', n:'Internet y teléfono', v:800},
+  {id:'c4', n:'Local o taller',    v:0},
+  {id:'c5', n:'Herramientas y equipo', v:900},
+  {id:'c6', n:'Publicidad propia', v:1500}
+];
+var RUBROS = [
+  {k:'marketing', n:'Marketing', serv:'Gestión de campañas al mes', t:[
+    ['Reunión con el cliente',2],['Pensar qué se va a hacer',3],['Hacer las piezas',6],
+    ['Subir las campañas',4],['Revisar y ajustar cada semana',8],['Armar el reporte',3]]},
+  {k:'diseno', n:'Diseño', serv:'Identidad visual', t:[
+    ['Reunión y toma de datos',2],['Buscar referencias',3],['Diseñar las propuestas',8],
+    ['Cambios del cliente',4],['Preparar y entregar archivos',2]]},
+  {k:'belleza', n:'Belleza', serv:'Servicio en cabina', t:[
+    ['Preparar el espacio',0.5],['Atender al cliente',1.5],['Limpiar y desinfectar',0.5],
+    ['Responder mensajes y agendar',0.5]]},
+  {k:'salud', n:'Salud', serv:'Consulta', t:[
+    ['Preparar la consulta',0.5],['Atender al paciente',1],['Notas y seguimiento',0.5],
+    ['Cobro y papeleo',0.25]]},
+  {k:'oficios', n:'Oficios y obra', serv:'Trabajo a domicilio', t:[
+    ['Ir a ver y medir',2],['Armar el presupuesto',1],['Comprar materiales',2],
+    ['Hacer el trabajo',16],['Limpiar y entregar',2]]},
+  {k:'consultoria', n:'Consultoría y clases', serv:'Acompañamiento', t:[
+    ['Ver cómo está el cliente',4],['Preparar el material',6],['Sesiones',6],
+    ['Seguimiento entre sesiones',3],['Informe final',3]]},
+  {k:'foto', n:'Foto y video', serv:'Cobertura completa', t:[
+    ['Reunión y planeación',2],['Día de grabación',8],['Edición',12],
+    ['Cambios del cliente',3],['Entregar el material',1]]},
+  {k:'comida', n:'Comida', serv:'Pedido o evento', t:[
+    ['Compras',2],['Preparación',6],['Servicio o entrega',3],['Limpieza',2]]},
+  {k:'otro', n:'Otro', serv:'Mi servicio', t:[
+    ['Reunión con el cliente',2],['Hacer el trabajo',8],['Cambios',2],['Entrega',1]]}
+];
+var rubroSel = 'marketing';
+function tareasDe(k){
+  var r = RUBROS.filter(function(x){ return x.k === k; })[0] || RUBROS[0];
+  return r.t.map(function(par, i){ return {id:'t' + i + '_' + k, n:par[0], h:par[1]}; });
+}
+var TAREAS = tareasDe('marketing');
+var seqG = 9, seqC = 6, seqT = 0;
+
+var FLOWS = {
+  servicio:  ['vivir','jornada','costos','rubro','tareas','directos'],
+  pagarme:   ['vivir','facturacion','costos','equipo','variables','impuestos','reserva'],
+  producto:  ['costos','costoUd','envio','comision','margenProd'],
+  pago:      ['jornada','costos','sueldo','horasSem','cargas','factEsperada'],
+  descuento: ['precioDesc','costoDesc','pctDesc']
+};
+var COMPARTIDAS = {vivir:1, jornada:1, costos:1};
+var contestadas = {};
+var M = null, FLOW = [], fi = 0;
+var st = {moneda:'MXN'};
+var B = {}, R = {};
+
+/* ---------------- formato ---------------- */
+var LOCALES = {MXN:'es-MX', UYU:'es-UY', USD:'en-US', COP:'es-CO', ARS:'es-AR',
+  CLP:'es-CL', PEN:'es-PE', EUR:'es-ES'};
+function loc(){ return LOCALES[st.moneda] || 'es-MX'; }
+function fmtMoney(v){
+  if (!isFinite(v)) return '—';
+  try{
+    return new Intl.NumberFormat(loc(),{style:'currency',currency:st.moneda,
+      maximumFractionDigits:0}).format(Math.round(v));
+  }catch(e){ return '$' + Math.round(v).toLocaleString('es-MX'); }
+}
+function fmtNum(v,d){
+  if (!isFinite(v)) return '—';
+  try{ return v.toLocaleString(loc(),{minimumFractionDigits:d||0,maximumFractionDigits:d||0}); }
+  catch(e){ return String(v); }
+}
+function fmtH(v){ return fmtNum(v,1).replace(/[.,]0$/,'') + ' h'; }
+/* separa los miles en los campos donde se escribe */
+function fmtGroup(n){
+  if (!isFinite(n)) return '';
+  try{ return Math.round(n).toLocaleString(loc(),{maximumFractionDigits:0}); }
+  catch(e){ return String(Math.round(n)); }
+}
+function soloDigitos(s){ return String(s).replace(/[^\d]/g, ''); }
+function setMoney(id, v){
+  var el = $(id);
+  if (el) el.value = fmtGroup(Math.max(0, v || 0));
+}
+function formatearCampo(el){
+  var d = soloDigitos(el.value);
+  var desdeFinal = el.value.length - (el.selectionStart || el.value.length);
+  el.value = d ? fmtGroup(parseInt(d, 10)) : '';
+  var pos = Math.max(0, el.value.length - desdeFinal);
+  try{ el.setSelectionRange(pos, pos); }catch(e){}
+}
+function refrescarMoney(){
+  qsa('.money').forEach(function(el){
+    var d = soloDigitos(el.value);
+    el.value = d ? fmtGroup(parseInt(d, 10)) : '';
+  });
+}
+function nOf(id, dflt){
+  var el = $(id); if (!el) return dflt;
+  if (el.classList && el.classList.contains('money')){
+    var d = soloDigitos(el.value);
+    return d ? parseInt(d, 10) : dflt;
+  }
+  var v = parseFloat(el.value); return isFinite(v) ? v : dflt;
+}
+function paintSigns(){
+  var s = fmtMoney(0).replace(/[\d.,\s]/g,'') || '$';
+  qsa('.bcur').forEach(function(el){ el.textContent = s; });
+}
+
+/* ---------------- filas ---------------- */
+function fila(id, n, v, attrN, attrV, un){
+  return '<input class="nmi" type="text" value="' + n + '" data-' + attrN + '="' + id +
+    '" aria-label="Nombre"><input class="n money" type="text" inputmode="numeric" value="' +
+    fmtGroup(v) +
+    '" data-' + attrV + '="' + id + '" aria-label="Monto"><span class="un">' + un +
+    '</span><button class="del" type="button" data-del="' + attrN + ':' + id +
+    '" aria-label="Quitar">✕</button>';
+}
+function paintGastos(){
+  var box = $('rowsGastos'); box.innerHTML = '';
+  GASTOS.forEach(function(g){
+    var d = document.createElement('div'); d.className = 'row';
+    d.innerHTML = fila(g.id, g.n, g.v, 'gn', 'gv', 'al mes');
+    box.appendChild(d);
+  });
+}
+function paintCostos(){
+  var box = $('rowsCostos'); box.innerHTML = '';
+  COSTOS.forEach(function(c){
+    var d = document.createElement('div'); d.className = 'row';
+    d.innerHTML = fila(c.id, c.n, c.v, 'cn', 'cv', 'al mes');
+    box.appendChild(d);
+  });
+}
+function paintTareas(){
+  var box = $('rowsTareas'); box.innerHTML = '';
+  TAREAS.forEach(function(t){
+    var d = document.createElement('div'); d.className = 'row';
+    d.innerHTML = '<input class="nmi" type="text" value="' + t.n + '" data-tn="' + t.id +
+      '" aria-label="Tarea"><input class="n sm" type="number" min="0" step="0.5" value="' + t.h +
+      '" data-th="' + t.id + '" aria-label="Horas"><span class="un">horas</span>' +
+      '<button class="del" type="button" data-del="tn:' + t.id + '" aria-label="Quitar">✕</button>';
+    box.appendChild(d);
+  });
+  sumHoras();
+}
+function paintRubros(){
+  var box = $('rubros'); box.innerHTML = '';
+  RUBROS.forEach(function(r){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip' + (r.k === rubroSel ? ' on' : '');
+    b.dataset.rubro = r.k; b.textContent = r.n;
+    box.appendChild(b);
+  });
+}
+function sumHoras(){
+  var h = TAREAS.reduce(function(a,t){ return a + (isFinite(t.h) ? t.h : 0); }, 0);
+  $('subHoras').textContent = fmtH(h);
+  return h;
+}
+
+/* ---------------- base ---------------- */
+function calcBase(){
+  var modoIng = $('modoIngreso') ? $('modoIngreso').value : 'lista';
+  var gTot = GASTOS.reduce(function(a,g){ return a + (isFinite(g.v) ? g.v : 0); }, 0);
+  $('subGastos').textContent = fmtMoney(gTot);
+  $('gastosBox').hidden  = modoIng !== 'lista';
+  $('ingresoBox').hidden = modoIng === 'lista';
+  if (modoIng === 'lista') setMoney('ingreso', gTot);
+
+  var ingreso  = Math.max(0, nOf('ingreso', 0));
+  var diasSem  = Math.max(1, nOf('diasSemana', 5));
+  var horasDia = Math.max(1, nOf('horasDia', 8));
+  var semVac   = Math.min(20, Math.max(0, nOf('semVac', 2)));
+  var agui     = nOf('aguinaldo', 1) ? 1 : 0;
+  var pctFact  = Math.min(100, Math.max(10, nOf('pctFact', 60))) / 100;
+  var margen   = Math.max(0, nOf('margen', 30)) / 100;
+
+  var semanas   = Math.max(1, 52 - semVac);
+  var horasAnio = diasSem * horasDia * semanas;
+  var horasMes  = horasAnio / 12;
+  var horasFact = horasMes * pctFact;
+  var costoFijo = COSTOS.reduce(function(a,c){ return a + (isFinite(c.v) ? c.v : 0); }, 0);
+  $('subCostos').textContent = fmtMoney(costoFijo);
+  var vhPersona = horasAnio > 0 ? ingreso * (12 + agui) / horasAnio : 0;
+  var estrHora  = horasFact > 0 ? costoFijo / horasFact : 0;
+  var costoHora = vhPersona + estrHora;
+
+  B = {ingreso:ingreso, diasSem:diasSem, horasDia:horasDia, semVac:semVac, semanas:semanas,
+    agui:agui, pctFact:pctFact, margen:margen, horasMes:horasMes, horasFact:horasFact,
+    costoFijo:costoFijo, vhPersona:vhPersona, estrHora:estrHora, costoHora:costoHora,
+    vhVenta:costoHora * (1 + margen), margenHora:costoHora * margen};
+}
+function redondear(v){
+  if (v <= 0) return 0;
+  var p = v < 1000 ? 50 : (v < 10000 ? 100 : (v < 100000 ? 500 : 1000));
+  return Math.ceil(v / p) * p;
+}
+function bars(plotId, xlId, data){
+  var plot = $(plotId), xl = $(xlId);
+  var max = Math.max.apply(null, data.map(function(d){ return Math.abs(d.v); }).concat([1]));
+  plot.innerHTML = ''; xl.innerHTML = '';
+  data.forEach(function(d){
+    var col = document.createElement('div');
+    col.className = 'col' + (d.hi ? ' hi' : '') + (d.bad ? ' bad' : '');
+    col.innerHTML = '<span class="v">' + d.lab + '</span><div class="b" style="height:' +
+      Math.max(3, Math.abs(d.v) / max * 78) + '%"></div>';
+    plot.appendChild(col);
+    var x = document.createElement('div'); x.textContent = d.x; xl.appendChild(x);
+  });
+}
+function strip(id, tId, pId, kind, titulo, texto){
+  $(id).className = 'strip ' + kind;
+  if ($(id).style) $(id).style.marginTop = $(id).style.marginTop || '';
+  $(tId).textContent = titulo;
+  $(pId).textContent = texto;
+}
+
+/* ---------------- resultados ---------------- */
+function resServicio(){
+  $('sHora').textContent = fmtMoney(B.vhVenta);
+  bars('plotHora','xlHora', [
+    {v:B.vhPersona,  lab:fmtMoney(B.vhPersona),  x:'Para ti'},
+    {v:B.estrHora,   lab:fmtMoney(B.estrHora),   x:'Para el negocio'},
+    {v:B.margenHora, lab:fmtMoney(B.margenHora), x:'Ganancia'},
+    {v:B.vhVenta,    lab:fmtMoney(B.vhVenta),    x:'Tu hora', hi:true}
+  ]);
+  $('servT').textContent = 'Una hora tuya vale ' + fmtMoney(B.vhVenta);
+  $('servP').textContent = 'Necesitas ' + fmtMoney(B.ingreso) + ' al mes para vivir, el negocio ' +
+    'te cuesta ' + fmtMoney(B.costoFijo) + ' y te quedan ' + fmtNum(B.horasFact,0) +
+    ' horas al mes para cobrarle a un cliente. De ahí sale ese número.';
+
+  var horas = TAREAS.reduce(function(a,t){ return a + Math.max(0, t.h || 0); }, 0);
+  var directos = Math.max(0, nOf('directos', 0));
+  var mano = horas * B.vhVenta;
+  var min = mano + directos;
+  var sug = redondear(min);
+  var costo = horas * B.costoHora + directos;
+
+  $('pSug').textContent = fmtMoney(sug);
+  $('pSubt').textContent = 'Te lleva ' + fmtH(horas) + (directos > 0
+    ? ' y gastas ' + fmtMoney(directos) + ' aparte. ' : '. ') +
+    'Cobrando eso te quedan ' + fmtMoney(sug - costo) + ' de ganancia para el negocio.';
+  $('pMinTxt').textContent = fmtMoney(min);
+
+  var tb = $('tarBody'); tb.innerHTML = '';
+  TAREAS.forEach(function(t){
+    var h = Math.max(0, t.h || 0);
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + t.n + '</td><td>' + fmtNum(h,1).replace(/[.,]0$/,'') + '</td><td>' +
+      fmtMoney(B.vhVenta) + '</td><td class="hi">' + fmtMoney(h * B.vhVenta) + '</td>';
+    tb.appendChild(tr);
+  });
+  if (directos > 0){
+    var tr2 = document.createElement('tr');
+    tr2.innerHTML = '<td>Lo que gastas aparte</td><td>—</td><td>—</td><td class="hi">' +
+      fmtMoney(directos) + '</td>';
+    tb.appendChild(tr2);
+  }
+  $('tarFoot').innerHTML = '<td>Total</td><td>' + fmtNum(horas,1).replace(/[.,]0$/,'') +
+    '</td><td></td><td>' + fmtMoney(min) + '</td>';
+
+  var hoy = Math.max(0, nOf('cobrasHoy', 0));
+  if (hoy > 0){
+    var ok = hoy >= min;
+    strip('cmpStrip','cmpT','cmpP', ok ? 'ok' : 'bad',
+      ok ? 'Vas bien' : 'Estás cobrando de menos',
+      ok ? 'Cobras ' + fmtMoney(hoy) + ' y el mínimo es ' + fmtMoney(min) + '. Te sobran ' +
+           fmtMoney(hoy - min) + ' en cada trabajo.'
+         : 'Cobras ' + fmtMoney(hoy) + ' y el mínimo es ' + fmtMoney(min) + '. Estás poniendo ' +
+           fmtMoney(min - hoy) + ' de tu bolsillo cada vez que haces este trabajo.');
+  } else {
+    strip('cmpStrip','cmpT','cmpP','neutral','Compáralo con lo que cobras hoy',
+      'Escribe arriba tu precio actual y te decimos cuánto estás dejando sobre la mesa.');
+  }
+  R.servicio = {nombre:$('servicio').value.trim() || 'Mi servicio', rubro:rubroSel, horas:horas,
+    directos:directos, min:min, sug:sug, costo:costo, hoy:hoy,
+    filas:TAREAS.map(function(t){ return {n:t.n, h:Math.max(0,t.h||0), vh:B.vhVenta,
+      sub:Math.max(0,t.h||0) * B.vhVenta}; })};
+}
+
+function resPagarme(){
+  var fact   = Math.max(0, nOf('factura', 0));
+  var equipo = Math.max(0, nOf('sueldosEq', 0));
+  var pv = Math.min(90, Math.max(0, nOf('pctVar', 0))) / 100;
+  var pi = Math.min(60, Math.max(0, nOf('pctImp', 0))) / 100;
+  var pr = Math.min(80, Math.max(0, nOf('pctRes', 0))) / 100;
+
+  var variables = fact * pv, impuestos = fact * pi;
+  var disp = fact - variables - impuestos - B.costoFijo - equipo;
+  var reserva = Math.max(0, disp) * pr;
+  var sueldo = disp - reserva;
+  var dispNec = pr < 1 ? B.ingreso / (1 - pr) : Infinity;
+  var restoP = 1 - pv - pi;
+  var factNec = restoP > 0.05 ? (dispNec + B.costoFijo + equipo) / restoP : Infinity;
+
+  $('pmSueldo').textContent = fmtMoney(Math.max(0, sueldo));
+  $('pmSub').textContent = sueldo > 0
+    ? 'Es lo que puedes sacar cada mes sin dejar al negocio sin aire.'
+    : 'Con lo que factura hoy, el negocio todavía no alcanza a pagarte.';
+  bars('plotPagarme','xlPagarme', [
+    {v:fact, lab:fmtMoney(fact), x:'Facturas'},
+    {v:variables, lab:fmtMoney(variables), x:'Material'},
+    {v:impuestos, lab:fmtMoney(impuestos), x:'Impuestos'},
+    {v:B.costoFijo + equipo, lab:fmtMoney(B.costoFijo + equipo), x:'Gastos fijos y sueldos'},
+    {v:Math.max(0, sueldo), lab:fmtMoney(sueldo), x:'Para ti', hi:true}
+  ]);
+  if (sueldo <= 0){
+    strip('pmStrip','pmT','pmP','bad','Todavía no te alcanza',
+      'Faltan ' + fmtMoney(-sueldo) + ' cada mes. Para pagarte los ' + fmtMoney(B.ingreso) +
+      ' que necesitas, el negocio tendría que facturar ' +
+      (isFinite(factNec) ? fmtMoney(factNec) : '—') + '.');
+  } else if (sueldo >= B.ingreso){
+    strip('pmStrip','pmT','pmP','ok','El negocio ya te paga lo que necesitas',
+      'Necesitas ' + fmtMoney(B.ingreso) + ' y puedes sacar ' + fmtMoney(sueldo) + '. Te sobran ' +
+      fmtMoney(sueldo - B.ingreso) + ' al mes.');
+  } else {
+    strip('pmStrip','pmT','pmP','neutral','Te falta un poco',
+      'Necesitas ' + fmtMoney(B.ingreso) + ' y hoy puedes sacar ' + fmtMoney(sueldo) +
+      '. Para llegar, el negocio tendría que facturar ' +
+      (isFinite(factNec) ? fmtMoney(factNec) : '—') + ' al mes.');
+  }
+  $('pmNota').innerHTML = 'Pagarte no es sacar lo que sobra a fin de mes: es una línea fija, ' +
+    'igual que el sueldo de cualquier persona del equipo. Si el negocio no la aguanta, el ' +
+    'problema está en el precio o en los costos, <strong>no en tu sueldo</strong>.';
+  R.pagarme = {fact:fact, equipo:equipo, pv:pv, pi:pi, pr:pr, disp:disp, reserva:reserva,
+    sueldo:sueldo, factNec:factNec};
+}
+
+function resProducto(){
+  var costo = Math.max(0, nOf('costoUd', 0));
+  var envio = Math.max(0, nOf('envioUd', 0));
+  var com   = Math.min(60, Math.max(0, nOf('comision', 0))) / 100;
+  var mg    = Math.min(90, Math.max(0, nOf('margenProd', 35))) / 100;
+  var resto = 1 - com - mg;
+  var precio = resto > 0.05 ? (costo + envio) / resto : 0;
+  var comision = precio * com;
+  var util = precio - comision - costo - envio;
+  var uds = util > 0 ? B.costoFijo / util : Infinity;
+
+  $('prPrecio').textContent = resto > 0.05 ? fmtMoney(precio) : 'No se puede';
+  $('prSub').textContent = resto > 0.05
+    ? 'Con eso te quedan ' + fmtMoney(util) + ' limpios por unidad, ya descontada la comisión.'
+    : 'La ganancia que pides más la comisión se comen todo el precio. Baja una de las dos.';
+  $('prUtil').textContent = fmtMoney(util);
+  $('prUds').textContent = isFinite(uds) ? fmtNum(Math.ceil(uds),0) : '—';
+  bars('plotProd','xlProd', [
+    {v:costo + envio, lab:fmtMoney(costo + envio), x:'Te cuesta'},
+    {v:comision, lab:fmtMoney(comision), x:'Comisión'},
+    {v:util, lab:fmtMoney(util), x:'Te queda'},
+    {v:precio, lab:fmtMoney(precio), x:'Precio', hi:true}
+  ]);
+  $('prodNota').innerHTML = 'La trampa de siempre: sumarle la ganancia al costo. No funciona, ' +
+    'porque la comisión se cobra <strong>sobre el precio</strong>, no sobre lo que te costó. ' +
+    'Por eso el precio se calcula dividiendo, y por eso sale más alto de lo que uno cree.';
+  R.producto = {costo:costo, envio:envio, comision:comision, util:util, precio:precio, uds:uds};
+}
+
+function resPago(){
+  var sueldo   = Math.max(0, nOf('sueldo', 0));
+  var horasSem = Math.max(1, nOf('horasSem', 40));
+  var cargas   = Math.max(0, nOf('cargas', 0)) / 100;
+  var factEsp  = Math.max(0, nOf('factEsperada', 0));
+
+  var costoMes  = sueldo * (1 + cargas) * (12 + B.agui) / 12;
+  var horasMes  = horasSem * B.semanas / 12;
+  var horasFact = horasMes * B.pctFact;
+  var costoHora = horasMes > 0 ? costoMes / horasMes : 0;
+  var venta     = (costoHora + B.estrHora) * (1 + B.margen);
+  var debeFact  = venta * horasFact;
+  var disponible = factEsp / (1 + B.margen) - horasFact * B.estrHora;
+  var sueldoMax  = disponible / ((1 + cargas) * (12 + B.agui) / 12);
+
+  $('pgCosto').textContent = fmtMoney(costoMes);
+  $('pgSub').textContent = 'Le pagas ' + fmtMoney(sueldo) + ' en mano, pero con cargas y ' +
+    'aguinaldo el costo real es otro. Ese es el número que hay que cubrir.';
+  $('pgHora').textContent = fmtMoney(costoHora);
+  $('pgVenta').textContent = fmtMoney(venta);
+  bars('plotPago','xlPago', [
+    {v:sueldo, lab:fmtMoney(sueldo), x:'Recibe'},
+    {v:costoMes, lab:fmtMoney(costoMes), x:'Te cuesta'},
+    {v:debeFact, lab:fmtMoney(debeFact), x:'Debe producir', hi:true}
+  ]);
+  if (sueldoMax > 0 && sueldoMax >= sueldo){
+    strip('pagoStrip','pagoT','pagoP','ok','Ese sueldo se sostiene',
+      'Si produce ' + fmtMoney(factEsp) + ' al mes, podrías pagarle hasta ' + fmtMoney(sueldoMax) +
+      '. Le estás pagando ' + fmtMoney(sueldo) + ': tienes aire de ' +
+      fmtMoney(sueldoMax - sueldo) + '.');
+  } else if (sueldoMax > 0){
+    strip('pagoStrip','pagoT','pagoP','bad','Ese sueldo queda alto',
+      'Produciendo ' + fmtMoney(factEsp) + ' al mes, el máximo que puedes pagarle es ' +
+      fmtMoney(sueldoMax) + '. La diferencia, ' + fmtMoney(sueldo - sueldoMax) +
+      ', sale de tu ganancia cada mes.');
+  } else {
+    strip('pagoStrip','pagoT','pagoP','bad','Así no se paga sola',
+      'Con ' + fmtMoney(factEsp) + ' al mes no queda nada para el sueldo. Tendría que producir ' +
+      'al menos ' + fmtMoney(debeFact) + '.');
+  }
+  $('pagoNota').innerHTML = 'Contratar también sube tus gastos fijos. Cuando la persona entre, ' +
+    'vuelve a la calculadora de servicios: tu hora cambia, y con ella tus precios.';
+  R.pago = {sueldo:sueldo, costoMes:costoMes, costoHora:costoHora, venta:venta,
+    debeFact:debeFact, sueldoMax:sueldoMax, factEsp:factEsp};
+}
+
+function resDescuento(){
+  var p = Math.max(0, nOf('dsPrecio', 0));
+  var c = Math.max(0, nOf('dsCosto', 0));
+  var d = Math.min(90, Math.max(0, nOf('dsPct', 0))) / 100;
+  var m0 = p - c, p1 = p * (1 - d), m1 = p1 - c;
+  var maxD = p > 0 ? Math.max(0, 1 - c / p) : 0;
+  var extra = m1 > 0 ? (m0 / m1 - 1) : Infinity;
+
+  $('dsMax').textContent = fmtNum(maxD * 100, 0) + ' %';
+  $('dsGan').textContent = fmtMoney(m1);
+  $('dsExtra').textContent = m1 > 0 ? '+' + fmtNum(extra * 100, 0) + ' %' : 'No alcanza';
+  bars('plotDesc','xlDesc', [
+    {v:m0, lab:fmtMoney(m0), x:'Sin descuento', hi:true},
+    {v:Math.max(0, m1), lab:fmtMoney(m1), x:'Con el descuento', bad:m1 < m0 * 0.5},
+    {v:p * maxD, lab:fmtMoney(p * maxD), x:'Tu límite'}
+  ]);
+  if (m1 <= 0){
+    strip('dsStrip','dsT','dsP','bad','Ese descuento te hace perder',
+      'Cobrarías ' + fmtMoney(p1) + ' y entregarlo te cuesta ' + fmtMoney(c) + '. Cada venta así ' +
+      'te saca ' + fmtMoney(-m1) + ' del bolsillo.');
+  } else if (d > maxD * 0.6){
+    strip('dsStrip','dsT','dsP','neutral','Te queda muy poco',
+      'Ganabas ' + fmtMoney(m0) + ' y quedarías en ' + fmtMoney(m1) + '. Antes de bajar el ' +
+      'precio, prueba quitar algo del trabajo: menos por menos no rompe tus números.');
+  } else {
+    strip('dsStrip','dsT','dsP','ok','Ese lo aguantas',
+      'Te siguen quedando ' + fmtMoney(m1) + '. Aun así, pídelo a cambio de algo: que pague por ' +
+      'adelantado, que firme más meses o que te recomiende.');
+  }
+  $('dsNota').innerHTML = 'Un ' + fmtNum(d * 100,0) + ' % de descuento no te quita un ' +
+    fmtNum(d * 100,0) + ' % de ganancia: te quita el <strong>' +
+    fmtNum(m0 > 0 ? (1 - m1 / m0) * 100 : 0,0) + ' %</strong>, porque tu costo no baja contigo.';
+  R.descuento = {p:p, c:c, d:d, m0:m0, m1:m1, maxD:maxD, extra:extra};
+}
+
+function recalc(){
+  st.moneda = $('moneda').value;
+  paintSigns();
+  calcBase();
+  if (M === 'servicio') resServicio();
+  else if (M === 'pagarme') resPagarme();
+  else if (M === 'producto') resProducto();
+  else if (M === 'pago') resPago();
+  else if (M === 'descuento') resDescuento();
+}
+
+/* ---------------- navegación ---------------- */
+function hideAll(){
+  $('hub').hidden = true;
+  $('flow').hidden = true;
+  qsa('.res').forEach(function(el){ el.hidden = true; });
+  $('leadCard').hidden = true;
+}
+function irHub(){
+  M = null; hideAll(); $('hub').hidden = false;
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function empezar(mod, todo){
+  M = mod;
+  FLOW = FLOWS[mod].filter(function(k){
+    return todo || !(COMPARTIDAS[k] && contestadas[k]);
+  });
+  if (mod === 'servicio') paintTareas();
+  if (!FLOW.length){ verResultado(); return; }
+  fi = 0; pintarPaso();
+}
+function pintarPaso(){
+  hideAll();
+  $('flow').hidden = false;
+  qsa('[data-qq]').forEach(function(el){ el.hidden = el.dataset.qq !== FLOW[fi]; });
+  var dots = $('dots'); dots.innerHTML = '';
+  FLOW.forEach(function(k, i){
+    var b = document.createElement('button');
+    b.type = 'button'; b.dataset.i = i;
+    b.className = i === fi ? 'on' : (i < fi ? 'done' : '');
+    b.disabled = i > fi;
+    b.setAttribute('aria-label', 'Pregunta ' + (i + 1) + ' de ' + FLOW.length);
+    dots.appendChild(b);
+  });
+  $('back').hidden = fi === 0;
+  $('next').textContent = fi === FLOW.length - 1 ? 'Ver el resultado' : 'Siguiente';
+  calcBase();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function verResultado(){
+  FLOW.forEach(function(k){ if (COMPARTIDAS[k]) contestadas[k] = true; });
+  hideAll();
+  recalc();
+  $('r-' + M).hidden = false;
+  $('leadCard').hidden = false;
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+$('next').addEventListener('click', function(){
+  if (fi < FLOW.length - 1){ fi++; pintarPaso(); }
+  else verResultado();
+});
+$('back').addEventListener('click', function(){ if (fi > 0){ fi--; pintarPaso(); } });
+$('dots').addEventListener('click', function(e){
+  var b = e.target.closest('button');
+  if (b && !b.disabled){ fi = parseInt(b.dataset.i, 10); pintarPaso(); }
+});
+
+document.addEventListener('click', function(e){
+  var b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.open){ empezar(b.dataset.open, false); return; }
+  if (b.hasAttribute('data-back')){ irHub(); return; }
+  if (b.dataset.redo){ empezar(b.dataset.redo, true); return; }
+  if (b.dataset.rubro){
+    rubroSel = b.dataset.rubro;
+    var rr = RUBROS.filter(function(x){ return x.k === rubroSel; })[0];
+    TAREAS = tareasDe(rubroSel);
+    if (rr) $('servicio').value = rr.serv;
+    paintRubros(); paintTareas(); return;
+  }
+  if (b.id === 'addGasto'){
+    seqG++; GASTOS.push({id:'g' + seqG, n:'Otro gasto', v:0}); paintGastos(); calcBase(); return;
+  }
+  if (b.id === 'addCosto'){
+    seqC++; COSTOS.push({id:'c' + seqC, n:'Otro gasto', v:0}); paintCostos(); calcBase(); return;
+  }
+  if (b.id === 'addTarea'){
+    seqT++; TAREAS.push({id:'tx' + seqT, n:'Otra cosa que hago', h:1}); paintTareas(); return;
+  }
+  if (b.dataset.del){
+    var par = b.dataset.del.split(':'), tipo = par[0], id = par[1];
+    if (tipo === 'gn' && GASTOS.length > 1){
+      GASTOS = GASTOS.filter(function(x){ return x.id !== id; }); paintGastos(); calcBase();
+    } else if (tipo === 'cn' && COSTOS.length > 1){
+      COSTOS = COSTOS.filter(function(x){ return x.id !== id; }); paintCostos(); calcBase();
+    } else if (tipo === 'tn' && TAREAS.length > 1){
+      TAREAS = TAREAS.filter(function(x){ return x.id !== id; }); paintTareas();
+    }
+    return;
+  }
+  var chip = e.target.closest('.chip');
+  if (chip){
+    var g = chip.closest('[data-target]');
+    if (g){
+      if (g.dataset.only){
+        qsa('.chip', g).forEach(function(c){ c.classList.remove('on'); });
+        chip.classList.add('on');
+      }
+      var destino = $(g.dataset.target);
+      destino.value = (destino.classList && destino.classList.contains('money'))
+        ? fmtGroup(parseFloat(chip.dataset.v) || 0) : chip.dataset.v;
+      if (M && !$('r-' + M).hidden) recalc(); else calcBase();
+    }
+  }
+});
+
+document.addEventListener('input', function(e){
+  var el = e.target, d = el.dataset || {};
+  if (el.classList && el.classList.contains('money')) formatearCampo(el);
+  var val = function(){ var s = soloDigitos(el.value); return s ? parseInt(s, 10) : 0; };
+  var find = function(arr, id){ return arr.filter(function(x){ return x.id === id; })[0]; };
+  if (d.gn){ var a1 = find(GASTOS, d.gn); if (a1) a1.n = el.value; }
+  else if (d.gv){ var a2 = find(GASTOS, d.gv); if (a2) a2.v = val(); }
+  else if (d.cn){ var b1 = find(COSTOS, d.cn); if (b1) b1.n = el.value; }
+  else if (d.cv){ var b2 = find(COSTOS, d.cv); if (b2) b2.v = val(); }
+  else if (d.tn){ var c1 = find(TAREAS, d.tn); if (c1) c1.n = el.value; }
+  else if (d.th){ var c2 = find(TAREAS, d.th); if (c2){ c2.h = parseFloat(el.value) || 0; sumHoras(); } }
+  if (el.closest && el.closest('#leadForm')) return;
+  if (M && $('r-' + M) && !$('r-' + M).hidden) recalc(); else calcBase();
+});
+$('moneda').addEventListener('change', function(){
+  st.moneda = this.value;
+  refrescarMoney();
+  if (M && $('r-' + M) && !$('r-' + M).hidden) recalc(); else { paintSigns(); calcBase(); }
+});
+
+paintGastos(); paintCostos(); paintRubros(); paintTareas(); paintSigns();
+refrescarMoney(); calcBase();
+
+/* =============== PDF =============== */
+var MAPX = {'–':'-','—':'-','‘':"'",'’':"'",'“':'"','”':'"','…':'...','€':'EUR','≈':'~',' ':' '};
+function esc(s){
+  s = String(s); var o = '';
+  for (var i = 0; i < s.length; i++){
+    var ch = s[i];
+    if (MAPX[ch]) ch = MAPX[ch];
+    for (var j = 0; j < ch.length; j++){
+      var dd = ch[j], cc = dd.charCodeAt(0);
+      if (cc > 255){ o += '?'; continue; }
+      if (dd === '(' || dd === ')' || dd === '\\') o += '\\' + dd;
+      else if (cc < 32) o += ' ';
+      else if (cc > 126) o += '\\' + ('000' + cc.toString(8)).slice(-3);
+      else o += dd;
+    }
+  }
+  return o;
+}
+var W = 595.28, H = 841.89;
+function Page(){
+  this.s = '';
+  this.wid = function(t, size, bold){
+    t = String(t); var u = 0;
+    for (var i = 0; i < t.length; i++){
+      var ch = t[i];
+      if (ch === ' ' || ch === ',' || ch === '.') u += 278;
+      else if (ch === '-') u += 333;
+      else if (ch === '+') u += 584;
+      else if ((ch >= '0' && ch <= '9') || ch === '$') u += 556;
+      else if (ch >= 'A' && ch <= 'Z') u += bold ? 722 : 680;
+      else u += bold ? 570 : 530;
+    }
+    return u / 1000 * size;
+  };
+  this.txt = function(x, y, t, size, bold, rgb){
+    var c = rgb || [0.06,0.11,0.19];
+    this.s += 'BT /' + (bold ? 'F2' : 'F1') + ' ' + size + ' Tf ' +
+      c[0].toFixed(3) + ' ' + c[1].toFixed(3) + ' ' + c[2].toFixed(3) + ' rg ' +
+      x.toFixed(2) + ' ' + (H - y).toFixed(2) + ' Td (' + esc(t) + ') Tj ET\n';
+    return this;
+  };
+  this.txtR = function(xr, y, t, size, bold, rgb){
+    return this.txt(xr - this.wid(t, size, bold), y, t, size, bold, rgb);
+  };
+  this.rect = function(x, y, w, h, rgb){
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' rg ' +
+      x.toFixed(2) + ' ' + (H - y - h).toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) +
+      ' re f\n';
+    return this;
+  };
+  this.rrect = function(x, y, w, h, r, rgb){
+    var k = r * 0.5523, Y = function(v){ return H - v; };
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' rg\n' +
+      (x + r).toFixed(2) + ' ' + Y(y).toFixed(2) + ' m ' +
+      (x + w - r).toFixed(2) + ' ' + Y(y).toFixed(2) + ' l ' +
+      (x + w - r + k).toFixed(2) + ' ' + Y(y).toFixed(2) + ' ' +
+      (x + w).toFixed(2) + ' ' + Y(y + r - k).toFixed(2) + ' ' +
+      (x + w).toFixed(2) + ' ' + Y(y + r).toFixed(2) + ' c ' +
+      (x + w).toFixed(2) + ' ' + Y(y + h - r).toFixed(2) + ' l ' +
+      (x + w).toFixed(2) + ' ' + Y(y + h - r + k).toFixed(2) + ' ' +
+      (x + w - r + k).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' ' +
+      (x + w - r).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' c ' +
+      (x + r).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' l ' +
+      (x + r - k).toFixed(2) + ' ' + Y(y + h).toFixed(2) + ' ' +
+      x.toFixed(2) + ' ' + Y(y + h - r + k).toFixed(2) + ' ' +
+      x.toFixed(2) + ' ' + Y(y + h - r).toFixed(2) + ' c ' +
+      x.toFixed(2) + ' ' + Y(y + r).toFixed(2) + ' l ' +
+      x.toFixed(2) + ' ' + Y(y + r - k).toFixed(2) + ' ' +
+      (x + r - k).toFixed(2) + ' ' + Y(y).toFixed(2) + ' ' +
+      (x + r).toFixed(2) + ' ' + Y(y).toFixed(2) + ' c f\n';
+    return this;
+  };
+  this.curve = function(p, wd, rgb){
+    var Y = function(v){ return H - v; };
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' RG ' +
+      wd + ' w 1 J 1 j ' + p[0].toFixed(2) + ' ' + Y(p[1]).toFixed(2) + ' m ' +
+      p[2].toFixed(2) + ' ' + Y(p[3]).toFixed(2) + ' ' +
+      p[4].toFixed(2) + ' ' + Y(p[5]).toFixed(2) + ' ' +
+      p[6].toFixed(2) + ' ' + Y(p[7]).toFixed(2) + ' c S\n';
+    return this;
+  };
+  this.poly = function(pts, wd, rgb){
+    var Y = function(v){ return H - v; };
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' RG ' +
+      wd + ' w 1 J 1 j ' + pts[0].toFixed(2) + ' ' + Y(pts[1]).toFixed(2) + ' m';
+    for (var i = 2; i < pts.length; i += 2){
+      this.s += ' ' + pts[i].toFixed(2) + ' ' + Y(pts[i+1]).toFixed(2) + ' l';
+    }
+    this.s += ' S\n';
+    return this;
+  };
+  this.mark = function(mx, my, size, ink, acc){
+    var k = size / 64, X = function(u){ return mx + u * k; }, YY = function(v){ return my + v * k; };
+    this.curve([X(8), YY(35), X(12), YY(21), X(26), YY(12), X(43), YY(11)], 4.6 * k, ink);
+    this.poly([X(35), YY(5.5), X(45.5), YY(11), X(36), YY(17)], 4.6 * k, ink);
+    this.rrect(X(6),  YY(39), 13 * k, 18 * k, 4 * k, ink);
+    this.rrect(X(25), YY(30), 13 * k, 27 * k, 4 * k, ink);
+    this.rrect(X(44), YY(20), 13 * k, 37 * k, 4 * k, acc);
+    return this;
+  };
+  this.line = function(x1, y1, x2, y2, wd, rgb){
+    this.s += rgb[0].toFixed(3) + ' ' + rgb[1].toFixed(3) + ' ' + rgb[2].toFixed(3) + ' RG ' +
+      wd + ' w ' + x1.toFixed(2) + ' ' + (H - y1).toFixed(2) + ' m ' + x2.toFixed(2) + ' ' +
+      (H - y2).toFixed(2) + ' l S\n';
+    return this;
+  };
+}
+function pdfBytes(content){
+  var o = [];
+  o[1] = '<< /Type /Catalog /Pages 2 0 R >>';
+  o[2] = '<< /Type /Pages /Kids [3 0 R] /Count 1 >>';
+  o[3] = '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + W.toFixed(2) + ' ' + H.toFixed(2) +
+    '] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>';
+  o[4] = '<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream';
+  o[5] = '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>';
+  o[6] = '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>';
+  var out = '%PDF-1.4\n', offs = [];
+  for (var i = 1; i <= 6; i++){ offs[i] = out.length; out += i + ' 0 obj\n' + o[i] + '\nendobj\n'; }
+  var xr = out.length;
+  out += 'xref\n0 7\n0000000000 65535 f \n';
+  for (var k = 1; k <= 6; k++) out += ('0000000000' + offs[k]).slice(-10) + ' 00000 n \n';
+  out += 'trailer\n<< /Size 7 /Root 1 0 R >>\nstartxref\n' + xr + '\n%%EOF';
+  var a = new Uint8Array(out.length);
+  for (var m = 0; m < out.length; m++) a[m] = out.charCodeAt(m) & 0xFF;
+  return a;
+}
+function makePdf(negocio){
+  var p = new Page();
+  var BLU = [0.114,0.357,0.839], BSOFT = [0.847,0.894,0.988],
+      INK = [0.06,0.11,0.19], GRY = [0.30,0.36,0.47], LIN = [0.83,0.87,0.94], WHT = [1,1,1];
+  var L = 44, R2 = W - 44;
+
+  p.rect(0, 0, W, 76, BLU);
+  p.mark(L, 19, 38, WHT, BSOFT);
+  p.txt(L + 50, 34, 'Tus numeros', 20, true, WHT);
+  p.txt(L + 50, 55, 'Scala Consultorias  ·  Metodologia de Yinet Jimenez', 9, false, WHT);
+  p.txtR(R2, 55, new Date().toLocaleDateString('es-MX',{day:'2-digit',month:'long',year:'numeric'}),
+    9, false, WHT);
+
+  var y = 106;
+  p.txt(L, y, (negocio || 'Tu negocio'), 13, true, INK); y += 18;
+  p.txt(L, y, 'Necesitas ' + fmtMoney(B.ingreso) + ' al mes para vivir  ·  gastos fijos ' +
+    fmtMoney(B.costoFijo) + '/mes  ·  ' + fmtNum(B.horasFact,0) + ' horas cobrables al mes',
+    9.5, false, GRY);
+
+  y += 32;
+  p.rect(L, y - 12, R2 - L, 1.6, BLU);
+  p.txt(L, y + 14, 'Tu hora vale ' + fmtMoney(B.vhVenta), 15, true, INK);
+  y += 34;
+  var q = (R2 - L) / 4;
+  [['Para ti', fmtMoney(B.vhPersona)], ['Para el negocio', fmtMoney(B.estrHora)],
+   ['Ganancia', fmtMoney(B.margenHora)], ['Tu hora', fmtMoney(B.vhVenta)]]
+  .forEach(function(pair, i){
+    var x = L + q * i;
+    p.rect(x, y - 12, q - 8, 42, i === 3 ? BLU : BSOFT);
+    p.txt(x + 10, y + 1, pair[0], 7.5, true, i === 3 ? WHT : GRY);
+    p.txt(x + 10, y + 20, pair[1], 13, true, i === 3 ? WHT : INK);
+  });
+  y += 56;
+
+  if (R.servicio){
+    var s = R.servicio;
+    p.rect(L, y - 12, R2 - L, 1.6, BLU);
+    p.txt(L, y + 14, s.nombre, 15, true, INK); y += 36;
+    var s1 = L + 300, s2 = s1 + 90;
+    p.txt(L, y, 'Lo que haces', 7.2, true, GRY);
+    p.txtR(s1, y, 'Horas', 7.2, true, GRY);
+    p.txtR(s2, y, 'Tu hora', 7.2, true, GRY);
+    p.txtR(R2, y, 'Vale', 7.2, true, GRY);
+    y += 5; p.line(L, y, R2, y, 0.6, LIN); y += 12;
+    s.filas.forEach(function(f){
+      p.txt(L, y, f.n, 9, false, INK);
+      p.txtR(s1, y, fmtNum(f.h,1).replace(/[.,]0$/,''), 9, false, INK);
+      p.txtR(s2, y, fmtMoney(f.vh), 9, false, INK);
+      p.txtR(R2, y, fmtMoney(f.sub), 9, true, INK);
+      y += 8; p.line(L, y, R2, y, 0.4, LIN); y += 12;
+    });
+    if (s.directos > 0){
+      p.txt(L, y, 'Lo que gastas aparte', 9, false, INK);
+      p.txtR(R2, y, fmtMoney(s.directos), 9, true, INK);
+      y += 8; p.line(L, y, R2, y, 0.4, LIN); y += 12;
+    }
+    y += 10;
+    p.rect(L, y - 12, (R2 - L) / 2 - 6, 44, BSOFT);
+    p.txt(L + 12, y + 1, 'MINIMO PARA NO PERDER', 7.5, true, GRY);
+    p.txt(L + 12, y + 21, fmtMoney(s.min), 15, true, INK);
+    p.rect(L + (R2 - L) / 2 + 6, y - 12, (R2 - L) / 2 - 6, 44, BLU);
+    p.txt(L + (R2 - L) / 2 + 18, y + 1, 'COBRALO A', 7.5, true, WHT);
+    p.txt(L + (R2 - L) / 2 + 18, y + 21, fmtMoney(s.sug), 15, true, WHT);
+    y += 60;
+  }
+
+  var extra = null;
+  if (R.pagarme){
+    extra = ['Tu sueldo', [['Facturas al mes', fmtMoney(R.pagarme.fact)],
+      ['Queda tras pagar todo', fmtMoney(R.pagarme.disp)],
+      ['Puedes pagarte', fmtMoney(Math.max(0, R.pagarme.sueldo))]]];
+  } else if (R.pago){
+    extra = ['Contratar a alguien', [['Recibe en mano', fmtMoney(R.pago.sueldo)],
+      ['Te cuesta', fmtMoney(R.pago.costoMes)],
+      ['Debe producir', fmtMoney(R.pago.debeFact)]]];
+  } else if (R.producto){
+    extra = ['Tu producto', [['Te cuesta', fmtMoney(R.producto.costo + R.producto.envio)],
+      ['Precio de venta', fmtMoney(R.producto.precio)],
+      ['Te queda limpio', fmtMoney(R.producto.util)]]];
+  } else if (R.descuento){
+    extra = ['Tu limite de descuento', [['Tu precio', fmtMoney(R.descuento.p)],
+      ['Descuento maximo', fmtNum(R.descuento.maxD * 100,0) + ' %'],
+      ['Ganancia por venta', fmtMoney(R.descuento.m0)]]];
+  }
+  if (extra){
+    p.rect(L, y - 12, R2 - L, 1.6, BLU);
+    p.txt(L, y + 14, extra[0], 15, true, INK); y += 36;
+    var t3 = (R2 - L) / 3;
+    extra[1].forEach(function(pair, i){
+      var x = L + t3 * i;
+      p.txt(x, y, pair[0], 7.5, true, GRY);
+      p.txt(x, y + 18, pair[1], 13, true, BLU);
+    });
+  }
+
+  p.line(L, H - 44, R2, H - 44, 0.6, LIN);
+  p.txt(L, H - 30, 'Scala Consultorias  ·  Metodologia de precios de Yinet Jimenez', 8, false, GRY);
+  p.txtR(R2, H - 30, 'Antes de impuestos sobre la venta.', 8, false, GRY);
+  return pdfBytes(p.s);
+}
+
+/* ---------------- descarga del PDF ---------------- */
+var dlBtn = $('dl');
+dlBtn.addEventListener('click', function(){
+  dlBtn.disabled = true;
+  try{
+    var bytes = makePdf($('lNegocio').value.trim());
+    var blob = new Blob([bytes], {type:'application/pdf'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = 'mis-numeros.pdf';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+  }catch(e){}
+  dlBtn.disabled = false;
+});
+
+/* ---------------- lead ---------------- */
+$('startLead').addEventListener('click', function(){
+  $('leadIntro').hidden = true;
+  $('leadFlow').hidden = false;
+  $('leadFlow').scrollIntoView({behavior:'smooth', block:'center'});
+});
+var form = $('leadForm'), doneEl = $('leadDone'), stt = $('lStatus'), sendBtn = $('lSend');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  var correo = $('lCorreo');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo.value.trim())){
+    stt.hidden = false; stt.className = 'lstatus err';
+    stt.textContent = 'Revisa el correo, parece que le falta algo.';
+    correo.focus(); return;
+  }
+  var payload = {
+    nombre:$('lNombre').value.trim(), negocio:$('lNegocio').value.trim(),
+    rubro:$('lRubro').value.trim(), whatsapp:$('lTel').value.trim(),
+    correo:correo.value.trim(), moneda:st.moneda, calculadora:M,
+    necesitaAlMes:Math.round(B.ingreso),
+    gastosPersonales:GASTOS.map(function(g){ return {concepto:g.n, monto:Math.round(g.v||0)}; }),
+    gastosFijos:COSTOS.map(function(c){ return {concepto:c.n, monto:Math.round(c.v||0)}; }),
+    diasSemana:B.diasSem, horasDia:B.horasDia, semanasVacaciones:B.semVac,
+    pctFacturable:Math.round(B.pctFact * 100), margenPct:Math.round(B.margen * 100),
+    horasCobrablesMes:Math.round(B.horasFact), valorHora:Math.round(B.vhVenta),
+    servicio: R.servicio ? {nombre:R.servicio.nombre, rubro:R.servicio.rubro,
+      horas:R.servicio.horas, costosDirectos:Math.round(R.servicio.directos),
+      precioMinimo:Math.round(R.servicio.min), precioSugerido:Math.round(R.servicio.sug),
+      precioActual:Math.round(R.servicio.hoy),
+      tareas:R.servicio.filas.map(function(f){
+        return {tarea:f.n, horas:f.h, vale:Math.round(f.sub)}; })} : null,
+    sueldoDueno: R.pagarme ? {facturaMes:Math.round(R.pagarme.fact),
+      sueldosEquipo:Math.round(R.pagarme.equipo), pctVariables:Math.round(R.pagarme.pv * 100),
+      pctImpuestos:Math.round(R.pagarme.pi * 100), pctReserva:Math.round(R.pagarme.pr * 100),
+      puedePagarse:Math.round(R.pagarme.sueldo),
+      facturacionNecesaria:isFinite(R.pagarme.factNec) ? Math.round(R.pagarme.factNec) : null} : null,
+    contratar: R.pago ? {sueldo:Math.round(R.pago.sueldo), costoReal:Math.round(R.pago.costoMes),
+      horaDeVenta:Math.round(R.pago.venta), debeProducir:Math.round(R.pago.debeFact),
+      sueldoMaximo:Math.round(R.pago.sueldoMax)} : null,
+    producto: R.producto ? {costo:Math.round(R.producto.costo),
+      precio:Math.round(R.producto.precio), utilidad:Math.round(R.producto.util)} : null,
+    descuento: R.descuento ? {precio:Math.round(R.descuento.p),
+      descuentoPct:Math.round(R.descuento.d * 100),
+      descuentoMaximoPct:Math.round(R.descuento.maxD * 100)} : null,
+    recibido:new Date().toISOString()
+  };
+  sendBtn.disabled = true;
+  stt.hidden = false; stt.className = 'lstatus'; stt.textContent = 'Enviando…';
+  function finish(saved){
+    $('leadFlow').hidden = true; doneEl.hidden = false;
+    if (!saved){
+      $('leadDoneT').textContent = 'Casi.';
+      $('leadDoneMsg').textContent = 'No pudimos registrar el envío. Descarga tus números en PDF ' +
+        'y mándanoslos por correo.';
+    }
+    doneEl.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+  var campos = {
+    'form-name':'calculadora-precios',
+    nombre:payload.nombre, negocio:payload.negocio, rubro:payload.rubro,
+    whatsapp:payload.whatsapp, correo:payload.correo,
+    calculadora:payload.calculadora || '', moneda:payload.moneda,
+    'necesita-al-mes':String(payload.necesitaAlMes || ''),
+    'valor-hora':String(payload.valorHora || ''),
+    resumen:JSON.stringify(payload)
+  };
+  var cuerpo = Object.keys(campos).map(function(k){
+    return encodeURIComponent(k) + '=' + encodeURIComponent(campos[k] == null ? '' : campos[k]);
+  }).join('&');
+  fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:cuerpo}).then(function(r){
+    sendBtn.disabled = false; finish(r.ok);
+  }).catch(function(){ sendBtn.disabled = false; finish(false); });
+});
+
+window.__makePdf = makePdf;
+})();
+</script>
+
+<a class="wa-flota" href="https://wa.me/59899587725?text=Hola%2C%20vengo%20de%20la%20web%20de%20Scala%20Consultor%C3%ADas%20y%20quiero%20hablar%20con%20el%20equipo." target="_blank" rel="noopener"
+   aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 3.4c-4.6 0-8.4 3.5-8.4 7.9 0 1.5.5 2.9 1.3 4.1l-1.2 4 4.2-1.2a8.9 8.9 0 0 0 4.1 1c4.6 0 8.4-3.5 8.4-7.9S16.6 3.4 12 3.4Z"/>
+    <path d="M9.3 8.5c.3-.6.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.7c.1.3 0 .5-.1.6l-.4.5c-.1.2-.2.3-.1.5.3.6 1.1 1.7 2.4 2.2.3.1.4.1.6-.1l.5-.6c.2-.2.4-.2.6-.1l1.6.8c.3.2.4.3.4.5 0 .4-.3 1.3-1.4 1.6-1 .3-2.3 0-4-1-2-1.2-3.2-3.2-3.3-3.4-.1-.2-.8-1.2-.8-2.2 0-1 .5-1.5.7-1.7Z" fill="var(--mk)" stroke="none"/>
+  </svg>
+  <span>Escríbenos</span>
+</a>
+
+</body>
+</html>

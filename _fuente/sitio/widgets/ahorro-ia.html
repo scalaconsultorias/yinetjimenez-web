@@ -1,0 +1,15 @@
+<div class="wg" data-calc><p class="wg-t">Calculadora de tiempo</p><h3>¿Cuánto tiempo le regresa la IA a tu equipo?</h3><p>Pon las horas por semana que tu equipo gasta en cada tarea. Los porcentajes son lo que, en mi experiencia, la IA deja listo para revisar: cámbialos si tu caso es distinto.</p>
+<div class="wg-in">
+<label>Responder correos y mensajes repetidos<small>horas por semana</small><input type="number" data-k="h1" value="6" min="0"></label>
+<label>Hacer cotizaciones, propuestas y reportes<small>horas por semana</small><input type="number" data-k="h2" value="5" min="0"></label>
+<label>Ordenar datos, hojas de cálculo y cobros<small>horas por semana</small><input type="number" data-k="h3" value="4" min="0"></label>
+<label>Escribir publicaciones, anuncios y textos<small>horas por semana</small><input type="number" data-k="h4" value="3" min="0"></label>
+<label>Lo que cuesta una hora de tu equipo<small>sueldo y cargas, en pesos</small><input type="number" data-k="costo" value="120" min="0"></label>
+<label>Qué parte deja lista la IA<small>en %, después de revisarla</small><input type="number" data-k="pct" value="40" min="0" max="90"></label>
+</div>
+<div class="wg-out">
+<div class="hi"><b data-f="(h1+h2+h3+h4)*pct/100*4.3" data-fmt="num"></b><span>horas libres al mes</span></div>
+<div><b data-f="(h1+h2+h3+h4)*pct/100*4.3*costo" data-fmt="din"></b><span>valen al mes</span></div>
+<div><b data-f="(h1+h2+h3+h4)*pct/100*4.3*12/8" data-fmt="num"></b><span>días de trabajo al año</span></div>
+</div>
+<p class="wg-msg">Ese tiempo no se “ahorra”: se mueve. La pregunta es a qué lo vas a dedicar. Mi respuesta casi siempre es la misma: <b>a vender</b>.</p></div>

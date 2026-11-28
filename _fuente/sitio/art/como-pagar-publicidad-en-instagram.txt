@@ -1,0 +1,38 @@
+TITULO: Cómo pagar publicidad en Instagram desde el celular
+CATEGORIA: Meta Ads
+FECHA: 28 de noviembre de 2026
+DESC: Paso a paso para promocionar una publicación en Instagram desde el celular, cómo pagarla, qué objetivo elegir y cuándo conviene pasar al Administrador de anuncios.
+RESP: Para pagar publicidad en Instagram desde el celular necesitas una cuenta profesional: abre la publicación, toca Promocionar, elige objetivo, público, presupuesto y duración, agrega tu tarjeta y confirma. Para servicios, el objetivo que más vende suele ser mensajes.
+ALT: Persona pagando con el celular en una terminal de cobro
+---
+Promocionar una publicación en Instagram toma cinco minutos. **Hacerlo bien toma cinco minutos más, y esa diferencia es la que separa un gasto de una venta.**
+Aquí tienes el paso a paso desde el celular y lo que tienes que elegir para que tu dinero traiga clientes, no solo likes.
+## Antes de empezar
+- Tu cuenta tiene que ser **profesional** (de empresa o de creador). Se cambia en Configuración.
+- Conviene que esté **conectada a tu página de Facebook**, para manejar mensajes y pagos en un solo lugar.
+- Ten a mano una **tarjeta de débito o crédito**.
+## Paso a paso
+1. Abre la publicación o el reel que quieres promocionar. Elige uno que ya haya funcionado solo.
+1. Toca **Promocionar**.
+1. Elige el **objetivo**: más visitas al perfil, más visitas al sitio web o más mensajes.
+1. Elige el **público**: automático o uno que crees tú con ciudad, edad e intereses.
+1. Define el **presupuesto diario y la duración**.
+1. Agrega tu **forma de pago** y revisa el resumen.
+1. Toca **Promocionar publicación**. Instagram la revisa antes de mostrarla.
+## Qué objetivo elegir
+!tabla Si quieres…|Elige||Que te escriban para cotizar o agendar|Más mensajes||Que compren en tu tienda|Más visitas al sitio web||Que te conozcan en tu ciudad|Más visitas al perfil
+Para la mayoría de mis clientes de servicios, **mensajes** es el objetivo que más vende. Pero solo si alguien contesta rápido.
+## Un ejemplo práctico
+Una agencia de viajes de León quiere vender un paquete a Huatulco para Semana Santa. Promociona el reel donde la dueña muestra el hotel, con objetivo **más mensajes**, público en León y 40 km a la redonda, de 30 a 55 años, durante 7 días. Antes de pagar, deja listas tres respuestas: precio por persona, fechas y qué incluye. Así cada mensaje se contesta en minutos y se mide cuántos reservan.
+## Revisa antes de pagar
+!lista Antes de tocar “Promocionar”|La cuenta es profesional y está conectada a Facebook.;La publicación ya funcionó sin pagar.;El objetivo es mensajes o sitio web, no solo visitas.;El público está en tu ciudad o en tu zona de servicio.;El presupuesto sale de cuántos clientes quieres, no de lo que sobra.;Alguien va a contestar los mensajes en minutos.;Sabes cómo vas a medir cuántos de esos mensajes compraron.
+## Cuándo dejar el botón y pasar al Administrador de anuncios
+El botón Promocionar sirve para empezar. Pero cuando ya inviertes cada mes, el **Administrador de anuncios de Meta** te deja probar varios anuncios, elegir mejor a tu público, hacer remarketing y medir ventas. Lo explico en [retargeting en Meta](retargeting-en-meta.html).
+> **Sin ventas no hay negocio.** Un like no paga la renta.
+## Preguntas frecuentes
+### ¿Cuánto debo invertir?
+Calcúlalo desde tu meta con la calculadora de [cuánto cuesta anunciarse en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+### ¿Por qué no me deja promocionar?
+Casi siempre es porque la cuenta no es profesional, la publicación tiene música con derechos o el contenido no cumple las reglas de publicidad de Meta.
+### ¿Cuándo me cobran?
+Meta cobra según lo que se gasta, cuando llegas a un monto o en una fecha fija del mes. Puedes ver cada cobro en la configuración de pagos.

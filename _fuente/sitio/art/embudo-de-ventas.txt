@@ -1,0 +1,49 @@
+TITULO: Embudo de ventas: cómo armar el tuyo paso a paso
+CATEGORIA: Estrategias
+FECHA: 28 de noviembre de 2026
+DESC: Qué es un embudo de ventas, sus etapas y cómo calcular cuántos contactos necesitas para llegar a tu meta, con un simulador gratis.
+RESP: Un embudo de ventas es el camino de una persona desde que te conoce hasta que te paga: atraer, conversar, agendar, cerrar y volver. Para saber cuántos contactos necesitas, divide tu meta de ventas entre el porcentaje que pasa de una etapa a la siguiente.
+ALT: Dos personas planeando un proceso de ventas en un pizarrón blanco
+---
+Si no sabes cuántos contactos necesitas para cerrar una venta, **no tienes un problema de publicidad. Tienes un problema de embudo.**
+Un embudo de ventas es el camino que recorre una persona desde que te conoce hasta que te paga. Cada etapa deja gente afuera. Y cuando sabes cuánta, sabes exactamente qué arreglar.
+## Las 5 etapas de un embudo que vende
+1. **Atraer**: la persona te descubre. Un anuncio, una búsqueda en Google, una recomendación.
+1. **Conversar**: te escribe, te llama o llena un formulario.
+1. **Agendar**: pide cotización, cita, visita o clase muestra.
+1. **Cerrar**: paga.
+1. **Volver**: compra otra vez o te recomienda.
+Así trabajo con mis clientes: **atraer, nutrir, cerrar, remarketing y medir**. La última palabra es la que casi nadie hace.
+## Un ejemplo con números
+Una escuela privada quiere 20 inscripciones nuevas para el próximo ciclo:
+!tabla Etapa|De cada 100|Personas que necesita||Contactos nuevos|100|238||Conversan|60 %|143||Agendan visita|40 %|57||Se inscriben|35 %|20
+**Para 20 inscripciones necesita 238 contactos.** Si solo le llegan 100, no hay vendedor que lo arregle: le falta tráfico. Si le llegan 300 y cierra 10, el problema está adentro.
+## Calcula tu embudo
+!widget embudo
+## Dónde se rompe casi siempre
+### Entre el contacto y la conversación
+Tardas horas en contestar. La persona ya le escribió a tres más. **Responder en minutos es la mejora más barata que existe.**
+### Entre la conversación y la cita
+Explicas todo por chat y nunca pides la cita. Cada conversación debe terminar con una pregunta: “¿Te agendo el martes o el jueves?”.
+### Entre la cita y el cierre
+No hay seguimiento. La mitad de las ventas se cierran después del segundo contacto, y casi nadie hace el segundo.
+!caso Caso práctico · Kommo|El embudo de una clínica, visto en una pantalla
+En una clínica dental que acompaño armamos el embudo dentro de Kommo con las mismas etapas de este artículo: **mensaje nuevo, en conversación, valoración agendada, asistió y tratamiento iniciado**.
+- Cada tarjeta es un paciente. Se mueve de columna cuando avanza, y la dueña ve en segundos dónde se atoran.
+- Cada etapa tiene su tiempo máximo: si un mensaje pasa 15 minutos sin respuesta, se marca en rojo.
+- El lunes revisamos un solo número por etapa. Si cae “valoración agendada”, el problema es el guion; si cae “asistió”, faltan recordatorios.
+Lo que antes era una sensación (“no está entrando nada”) ahora es un dato con nombre y apellido.
+!fin
+## Cómo medirlo sin complicarte
+- Anota cada contacto con su **origen** y su **etapa**.
+- Revisa los números **cada lunes**.
+- Cambia **una cosa a la vez** y mide la semana siguiente.
+Cuando el volumen crece, una hoja ya no alcanza. Ahí entra un [CRM](cuanto-cuesta-un-crm.html).
+> **Sin ventas no hay negocio.** Y sin embudo, no sabes por qué no vendes.
+## Preguntas frecuentes
+### ¿Embudo de ventas y funnel de ventas son lo mismo?
+Sí. Funnel es la palabra en inglés.
+### ¿Qué porcentajes son normales?
+Depende del rubro y del precio. Un servicio caro cierra menos y más lento. Lo importante es medir los tuyos y mejorarlos mes a mes.
+### ¿Qué arreglo primero?
+La etapa con el porcentaje más bajo. Casi siempre es la velocidad de respuesta.

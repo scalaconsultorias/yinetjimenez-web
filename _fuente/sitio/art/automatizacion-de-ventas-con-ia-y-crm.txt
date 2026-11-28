@@ -1,0 +1,44 @@
+TITULO: Automatización de ventas con IA y CRM: el seguimiento que nunca se olvida
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Cómo automatizar el seguimiento de ventas con un CRM e inteligencia artificial: qué mensajes se mandan solos, qué hace la IA y qué sigue haciendo tu equipo.
+RESP: Automatizar ventas es que el CRM mande el mensaje correcto en el momento correcto según la etapa de cada cliente, y que la IA ayude a escribirlos, resumir conversaciones y sugerir el siguiente paso. Tu equipo se queda con lo que más vende: hablar con quien está listo para comprar.
+ALT: Pantalla con indicadores de ventas y gráficas de conversión
+---
+La mayoría de las ventas no se pierden por precio. **Se pierden porque nadie volvió a escribir.** El cliente estaba interesado, se distrajo y nadie le dio seguimiento.
+## ¿Cuánto te cuesta no dar seguimiento?
+!widget seguimiento
+## Qué se automatiza y qué no
+!tabla Tarea|Quién la hace||Mensaje de bienvenida|automático||Recordatorio de cita o visita|automático||Seguimiento a los 2 y 7 días sin respuesta|automático, con texto aprobado||Resumen de la conversación para la asesora|IA||Sugerencia del siguiente paso|IA, la asesora decide||Negociar, cerrar, resolver una queja|persona
+## Una secuencia que funciona
+Ejemplo para una **inmobiliaria** que recibe interesados por anuncios:
+1. **Minuto 0:** mensaje de bienvenida con la ficha de la propiedad.
+1. **Hora 1:** si no agenda, la asesora recibe la tarea de llamar.
+1. **Día 2:** mensaje con otras dos opciones en la misma zona.
+1. **Día 7:** pregunta corta: “¿Sigues buscando en Juriquilla?”
+1. **Día 30:** si no respondió, pasa a una lista de nutrición con novedades cada mes.
+Cada paso se detiene **en cuanto la persona responde**.
+!caso Caso práctico · Kommo|Etapas que trabajan solas
+Así armamos el seguimiento en Kommo para un negocio que vendía por WhatsApp y perdía contactos entre turnos:
+- **Campos obligatorios por etapa:** nadie pasa un contacto a “cotizado” sin monto y fecha de decisión, y el seguimiento usa esa fecha para escribir en el momento justo.
+- **Plantillas aprobadas por Meta** para escribir después de 24 horas sin que se bloquee el número.
+- **Sin respuesta en 7 días**, el contacto pasa a “frío” y entra a una secuencia de nutrición, en vez de quedarse olvidado.
+- **Tablero semanal** con contactos sin tarea: la regla es que esa columna esté vacía cada lunes.
+El cambio no fue más mensajes. Fue que ningún contacto quedó sin siguiente paso.
+!fin
+## Cómo usar la IA dentro del seguimiento
+!prompts Instrucciones para tu equipo de ventas|Resumen de conversación::Resume esta conversación de WhatsApp con un cliente [pega]. Dime qué busca, qué objeción tiene, qué se le prometió y cuál debería ser el siguiente paso.;;Seguimiento sin presionar::Escribe un mensaje de seguimiento para alguien que pidió información de [servicio] hace 5 días y no respondió. Máximo 3 líneas, con una pregunta fácil de contestar.;;Objeción de precio::Un cliente dice que [servicio] está caro. Dame 3 respuestas que expliquen el valor sin bajar el precio, con el tono de [tu negocio].
+## Errores que queman tu base
+- **Mandar lo mismo a todos**, sin importar la etapa.
+- **Seguir escribiendo** a quien ya dijo que no.
+- **Automatizar sin revisar** los textos cada mes.
+- **No medir**: cuántos respondieron a cada mensaje.
+Revisa también cómo se arma un [proceso de ventas](proceso-de-ventas.html) antes de automatizarlo.
+> Lo que no tiene siguiente paso **no es un cliente: es un contacto perdido**.
+## Preguntas frecuentes
+### ¿Qué CRM sirve para automatizar por WhatsApp?
+Uno que se conecte a la API oficial de WhatsApp Business y tenga automatizaciones por etapa. Yo trabajo con Kommo.
+### ¿La IA puede escribir los mensajes sola?
+Puede proponerlos. Los que salen automáticos deben estar aprobados antes por una persona.
+### ¿Cuántos mensajes de seguimiento son demasiados?
+Más de 4 sin respuesta suele molestar. Después, pásalo a una comunicación mensual.

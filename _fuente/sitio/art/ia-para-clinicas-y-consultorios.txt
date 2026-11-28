@@ -1,0 +1,38 @@
+TITULO: IA para clínicas y consultorios: usos que sí ayudan
+CATEGORIA: IA aplicada
+FECHA: 28 de noviembre de 2026
+DESC: Usos prácticos de la inteligencia artificial en clínicas y consultorios: atención por WhatsApp, indicaciones al paciente, agenda, reseñas y reportes, sin tocar el criterio médico.
+RESP: En una clínica, la IA sirve para contestar rápido por WhatsApp, escribir indicaciones claras para el paciente, preparar recordatorios, responder reseñas y leer los números del mes. No diagnostica ni reemplaza al médico. Lo que libera es el tiempo de recepción y coordinación, que es donde se pierden pacientes.
+ALT: Médico y doctora revisando información en una tableta en el consultorio
+---
+En una clínica, el paciente no se pierde en el sillón. **Se pierde antes**: en el mensaje que nadie contestó, en la cita que olvidó, en la duda que no se resolvió.
+Ahí es donde la inteligencia artificial ayuda. El criterio médico se queda con el médico.
+## Dónde ayuda y dónde no
+!tabla Tarea|¿IA?||Responder dudas frecuentes por chat|sí, con respuestas aprobadas||Indicaciones antes y después de un tratamiento|sí, revisadas por el médico||Recordatorios de cita y de control|sí, automáticos||Responder reseñas de Google|sí, con revisión||Análisis de valoraciones y cierres del mes|sí||Diagnóstico, receta o presupuesto clínico|no, siempre el médico
+!prompts Instrucciones para tu clínica|Indicaciones al paciente::Soy [especialidad]. Escribe las indicaciones para después de [tratamiento] en lenguaje sencillo, en pasos cortos: qué hacer, qué evitar, qué es normal sentir y cuándo llamar a la clínica. Lo reviso antes de enviarlo.;;Respuesta a reseña::Un paciente dejó esta reseña en Google [pega]. Escribe una respuesta breve y cálida, sin datos clínicos ni nombres, que agradezca y, si hay una queja, invite a escribirnos por privado.;;Guion de recepción::Escribe un guion para que recepción responda a quien pregunta por [tratamiento]: saludo, 2 preguntas para entender el caso, explicación de la valoración y dos horarios. Sin precios por chat.;;Números del mes::Te paso los datos del mes [pega]: mensajes, valoraciones agendadas, asistencias y tratamientos iniciados. Calcula cada porcentaje y dime en qué paso se pierden más pacientes.
+!caso Caso práctico · Kommo|Recepción con memoria
+En un consultorio que acompaño, cada recepcionista atendía desde su celular y nadie sabía qué se le había dicho a cada paciente. En Kommo lo ordenamos así:
+- **Ficha por paciente** con su tratamiento de interés y el historial de la conversación, aunque cambie la recepcionista.
+- **Respuestas guardadas** para las preguntas de todos los días, escritas con ayuda de IA y aprobadas por la doctora.
+- **Lista de pacientes en control** que reciben un mensaje cuando les toca volver.
+Cuando una paciente regresa seis meses después, recepción sabe en segundos qué se hizo y qué le toca.
+!fin
+## Ejemplo: una clínica estética en Celaya
+Recibe mensajes de noche preguntando por un tratamiento facial. La IA ayuda a:
+1. **Responder en segundos** con qué incluye la valoración.
+1. **Preguntar** la zona y si tuvo un tratamiento antes.
+1. **Ofrecer dos horarios** y dejar la tarea a recepción.
+1. **Mandar indicaciones** de preparación un día antes.
+## Cuidados que no se negocian
+- **Quita nombres y datos clínicos** de lo que subas, salvo que el plan y tu aviso de privacidad lo permitan.
+- **El médico revisa** todo texto con indicaciones de salud.
+- **Nada de promesas de resultado** en mensajes ni anuncios.
+Para saber cuántos pacientes necesitas, usa la [calculadora para clínicas](cuantos-pacientes-necesita-una-clinica-dental.html).
+> En una clínica, **la primera consulta empieza en el chat**.
+## Preguntas frecuentes
+### ¿Puedo usar IA con expedientes clínicos?
+Solo con las protecciones que pide la ley de tu país y un plan de empresa. Para la mayoría de las tareas no hace falta subir el expediente.
+### ¿La IA puede dar precios por chat?
+Puede dar rangos aprobados si así lo decides. En tratamientos que dependen de la valoración, mejor invitar a la valoración.
+### ¿Sirve para consultorios de un solo médico?
+Sí. Ahí es donde más se nota, porque el médico suele ser también el que contesta los mensajes.
