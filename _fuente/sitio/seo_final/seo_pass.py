@@ -74,7 +74,7 @@ def aplicar(h, slug, canon, noindex):
         art = {'@type': 'BlogPosting', 'headline': crumbs[2][1][:110], 'description': d, 'url': canon, 'mainEntityOfPage': canon, 'image': [img], 'inLanguage': 'es',
                'author': {'@type': 'Person', '@id': PERSONA, 'name': 'Yinet Jiménez', 'url': BASE + '/quien-es-yinet-jimenez'},
                'publisher': {'@type': 'Person', '@id': PERSONA, 'name': 'Yinet Jiménez'}}
-        if f: art['datePublished'] = f
+        if f: art['datePublished'] = f; art['dateModified'] = f
         grafo.append(art)
     if crumbs:
         grafo.append({'@type': 'BreadcrumbList', 'itemListElement': [
