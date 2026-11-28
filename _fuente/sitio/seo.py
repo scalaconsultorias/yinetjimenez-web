@@ -798,8 +798,13 @@ EXTRA += '''
 '''
 # Marcas con nombre: captura de su web (pedido de Yinet). Clínicas: foto del rubro, sin logo ni nombre.
 CASO_WEB = {'plantas_g': ('caso-brote-web.jpg', 'Web de la tienda de plantas Brote', 'www.brote.uy'),
+            'plantas_e': ('caso-brote-web.jpg', 'Web de la tienda de plantas Brote', 'www.brote.uy'),
             'viajes': ('caso-gallo-travel-web.jpg', 'Web de la agencia Gallo Travel', 'gallotravelagency.us')}
-CASO_MOCK = {'clinica_est': ('carillas dentales montevideo', 'Clínica estética dental · Montevideo', 'Carillas y diseño de sonrisa | Primera consulta de evaluación', 'Agenda tu evaluación. Tratamientos estéticos con plan a tu medida.')}
+CASO_MOCK = {'clinica_est': ('carillas dentales montevideo', 'Clínica estética dental · Montevideo', 'Carillas y diseño de sonrisa | Primera consulta de evaluación', 'Agenda tu evaluación. Tratamientos estéticos con plan a tu medida.'),
+             'estetica_fl': ('tratamientos faciales cerca de mí', 'Consultorio estético', 'Tratamientos faciales | Evaluación con el médico', 'Resultados naturales y plan a tu medida. Agenda tu cita.'),
+             'cierre': ('tratamientos faciales cerca de mí', 'Consultorio estético', 'Tratamientos faciales | Evaluación con el médico', 'Resultados naturales y plan a tu medida. Agenda tu cita.'),
+             'clinica_uy': ('ig', 'consultorio · Publicidad', '¿Hace cuánto no te haces un control?', 'Enviar mensaje')}
+CASO_PF = {'plantas_g': 'portafolio-brote.html', 'plantas_e': 'portafolio-brote.html', 'viajes': 'portafolio-gallo-travel.html', 'clinica_est': 'portafolio-clinicas-dentales-montevideo.html'}
 EXTRA += '''
 .x-c1.ph figure.wb{aspect-ratio:auto;padding:0;display:block;background:#fff}
 .x-c1.ph figure.wb img{position:static;width:100%;height:auto;object-fit:cover;aspect-ratio:16/7;object-position:left top}
@@ -814,6 +819,11 @@ EXTRA += '''
 .x-c1.ph .bar i{width:7px;height:7px;border-radius:50%;background:#e2d8cf}
 .x-c1.ph .bar span{margin-left:8px;font:500 11px "JetBrains Mono",monospace;color:#8a817a}
 .x-c1.ph .bd a+a{margin-top:-4px}
+.x-pf{display:inline-flex;margin:32px auto 0;padding:13px 24px;border-radius:999px;background:var(--ink);color:#fff !important;font-weight:600;text-decoration:none;font-size:15.5px}.x-pf:hover{background:var(--acc2)}
+.x-c1.ph figure.ig .ad{padding:12px}.x-c1.ph figure.ig small{display:flex;align-items:center;gap:7px}.x-c1.ph figure.ig small i{width:22px;height:22px;border-radius:50%;background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);flex:none}
+.x-c1.ph figure.ig .ph{margin-top:10px;border-radius:10px;aspect-ratio:16/7;background:linear-gradient(150deg,#EAF2F4,#D7E6EA);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:10px}
+.x-c1.ph figure.ig .ph svg{width:26px;height:26px;color:#2B6F82}.x-c1.ph figure.ig .ph p{margin:0;font:600 15px/1.25 "Inter Tight",sans-serif;color:#17303A}
+.x-c1.ph figure.ig strong.cta{display:block;margin-top:10px;text-align:center;background:#0866FF;color:#fff;border-radius:8px;padding:8px;font:600 13px "Inter",sans-serif}
 '''
 def e_casos(p, d):
     cards = ''
@@ -822,20 +832,24 @@ def e_casos(p, d):
         lis = ''.join(f'<li>{x}</li>' for x in li)
         a = f'<a href="{url}" target="_blank" rel="noopener">Leer el caso completo →</a>' if url else ''
         f, alt = CASO_IMG[k]; w, h = _CD[f]
-        wb = CASO_WEB.get(k) if d.get('web') else None
+        wb = CASO_WEB.get(k)
+        if not url:
+            a = f'<a href="{CASO_PF.get(k, "portafolio.html")}">Ver en el portafolio →</a>'
         if wb:
             f, alt, dom = wb; w, h = _ImW.open(OUT + 'img/' + f).size
-            a += f'<a href="https://{dom}" target="_blank" rel="noopener">Ver {dom.replace("www.", "")} →</a>'
             fig = f'<figure class="wb"><div class="bar"><i></i><i></i><i></i><span>{dom.replace("www.", "")}</span></div><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
         else:
             fig = f'<figure><img src="img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
-            if d.get('web') and k in CASO_MOCK:
+            if k in CASO_MOCK and CASO_MOCK[k][0] == 'ig':
+                _, u, ti, cta = CASO_MOCK[k]
+                fig = f'<figure class="gm ig" aria-label="Ejemplo de anuncio en Instagram"><div class="ad"><small><i></i><span class="sp">{u.split(" · ")[0]}</span> · {u.split(" · ")[1]}</small><div class="ph">{S("cal")}<p>{ti}</p></div><strong class="cta">{cta}</strong></div></figure>'
+            elif k in CASO_MOCK:
                 q, u, ti, de = CASO_MOCK[k]
                 fig = f'<figure class="gm" aria-label="Ejemplo de anuncio de búsqueda en Google"><div class="q">{S("search")}<span>{q}</span></div><div class="ad"><small><span class="sp">Patrocinado</span> · {u}</small><strong>{ti}</strong><p>{de}</p></div></figure>'
         cards += f'<article class="x-c1 ph rv">{fig}<div class="bd"><small>{S(ic)}{rub}</small><b>{num}</b><h3>{t}</h3><ul>{lis}</ul>{a}</div></article>'
     tit = d.get('casos_t', ('Casos reales.', 'Resultados medibles.'))
     n = len(d['casos'])
-    return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs k{n}">{cards}</div><p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'
+    return f'<section class="scr light tech"><p class="mono-l rv"><i></i>Casos de clientes</p><h2 class="rv">{tit[0]}<br><span class="gt">{tit[1]}</span></h2><div class="x-cs k{n}">{cards}</div><a class="x-pf rv" href="portafolio.html">Ver todos los casos en el portafolio →</a><p class="src">Resultados reales de cuentas que dirijo. Cada negocio es distinto.</p></section>'
 ESP['casos'] = e_casos
 EXTRA += '''
 .x-dark .x-pic img{aspect-ratio:auto !important;object-fit:fill !important;height:auto !important;-webkit-mask-image:none !important;mask-image:none !important;border-radius:22px 22px 0 0}
