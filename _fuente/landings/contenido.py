@@ -46,7 +46,7 @@ dict(
  eq_p='Una agencia hace anuncios. Yo dirijo todo lo que pasa después del clic, hasta que alguien te paga.',
  cards=[('search','Google Ads','Apareces cuando tu cliente te busca en Google.'),('mega','Meta Ads','Te ven en Instagram y Facebook antes de buscarte.'),('msg','Atención y seguimiento','Cada consulta recibe respuesta y seguimiento.'),('users','Equipo de ventas','Entreno a quien atiende para que cierre más.'),('chart','Tablero de números','Ves cuánto vendiste y de dónde vino cada venta.'),('repeat','Remarketing','Vuelves a vender a quien ya te conoce.')],
  pasos=[('Diagnóstico','Reviso tu negocio, tus números y tus canales. Te digo dónde se pierde la venta.'),('Plan','Definimos cuántos clientes necesitas al mes y cuánto puedes invertir para lograrlo.'),('Campañas','Lanzamos en Google y Meta, solo frente a personas que ya quieren contratar.'),('Ventas y control','Ordeno la atención, mido cada venta y escalamos lo que funciona.')],
- prueba=[('trend','12,3x','mejor retorno en publicidad de una cuenta que dirijo'),('users','+85%','pacientes en 3 años, consultorio estético en Florida'),('target','6','países con empresas que dirijo')],
+ prueba=[('trend','12,3x','mejor retorno en publicidad de un negocio que acompaño'),('users','+85%','pacientes en 3 años, consultorio estético en Florida'),('target','6','países con empresas que acompaño')],
  faq=[('¿En qué te diferencias de una agencia de marketing?','Una agencia entrega anuncios. Yo dirijo la publicidad, la atención, el equipo de ventas y los números. Me mido en ventas, no en clics.'),('¿Trabajas con empresas de Querétaro, León, Celaya y Uruguay?','Sí. Trabajo con empresas de México, Uruguay, Estados Unidos, España, Canadá y Cuba. Las reuniones son en línea.'),('¿Cuánto tiempo tarda en verse resultados?','Las primeras consultas llegan en días si la empresa está lista para atenderlas. La optimización real se ve entre el primer y el tercer mes.'),('¿Gestionas redes sociales o community manager?','No. Me enfoco en publicidad, ventas y números. Si necesitas contenido para redes, te recomiendo a quien lo haga bien.')],
 ),
 dict(
@@ -73,7 +73,7 @@ dict(
  desc='Experta en Meta Ads para empresas. Anuncios en Facebook e Instagram que traen mensajes, clientes y ventas al menor costo. Solicita tu diagnóstico.',
  h1=('Experta en Meta Ads.', 'Invierte mejor, no&nbsp;más.'),
  sub='Anuncios en Instagram y Facebook <b class="sb">que traen clientes, no solo alcance.</b>',
- dolor=['Boosteas publicaciones.','Suben los likes.','Suben los costos.','Los clientes, no.','Hasta hoy.'],
+ dolor=['Los likes no pagan cuentas. Los clientes, sí.'],
  eq_t=('Facebook e Instagram,', 'trabajando para vender.'),
  eq_p='En Meta no gana quien gasta más. Gana quien sabe cuánto puede pagar por cada cliente y lo cuida todos los días.',
  cards=[('target','Segmentación inteligente','Audiencias precisas y Advantage+ bien usados.'),('msg','Campañas de mensajes','Personas que te escriben listas para comprar.'),('users','Campañas de clientes potenciales','Formularios que filtran antes de llegar a ti.'),('cart','Campañas de ventas','Compras medidas en tu web o tienda.'),('eye','Control de saturación','Cambiamos creatividades antes de que se agoten.'),('chart','Informe mensual','Costo por mensaje, por cliente y retorno real.')],

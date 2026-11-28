@@ -24,7 +24,7 @@ PORTAFOLIO = [
   corto='Publicidad, CRM y retención de pacientes con cada dólar medido.',
   reto='Muchos mensajes, pocas citas cumplidas y ningún dato de cuánto dejaba cada anuncio.',
   solucion='Un sistema completo: anuncios, bots, agenda cruzada con el CRM e informe de retorno cada mes.',
-  res=[('12,3x', 'retorno en publicidad', 'septiembre 2026'), ('US$ 66', 'costo por paciente atendido', 'septiembre 2026'), ('88%', 'de asistencia a la cita', 'pacientes de publicidad'), ('+200%', 'consultas en 6 meses', 'desde que dirijo la cuenta')],
+  res=[('12,3x', 'retorno en publicidad', 'septiembre 2026'), ('US$ 66', 'costo por paciente atendido', 'septiembre 2026'), ('88%', 'de asistencia a la cita', 'pacientes de publicidad'), ('+200%', 'consultas en 6 meses', 'desde que la acompaño')],
   res_nota='Datos reales de la agenda de la clínica. Septiembre 2026: US$ 1.837 invertidos y US$ 22.585 facturados a pacientes nuevos de publicidad.',
   hechos=[('mega', 'Meta Ads por tratamiento', 'Botox, fillers, papada y pérdida de peso, cada uno con su promo.'),
           ('bot', 'Bots que responden 24/7', 'Bienvenida según el tratamiento y seguimiento en horario.'),
@@ -120,7 +120,7 @@ PORTAFOLIO = [
   reto='Pagar mucho por cada clic sin saber qué pacientes dejaban más.',
   solucion='Leer la base de pacientes, encontrar a los que más invierten y anunciar para atraer a otros como ellos.',
   res=[('hasta 9,63x', 'retorno en publicidad', 'clínica de estética dental'), ('US$ 80 → 35', 'costo por clic', 'misma cantidad de pacientes'), ('+75%', 'pacientes con Meta Ads', 'clínica dental'), ('2.ª', 'clínica abierta', 'y atención 6 días por semana')],
-  res_nota='Resultados reales de dos clínicas que dirijo en Montevideo.',
+  res_nota='Resultados reales de dos clínicas que acompaño en Montevideo.',
   hechos=[('users', 'Perfil por tratamiento', 'Edad, zona y gasto de quien hace prótesis, implantes o estética.'),
           ('dollar', 'Pacientes por valor', 'Listas de alto valor para Meta, sin datos de salud.'),
           ('mega', 'Meta Ads', 'Públicos parecidos a los mejores pacientes.'),
@@ -249,7 +249,7 @@ def pag_ficha(p, k):
         f'<span style="--i:{i}">{svg(ic_, "", "1.8")}{t}</span>' for i, (ic_, t) in enumerate(p['flujo'])) + '</div><div class="pf-tl">' + ''.join(f'<span>{t}</span>' for t in p['tools']) + '</div></div></section>'
     # otras fichas
     otras = [PORTAFOLIO[(k + j) % len(PORTAFOLIO)] for j in (1, 2, 3)]
-    x += '<section class="blk"><div class="blk-w"><p class="tag">Más cuentas</p><h2>Otras empresas<br><span class="gt">que dirijo.</span></h2><div class="pf-g">' + ''.join(pf_card(o, j) for j, o in enumerate(otras)) + '</div><p style="margin-top:28px;text-align:center"><a class="lnk" href="portafolio.html">Ver todo el portafolio</a></p></div></section>'
+    x += '<section class="blk"><div class="blk-w"><p class="tag">Más cuentas</p><h2>Otras empresas<br><span class="gt">que acompaño.</span></h2><div class="pf-g">' + ''.join(pf_card(o, j) for j, o in enumerate(otras)) + '</div><p style="margin-top:28px;text-align:center"><a class="lnk" href="portafolio.html">Ver todo el portafolio</a></p></div></section>'
     x += b_cierre(None, None)
     title = f'{tit}: caso de éxito | Yinet Jiménez'
     desc = f'{tit} ({p["lugar"]}): {p["corto"]} Todo lo que hicimos en la cuenta, paso a paso.'
@@ -259,12 +259,12 @@ for k, p in enumerate(PORTAFOLIO):
     open(OUT + _pf_url(p), 'w').write(pag_ficha(p, k))
 
 # página índice
-_pi = top('Portafolio', 'Empresas que dirijo.', 'Una ficha por cuenta.', 'Lo que hicimos en cada una, paso a paso. <b class="sb">Sin ventas no hay negocio.</b>', centro=True)
+_pi = top('Portafolio', 'Empresas que acompaño.', 'Una ficha por cuenta.', 'Lo que hicimos en cada una, paso a paso. <b class="sb">Sin ventas no hay negocio.</b>', centro=True)
 _pi += '<section class="blk" style="padding-top:24px"><div class="blk-w"><div class="pf-ch chips">' + ''.join(
     f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>' for k, t in PF_FILTROS) + '</div><div class="pf-g idx">' + ''.join(pf_card(p, i) for i, p in enumerate(PORTAFOLIO)) + '</div></div></section>'
 _pi += '<section class="blk alt tech"><div class="blk-w"><div class="pf-num">' + ''.join(f'<div class="rv">{_pf_num(v)}<span>{t}</span><em>{e}</em></div>' for v, t, e in [
-    ('12,3x', 'retorno en un mes', 'clínica estética en Miami'), ('6', 'países con empresas que dirijo', 'Canadá, EE. UU., España, México, Uruguay y Cuba'), ('+10', 'años en publicidad y ventas', 'agencias y consultora propia')]) + '</div></div></section>'
+    ('12,3x', 'retorno en un mes', 'clínica estética en Miami'), ('6', 'países con empresas que acompaño', 'Canadá, EE. UU., España, México, Uruguay y Cuba'), ('+10', 'años en publicidad y ventas', 'agencias y consultora propia')]) + '</div></div></section>'
 _pi += b_cierre(None, None)
-open(OUT + 'portafolio.html', 'w').write(pagina2('portafolio', 'Portafolio: empresas que dirijo | Yinet Jiménez',
+open(OUT + 'portafolio.html', 'w').write(pagina2('portafolio', 'Portafolio: empresas que acompaño | Yinet Jiménez',
     'Casos reales de Yinet Jiménez: clínicas, tiendas online, fotografía, viajes y eventos. Lo que hicimos en cada cuenta: publicidad, CRM, webs e IA aplicada a negocios.', _pi).replace('</style>', PF_CSS + '</style>', 1).replace('</body>', PF_JS + '</body>', 1))
 print('portafolio ok', len(PORTAFOLIO))
