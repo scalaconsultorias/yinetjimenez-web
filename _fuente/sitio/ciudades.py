@@ -164,6 +164,11 @@ def busqueda(c):
 <div class="gs-r"><small>Patrocinado · tunegocio.mx</small><b>{t}</b><span>Cotiza hoy. Te respondemos el mismo día.</span></div>
 <div class="gs-r g2"><small>Mapa · {c["nom"]}, {c["edo"]}</small><b>Tu negocio · {t.split(' en ')[0]}</b><span>★★★★★ · Abierto</span></div></div>'''
 
+def _faq_ld(lst):
+    import json as _j, re as _r
+    t = lambda h: _r.sub(r'<[^>]+>', '', h)
+    return '<script type="application/ld+json">' + _j.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': t(q), 'acceptedAnswer': {'@type': 'Answer', 'text': t(a)}} for q, a in lst]}, ensure_ascii=False) + '</script>'
+
 def pag_ciudad(c):
     n = c['nom']
     btn = '<div class="hero-b in d3" style="margin-top:28px"><a href="#solicitud" class="btn btn-a">Solicitar diagnóstico</a></div>'
@@ -171,16 +176,16 @@ def pag_ciudad(c):
     x = '<section class="top ct"><div class="halo" aria-hidden="true"></div><div class="ct-g">'
     x += f'<div><p class="crumb in d1"><i></i>Bajío · {c["edo"]}</p><h1 class="in d1">Marketing digital<br><span class="gt">en {n}.</span></h1><p class="sub in d2">{corto}</p>{btn}</div>'
     x += f'<div class="in d2">{mapa_bajio(c)}</div></div></section>'
-    x += f'<section class="blk"><div class="blk-w ct-2"><div><p class="tag">Google · {n}</p><h2>Cuando buscan lo que vendes,<br><span class="gt">apareces tú.</span></h2><p class="sub" style="margin-top:14px">Así se ve tu negocio en Google cuando lo dirijo yo.</p></div>{busqueda(c)}</div></section>'
-    x += b_numeros(c) + b_canales(c) + b_comparativa(c)
+    x += f'<section class="blk"><div class="blk-w ct-2"><div><p class="tag">Google · {n}</p><h2>Cuando buscan lo que vendes,<br><span class="gt">apareces tú.</span></h2><p class="sub" style="margin-top:14px">Así se ve tu negocio en Google cuando lo acompaño.</p></div>{busqueda(c)}</div></section>'
+    x += b_numeros(c) + b_consumo(c) + b_temporadas(c) + b_canales(c) + b_comparativa(c)
     x += f'<section class="blk alt tech"><div class="blk-w"><p class="tag">{n}</p><h2>Negocios que acompaño<br><span class="gt">en {n}.</span></h2><div class="ng">' + ''.join(
         f'<div class="ng-i rv" style="--i:{k}">{svg(i,"","1.6")}<b>{t}</b></div>' for k, (i, t) in enumerate(c['negocios'])) + '</div></div></section>'
-    x += '<section class="blk"><div class="blk-w"><p class="tag">Lo que dirijo</p><h2>Una consultora,<br><span class="gt">no cinco proveedores.</span></h2><div class="sv">' + ''.join(
+    x += '<section class="blk"><div class="blk-w"><p class="tag">Lo que hago</p><h2>Una consultora,<br><span class="gt">no cinco proveedores.</span></h2><div class="sv">' + ''.join(
         f'<a class="sv-i rv" href="{s}.html">{svg(i,"","1.6")}<b>{k}</b><span aria-hidden="true">→</span></a>' for i, k, d, s in SRV_LOCAL) + '</div></div></section>'
     x += '<section class="blk alt tech"><div class="blk-w"><p class="tag">Mi método</p><h2>Cinco pasos.<br><span class="gt">Siempre en orden.</span></h2><ol class="mt5">' + ''.join(
         f'<li class="rv" style="--i:{k}"><i>{k+1}</i><b>{t}</b></li>' for k, (t, d) in enumerate(METODO)) + '</ol></div></section>'
-    x += '<section class="blk big-n"><div class="blk-w" style="text-align:center"><p class="tag">Resultados</p><p class="bn">hasta <b class="cnt9" data-to="12.3" data-fin="12,3">12,3</b>x</p><p class="sub" style="margin:8px auto 0">de retorno en publicidad en negocios que acompaño.</p></div></section>'
-    x += f'<section class="blk"><div class="blk-w"><p class="tag">Preguntas frecuentes</p><h2>Lo que me preguntan<br><span class="gt">en {n}.</span></h2>' + faq_html(c['faq'][:3]) + '</div></section>'
+    x += '<section class="blk big-n"><div class="blk-w" style="text-align:center"><p class="tag">Resultados</p><p class="bn">hasta <b class="cnt9" data-to="12.3" data-fin="12,3">12,3</b>x</p><p class="sub" style="margin:8px auto 0">de retorno en publicidad en cuentas que acompaño.</p></div></section>'
+    x += f'<section class="blk"><div class="blk-w"><p class="tag">Preguntas frecuentes</p><h2>Lo que me preguntan<br><span class="gt">en {n}.</span></h2>' + faq_html(CONSUMO[c['slug']]['faq']) + '</div></section>' + _faq_ld(CONSUMO[c['slug']]['faq'])
     post = POST_CIUDAD.get(c['slug'])
     otras = ''.join(f'<a href="{_url_c(o)}">{o["nom"]}</a>' for o in CIUDADES_BAJIO if o is not c)
     x += '<section class="blk alt"><div class="blk-w">'
@@ -191,7 +196,7 @@ def pag_ciudad(c):
     x += b_cierre(None, None)
     title = c.get('title') or f'Marketing digital en {n}: publicidad y ventas | Yinet Jiménez'
     desc = f'Marketing digital en {n}, {c["edo"]}: Google Ads, Meta Ads, ventas, páginas web e IA aplicada a negocios, dirigidos para que tu empresa venda más. Solicita tu diagnóstico.'
-    return pagina2('marketing-digital-' + c['slug'], title, desc, x).replace('</style>', CIU_CSS + MERC_CSS + '</style>', 1).replace('</body>', CNT_JS + '</body>', 1)
+    return pagina2('marketing-digital-' + c['slug'], title, desc, x).replace('</style>', CIU_CSS + MERC_CSS + CONS_CSS + '</style>', 1).replace('</body>', CNT_JS + '</body>', 1)
 
 CIU_CSS = r'''
 .ciu{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.ciu a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--dark);font-weight:600;font-size:15.5px;background:#fff}.ciu a:hover{border-color:var(--acc2);color:var(--acc2)}
@@ -213,8 +218,8 @@ CIU_CSS = r'''
 .gs{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 30px 60px -40px rgba(90,40,20,.35);display:flex;flex-direction:column;gap:12px}
 .gs-b{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:999px;padding:14px 18px;font-size:17px;color:var(--dark)}
 .gs-b svg{width:20px;height:20px;color:var(--muted);flex:none}
-.gs-t{display:inline-block;overflow:hidden;white-space:nowrap;border-right:2px solid var(--acc2);width:0;animation:gst 2.6s steps(var(--n)) .4s forwards,gsc .8s step-end infinite}
-@keyframes gst{to{width:calc(var(--n) * 1ch)}}@keyframes gsc{50%{border-color:transparent}}
+.gs-t{display:inline-block;min-width:0;white-space:nowrap;padding-right:3px;border-right:2px solid var(--acc2);clip-path:inset(0 100% 0 0);animation:gst 2.6s steps(var(--n)) .4s forwards,gsc .8s step-end infinite}
+@keyframes gst{to{clip-path:inset(0 0 0 0)}}@keyframes gsc{50%{border-color:transparent}}
 .gs-r{border-radius:18px;padding:14px 16px;background:var(--tint);display:flex;flex-direction:column;gap:3px;opacity:0;transform:translateY(10px);animation:gsr .6s ease-out 3.1s forwards}
 .gs-r.g2{background:#fff;border:1px solid var(--line);animation-delay:3.5s}
 @keyframes gsr{to{opacity:1;transform:none}}
@@ -239,7 +244,7 @@ CIU_CSS = r'''
 @media (max-width:860px){.ct-g,.ct-2{grid-template-columns:minmax(0,1fr);gap:28px}.ng,.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.mt5{grid-template-columns:minmax(0,1fr);gap:14px}.mt5 li{flex-direction:row;text-align:left}.mt5:before{top:10%;bottom:10%;left:29px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--acc),var(--acc2));transform-origin:top}@keyframes mtl{from{transform:scaleY(0)}to{transform:scaleY(1)}}}
 @media (max-width:480px){.sv{grid-template-columns:minmax(0,1fr)}.ng-i{padding:20px 18px}.gs-b{font-size:14px;padding:13px 14px}.gs{padding:16px}}
 .gs-t{max-width:100%}
-@media (prefers-reduced-motion:reduce){.gs-t{width:auto;animation:none}.gs-r{opacity:1;transform:none;animation:none}.mapa .mh,.mapa .mr{animation:none}}
+@media (prefers-reduced-motion:reduce){.gs-t{clip-path:none;animation:none}.gs-r{opacity:1;transform:none;animation:none}.mapa .mh,.mapa .mr{animation:none}}
 '''
 CNT_JS = '''<script>(function(){var e=document.querySelectorAll('.cnt9,.cntp');if(!('IntersectionObserver'in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;o.unobserve(en.target);var t=en.target,to=parseFloat(t.dataset.to),s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1400,1),v=to*(1-Math.pow(1-p,3));t.textContent=p<1?(t.dataset.fin?v.toFixed(1).replace('.',','):Math.round(v).toLocaleString('es-MX').replace(/,/g,' ')):(t.dataset.fin||Math.round(to).toLocaleString('es-MX').replace(/,/g,' '));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5});e.forEach(function(x){o.observe(x)})})();</script>'''
 
