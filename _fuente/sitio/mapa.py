@@ -73,10 +73,11 @@ if os.path.exists(OUT + 'inicio.html'): os.remove(OUT + 'inicio.html')
 print('mapa ok', total, con)
 
 # ---------- migas de pan en todas las páginas ----------
-CRUMB_CSS = '<style id="crumb-css">.crumbs{position:absolute;top:64px;left:0;right:0;z-index:4;max-width:1200px;margin:0 auto;padding:0 32px;pointer-events:none;text-align:left}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:30px}.crumbs ol{pointer-events:auto;list-style:none;margin:0;padding:6px 14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);border-radius:999px;font:500 13px/1.3 "Inter",system-ui,sans-serif;color:#6E6E73;max-width:100%}.crumbs li{display:inline-flex;align-items:center;gap:8px;min-width:0}.crumbs li+li::before{content:"›";color:#B5532B}.crumbs a{color:#1D1D1F;text-decoration:none}.crumbs a:hover{color:#B5532B;text-decoration:underline}.crumbs [aria-current]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}.crumbs.st{position:static;padding:12px 18px;max-width:1240px}@media (max-width:734px){.crumbs{top:58px;padding:0 18px}.crumbs ol{font-size:12px;padding:5px 12px}.crumbs [aria-current]{max-width:46vw}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:44px}}</style>'
+CRUMB_CSS = '<style id="crumb-css">.crumbs{position:absolute;top:64px;left:0;right:0;z-index:4;max-width:1200px;margin:0 auto;padding:0 32px;pointer-events:none;text-align:left}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:30px}.crumbs ol{pointer-events:auto;list-style:none;margin:0;padding:6px 14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);border-radius:999px;font:500 13px/1.3 "Inter",system-ui,sans-serif;color:#6E6E73;max-width:100%}.crumbs li{display:inline-flex;align-items:center;gap:8px;min-width:0}.crumbs li+li::before{content:"›";color:#B5532B}.crumbs a{color:#1D1D1F;text-decoration:none}.crumbs a:hover{color:#B5532B;text-decoration:underline}.crumbs [aria-current]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}.crumbs.st{position:static;padding:12px 18px;max-width:1240px}@media (max-width:734px){.crumbs{top:58px;padding:0 18px}.crumbs ol{font-size:12px;padding:5px 12px}.crumbs [aria-current]{max-width:46vw}.crumbs~.hero-g,.crumbs~div>.hero-t{padding-top:44px}}.crumbs.pie{position:static;pointer-events:auto;max-width:1200px;margin:0 auto;padding:22px 32px 4px}.crumbs.pie ol{background:none;border:0;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;font:400 11.5px/1.4 "Inter",system-ui,sans-serif;color:#9a918a;gap:2px 6px}.crumbs.pie li{gap:6px}.crumbs.pie li+li::before{color:#c9bfb7}.crumbs.pie a{color:#8a817a}@media (max-width:734px){.crumbs.pie{padding:18px 18px 2px}.crumbs.pie ol{font-size:11px;padding:0}}</style>'
 def _miga(items, st=False):
     li = ''.join(f'<li><a href="{h}">{t}</a></li>' if h else f'<li><span aria-current="page">{t}</span></li>' for h, t in items)
-    return f'<nav class="crumbs{" st" if st else ""}" aria-label="Migas de pan"><ol>{li}</ol></nav>'
+    c = ' pie' if st == 'pie' else (' st' if st else '')
+    return f'<nav class="crumbs{c}" aria-label="Migas de pan"><ol>{li}</ol></nav>'
 INI = ('index.html', 'Inicio'); SRV = ('servicios.html', 'Servicios'); BLOG = ('blog.html', 'Blog')
 MIGAS = {p['slug']: [INI, SRV, (None, p['menu'])] for p in PAGINAS}
 for a in LISTA['arts']: MIGAS[a['slug']] = [INI, BLOG, (None, a['TITULO'])]
@@ -95,7 +96,10 @@ for slug, items in MIGAS.items():
     if not os.path.exists(f): continue
     t = open(f).read()
     t = re.sub(r'<style id="crumb-css">.*?</style>', '', t, flags=re.S); t = re.sub(r'<nav class="crumbs[^"]*".*?</nav>', '', t, flags=re.S)
-    if '<nav class="nav sn"' in t:
+    if '<footer' in t:
+        i = t.index('<footer')
+        t = t[:i] + _miga(items, 'pie') + t[i:]
+    elif '<nav class="nav sn"' in t:
         i = t.index('</nav>', t.index('<nav class="nav sn"')) + 6
         t = t[:i] + _miga(items) + t[i:]
     else:

@@ -73,7 +73,7 @@ dict(
  desc='Experta en Meta Ads para empresas. Anuncios en Facebook e Instagram que traen mensajes, clientes y ventas al menor costo. Solicita tu diagnóstico.',
  h1=('Experta en Meta Ads.', 'Invierte mejor, no&nbsp;más.'),
  sub='Anuncios en Instagram y Facebook <b class="sb">que traen clientes, no solo alcance.</b>',
- dolor=['Boosteas publicaciones.','Suben los likes.','Suben los costos.','Los clientes, no.','Hasta hoy.'],
+ dolor=['Los likes no pagan cuentas. Los clientes, sí.'],
  eq_t=('Facebook e Instagram,', 'trabajando para vender.'),
  eq_p='En Meta no gana quien gasta más. Gana quien sabe cuánto puede pagar por cada cliente y lo cuida todos los días.',
  cards=[('target','Segmentación inteligente','Audiencias precisas y Advantage+ bien usados.'),('msg','Campañas de mensajes','Personas que te escriben listas para comprar.'),('users','Campañas de clientes potenciales','Formularios que filtran antes de llegar a ti.'),('cart','Campañas de ventas','Compras medidas en tu web o tienda.'),('eye','Control de saturación','Cambiamos creatividades antes de que se agoten.'),('chart','Informe mensual','Costo por mensaje, por cliente y retorno real.')],

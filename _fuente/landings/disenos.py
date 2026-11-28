@@ -622,7 +622,7 @@ BLQ = dict(dolor=b_dolor, incluye=b_incluye, pasos=b_pasos, resultados=b_resulta
 DISENO = {
  'agencia-de-marketing': dict(casos=['viajes','plantas_e','estetica_fl'], hero='split', foto=('palacio-salvo.jpg', 494, 742), incluye='bento', pasos='mov',
     orden=['comparacion', 'dolor', 'incluye', 'paises', 'pasos', 'casos', 'faq', 'cierre']),
- 'experta-google-ads': dict(casos=['plantas_g','clinica_est','viajes'], hero='split', foto=('plantas-gesto.jpg', 990, 742), incluye='lista', pasos='linea', pasos_t=('De la búsqueda', 'a la venta.'), resultados='grande',
+ 'experta-google-ads': dict(casos=['plantas_g','clinica_est','viajes'], web=True, hero='split', foto=('plantas-gesto.jpg', 990, 742), incluye='lista', pasos='linea', pasos_t=('De la búsqueda', 'a la venta.'), resultados='grande',
     orden=['serp', 'incluye', 'pasos', 'casos', 'faq', 'cierre']),
  'experta-meta-ads': dict(casos=['clinica_uy','viajes','floreria'], hero='dark', foto=('fondo-negro.jpg', 494, 742), incluye='bento', pasos='linea-oscura', pasos_t=('Rentable primero.', 'Escalar después.'),
     orden=['meta', 'dolor', 'incluye', 'pasos', 'casos', 'faq', 'cierre']),
