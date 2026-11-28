@@ -34,7 +34,7 @@ open(DST+'/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/s
 # .htaccess
 red=json.load(open(SRC+'/_redir.json'))
 L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','DirectoryIndex index.html','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
-   '# https y sin www','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} ^www\\. [NC]','RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]','',
+   '# https, sin www y cualquier otro dominio (yinetjimenez.mx) -> yinetjimenez.com','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} !^yinetjimenez\\.com$ [NC]','RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]','',
    '# URLs viejas de WordPress -> paginas nuevas (301)']
 for vieja,dest in red:
     if dest.strip('/')==vieja.strip('/'): continue  # misma URL: la cubre la regla de barra final
