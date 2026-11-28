@@ -823,20 +823,30 @@ EXTRA += '''
 
 # Caso real de ecommerce: tienda de moda de Sarah Guilhem (Uruguay). Sin cifras de ventas de la clienta.
 def e_casotienda(p, d):
-    flujo = [('mega', 'Instagram'), ('search', 'Google'), ('bag', 'Tienda'), ('cart', 'Carrito'), ('dollar', '−15 % transferencia'), ('repeat', 'Correo si no compra')]
+    flujo = [('chart', 'Análisis de mercado'), ('mega', 'Instagram'), ('search', 'Google'), ('bag', 'Tienda Shopify'), ('msg', 'Correos y push')]
     fl = ''.join(f'<span class="rv" style="--i:{i}">{S(ic)}<b>{t}</b></span>' for i, (ic, t) in enumerate(flujo))
-    hechos = [('search', 'Anuncios por estilo: midi, boho, de playa.'),
-              ('mega', 'Solo prendas con talles disponibles.'),
-              ('layout', 'Filtro por talle y compra fácil en el celular.'),
-              ('repeat', 'El correo muestra las prendas exactas que dejaron.')]
+    hechos = [('chart', 'Análisis de mercado.'),
+              ('mega', 'Publicidad en Instagram y Google.'),
+              ('msg', 'Correos y avisos push.'),
+              ('bag', 'Estructura de la tienda en Shopify.'),
+              ('layout', 'Experiencia de usuario y diseño web.')]
     li = ''.join(f'<li>{S(i)}<span>{t}</span></li>' for i, t in hechos)
-    return f'''<section class="scr"><p class="eye rv">Caso real</p><h2 class="rv">Moda en Uruguay.<br><span class="gt">De punta a punta.</span></h2>
-<div class="x-cs2"><figure class="rv"><img src="img/caso-tienda-moda.jpg" alt="Colección de vestidos de la tienda online Sarah Guilhem" width="1280" height="512" loading="lazy" decoding="async"></figure>
+    hb = [('search', 'Google Ads: Shopping y búsqueda.'),
+          ('mega', 'Meta Ads: Instagram y Facebook.'),
+          ('target', 'Campañas de temporada: Black Friday y Navidad.')]
+    lb = ''.join(f'<li>{S(i)}<span>{t}</span></li>' for i, t in hb)
+    return f'''<section class="scr"><p class="eye rv">Casos reales</p><h2 class="rv">Tiendas en Uruguay.<br><span class="gt">De punta a punta.</span></h2>
+<div class="x-cs2"><figure class="rv"><img src="img/caso-tienda-moda.jpg" alt="Tienda online Sarah Guilhem: vestidos, camisas y cardigans" width="1280" height="699" loading="lazy" decoding="async"></figure>
 <div class="rv"><span class="tg">Sarah Guilhem · moda femenina</span><h3>Publicidad, tienda y recompra bajo una sola dirección.</h3><ul>{li}</ul>
 <a href="https://sarahguilhem.com" target="_blank" rel="noopener">Ver sarahguilhem.com →</a></div></div>
-<div class="x-fl6">{fl}</div></section>'''
+<div class="x-fl6">{fl}</div>
+<div class="x-cs2 x-inv"><figure class="rv"><img src="img/caso-brote-web.jpg" alt="Tienda online Brote: plantas y macetas en Montevideo" width="1280" height="529" loading="lazy" decoding="async"></figure>
+<div class="rv"><span class="tg">Brote · tienda de plantas, Montevideo</span><h3>Google y Meta trabajando juntos para vender.</h3><ul>{lb}</ul>
+<a href="https://www.brote.uy" target="_blank" rel="noopener">Ver brote.uy →</a></div></div></section>'''
 
 EXTRA += '''
+.x-inv{margin-top:72px;grid-template-columns:1fr 1.1fr}.x-inv figure{order:2}
+@media (max-width:734px){.x-inv{grid-template-columns:minmax(0,1fr);margin-top:56px}.x-inv figure{order:0}}
 .x-fl6{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;width:min(1080px,100%);margin:40px auto 0;position:relative}
 .x-fl6 span{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;background:#fff;border:1px solid var(--rule);font-size:15px;position:relative;animation:fl6 4.8s ease-in-out infinite;animation-delay:calc(var(--i)*.8s)}
 .x-fl6 span svg{width:18px;height:18px;color:var(--acc2)}
