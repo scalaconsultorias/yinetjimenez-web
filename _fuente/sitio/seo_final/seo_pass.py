@@ -1,7 +1,7 @@
 # Paso SEO final sobre cada página publicada: títulos cortos, Open Graph, datos estructurados (JSON-LD).
 import re, json, html as H
 BASE = 'https://yinetjimenez.com'
-PERSONA = BASE + '/#yinet'; WEB = BASE + '/#web'; SCALA = 'https://scalaconsultorias.com/#org'
+PERSONA = BASE + '/#yinet'; WEB = BASE + '/#web'; SCALA = 'https://scalaconsultorias.com/#organizacion'
 SAMEAS = ['https://www.instagram.com/yinetjimenezh/', 'https://www.linkedin.com/in/yinetjimenezconsultora/', 'https://www.youtube.com/@yinet.jimenez']
 PAISES = ['México', 'Estados Unidos', 'Canadá', 'España', 'Uruguay', 'Cuba']
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
@@ -68,6 +68,12 @@ def aplicar(h, slug, canon, noindex):
         grafo.append({'@type': 'Service', 'name': crumbs[2][1], 'description': d, 'url': canon, 'serviceType': crumbs[2][1],
                       'provider': {'@type': 'Person', '@id': PERSONA, 'name': 'Yinet Jiménez', 'url': BASE + '/quien-es-yinet-jimenez'},
                       'areaServed': [{'@type': 'Country', 'name': p} for p in PAISES]})
+    if slug.startswith('marketing-digital-') and crumbs:
+        ciudad = crumbs[-1][1].replace('Marketing digital en ', '')
+        grafo.append({'@type': 'ProfessionalService', 'name': 'Yinet Jiménez · Consultora en ventas y marketing', 'description': d, 'url': canon,
+                      'image': BASE + '/img/yinet-retrato.jpg', 'founder': {'@id': PERSONA}, 'parentOrganization': {'@id': SCALA},
+                      'areaServed': {'@type': 'Place', 'name': ciudad + (', México' if 'Bajío' not in ciudad else '')},
+                      'serviceType': ['Marketing digital', 'Google Ads', 'Meta Ads', 'Consultoría de ventas', 'Páginas web', 'IA aplicada a negocios']})
     if es_art:
         meta = re.search(r'class="meta[^"]*"[^>]*>(.*?)</div>', h, re.S)
         f = _fecha(re.sub('<[^>]+>', ' ', meta.group(1)) if meta else '')

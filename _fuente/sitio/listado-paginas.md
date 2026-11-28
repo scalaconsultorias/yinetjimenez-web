@@ -1,6 +1,6 @@
 # Listado de páginas: web actual → web nueva
 
-Revisado el 27 de noviembre de 2026 con el mapa del sitio (sitemap) de yinetjimenez.com. 34 direcciones en total: 32 ya tienen su página nueva y 2 no la necesitan.
+Revisado el 27 de noviembre de 2026 con el mapa del sitio (sitemap) de yinetjimenez.com. 35 direcciones en total: 33 ya tienen su página nueva y 2 no la necesitan.
 
 ## Páginas principales
 
@@ -56,8 +56,9 @@ Revisado el 27 de noviembre de 2026 con el mapa del sitio (sitemap) de yinetjime
 | Dirección actual | Página nueva | Qué tiene |
 |---|---|---|
 | https://yinetjimenez.com/aviso-legal/ | aviso-legal.html (Aviso legal) | Texto completo. Corregí el correo (decía escalaconsultorias.com). |
-| https://yinetjimenez.com/politica-de-privacidad/ | politica-de-privacidad.html (Política de privacidad) | Texto completo. Corregí el correo (decía escalaconsultorias.com). |
+| https://yinetjimenez.com/politica-de-privacidad/ | politica-de-privacidad.html (Aviso de privacidad) | Texto completo. Corregí el correo (decía escalaconsultorias.com). |
 | https://yinetjimenez.com/politica-de-cookies/ | politica-de-cookies.html (Política de cookies) | Texto completo. Corregí el correo (decía escalaconsultorias.com). |
+| https://yinetjimenez.com/terminos-y-condiciones/ | terminos-y-condiciones.html (Términos y condiciones) | Texto completo. Corregí el correo (decía escalaconsultorias.com). |
 
 ## Sin página nueva
 

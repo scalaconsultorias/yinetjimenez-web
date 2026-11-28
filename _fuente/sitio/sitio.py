@@ -8,6 +8,7 @@ LEG = SB + 'legal/'
 
 def inl(t):
     t = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    t = re.sub(r'\[([^\]]+)\]\(([a-z0-9-]+\.html)\)', r'<a href="\2">\1</a>', t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', t)
     return t
@@ -219,7 +220,7 @@ def top(crumb, h1a, h1b='', sub='', centro=False, extra=''):
 
 # ---------------- artículos ----------------
 arts = [leer(ART + f) for f in sorted(os.listdir(ART)) if f.endswith('.txt')]
-ORDEN = ['evaluar-agencias-google-ads', 'cuanto-cuesta-google-ads', 'google-ads-el-canal-correcto', 'retargeting-en-meta', 'como-retener-clientes',
+ORDEN = ['marketing-digital-en-celaya', 'evaluar-agencias-google-ads', 'cuanto-cuesta-google-ads', 'google-ads-el-canal-correcto', 'retargeting-en-meta', 'como-retener-clientes',
          'como-vender-servicios-urgencias', 'landing-web-bilingue-en-eeuu', 'campana-anuncios-meta-floreria', '5-preguntas-clave-nuevos-clientes',
          'marketing-de-atraccion-b2b', 'caso-medica-impaciente']
 arts.sort(key=lambda a: ORDEN.index(a['slug']))
@@ -240,6 +241,7 @@ FOTO_ART = {
  'campana-anuncios-meta-floreria': ('blog-floreria-arreglo-flores.jpg', 'Florista armando un arreglo de flores rosas y blancas en su tienda'),
  '5-preguntas-clave-nuevos-clientes': ('blog-reunion-cierre-nuevo-cliente.jpg', 'Dos personas chocan las manos al cerrar un acuerdo con un nuevo cliente'),
  'marketing-de-atraccion-b2b': ('blog-reunion-empresas-b2b.jpg', 'Equipo reunido en una sala de juntas, reunión de ventas entre empresas'),
+ 'marketing-digital-en-celaya': ('blog-busqueda-marketing-digital-celaya.jpg', 'Búsqueda de marketing digital en Celaya en Google con un pin de ubicación en el mapa'),
  'caso-medica-impaciente': ('blog-medica-atencion-pacientes.jpg', 'Médica atendiendo una llamada de un paciente mientras revisa su laptop')}
 _DIM = {k: _Im.open(OUT + 'img/' + v[0]).size for k, v in FOTO_ART.items()}
 TINTE = {'google-ads': '#B5532B', 'meta-ads': '#D9785A', 'analisis-de-casos': '#8C4A2F', 'estrategias': '#C9963F', 'marketing-b2b': '#5E4636'}

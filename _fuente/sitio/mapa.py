@@ -22,7 +22,7 @@ FILAS = [
   ('/newsletter/', 'newsletter.html', 'Newsletter Más Estrategia', 'Formulario, qué vas a recibir y las 10 ediciones enviadas.'),
   ('/ventas-por-whatsapp-para-negocios/', 'comunidad.html', 'Comunidad de ventas por WhatsApp', 'Mantiene el botón al grupo privado de WhatsApp.'),
  ]),
- ('Artículos', [(a['VIEJA'], a['slug'] + '.html', a['TITULO'], 'Texto completo, ordenado y con cifras destacadas.') for a in LISTA['arts']]),
+ ('Artículos', [(a['VIEJA'], a['slug'] + '.html', a['TITULO'], 'Texto completo, ordenado y con cifras destacadas.') for a in LISTA['arts'] if a.get('VIEJA')]),
  ('Páginas de agradecimiento', [
   ('/gracias-form/', 'gracias.html', 'Gracias (formulario)', 'Mensaje de gracias y 3 casos para leer mientras.'),
   ('/newsletter-gracias/', 'newsletter-gracias.html', 'Gracias (newsletter)', 'Aviso de que el primer correo va en camino.'),
@@ -85,6 +85,8 @@ MIGAS.update({'servicios': [INI, (None, 'Servicios')], 'planes': [INI, SRV, (Non
     'blog': [INI, (None, 'Blog')], 'newsletter': [INI, (None, 'Newsletter')], 'newsletter-gracias': [INI, ('newsletter.html', 'Newsletter'), (None, 'Gracias')],
     'gracias': [INI, (None, 'Gracias')], 'comunidad': [INI, (None, 'Comunidad de ventas por WhatsApp')], 'mapa': [INI, (None, 'Mapa del sitio')],
     'eventia': [INI, SRV, ('consultora-ia-empresas.html', 'IA y administración'), (None, 'Tablero Eventia de muestra')]})
+MIGAS['marketing-digital-bajio'] = [INI, (None, 'Marketing digital en el Bajío')]
+for c in CIUDADES_BAJIO: MIGAS['marketing-digital-' + c['slug']] = [INI, ('marketing-digital-bajio.html', 'Bajío'), (None, 'Marketing digital en ' + c['nom'])]
 n_m = 0
 for slug, items in MIGAS.items():
     f = OUT + slug + '.html'

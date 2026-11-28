@@ -9,6 +9,7 @@ def _info(slug):
 _GR = [
     ('Empieza aquí', [('index', 'Inicio'), ('quien-es-yinet-jimenez', '¿Quién es Yinet Jiménez?'), ('servicios', 'Servicios'), ('planes', 'Planes'), ('contacto', 'Contacto')]),
     ('Servicios', [(p['slug'], p['menu']) for p in PAGINAS] + [('eventia', 'Tablero Eventia de muestra')]),
+    ('Ciudades del Bajío', [('marketing-digital-bajio', 'Marketing digital en el Bajío')] + [('marketing-digital-' + c['slug'], 'Marketing digital en ' + c['nom']) for c in CIUDADES_BAJIO]),
     ('Blog y recursos', [('blog', 'Blog'), ('newsletter', 'Newsletter'), ('comunidad', 'Comunidad de ventas por WhatsApp')] + [(a['slug'], a['TITULO']) for a in LISTA['arts']]),
     ('Legal', [(a['slug'], a['TITULO']) for a in LISTA['legs']]),
 ]
