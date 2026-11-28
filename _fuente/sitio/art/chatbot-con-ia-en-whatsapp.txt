@@ -1,45 +1,171 @@
-TITULO: Chatbot con IA en WhatsApp: cómo hacerlo sin perder clientes
+TITULO: Chatbot con IA en WhatsApp: guía 2026, costos y reglas
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Cómo poner un chatbot con inteligencia artificial en WhatsApp que conteste rápido, califique y agende, sin sonar a robot ni perder ventas.
-RESP: Un buen chatbot de WhatsApp saluda en segundos, hace pocas preguntas para entender qué busca la persona, responde lo frecuente y pasa a una persona cuando hay intención de compra. Debe estar conectado a un CRM para que cada conversación tenga seguimiento. Nunca debe inventar precios ni prometer lo que no puede cumplir.
+DESC: Cómo poner un chatbot con IA en WhatsApp que conteste, califique y agende: requisitos, costos por mensaje de Meta en 2026, reglas de bloqueo y guiones.
+RESP: Un chatbot con IA en WhatsApp necesita la API oficial de WhatsApp Business conectada a un CRM o plataforma. Meta cobra por mensaje: desde el 1 de octubre de 2026, cada número tiene 1,000 mensajes de servicio gratis al mes; las plantillas se pagan según su categoría. El bot debe contestar en segundos, hacer pocas preguntas y pasar a una persona.
 ALT: Mano sosteniendo un celular con el menú de WhatsApp en pantalla
 ---
 Te escriben a las 11 de la noche. Contestas a las 9 de la mañana. **Para entonces, ya le escribieron a tres más.**
-El chatbot no está para reemplazar a tu equipo. Está para que **nadie espere** y para que tu equipo hable solo con quien quiere comprar.
-## ¿Te conviene?
+WhatsApp es donde está tu cliente. Según el estudio de hábitos de internet 2026 de la Asociación Mexicana de Internet, WhatsApp tiene 91 % de presencia activa entre los internautas del país. Y el INEGI contó en 2025 a 104.9 millones de usuarios de internet en México. La pregunta no es si tus clientes te van a escribir por ahí. Es **qué pasa cuando lo hacen y nadie contesta**.
+El chatbot no está para reemplazar a tu equipo. Está para que **nadie espere** y para que tu equipo hable con quien quiere comprar.
+En esta guía te explico qué necesitas para poner un chatbot con IA en WhatsApp, cuánto cobra Meta por mensaje después de los cambios de 2026, las reglas que pueden bloquear tu número, cómo diseñar la conversación con guiones por tipo de negocio y cómo medir si está funcionando.
+## ¿Qué es un chatbot con IA en WhatsApp?
+Es un programa que responde los mensajes que llegan a tu número de WhatsApp Business. Hay dos tipos y conviene no confundirlos:
+- **Bot de reglas o de menú:** sigue un guion fijo. “Escribe 1 para horarios, 2 para precios.” Es predecible, pero rígido.
+- **Bot con IA:** entiende lo que la persona escribe con sus palabras y responde con la información que tú le das (tu base de conocimiento). Es más natural, pero necesita límites claros.
+La mejor opción para casi cualquier negocio es **una mezcla**: IA para entender y responder lo frecuente, reglas fijas para lo delicado (precios, citas, pagos, quejas) y una persona para cerrar.
+### Lo que cambió en 2026 y casi nadie explica
+- **Desde el 15 de enero de 2026**, los términos de WhatsApp Business prohíben a los proveedores de IA usar la plataforma para ofrecer asistentes de propósito general, como un ChatGPT dentro de WhatsApp. Según lo reportado por TechCrunch, **los negocios que usan IA para atender a sus propios clientes no están afectados**. Tu bot de citas, ventas o soporte sí puede existir; un bot que “platica de todo” no.
+- **Desde el 1 de octubre de 2026**, Meta volvió a cobrar los mensajes de servicio, con un nivel gratuito de 1,000 al mes por número.
+- **Meta Business Agent**, el agente de IA de la propia Meta, tiene su propia categoría de cobro desde julio de 2026.
+## ¿Te conviene un chatbot?
+Contesta estas cuatro preguntas. Te dice si te conviene y con qué tipo de bot empezar.
 !quiz chatbot-whatsapp
+!captura cap-chatbot-wa-1.jpg|El test de este artículo con un resultado de ejemplo para un negocio que recibe más de 50 mensajes al día
+## ¿Qué necesitas para poner un chatbot en WhatsApp?
+### 1. La API oficial de WhatsApp Business
+La aplicación gratuita de WhatsApp Business sirve para respuestas rápidas, mensaje de ausencia y etiquetas, pero **no se conecta a un bot con IA ni a un CRM** de forma oficial. Para eso necesitas la plataforma de WhatsApp Business (la API en la nube de Meta), normalmente a través de un CRM o un proveedor autorizado.
+### 2. ¿Puedo usar mi número de siempre?
+Sí, en muchos casos. Meta permite la **coexistencia**: conectar el número que ya usas en la app de WhatsApp Business a la API sin dejar de usar la app. Según la documentación para desarrolladores de Meta:
+- Requiere la app WhatsApp Business versión 2.24.17 o posterior y que la conexión la haga un proveedor autorizado.
+- Se sincronizan los chats de los **últimos seis meses**; los grupos no.
+- Algunas funciones de la app dejan de estar disponibles con la API: listas de difusión (las existentes quedan solo de lectura), catálogo, etiquetas, respuestas rápidas y mensajes de ausencia.
+- Lo que envías desde la app sigue siendo gratis; lo que sale por la API se cobra con las tarifas de Meta.
+!captura cap-chatbot-wa-2.jpg|Documentación de Meta sobre coexistencia: requisitos, sincronización de seis meses y funciones que no se admiten
+### 3. Un CRM o plataforma donde viva el bot
+El bot no debe ser una isla. Cada conversación tiene que quedar registrada con el nombre, lo que busca, de qué anuncio llegó y en qué etapa va. Si todavía no tienes CRM, empieza por [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+### 4. Una base de conocimiento escrita
+Horarios, ubicación, servicios, requisitos, políticas de cancelación, preguntas frecuentes. **Escrita y aprobada por ti.** El bot solo puede responder bien lo que tú dejaste claro.
+### 5. Reglas de paso a persona
+Cuándo pasa, a quién y en cuánto tiempo. Esto no es opcional: la política de WhatsApp Business exige ofrecer **rutas de escalamiento rápidas, claras y directas**, como el traspaso a una persona en el chat, teléfono, correo o formulario.
+### 6. Plantillas aprobadas por Meta
+Para escribirle a alguien después de 24 horas de su último mensaje necesitas plantillas aprobadas. Más abajo te explico cómo funcionan.
+## Tres caminos para tener un bot en WhatsApp
+No todos los negocios necesitan lo mismo. Estas son las tres opciones reales en 2026, de la más simple a la más completa.
+!tabla Camino|Qué te da|Qué no te da|Para quién||App WhatsApp Business|mensaje de bienvenida, de ausencia, respuestas rápidas y etiquetas, gratis|IA conectada, CRM, reparto entre asesoras, reportes|menos de 10 mensajes al día y una sola persona atendiendo||Bot dentro de un CRM (por ejemplo, Kommo)|bot con reglas y agente de IA con tu base de conocimiento, ficha de cada contacto, reparto automático, tareas, plantillas y reportes|cero configuración: hay que escribir respuestas y reglas|negocios con varias personas atendiendo o que venden por anuncios||Meta Business Agent|agente de IA de la propia Meta que responde dentro de WhatsApp|tu embudo, tus etapas y tu seguimiento en un CRM, salvo que lo integres|negocios que quieren probar IA sin otra plataforma
+### ¿Cómo elijo?
+- Si **una sola persona** contesta y llegan pocos mensajes, la app gratuita con buenas respuestas rápidas basta. Mide primero.
+- Si **más de una persona** atiende, si inviertes en anuncios o si necesitas saber qué campaña trajo cada venta, el bot debe vivir en tu CRM.
+- Si te interesa la IA de Meta, toma en cuenta que sus respuestas se cobran aparte, por tokens, aunque estén dentro de la ventana de 24 horas.
+### Un flujo completo: inmobiliaria en Querétaro
+Imagina una inmobiliaria que anuncia departamentos en Juriquilla con anuncios de clic a WhatsApp.
+1. **Entra el mensaje** desde el anuncio. El CRM guarda de qué anuncio y qué propiedad.
+1. **El bot saluda** y pregunta si busca comprar o rentar.
+1. **Pregunta presupuesto** con opciones cerradas y si ya tiene crédito aprobado.
+1. **Responde con la ficha** de la propiedad y dos opciones similares en la zona.
+1. **Si quiere visitar,** pasa a la asesora de esa zona con todo el contexto y crea la tarea de llamar en menos de una hora.
+1. **Si no responde,** el CRM programa el seguimiento. Como entró por anuncio, la ventana de entrada gratuita de hasta 7 días cubre esos primeros mensajes.
+La asesora no pregunta lo que el bot ya preguntó. Empieza la conversación donde el bot la dejó. Para ver cómo se ordenan esas etapas, revisa [el embudo de ventas](embudo-de-ventas.html).
+## ¿Cuánto cuesta un chatbot de WhatsApp en 2026?
+Hay dos costos: lo que cobra Meta por los mensajes y lo que cobra la plataforma donde vive el bot.
+### Lo que cobra Meta: por mensaje, no por conversación
+Desde el 1 de julio de 2025, Meta cobra **por mensaje entregado**, según la categoría del mensaje y el país del destinatario. Los mensajes que tus clientes te mandan a ti no se cobran.
+!tabla Categoría|Qué es|Cuándo se usa|Cómo se cobra||Marketing|plantilla de promoción, oferta, novedad o reactivación|en cualquier momento, con permiso del cliente|por mensaje; es la categoría más cara||Utilidad|plantilla ligada a algo que el cliente pidió: confirmación, recordatorio, estatus de pedido|en cualquier momento|por mensaje; desde el 1 de octubre de 2026 también dentro de la ventana de 24 h||Autenticación|código de verificación|al iniciar sesión o confirmar identidad|por mensaje||Servicio|respuesta libre, sin plantilla, escrita por persona o por IA de un tercero|solo dentro de la ventana de 24 h|1,000 gratis al mes por número desde el 1 de octubre de 2026; después, por mensaje||Meta Business Agent|respuesta generada por el agente de IA de Meta|dentro de la ventana|US$2 por millón de tokens; Meta estima 4 a 5 centavos de dólar por respuesta
+!captura cap-chatbot-wa-3.jpg|Página oficial de precios de la plataforma de WhatsApp Business: categorías de mensaje, ventana de 24 horas y nivel gratuito de servicio
+Datos clave de la página oficial de precios de Meta:
+- **La ventana de atención dura 24 horas** desde el último mensaje del cliente y se reinicia cada vez que te escribe. Dentro de ella puedes responder sin plantilla.
+- **El nivel gratis de 1,000 mensajes de servicio** es por número, al mes, y no se acumula. Sin método de pago registrado, Meta deja de entregar los mensajes de servicio cuando se acaba.
+- **Anuncios que abren chat de WhatsApp:** cuando alguien te escribe desde un anuncio de clic a WhatsApp, se abre una ventana de entrada gratuita que puede durar **hasta 7 días**, en la que los mensajes de marketing, utilidad, autenticación y servicio no se cobran.
+- **Pesos mexicanos:** desde 2026 Meta permite facturar en MXN.
+- **La tarifa de marketing para México cambió el 1 de octubre de 2026.** Las cifras exactas por país están en la tabla de tarifas que Meta publica en su página de precios. Revísala antes de calcular, porque Meta la actualiza varias veces al año.
+### Cómo calcular tu costo de mensajes
+Haz la cuenta por categoría, con la tarifa vigente de la tabla de Meta:
+1. **Servicio:** respuestas al mes − 1,000 gratis = mensajes de servicio cobrados.
+1. **Utilidad:** recordatorios y confirmaciones al mes × tarifa de utilidad.
+1. **Marketing:** plantillas de promoción al mes × tarifa de marketing.
+1. **Resta lo que entra por anuncios** de clic a WhatsApp dentro de la ventana gratuita.
+Imagina una **clínica en Celaya** con 900 conversaciones al mes. Si cada una lleva en promedio cuatro respuestas del bot y de recepción, son 3,600 mensajes de servicio: 1,000 gratis y 2,600 cobrados. Si además manda 700 recordatorios de cita (utilidad) y una campaña mensual a 500 pacientes (marketing), esas tres líneas son su costo de Meta del mes. **Si la mitad de las conversaciones llegan por anuncios de clic a WhatsApp, buena parte de esos mensajes entra en la ventana gratuita.**
+### Lo que cobra la plataforma
+Cada CRM o plataforma cobra su suscripción aparte. Como ejemplo, en Kommo, el CRM con el que trabajo, los precios oficiales son por usuario al mes en dólares con contratación mínima de 6 meses:
+!tabla Plan Kommo|Precio por usuario al mes|Lo relevante para un bot||Básico|US$20|bandeja unificada e IA básica para sugerir respuestas; la automatización y los bots empiezan en Avanzado||Avanzado|US$30|bots sin código (Salesbots), difusiones, embudo automático y hasta 3 agentes de IA||Pro|US$45|todo lo anterior, agenda de citas, reportes de ROI y hasta 50 agentes de IA||Empresarial|a cotizar|seguridad y soporte empresarial
+Kommo indica en su ayuda que **no agrega cargos extra a los mensajes**: lo que pagas por mensaje es lo que cobra Meta. Sus agentes de IA consumen créditos (alrededor de 15 por respuesta) incluidos en cada plan.
+!captura cap-chatbot-wa-4.jpg|Página de planes de Kommo con el precio por usuario y las funciones de automatización y agentes de IA por plan
+## Las reglas de WhatsApp que pueden bloquear tu número
+La política de mensajería de WhatsApp Business se actualizó el 23 de septiembre de 2026. Estas son las reglas que más afectan a un bot:
+- **Permiso previo (opt-in).** Solo puedes escribirle a quien te dio su número y aceptó recibir mensajes tuyos.
+- **Respeta las bajas.** Si alguien pide que no le escribas, dentro o fuera de WhatsApp, tienes que dejar de hacerlo.
+- **Fuera de 24 horas, solo plantillas aprobadas.**
+- **Escalamiento a persona.** La automatización está permitida dentro de la ventana, pero con rutas claras para hablar con alguien.
+- **Datos sensibles.** No pidas ni compartas números completos de tarjeta ni de cuentas, ni identificaciones personales. En temas de salud, no uses WhatsApp para pedir o enviar información médica donde la regulación lo prohíba.
+- **Calidad.** Los usuarios pueden bloquearte o reportarte, y WhatsApp puede limitar cuántos mensajes envías según esa retroalimentación.
+!captura cap-chatbot-wa-5.jpg|Política de mensajería de WhatsApp Business: permiso previo, bajas, escalamiento a persona y ventana de 24 horas
+## Plantillas: qué son y cómo se aprueban
+Una plantilla es un mensaje con texto fijo y espacios para datos (nombre, fecha, folio) que Meta revisa antes de que lo uses. Según la documentación de Meta:
+- La revisión **puede tardar hasta 24 horas**.
+- Si tu portafolio de negocio no está verificado, cada cuenta puede tener hasta 250 plantillas; verificado y con nombre visible aprobado, hasta 6,000.
+- Cada plantilla tiene una **calificación de calidad** (alta, media o baja) según cómo reaccionan tus clientes. Con retroalimentación negativa recurrente o baja lectura, Meta puede **pausarla**.
+!tabla Categoría|Ejemplo de plantilla||Utilidad|Hola {{nombre}}, te recordamos tu cita el {{fecha}} a las {{hora}} en {{sucursal}}. Responde 1 para confirmar o 2 para cambiar.||Utilidad|Tu pedido {{folio}} va en camino. Llega entre el {{fecha}} y el {{fecha_2}}.||Marketing|Hola {{nombre}}, abrimos inscripciones para el ciclo {{ciclo}}. ¿Quieres agendar una visita?||Marketing|{{nombre}}, tenemos fechas libres en {{mes}} para tu evento. ¿Te mando opciones?
+Regla práctica: **si el mensaje vende, es marketing**, aunque empiece como recordatorio. Clasificarla bien desde el principio evita rechazos y sorpresas en el costo.
+!captura cap-chatbot-wa-6.jpg|Documentación de plantillas de Meta: revisión de hasta 24 horas, estados y calificación de calidad
 ## Cómo se ve una buena conversación
-Ejemplo con una **escuela de natación**:
+Ejemplo con una **escuela de natación** en Querétaro:
 1. **Saludo en segundos:** “¡Hola! Soy el asistente de la escuela. ¿Buscas clases para niños o adultos?”
 1. **Dos o tres preguntas:** edad, nivel, horario preferido.
 1. **Respuesta útil:** horarios disponibles y qué incluye la clase muestra.
 1. **Paso a una persona:** “Te comunico con Laura para apartar tu lugar.”
 Cuatro pasos. Sin menús de diez opciones ni respuestas de tres párrafos.
+### Guiones por tipo de negocio
+!tabla Negocio|Preguntas del bot|Lo que responde solo|Cuándo pasa a persona||Clínica o consultorio|servicio, primera vez o seguimiento, horario|ubicación, horarios, requisitos de la cita, estacionamiento|al apartar la cita, ante cualquier síntoma o pregunta médica||Inmobiliaria|compra o renta, zona, presupuesto, crédito|ficha de la propiedad, metros, amenidades|al pedir visita o negociar precio||Escuela|nivel, ciclo, número de hijos|requisitos de inscripción, fechas de visita|al agendar visita o preguntar por becas||Restaurante|fecha, número de personas, ocasión|horarios, menú, ubicación|grupos grandes y eventos||Hotel|fechas, número de huéspedes, motivo del viaje|tipos de habitación, servicios, políticas|al cotizar tarifa o pedir cambios||Tienda online|producto, talla, ciudad|tiempos de envío, cambios y devoluciones|reclamos y pedidos con problema||Bodas y eventos|fecha, ciudad, número de invitados|paquetes generales y qué incluyen|al cotizar y apartar fecha||Despacho|tipo de asunto, urgencia, ciudad|documentos para la primera reunión|siempre antes de cualquier orientación legal o fiscal
+### Reglas de estilo para que no suene a robot
+- **Frases cortas.** Una idea por mensaje.
+- **Una pregunta a la vez.**
+- **Que diga que es un asistente.** Sin fingir ser persona.
+- **Nada de párrafos de tres líneas** con todo lo que sabes.
+- **Botones o respuestas cortas** cuando la opción es cerrada (sí/no, mañana/tarde).
+- **Cierre con nombre:** “Te atiende Laura” genera más confianza que “un asesor”.
+!prompts Para escribir la base de conocimiento de tu bot con Claude|Base de conocimiento::Te voy a pasar información de mi negocio [pega horarios, servicios, requisitos, políticas]. Conviértela en una base de conocimiento para un asistente de WhatsApp: preguntas frecuentes con respuestas de máximo 3 líneas, en tuteo, sin precios que no estén escritos aquí. Marca con [REVISAR] lo que no quede claro.;;Reglas de paso a persona::Escribe las reglas de traspaso para el asistente de WhatsApp de [negocio]: en qué casos debe pasar la conversación a una persona, qué le dice al cliente en cada caso y a quién se asigna. Incluye quejas, pagos, precios especiales, temas médicos o legales y cualquier pedido de hablar con alguien.;;Plantillas para aprobar::Escribe 5 plantillas de utilidad para [negocio]: confirmación de cita, recordatorio 24 horas antes, cambio de horario, documentos pendientes y encuesta después del servicio. Máximo 300 caracteres cada una, con variables entre dobles llaves y sin lenguaje de venta.;;Prueba del bot::Actúa como un cliente difícil de [negocio] que pregunta por precio, se queja y pide descuento. Hazme 10 mensajes uno por uno para probar si mi asistente responde bien y pasa a una persona cuando debe.
+Si quieres aprender a escribir mejores instrucciones, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
 !caso Caso práctico · Kommo|El salesbot que separa curiosos de compradores
-En un negocio de servicios que vende por WhatsApp armamos el bot dentro de Kommo, no como herramienta aparte:
-- **El bot pregunta y etiqueta:** qué servicio busca, en qué ciudad y para cuándo. Cada respuesta queda en la ficha del contacto.
-- **Calificación automática:** quien responde con fecha y presupuesto pasa a la etapa de “interesado” y se asigna a una asesora.
-- **Fuera de horario**, el bot toma los datos y deja la tarea para la primera hora del día siguiente.
+En un negocio de servicios que vende por WhatsApp armamos el bot dentro de Kommo, no como herramienta aparte. Así cada respuesta queda donde trabaja el equipo:
+- **El bot pregunta y etiqueta:** qué servicio busca, en qué ciudad y para cuándo. Cada respuesta queda guardada en la ficha del contacto.
+- **Calificación automática:** quien responde con fecha y presupuesto pasa a la etapa de “interesado” y se asigna a una asesora por reparto automático.
+- **Fuera de horario,** el bot toma los datos y deja una tarea para la primera hora del día siguiente.
 - **Origen del anuncio** guardado en cada conversación, para saber qué campaña trajo a quien compró.
-Las asesoras dejaron de contestar “¿cuánto cuesta?” cincuenta veces al día. Ahora hablan con quien ya dijo qué necesita.
+- **Plantillas aprobadas por Meta** para retomar la conversación cuando pasan más de 24 horas.
+Las asesoras dejaron de empezar cada conversación desde cero. Ahora hablan con quien ya dijo qué necesita, cuándo y dónde.
 !fin
+## Paso a paso para lanzar tu chatbot
+1. **Mide tu punto de partida:** cuántos mensajes llegan al día, a qué hora y cuánto tardas en contestar.
+1. **Escribe las 20 preguntas** que más te hacen y sus respuestas aprobadas.
+1. **Define las reglas de paso a persona** y quién atiende en cada horario.
+1. **Conecta tu número** a la API mediante tu CRM o proveedor (coexistencia si quieres seguir usando la app).
+1. **Carga la base de conocimiento** y configura el bot con pocas preguntas.
+1. **Envía tus plantillas a revisión** con al menos un día de anticipación.
+1. **Prueba con tu equipo** durante una semana: clientes difíciles, preguntas raras, mensajes de voz.
+1. **Lanza en un horario** (por ejemplo, solo fuera de horario) antes de dejarlo todo el día.
+1. **Revisa conversaciones cada semana** el primer mes y ajusta.
+## Cómo medir si tu chatbot está funcionando
+!tabla Métrica|Qué mide|Señal de alerta||Tiempo de primera respuesta|cuánto espera alguien antes de recibir respuesta|más de un minuto con el bot activo||Conversaciones pasadas a persona|qué porcentaje necesita a alguien|casi 0 % (el bot retiene de más) o casi 100 % (no sirve)||Tiempo de respuesta de la persona después del traspaso|si el equipo toma lo que el bot le pasa|más que antes de tener bot||Citas o ventas por cada 100 conversaciones|si el bot ayuda a vender|baja después de lanzarlo||Bajas y bloqueos|si molestas|suben después de una campaña||Calidad de plantillas|cómo las reciben tus clientes|calificación media o baja en el administrador de WhatsApp
+Un estudio publicado en Harvard Business Review en 2011 (Oldroyd, McElheran y Elkington) concluyó que la mayoría de las empresas no responde lo bastante rápido a los contactos que llegan en línea. Quince años después, en WhatsApp, eso sigue siendo cierto. **El primer indicador a mejorar es el tiempo de respuesta.**
 ## Lo que un chatbot nunca debe hacer
 - **Inventar precios** o promociones que no existen.
 - **Dar diagnósticos** médicos, legales o fiscales.
 - **Atrapar** a la persona sin opción de hablar con alguien.
-- **Mandar mensajes masivos** sin permiso: WhatsApp puede bloquear tu número.
-## Lo que necesitas para armarlo
-- **WhatsApp Business** conectado por la API oficial a tu CRM.
-- **Preguntas frecuentes escritas** con respuestas aprobadas.
-- **Reglas de paso a persona**: cuándo, a quién y en cuánto tiempo.
-- **Plantillas aprobadas** por Meta para escribir después de 24 horas.
-Si todavía no tienes CRM, empieza por [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+- **Pedir datos de tarjeta** completos por chat.
+- **Mandar mensajes masivos** sin permiso: WhatsApp puede limitar o bloquear tu número.
+- **Fingir que es una persona.**
+- **Seguir escribiendo** a quien ya pidió que no le escribas.
 > El mejor bot **es el que sabe cuándo callarse** y pasar a una persona.
+!lista Antes de encender tu chatbot|Tengo la API oficial conectada a mi CRM;Mis 20 preguntas frecuentes tienen respuesta aprobada;El bot dice que es un asistente;Hay regla clara de paso a persona y alguien que la atiende;Mis plantillas están aprobadas por Meta;Tengo método de pago registrado en Meta para no quedarme sin mensajes de servicio;Sé cuántos mensajes de cada categoría voy a mandar al mes;Probé el bot con clientes difíciles;Reviso conversaciones cada semana
+## Cuando el bot ya funciona: el seguimiento
+Un bot que contesta rápido es la mitad del trabajo. La otra mitad es **lo que pasa después**: quién sigue la conversación, qué mensaje se manda al día 2 y al día 7, cuándo se da por perdido un contacto. Eso lo explico en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html). Si estás pensando en algo más autónomo que un bot, revisa [agentes de IA para empresas](agentes-de-ia-para-empresas.html).
+Si tus mensajes llegan por anuncios, el bot tiene que estar listo antes de prender la campaña. Te ayudo con eso en [Meta Ads](experta-meta-ads.html) y, para clínicas, en [marketing médico](marketing-medico.html).
 ## Preguntas frecuentes
 ### ¿El cliente se molesta si le contesta un bot?
-Se molesta si el bot no le resuelve o no lo deja hablar con nadie. Si responde rápido y pasa a una persona, lo agradece.
+Se molesta si el bot no le resuelve o no lo deja hablar con nadie. Si responde rápido, dice que es un asistente y pasa a una persona cuando hace falta, lo agradece.
 ### ¿Puedo usar mi WhatsApp de siempre?
-Para un bot conectado a un CRM necesitas la API oficial de WhatsApp Business. Se configura con tu número o con uno nuevo.
-### ¿Cuánto tarda en armarse?
-Un bot sencillo de bienvenida y calificación, unos días. Lo que más toma es escribir y aprobar las respuestas.
+Para un bot conectado a un CRM necesitas la API oficial. Con la coexistencia de Meta puedes conectar el número que ya usas en la app WhatsApp Business y seguir usándola, aunque algunas funciones de la app dejan de estar disponibles.
+### ¿Cuánto cuesta un chatbot de WhatsApp?
+Dos partes: los mensajes que cobra Meta (por mensaje según categoría, con 1,000 mensajes de servicio gratis al mes por número desde octubre de 2026) y la plataforma. En Kommo, los bots sin código están desde el plan Avanzado, a US$30 por usuario al mes con mínimo de 6 meses.
+### ¿Puedo usar ChatGPT o Claude directamente en WhatsApp?
+Un asistente de IA de propósito general como producto principal está prohibido en la API de WhatsApp desde el 15 de enero de 2026. Lo que sí puedes es usar IA dentro del bot de tu negocio para atender a tus clientes, con tu información.
+### ¿Qué pasa si escribo después de 24 horas?
+Fuera de la ventana de 24 horas solo puedes enviar plantillas aprobadas por Meta, y se cobran según su categoría. Dentro de la ventana puedes responder libremente.
+### ¿Cuánto tarda en aprobarse una plantilla?
+Meta indica que la revisión puede tardar hasta 24 horas. Escríbelas sin lenguaje de venta si son de utilidad, y con permiso del cliente si son de marketing.
+### ¿Cuánto tarda en armarse el chatbot?
+Un bot sencillo de bienvenida y calificación, unos días. Lo que más toma es escribir y aprobar las respuestas, las reglas de traspaso y las plantillas.
+### ¿Mi número puede ser bloqueado?
+Sí, si escribes sin permiso, ignoras bajas o tus clientes te reportan. Usa plantillas solo con quien aceptó, cuida su calificación de calidad y revisa bloqueos después de cada campaña.
+### ¿Sirve para una clínica o consultorio?
+Sí, para citas, recordatorios, ubicación y requisitos. Nunca para orientar sobre síntomas o tratamientos: eso siempre pasa a una persona del equipo.

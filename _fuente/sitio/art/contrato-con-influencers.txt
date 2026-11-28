@@ -1,43 +1,151 @@
 TITULO: Contrato con influencers: plantilla gratis y qué debe decir
 CATEGORIA: Herramientas · Meta Ads
 FECHA: 28 de noviembre de 2026
-DESC: Arma gratis tu contrato de colaboración con influencers: qué recibe el creador, qué publica, en qué fechas y si puedes usar el contenido en tus anuncios.
-RESP: Un contrato con influencers debe decir quién firma, qué recibe el creador, qué publica y con qué idea, cuánto vale cada pieza, entre qué fechas sale, cuánto tiempo queda publicado, si hay exclusividad y si la marca puede usar el contenido en anuncios. Con canje también se firma.
+DESC: Arma gratis tu contrato con influencers: cláusulas clave, qué dice la ley en México, canje o pago, permiso para usar el contenido en anuncios y ejemplos.
+RESP: Un contrato con influencers debe decir quién firma, qué recibe el creador, qué publica y con qué idea, cuánto vale cada pieza, fechas y permanencia, exclusividad, si la marca puede usar el contenido en anuncios y por cuánto tiempo, cómo se identifica la publicidad y qué pasa si no se cumple. En México, ceder derechos de uso requiere contrato por escrito.
 ALT: Creadora de contenido grabando un video en su estudio con micrófono y laptop
 ---
 Le mandaste el producto a una creadora. Publicó una historia que duró 24 horas. Y cuando quisiste usar el video en tus anuncios, te dijo que eso no estaba en el trato.
 **El problema no fue la mala fe. Fue que nadie lo escribió.**
-Un canje sin contrato es una promesa de palabra. Aquí te explico qué debe decir un contrato con influencers y abajo puedes armar el tuyo gratis, listo para descargar en PDF.
-## Qué debe incluir el contrato
-1. **Las partes**: la marca, quien firma por ella y el creador.
-1. **Qué recibe el creador** y en qué fecha se le entrega.
-1. **Qué publica y con qué idea.** No basta con “un reel”: cuántas piezas, en qué red y qué se tiene que ver y decir.
-1. **Cuánto vale cada pieza** y cuánto vale lo que entrega la marca.
-1. **Fechas de publicación y permanencia.** En canjes lo habitual son 90 días publicado.
-1. **Exclusividad.** Pídela solo si la necesitas: es lo que más encarece una colaboración.
-1. **Uso en publicidad pagada.** Publicar en su perfil y pautar ese contenido son permisos distintos.
-1. **Métricas**: alcance y clics a las 24 horas y a los 7 días.
-1. **Qué pasa si no se cumple**: reposición del beneficio o una publicación de reemplazo.
-## Un ejemplo práctico
-Una tienda online de ropa le ofrece a una creadora de Querétaro un crédito de compra de 3 000 pesos. A cambio pide **un reel y tres historias**, publicados entre el 1 y el 10 de diciembre, que el reel quede **90 días** en su perfil y permiso para usarlo en anuncios **durante 3 meses**. El contrato dice cuánto vale cada pieza y qué pasa si una historia no sale: se publica otra la semana siguiente.
-## Canje, pago o mixto
-- **Canje**: la marca entrega producto, servicio o experiencia. Funciona para tiendas en línea, clínicas de estética, hoteles y eventos.
-- **Pago**: hay dinero de por medio. Conviene firmarlo aparte con su factura.
-- **Mixto**: canje más un pago. El contrato deja escrito el valor de los dos.
-## El punto que más se olvida: los anuncios
-El contenido de un creador suele funcionar mejor en anuncios que el de la marca. Pero **sin permiso escrito no puedes pautarlo**. Deja escrito por cuántos meses puedes usarlo en Meta Ads o Google Ads.
+Un canje sin contrato es una promesa de palabra. Y en México tiene un problema extra: si quieres usar el contenido de un creador en tu publicidad, la ley pide que ese permiso esté **por escrito**. Sin papel, el video que te encantó no es tuyo para pautar.
+En esta guía te explico qué debe decir un contrato con influencers cláusula por cláusula, qué dice la ley mexicana (Profeco y la Ley Federal del Derecho de Autor), cómo valuar un canje, cómo pedir permiso para anuncios en Meta y ejemplos para tienda de ropa, hotel, restaurante, clínica de estética y salón de eventos. Abajo puedes armar el tuyo gratis, listo para descargar en PDF.
+## ¿Qué es un contrato con influencers?
+Es el acuerdo por escrito entre una marca y un creador de contenido donde se deja claro **qué entrega cada uno, cuándo, cómo y qué pasa después**: qué recibe el creador, qué publica, en qué fechas, cuánto tiempo queda publicado, quién puede usar el contenido y para qué.
+No importa si el creador tiene 3 000 o 300 000 seguidores, ni si le pagas con dinero o con producto. Si hay un intercambio, hay un acuerdo. El contrato solo lo pone en palabras para que nadie lo recuerde distinto.
+## ¿Un canje con influencers necesita contrato?
+Sí, por tres razones prácticas y una legal.
+- **Expectativas**: "un reel" para ti puede ser 30 segundos con tu producto en primer plano; para el creador, tres segundos al final de un video de su día.
+- **Fechas**: sin una ventana de publicación, el contenido puede salir cuando a ti ya no te sirve (después de la temporada, después del evento).
+- **Medición**: si no acordaste que te comparta métricas, no tienes cómo saber si funcionó.
+- **La razón legal**: la Ley Federal del Derecho de Autor dice en su artículo 30 que los contratos con los que se transmiten derechos patrimoniales o licencias de uso **deben celebrarse invariablemente por escrito, o son nulos de pleno derecho**. Si quieres usar el video en tus anuncios, en tu página web o en una pantalla de tu local, necesitas esa licencia por escrito.
+!captura cap-contrato-influencers-1.jpg|Artículo 30 de la Ley Federal del Derecho de Autor: la transmisión de derechos debe ser onerosa, temporal y por escrito
+## Tipos de colaboración con influencers
+!tabla Tipo|Qué entrega la marca|Cuándo conviene|Qué cuidar en el contrato||Canje|Producto, servicio o experiencia|Tiendas, hoteles, restaurantes, clínicas de estética, eventos|Escribir el valor de lo que se entrega y qué pasa si no se publica||Pago|Dinero|Campañas con fechas fijas o creadores con mucha demanda|Factura, forma y fecha de pago, anticipo||Mixto|Canje más un pago|Cuando el producto solo no alcanza para lo que pides|Valor de las dos partes por separado||Afiliado|Comisión por venta con código o enlace|Tiendas en línea, cursos, paquetes de viaje|Porcentaje, cómo se cuenta la venta y cuándo se paga||Embajador|Colaboración de varios meses|Marcas que quieren una cara constante|Calendario mensual, exclusividad, salida anticipada
+## Qué debe incluir un contrato con influencers: las 12 cláusulas
+!cifras 12|cláusulas que evitan casi todos los malentendidos|5|años que la ley supone para una cesión de derechos sin plazo|24 h|y 7 días: cuándo pedir métricas|0|colaboraciones sin la palabra publicidad visible
+### 1. Las partes
+Nombre o razón social de la marca, **quién firma por ella y con qué puesto**, y datos del creador: nombre legal, usuario en cada red, correo y, si va a facturar, RFC. Si el creador tiene representante o agencia, que firme también o que conste que actúa en su nombre.
+### 2. Qué recibe el creador y cuándo
+Describe el producto, servicio o experiencia como se lo explicarías a él: "una noche en habitación doble con desayuno para dos personas, del 12 al 13 de enero". Pon la fecha de entrega. Si es un tratamiento o una estancia, aclara qué no incluye (bebidas, traslados, acompañantes extra).
+### 3. Qué publica y con qué idea
+No basta con "un reel". Escribe **cuántas piezas, en qué red, de qué duración y qué se tiene que ver y decir** en cada una:
+- Reel de 30 a 60 segundos en Instagram, con el producto visible en los primeros dos segundos.
+- Tres historias con etiqueta a la cuenta de la marca y enlace.
+- Mención de la marca en el audio y en el texto.
+- Publicado como colaboración para que aparezca también en el perfil de la marca.
+Deja espacio para la voz del creador. Lo que funciona es su estilo, no tu guion. Lo que fijas son los mínimos.
+### 4. Revisión antes de publicar
+Acuerda si la marca ve el contenido antes de que salga, **cuántas rondas de cambios** hay y en cuánto tiempo responde cada uno. Una ronda, con respuesta en 48 horas, suele bastar en canjes.
+### 5. Cuánto vale cada pieza y lo que entrega la marca
+Aunque sea canje, escribe el valor. Sirve para tres cosas: que los dos sepan cuánto vale el intercambio, saber qué reponer si una pieza no sale y tener claro el costo real de la colaboración cuando la compares con un anuncio.
+### 6. Fechas de publicación y permanencia
+Una **ventana de publicación** (del 1 al 10 de diciembre, por ejemplo) y cuánto tiempo **queda publicado** el contenido en el perfil del creador. En canjes lo habitual son 90 días. Sin esto, el creador puede archivar el reel a la semana.
+### 7. Exclusividad
+Si pides que no publique con marcas competidoras, define **qué categoría y por cuánto tiempo**: "otras tiendas de ropa de mujer, durante 30 días desde la publicación". Pídela solo si la necesitas. Es lo que más encarece una colaboración.
+### 8. Uso del contenido en publicidad pagada
+Esta es la cláusula que más se olvida y la que más vale. **Publicar en su perfil y pautar ese contenido son permisos distintos.** Escribe:
+- Si la marca puede usar el contenido en anuncios (Meta Ads, Google Ads, TikTok), en su página web, en correo o en su local.
+- **Por cuánto tiempo**: 1, 3 o 6 meses. Si no pones plazo, el artículo 33 de la Ley Federal del Derecho de Autor supone 5 años, lo que puede llevar a malentendidos con el creador.
+- Si se puede editar (recortar, subtitular, cambiar la música).
+- Si la marca puede publicarlo como **anuncio de colaboración** desde el perfil del creador.
+### 9. Uso de la imagen del creador
+El artículo 87 de la misma ley dice que el retrato de una persona **solo puede usarse con su consentimiento expreso**, y que cuando la persona recibe una remuneración por dejarse retratar, se presume su consentimiento y no puede revocarlo mientras se respeten los términos pactados. Por eso conviene que el contrato diga claramente para qué usos y por cuánto tiempo autoriza su imagen.
+!captura cap-contrato-influencers-2.jpg|Artículo 87 de la Ley Federal del Derecho de Autor sobre el uso del retrato de una persona y su consentimiento expreso
+### 10. Identificación de la publicidad
+El contenido tiene que decir que es publicidad, aunque sea canje. Lo vemos a detalle abajo con la guía de Profeco.
+### 11. Métricas
+Pide capturas de **alcance, reproducciones, clics en enlace y respuestas** a las 24 horas y a los 7 días. Y entrega tú un **código de descuento o un enlace con seguimiento** propio del creador, para contar ventas.
+### 12. Qué pasa si no se cumple
+Si una pieza no sale en la ventana, ¿se publica otra la semana siguiente o se repone el beneficio? Si la marca no entrega a tiempo, ¿se mueven las fechas? Escríbelo antes, cuando todos están de buen humor. Agrega también **ley aplicable y ciudad** para resolver cualquier diferencia.
+## Qué dice la ley en México sobre la publicidad con influencers
+### La Guía de Profeco para influencers
+En agosto de 2023 Profeco publicó en el Diario Oficial de la Federación su **Guía de Publicidad para Influencers**. Es un documento de cumplimiento voluntario, pero deja claro el criterio de la autoridad. Según la nota de Expansión sobre su publicación:
+- Recomendar un producto o servicio en redes es publicidad, **aunque el creador reciba un beneficio no económico**. Un canje cuenta.
+- La información debe ser **cierta, verificable y clara**, sin descripciones engañosas.
+- La publicidad debe identificarse de forma visible: destacada en publicaciones; **presente todo el tiempo en videos**, no solo al final o en la descripción; visible durante toda la transmisión en vivo; y mencionada en voz en podcasts.
+- Leyendas sugeridas: **#Publicidad, #PublicidadPagada, #Patrocinio** y #OpinionesPersonales.
+- Hay recomendaciones específicas para alimentos y bebidas, cosméticos, servicios e insumos de salud, suplementos y perfumería.
+!captura cap-contrato-influencers-3.jpg|Nota de Expansión sobre la Guía de Publicidad para Influencers de Profeco, con las leyendas sugeridas y cómo identificar la publicidad
+Aunque la guía sea voluntaria, el artículo 32 de la Ley Federal de Protección al Consumidor sí obliga a que la publicidad sea veraz y no induzca a error. Por eso conviene que **tu contrato pida cumplir la guía**: si el creador no identifica la publicidad, la marca también queda expuesta.
+### Salud y estética: más cuidado
+Si eres clínica, consultorio o centro de estética, cuida especialmente lo que el creador promete. Nada de "resultados garantizados", "sin dolor" o antes y después sin contexto. Pide que hable de su experiencia, no de resultados médicos, y revisa el guion antes de publicar. En [marketing médico](marketing-medico.html) te cuento cómo trabajo la publicidad de clínicas.
+### Impuestos: factura cuando hay dinero
+Si hay pago, el creador debe emitir su factura (CFDI) y la marca la necesita para deducir el gasto. Un creador persona física puede tributar en RESICO (hasta 2,5 % de ISR, con tope de 3,5 millones de pesos al año, según IDC) o en actividades empresariales y profesionales. En canjes, pregunta a tu contador cómo registrar lo que entregas. Por eso el contrato que arma la calculadora **no lleva montos de pago**: si además hay dinero, se firma aparte con su factura.
+## ¿Cuánto cobra un influencer y cuánto vale un canje?
+En México no hay una medición oficial de lo que se paga a creadores. Expansión reportó en octubre de 2026 que la industria publicitaria aún no separa ese gasto y que AVE, CiM e IAB México buscan medirlo a partir de 2027.
+Como referencia internacional, Influee publicó en marzo de 2026 estos rangos orientativos en dólares para Instagram:
+!tabla Nivel|Seguidores|Reel (USD)|Historia (USD)||Nano|1 000 a 10 000|50 a 300|15 a 75||Micro|10 000 a 100 000|750 a 5 000|125 a 1 000||Medio|100 000 a 500 000|2 500 a 15 000|500 a 3 000||Macro|500 000 a 1 millón|10 000 a 50 000|2 000 a 10 000
+El mismo artículo calcula que los **derechos de uso** suman entre 20 y 50 % a la tarifa base, según la duración y el tipo de uso, y que **30 días de exclusividad** suman entre 25 y 50 %. Úsalo como guía de proporciones, no como precio: un creador local en el Bajío suele cobrar distinto que uno global.
+!captura cap-contrato-influencers-4.jpg|Tabla de Influee con tarifas orientativas de influencers en Instagram por nivel de seguidores y formato, 2026
+La regla práctica para un canje: **lo que entregas debe valer, a precio de venta, algo parecido a lo que costaría el contenido**. Si le pides un reel, tres historias, 90 días de permanencia y tres meses de anuncios a cambio de una crema, el trato no es justo y se nota en el contenido.
+## Ejemplos de contrato por rubro
+### Tienda de ropa en línea en Querétaro
+Una tienda le ofrece a una creadora local un crédito de compra de $3 000. A cambio pide **un reel y tres historias**, publicados entre el 1 y el 10 de diciembre, que el reel quede **90 días** en su perfil y permiso para usarlo en anuncios **durante 3 meses**. La creadora recibe un código de 10 % para sus seguidores. El contrato dice cuánto vale cada pieza y que, si una historia no sale, se publica otra la semana siguiente.
+### Hotel boutique en San Miguel de Allende
+El hotel entrega una noche con desayuno para dos personas en temporada baja. Pide un reel del recorrido, un carrusel de fotos y cinco historias durante la estancia. El contrato fija **qué no incluye** (bebidas del bar, spa), la fecha de la estancia, que las fotos se pueden usar en la página web del hotel durante 6 meses y que el creador publica en un plazo de 7 días después de salir. Si llueve y no se puede grabar la terraza, la estancia se mueve, no se cancela.
+### Restaurante en Celaya
+Cena para dos con menú de degustación. Se pide un reel con el platillo principal en los primeros segundos y la ubicación etiquetada. El contrato deja claro el día y la hora (no en sábado a las nueve, cuando la cocina está llena) y que el restaurante puede pautar el reel con un anuncio de colaboración durante el mes de lanzamiento del menú.
+### Clínica de estética en León
+Un tratamiento facial completo. El contrato pide que la creadora cuente **su experiencia**, sin prometer resultados, con la leyenda #Publicidad visible todo el video. La clínica revisa el guion antes de publicar y la creadora autoriza el uso de su imagen en anuncios por 3 meses. No se publican fotos de antes y después sin la aprobación de la clínica.
+### Salón de eventos para bodas en Aguascalientes
+Invitación a un *open house* con montaje completo. Se piden historias en vivo durante el evento y un reel final. El contrato define el horario de grabación, que no se graban otros invitados sin su permiso y que los proveedores que aparecen (flores, banquete) se etiquetan. El salón puede usar el reel en su página y en anuncios durante la temporada de bodas.
+## Publicar y pautar: el permiso para tus anuncios
+El contenido de un creador suele funcionar mejor en anuncios que el de la marca, porque se ve como una recomendación y no como un comercial. Pero **sin permiso escrito no puedes pautarlo**.
+En Meta, la forma más limpia es el **anuncio de colaboración**: la marca publica como anuncio el contenido del creador. Según la página de Instagram para creadores, si el creador publica primero y después la marca lo promociona, el anuncio aparece en la cuadrícula del creador; si el creador comparte el contenido para que la marca lo suba desde su administrador de anuncios, no aparece en su cuadrícula. Y el anuncio puede mostrarse en Instagram y en Facebook según la configuración de la marca.
+!captura cap-contrato-influencers-5.jpg|Página oficial de Instagram para creadores que explica los anuncios de colaboración y cómo aparecen en la cuadrícula
+Por eso el contrato debe decir:
+- Si autoriza anuncios de colaboración desde su perfil.
+- Por cuánto tiempo, con fecha de inicio y fin.
+- En qué plataformas (Instagram, Facebook, TikTok, Google).
+- Si la marca puede editar el video.
+- Que la música del video sea apta para anuncios: Instagram advierte que el contenido con música con licencia puede no ser elegible.
+Si vas a pautar ese contenido, revisa antes [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html) y [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html). Y si quieres que alguien arme la campaña, mira cómo trabajo en [Meta Ads](experta-meta-ads.html).
+## Brief y contrato: no son lo mismo
+El **brief** es la guía creativa: el mensaje, el tono, qué mostrar, qué evitar, ejemplos. El **contrato** es el acuerdo: qué, cuándo, cuánto, qué derechos y qué pasa si no se cumple. Conviene que el contrato incluya la idea central de cada pieza y que el brief vaya como anexo. Así el creador sabe qué grabar y los dos saben qué se firmó.
 ## Arma tu contrato
-Seis pasos. Al final tienes el contrato completo para revisar, copiar o descargar en PDF. No pide correo y nada de lo que escribes se guarda.
+Seis pasos: los datos de la marca y quién firma, con quién vas a colaborar y en qué redes, qué recibe el creador, qué va a publicar con la idea central de cada pieza, en cuánto valúan la colaboración y las condiciones (permanencia, exclusividad, uso en publicidad). Al final tienes el contrato completo para revisar, copiar o descargar en PDF. No pide correo y nada de lo que escribes se guarda.
 !herramienta contrato-de-colaboracion-con-influencers|1250
+!captura cap-contrato-influencers-6.jpg|Primer paso del generador de contrato con influencers: los datos de la marca y de quien firma
+!captura cap-contrato-influencers-7.jpg|Segundo paso del generador: el creador, sus redes y el número de seguidores
 ## Cómo saber si la colaboración sirvió
-- Dale al creador un **código de descuento o un enlace propio**. Sin eso, no sabes cuántas ventas trajo.
-- Mide **mensajes y ventas**, no likes.
-- Si el contenido funcionó, pásalo a anuncios. Ahí es donde más rinde.
+Una colaboración que no se mide es un regalo. Antes de firmar, define cómo vas a contar el resultado:
+- **Código o enlace propio del creador.** Sin eso, no sabes cuántas ventas trajo.
+- **Mide mensajes y ventas, no likes.** Lo que paga el canje es lo que se vende.
+- **Compara con tu publicidad.** Divide el valor del canje entre las ventas que trajo y compáralo con lo que te cuesta un cliente en anuncios. Si no sabes cuánto puedes pagar por cliente, haz la cuenta en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+- **Si el contenido funcionó, pásalo a anuncios.** Ahí es donde más rinde, y para eso firmaste la cláusula 8.
+!caso Caso práctico · Kommo|Cada creador con su etiqueta
+Cuando un negocio que acompaño trabaja con varios creadores a la vez, el problema es saber de dónde llegó cada mensaje. Lo resolvemos en Kommo, el CRM que junta WhatsApp, Instagram y Facebook en una bandeja.
+- Cada creador tiene **su enlace a WhatsApp con un mensaje precargado** que incluye su código ("Hola, vengo de parte de Ana").
+- Un **salesbot** lee ese código, pone en la conversación **la etiqueta del creador** y hace las preguntas de siempre: qué producto o servicio busca, para cuándo y en qué ciudad.
+- Si el mensaje llega por el anuncio de colaboración, la etiqueta de origen del anuncio se guarda en la misma ficha.
+- Al cierre del mes, el **reporte por etiqueta** muestra cuántas conversaciones, citas y ventas trajo cada creador.
+Así la siguiente colaboración se decide con datos: se repite con quien trae clientes, no con quien trae más likes.
+!fin
+## Errores comunes en los contratos con influencers
+1. **No escribir nada porque es canje.** El canje también es un acuerdo, y también es publicidad.
+1. **Pedir "contenido" sin definir piezas.** Cuántas, de qué duración, en qué red y con qué idea.
+1. **Olvidar la permanencia.** El reel archivado a la semana no te sirve.
+1. **Pautar sin permiso.** Publicar y pautar son permisos distintos, y la licencia de uso debe estar por escrito.
+1. **Exclusividades sin límite.** Categoría y plazo, siempre.
+1. **No pedir identificación de publicidad.** Si el creador no pone #Publicidad, la marca también queda mal.
+1. **No medir.** Sin código ni enlace, nunca sabrás si funcionó.
+1. **Prometer resultados en salud.** En clínicas, el creador cuenta su experiencia, no garantiza resultados.
+!lista Antes de mandar el producto, revisa que tu contrato diga|Quién firma por la marca y con qué puesto;Qué recibe el creador y cuándo;Cuántas piezas, en qué red y con qué idea;Ventana de publicación y días de permanencia;Si hay revisión previa y cuántas rondas;Exclusividad: categoría y plazo;Uso en anuncios: plataformas, plazo y si se puede editar;Identificación con #Publicidad visible;Métricas a las 24 horas y a los 7 días;Código o enlace propio para medir ventas;Qué pasa si una pieza no sale;Ciudad y ley aplicable
 > **Sin ventas no hay negocio.** Una colaboración que no se mide es un regalo.
 ## Preguntas frecuentes
 ### ¿Un canje necesita contrato?
-Sí. Aunque no haya dinero, hay un intercambio: producto a cambio de contenido. Escribirlo evita casi todos los malentendidos.
+Sí. Aunque no haya dinero, hay un intercambio: producto a cambio de contenido. Escribirlo evita casi todos los malentendidos. Y si quieres usar el contenido en tus anuncios, la Ley Federal del Derecho de Autor pide que esa licencia esté por escrito.
 ### ¿Este contrato tiene validez legal?
-Es un acuerdo entre partes con fines prácticos. Para colaboraciones grandes, pide a un abogado que lo revise.
+Es un acuerdo entre partes y sirve como prueba de lo que se pactó. Para colaboraciones grandes, con pagos altos o exclusividades largas, pide a un abogado que lo revise antes de firmar.
+### ¿El contrato debe decir cuánto vale el canje?
+Conviene que sí. Sirve para saber qué reponer si una pieza no sale y para comparar el costo real de la colaboración con tu publicidad. Si además hay un pago, se firma aparte con su factura.
+### ¿Puedo usar el contenido del influencer en mis anuncios?
+Solo si el contrato lo dice, con plataformas y plazo. Publicar en su perfil y pautar ese contenido son permisos distintos. Si no pones plazo, la ley supone cinco años, así que mejor escríbelo.
 ### ¿Tengo que decir que es publicidad?
-Sí. La publicación debe identificarse como colaboración pagada o canje. Las reglas cambian según el país: revísalas antes de publicar.
+Sí. La Guía de Profeco para influencers considera publicidad cualquier recomendación con beneficio, aunque sea canje, y sugiere leyendas como #Publicidad o #PublicidadPagada, visibles todo el tiempo en los videos. Pídelo en el contrato.
+### ¿Cuánto tiempo debe quedar publicado el contenido?
+En canjes lo habitual es una permanencia mínima de 90 días. Si el creador quiere archivarlo antes, que lo avise y se acuerde una reposición.
+### ¿Cuánto cobra un influencer en México?
+No hay una medición oficial. Como referencia internacional de 2026, un microcreador de 10 000 a 100 000 seguidores cobra entre 750 y 5 000 dólares por reel, y los derechos de uso suman de 20 a 50 %. Los creadores locales suelen cobrar distinto: pide su tarifa y compárala con lo que te cuesta un cliente en anuncios.
+### ¿Sirve para cualquier país?
+Sirve como acuerdo entre partes en cualquier país de habla hispana. Las reglas para identificar la publicidad cambian según la autoridad de cada país: revísalas antes de publicar.

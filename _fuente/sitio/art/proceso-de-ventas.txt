@@ -1,45 +1,177 @@
-TITULO: Proceso de ventas: los 5 pasos que tu equipo debe seguir
+TITULO: Proceso de ventas: los 7 pasos, guiones y ejemplos por rubro
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Cómo armar un proceso de ventas que tu equipo siga todos los días, con los 5 pasos, ejemplos por rubro y una lista para revisar el tuyo.
-RESP: Un proceso de ventas tiene cinco pasos: responder en minutos, entender antes de ofrecer, proponer el siguiente paso con fecha, dar seguimiento y cerrar pidiendo la recomendación. Escrito y medido, deja de depender de quién conteste.
+DESC: Proceso de ventas paso a paso: las 7 etapas, qué decir en cada una, cómo medirlas, ejemplos por rubro y una lista para revisar el tuyo con tu equipo.
+RESP: Un proceso de ventas son los pasos fijos para convertir un contacto en cliente: preparar, responder en minutos, entender antes de ofrecer, proponer el siguiente paso con fecha, presentar y resolver objeciones, dar tres seguimientos y cerrar pidiendo reseña y referido. Escrito y medido, deja de depender de quién conteste.
 ALT: Dos personas estrechando la mano al cerrar un acuerdo en una oficina
 ---
 Si cada vendedor vende “a su manera”, **no tienes un equipo de ventas. Tienes varias personas con suerte distinta.**
-Un proceso de ventas es la forma en que tu negocio convierte un contacto en un cliente, siempre igual, sin depender de quién conteste. Aquí están los cinco pasos y una lista para revisar el tuyo.
-## Los 5 pasos
-### 1. Responder rápido
-El primer mensaje se contesta en minutos, no en horas. Quien responde primero suele quedarse con la venta.
-### 2. Entender antes de ofrecer
-Tres preguntas antes de dar un precio: qué necesita, para cuándo y qué ha probado. Así ofreces lo correcto.
-### 3. Proponer el siguiente paso
-Cada conversación termina con una cita, una visita, una cotización o una clase muestra. Nunca con “cualquier cosa me avisas”.
-### 4. Dar seguimiento
-La mayoría de las ventas se cierran después del segundo contacto. Define cuándo y cómo: a las 24 horas, a los 3 días, a la semana.
-### 5. Cerrar y pedir la recomendación
-Cuando paga, el proceso no termina. Pide la reseña, pide el referido y agenda la siguiente compra.
-## Ejemplos por rubro
-!tabla Rubro|Siguiente paso que se propone||Escuela|visita guiada o clase muestra||Clínica|valoración con fecha y hora||Inmobiliaria|recorrido de la propiedad||Despacho|llamada de diagnóstico de 20 minutos||Turismo|cotización con fecha de viaje||Eventos|reunión para ver fechas y paquetes
+Y lo peor es que no lo ves. Un mes vendes bien y no sabes por qué. Al siguiente vendes mal y tampoco. La diferencia casi nunca es el mercado. Es que nadie hace lo mismo dos veces.
+Un proceso de ventas resuelve eso. Es la forma en que tu negocio convierte un contacto en cliente, **siempre igual, sin depender de quién conteste ni del ánimo del día**. En esta guía te dejo los siete pasos, qué decir en cada uno, cómo medirlos, ejemplos por rubro, los errores que más veo y una lista para revisar el tuyo con tu equipo.
+## ¿Qué es un proceso de ventas?
+Un proceso de ventas es **la secuencia de pasos que sigue tu equipo con cada contacto**, desde el primer mensaje hasta la segunda compra. Cada paso tiene un objetivo, un mensaje y un número que se mide.
+No es un manual de 40 páginas. En un negocio pequeño o mediano cabe en una hoja: qué hacemos, en qué orden, en cuánto tiempo y qué decimos.
+### ¿Proceso de ventas, embudo o ciclo de ventas?
+Se confunden mucho. Son tres miradas de lo mismo:
+- **El proceso de ventas** es lo que *hace tu equipo*: responder, preguntar, proponer, seguir, cerrar.
+- **El [embudo de ventas](embudo-de-ventas.html)** es lo que *le pasa al cliente*: cuántos entran a cada etapa y cuántos avanzan.
+- **El ciclo de ventas** es *cuánto tarda*: los días entre el primer contacto y el pago.
+El proceso es la causa. El embudo es el resultado. Si quieres mover los números del embudo, cambias el proceso.
+!tabla Concepto|Pregunta que responde|Ejemplo||Proceso de ventas|¿Qué hacemos con cada contacto?|Respondemos en 15 minutos y hacemos 3 preguntas antes de dar precio||Embudo de ventas|¿Cuántos avanzan en cada etapa?|De 100 contactos, 40 agendan||Ciclo de ventas|¿Cuánto tarda en cerrarse?|12 días promedio del primer mensaje al anticipo
+## ¿Por qué tu negocio necesita uno escrito?
+- **Para que la venta no dependa de una persona.** Si tu mejor vendedora se va, su método se queda.
+- **Para entrenar más rápido.** Una persona nueva aprende en días lo que a otros les tomó años.
+- **Para saber qué arreglar.** Si cada paso se mide, sabes cuál falla.
+- **Para medir con justicia.** Todos juegan con las mismas reglas.
+- **Para dejar de improvisar los precios.** Un proceso dice cuándo se da el precio y cómo.
+Y un dato que me gusta poner en la mesa. En el informe State of Sales de Salesforce (sexta edición, 2024, con 5 500 profesionales de ventas encuestados), los vendedores dijeron pasar **70 % de su tiempo en tareas que no son vender**. Un proceso claro, con lo repetitivo automatizado, devuelve tiempo a lo que sí vende: conversar con clientes.
+!captura cap-proceso-1.jpg|La nota oficial de Salesforce sobre su sexta edición del State of Sales: los vendedores reportan pasar 70 % de su tiempo en tareas que no son vender.
+## Los 7 pasos del proceso de ventas
+Para cada paso te dejo el objetivo, qué hacer, qué decir y qué número medir. Los mensajes están pensados para WhatsApp, Instagram o Facebook, que es por donde escriben la mayoría de los clientes en México, pero funcionan igual en correo o teléfono.
+### Paso 0. Preparar: antes de que llegue el primer mensaje
+El proceso empieza antes del cliente. Si tu equipo no sabe responder las preguntas de siempre, cada conversación se vuelve lenta.
+- **Escribe las 10 preguntas más frecuentes** y su respuesta: precios desde, horarios, ubicación, formas de pago, tiempos.
+- **Define a quién le vendes y a quién no.** Un cliente que no puedes atender bien te cuesta más de lo que paga.
+- **Ten a la mano tus pruebas:** reseñas, fotos de tu trabajo, casos.
+- **Define precios y políticas** antes de negociar. Si dudas del tuyo, revisa [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html).
+### Paso 1. Responder rápido
+**Objetivo:** que la persona sienta que la atienden y no le escriba a otro.
+**Qué hacer:** contestar en minutos en horario laboral y con un mensaje automático claro fuera de horario, que diga cuándo le vas a responder.
+**Qué decir:** “¡Hola, Laura! Gracias por escribirnos. Soy Daniela, del área de admisiones. Con gusto te ayudo. ¿Para qué grado estás buscando lugar?”.
+**Qué medir:** tiempo promedio de primera respuesta.
+¿Por qué tanta insistencia con la velocidad? Por un estudio publicado en Harvard Business Review en 2011, “The Short Life of Online Sales Leads”. Auditaron a 2 241 empresas de Estados Unidos: solo 37 % respondió a un contacto web en la primera hora, y el promedio fue de 42 horas. En otra parte del estudio, quienes contactaban dentro de la primera hora tenían casi **7 veces más probabilidad** de tener una conversación real con quien decide que quienes esperaban una hora más.
+!captura cap-proceso-2.jpg|Resumen del estudio de Harvard Business Review sobre velocidad de respuesta: 2 241 empresas auditadas, 37 % respondió en una hora, promedio de 42 horas.
+### Paso 2. Entender antes de ofrecer
+**Objetivo:** saber qué necesita antes de hablar de precio.
+**Qué hacer:** tres preguntas, siempre las mismas, antes de cotizar.
+1. **¿Qué necesitas?** El problema en sus palabras.
+1. **¿Para cuándo?** La urgencia y la fecha.
+1. **¿Qué has probado o cotizado?** Con qué te compara.
+En algunos rubros se agrega una cuarta: **¿quién más decide?** La pareja, el socio, el papá, el comité.
+**Qué decir cuando piden precio de entrada:** “Claro, te lo paso. Para darte el precio correcto, ¿me cuentas para cuántas personas sería y en qué fecha?”. Así respondes, no evades, y entiendes.
+**Qué medir:** porcentaje de conversaciones donde se hicieron las tres preguntas. Se revisa leyendo chats.
+### Paso 3. Proponer el siguiente paso con fecha
+**Objetivo:** que cada conversación termine con algo agendado.
+**Qué hacer:** proponer un paso concreto, con dos opciones de fecha. Nunca cierres con “cualquier cosa me avisas”.
+**Qué decir:** “Con lo que me cuentas, lo mejor es que vengas a una valoración de 30 minutos. Ahí revisamos tu caso y te doy el plan con costo exacto. ¿Te queda mejor el martes a las 5 o el jueves a las 11?”.
+**Qué medir:** porcentaje de conversaciones que terminan con cita, visita, llamada o cotización formal.
+### Paso 4. Presentar la propuesta y resolver objeciones
+**Objetivo:** que la persona entienda qué recibe, cuánto cuesta y por qué te conviene elegirte.
+**Qué hacer:** presentar en este orden: lo que entendiste de su necesidad, lo que propones, lo que incluye, el precio, las formas de pago y el siguiente paso.
+Las objeciones más comunes y una forma de responder:
+!tabla Objeción|Qué hay detrás|Cómo responder||“Está caro”|No ve el valor o compara con otra cosa|“¿Contra qué lo estás comparando?” Y explica qué incluye lo tuyo que lo otro no||“Lo voy a pensar”|Falta información o hay miedo|“Claro. ¿Qué parte te gustaría pensar? Así te mando lo que te sirva para decidir”||“Lo tengo que ver con mi pareja o socio”|Hay otra persona que decide|“¿Te parece si agendamos 15 minutos con los dos y resolvemos sus dudas juntos?”||“Ahorita no”|No es el momento o no hay presupuesto|“¿Para cuándo lo ves? Te escribo esa semana para ver fechas”||“Me dieron más barato en otro lado”|Compara solo precio|“Puede ser. Te sugiero comparar estas tres cosas…” y nombra lo que te diferencia
+**Qué medir:** porcentaje de propuestas que se aceptan y las objeciones más repetidas del mes.
+### Paso 5. Dar seguimiento
+**Objetivo:** que nadie se quede sin respuesta por falta de insistencia amable.
+**Qué hacer:** tres seguimientos con fecha, cada uno con algo nuevo, no solo “¿qué pasó?”.
+1. **A las 24 horas:** “Hola, Fernanda. ¿Pudiste revisar la propuesta? Si quieres, te resuelvo cualquier duda en una llamada de 10 minutos”.
+1. **A los 3 días:** “Te comparto el caso de una boda parecida a la tuya, para que veas cómo quedó el montaje”. Una prueba, una foto, una reseña.
+1. **A la semana:** “Tu fecha sigue disponible, pero tenemos otra pareja interesada. ¿Te la aparto con el anticipo?”. Solo si es verdad.
+Si no responde después del tercero, márcalo como **perdido** con su razón y programa un mensaje de reactivación en 60 o 90 días. Muchos regresan cuando están listos.
+**Qué medir:** porcentaje de propuestas con los tres seguimientos hechos y ventas cerradas después del primer seguimiento.
+### Paso 6. Cerrar
+**Objetivo:** que pague, firme o deje el anticipo, sin fricción.
+**Qué hacer:** pedir la decisión de forma directa y quitar obstáculos: link de pago, datos de transferencia, contrato listo, factura.
+**Qué decir:** “¿Te parece si lo dejamos apartado hoy? Te mando el link de pago y en cuanto se refleje te confirmo por aquí”.
+**Qué medir:** tasa de cierre y tiempo promedio desde la propuesta hasta el pago.
+### Paso 7. Después de la venta: reseña, referido y recompra
+**Objetivo:** que el cliente vuelva y te traiga a otro.
+**Qué hacer:** agradecer, confirmar que todo salió bien, pedir la reseña y, si está contento, el referido. Agenda la próxima compra si aplica: la siguiente limpieza dental, la renovación de la iguala, la reinscripción.
+**Qué decir:** “Gracias por confiar en nosotros. Si te gustó la atención, nos ayudaría mucho tu reseña en Google, aquí está el enlace. Y si conoces a alguien que lo necesite, con gusto lo atendemos igual”.
+Cuidado con una regla oficial. La política de contenido de Google Maps prohíbe **ofrecer incentivos** como pagos, descuentos o productos gratis a cambio de reseñas, y prohíbe **pedir reseñas positivas de forma selectiva**, solo a los clientes que ya sabes que quedaron contentos. Pide la reseña a todos, sin regalos de por medio. Google sugiere hacerlo con un enlace o un código QR desde tu Perfil de Empresa; te explico cómo en [cómo publicar mi negocio en Google](como-publicar-mi-negocio-en-google.html).
+**Qué medir:** porcentaje de clientes que dejan reseña, referidos que llegan y recompra.
+!captura cap-proceso-3.jpg|La política oficial de contenido de Google Maps: prohíbe ofrecer descuentos o productos gratis a cambio de reseñas y pedirlas solo a clientes satisfechos.
+!captura cap-proceso-4.jpg|La página de ayuda “Consejos para conseguir más reseñas” de Perfil de Empresa en Google, que recomienda pedirlas con un enlace o código QR.
+## Resumen: el proceso en una tabla
+Imprime esta tabla y pégala donde trabaja tu equipo.
+!tabla Paso|Objetivo|Tiempo objetivo|Número que se mide||0. Preparar|Respuestas listas|Antes de anunciarte|10 preguntas frecuentes escritas||1. Responder|Que no se vaya con otro|Minutos|Tiempo de primera respuesta||2. Entender|Saber qué necesita|Primera conversación|% con las 3 preguntas||3. Proponer|Siguiente paso con fecha|Primera conversación|% que agenda||4. Presentar|Propuesta clara y objeciones resueltas|En la cita|% de propuestas aceptadas||5. Seguir|Nadie sin respuesta|24 h, 3 días, 7 días|% con 3 seguimientos||6. Cerrar|Pago sin fricción|Mismo día de la decisión|Tasa de cierre||7. Después|Reseña, referido, recompra|Primera semana y 30 días|% con reseña y referidos
+## Ejemplos de proceso de ventas por rubro
+El método es el mismo. Cambia el siguiente paso que se propone, el tiempo de decisión y quién decide.
+!tabla Rubro|Siguiente paso que se propone|Quién más decide|Seguimiento clave||Escuela|Visita guiada o clase muestra|Ambos papás|Fecha límite de inscripción||Clínica o consultorio|Valoración con fecha y hora|A veces la pareja|Recordatorio de cita||Inmobiliaria|Recorrido de la propiedad|Pareja y banco|Precalificación de crédito||Despacho de abogados o contadores|Llamada de diagnóstico de 20 minutos|Socio o director|Propuesta con fecha de inicio||Agencia de viajes|Cotización con fechas y precio total|Quien viaja con la persona|Vencimiento de la tarifa||Hotel|Cotización de grupo o evento|Organizador|Fecha de bloqueo de habitaciones||Bodas y eventos|Reunión para ver fechas y paquetes|La pareja y a veces los papás|Fecha apartada con anticipo||Restaurante|Reservación|El grupo|Confirmación el mismo día||Tienda online|Link de pago o carrito|Quien compra|Carrito abandonado
+### Ejemplo completo: una escuela en Celaya
+Imagina una escuela primaria privada en Celaya en plena temporada de inscripciones.
+1. **Preparar:** admisiones tiene escritas las respuestas sobre colegiaturas, horarios, transporte, becas y documentos.
+1. **Responder:** cada mensaje se contesta en menos de 15 minutos en horario escolar. Fuera de horario, un mensaje automático dice que se responde a las 8 de la mañana.
+1. **Entender:** tres preguntas: para qué grado, para qué ciclo y qué escuelas están viendo.
+1. **Proponer:** “Te invito a una visita guiada de 40 minutos. Conoces las instalaciones y a la coordinadora del grado. ¿Martes a las 9 o jueves a las 12?”.
+1. **Presentar:** en la visita se explica el plan, el costo total del ciclo y las formas de pago.
+1. **Seguir:** a las 24 horas, a los 3 días con fotos de una actividad del grado y a la semana con la fecha límite de inscripción.
+1. **Después:** a cada familia inscrita se le pide reseña y se le invita a recomendar a otra familia.
+### Ejemplo completo: un despacho contable en Querétaro
+Supongamos un despacho que ofrece contabilidad mensual para negocios pequeños.
+1. **Responder:** el contacto llega por un formulario de la web. Se responde el mismo día con una llamada y un mensaje.
+1. **Entender:** qué régimen tiene, cuántas facturas emite al mes, si está al corriente y qué le duele hoy.
+1. **Proponer:** una llamada de diagnóstico de 20 minutos con fecha.
+1. **Presentar:** propuesta por escrito con alcance, honorarios mensuales, qué no incluye y fecha de inicio.
+1. **Seguir:** a las 24 horas para dudas, a los 3 días con un ejemplo de reporte mensual que recibiría, a la semana con la fecha límite del próximo cumplimiento.
+1. **Cerrar:** contrato y primer pago.
+1. **Después:** a los 30 días, llamada para confirmar que todo va bien y pedir recomendación.
+## Cómo escribir tu proceso de ventas en una tarde
+1. **Junta a quienes venden.** Aunque sean dos personas.
+1. **Lee 20 conversaciones reales:** 10 que terminaron en venta y 10 que no. Anota qué pasó distinto.
+1. **Escribe tus pasos** con la tabla de arriba como base. Cambia nombres si en tu negocio se dicen distinto.
+1. **Escribe los mensajes** de cada paso. Que suenen como ustedes, no como robot.
+1. **Escribe las cinco objeciones** que más escuchan y su respuesta.
+1. **Define los tiempos:** responder en cuántos minutos, seguir a cuántas horas.
+1. **Define quién es responsable** de cada etapa.
+1. **Ponlo a prueba dos semanas** y ajusta con lo que veas.
 ## Revisa tu proceso
-!lista Tu proceso de ventas|Todos los contactos se contestan en menos de 15 minutos en horario laboral.;Hay un guion con las tres preguntas antes de dar precio.;Cada conversación termina con un siguiente paso y una fecha.;Hay un seguimiento definido a las 24 horas, a los 3 días y a la semana.;Cada contacto está anotado con su origen y su etapa.;Sabes cuántos contactos, citas y ventas hubo la semana pasada.;Hay respuestas preparadas para las cinco objeciones más comunes.;Se pide reseña o recomendación a cada cliente nuevo.;El equipo revisa los números juntos una vez por semana.;Alguien es responsable de cada etapa.
-!caso Caso práctico · Kommo|Un proceso que se cumple solo
-Escribir el proceso es la mitad. La otra mitad es que se cumpla aunque el día esté pesado. En Kommo lo dejamos así para un equipo de ventas:
-- **Al entrar un contacto**, el sistema lo asigna a un vendedor y le crea la tarea “responder en 15 minutos”.
-- **Al pasar a “cotizado”**, aparece sola la tarea de seguimiento a las 24 horas y a los 3 días.
-- **Al cerrar**, se manda el mensaje de agradecimiento con el enlace para dejar reseña.
-- **Cada lunes**, el reporte muestra cuántos contactos, citas y ventas tuvo cada vendedor.
+Marca lo que ya se cumple hoy en tu negocio. Lo que falte es por donde se te están yendo ventas.
+!lista Tu proceso de ventas|Todos los contactos se contestan en menos de 15 minutos en horario laboral.;Hay un mensaje automático fuera de horario que dice cuándo se responde.;Hay un guion con las tres preguntas antes de dar precio.;Cada conversación termina con un siguiente paso y una fecha.;Hay respuestas preparadas para las cinco objeciones más comunes.;Hay un seguimiento definido a las 24 horas, a los 3 días y a la semana.;Los contactos perdidos se marcan con su razón.;Cada contacto está anotado con su origen y su etapa.;Sabes cuántos contactos, citas y ventas hubo la semana pasada.;Se pide reseña a cada cliente nuevo, sin incentivos.;Se pide referido a los clientes contentos.;El equipo revisa los números juntos una vez por semana.;Alguien es responsable de cada etapa.
+!captura cap-proceso-5.jpg|La lista interactiva de este artículo para revisar tu proceso de ventas, con varios puntos marcados como ejemplo.
+## Cómo medir tu proceso cada semana
+No necesitas un tablero complicado. Con cinco números revisados cada lunes sabes qué paso está fallando.
+- **Tiempo de primera respuesta.** Si sube, falta gente o falta orden en la bandeja.
+- **Porcentaje que agenda.** Si cae, revisa el paso 2 y el paso 3: ¿se hacen las preguntas?, ¿se propone fecha?
+- **Porcentaje que asiste o recibe propuesta.** Si cae, revisa recordatorios.
+- **Tasa de cierre.** Si cae, revisa la presentación y las objeciones.
+- **Reseñas y referidos.** Si no llegan, el paso 7 no se está haciendo.
+Una regla: **cambia una sola cosa a la vez** y mide la semana siguiente. Si cambias el guion, los tiempos y el precio al mismo tiempo, nunca vas a saber qué funcionó.
+## Cuando tienes equipo
+- **Escríbelo:** si el proceso solo vive en tu cabeza, no es un proceso.
+- **Entrena con conversaciones reales:** cada semana revisen juntos dos chats que se perdieron y uno que se ganó.
+- **Mide a cada vendedor con los mismos números.**
+- **Reconoce el proceso, no solo el resultado:** quien responde rápido y da los tres seguimientos va a vender más, aunque una semana no se note.
+- **Usa un [CRM](cuanto-cuesta-un-crm.html)** cuando el volumen pase de lo que una hoja aguanta.
+!caso Caso práctico · Kommo|El guion vive dentro del sistema
+Escribir el proceso es la mitad. La otra mitad es que se cumpla cuando el día está pesado. En los negocios de servicios que acompaño con Kommo, lo dejamos dentro de la herramienta para que el equipo no tenga que acordarse:
+- **Las respuestas del paso 0** se guardan como respuestas rápidas. Nadie escribe desde cero el horario o la ubicación.
+- **Las tres preguntas del paso 2** las hace un salesbot al inicio, y la conversación pasa a una persona con la información ya en la ficha.
+- **Cada etapa crea su tarea sola:** al pasar a “cotizado”, aparecen las tareas de seguimiento a las 24 horas, a los 3 días y a la semana, asignadas a quien lleva al cliente.
+- **Las confirmaciones y recordatorios** salen con plantillas aprobadas por Meta, que se pueden mandar aunque haya pasado la ventana de 24 horas.
+- **Al marcar la venta como ganada**, se dispara el mensaje de agradecimiento con el enlace de reseña. A todos los clientes, sin excepción.
 El proceso deja de depender de la memoria de alguien. Se ve, se mide y se corrige.
 !fin
-## Cuando tienes equipo
-- **Escríbelo**: si el proceso solo vive en tu cabeza, no es un proceso.
-- **Entrena con conversaciones reales**: revisa chats que se perdieron y por qué.
-- **Mide a cada vendedor** con los mismos números.
-- **Usa un [CRM](cuanto-cuesta-un-crm.html)** cuando el volumen pase de lo que una hoja aguanta.
+!captura cap-proceso-6.jpg|La página oficial del salesbot de Kommo, el bot que puede hacer las preguntas de calificación al inicio de cada conversación.
+Si quieres llevar esto más lejos con inteligencia artificial aplicada a negocios, revisa [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html) y [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+## Errores comunes en el proceso de ventas
+1. **Dar el precio sin preguntar nada.** Te comparan con el más barato.
+1. **Mandar información y esperar.** “Ahí te mando todo” no es un siguiente paso.
+1. **Un solo seguimiento.** La mayoría de los negocios escribe una vez y se rinde.
+1. **Seguimientos vacíos.** “¿Qué pasó?” no aporta. Cada seguimiento lleva algo nuevo.
+1. **No registrar por qué se pierden las ventas.** Sin razón, no hay aprendizaje.
+1. **Negociar el precio en el primer mensaje.** Primero valor, después precio, al final condiciones.
+1. **Olvidar al cliente después de pagar.** Ahí empieza la recomendación.
+1. **Regalar algo a cambio de reseñas.** Va contra la política de Google y te puede costar tu ficha.
+1. **Cambiar todo cada semana.** El proceso necesita tiempo para mostrar resultados.
+Si quieres que armemos el tuyo con tu equipo, con tus conversaciones reales, en la [consultoría de ventas](consultoria-de-ventas.html) empezamos por aquí.
 > **Sin ventas no hay negocio.** Y sin proceso, las ventas dependen del ánimo del día.
 ## Preguntas frecuentes
+### ¿Cuáles son las etapas del proceso de ventas?
+Siete, más una de preparación: responder rápido, entender antes de ofrecer, proponer el siguiente paso con fecha, presentar y resolver objeciones, dar seguimiento, cerrar y trabajar la postventa con reseña, referido y recompra.
+### ¿Cuál es la diferencia entre proceso de ventas y embudo de ventas?
+El proceso es lo que hace tu equipo con cada contacto. El embudo es cuántos clientes avanzan de una etapa a otra. Cambias el proceso para mejorar los números del embudo.
+### ¿Cuántos seguimientos debo hacer?
+Tres, con fecha y con algo nuevo en cada uno: a las 24 horas, a los 3 días y a la semana. Después, un mensaje de reactivación a los 60 o 90 días.
+### ¿Cuándo doy el precio?
+Cuando ya hiciste las tres preguntas: qué necesita, para cuándo y qué ha cotizado. Si te lo piden de entrada, responde con un rango y una pregunta para dar el precio exacto.
 ### ¿Cuánto tarda en notarse un proceso nuevo?
-La velocidad de respuesta se nota en la primera semana. El cierre, en un mes.
+La velocidad de respuesta se nota en la primera semana. El cierre, en un mes de aplicarlo todos los días.
 ### ¿Qué hago con los contactos que dejan de responder?
-Un último mensaje amable a la semana y otro al mes. Muchos regresan cuando están listos.
+Márcalos como perdidos con su razón después del tercer seguimiento y programa un mensaje amable a los 60 o 90 días. Muchos regresan cuando están listos.
+### ¿Puedo regalar un descuento a cambio de una reseña en Google?
+No. La política de Google prohíbe ofrecer pagos, descuentos o productos gratis a cambio de reseñas, y también pedirlas solo a los clientes contentos. Pídela a todos, sin incentivos.
 ### ¿Sirve si vendo solo por WhatsApp?
-Sí. Los cinco pasos son los mismos. Cambia el canal, no el método.
+Sí. Los pasos son los mismos. Cambia el canal, no el método. De hecho, en chat la velocidad y el seguimiento pesan todavía más.
+### ¿Necesito un CRM para tener un proceso de ventas?
+No para empezar. Una hoja de cálculo con etapa y fecha de próximo paso funciona. Cuando atienden varias personas o pasas de 50 contactos al mes, un CRM hace que el proceso se cumpla solo.

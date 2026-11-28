@@ -1,41 +1,150 @@
-TITULO: Cómo contratar Claude para tu empresa sin pagar de más
+TITULO: Cómo contratar Claude para tu empresa: planes, precios y pasos
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Qué plan de Claude conviene a tu empresa según el tamaño del equipo, qué revisar de privacidad y cómo empezar sin pagar licencias que nadie usa.
-RESP: Para empezar, una o dos personas con un plan individual pagado bastan. Cuando más de tres personas lo usan con información de clientes, conviene un plan de equipo: administras usuarios, compartes Proyectos y, según Anthropic, tus datos no se usan para entrenar sus modelos. Revisa siempre los precios actuales en la página oficial.
+DESC: Cómo contratar Claude para tu empresa: qué plan conviene a tu equipo, precios oficiales, facturación, privacidad y cómo no pagar licencias que nadie usa.
+RESP: Para una o dos personas basta Claude Pro: 20 dólares al mes, o 17 con pago anual. Desde tres personas con información de clientes conviene Team: 25 dólares por persona al mes, o 20 con pago anual, mínimo 2 y máximo 150. Enterprise arranca en 20 personas. Todo más impuestos. En Team y Enterprise, Anthropic no entrena con tus datos por defecto.
 ALT: Equipo de oficina reunido en una mesa con computadoras portátiles
 ---
 El error más común: comprar licencias para todo el equipo el primer día. **A los tres meses, la mitad no las abre.** Pagaste herramienta, no resultados.
-Así lo hago con mis clientes: primero se prueba con pocas personas y una tarea; luego se crece.
-## Los planes, explicados sin tecnicismos
-!tabla Plan|Para quién||Gratis|probar con tareas sencillas, con límites de uso||Individual pagado|una persona que lo usa todos los días||Equipo|varias personas que comparten Proyectos e instrucciones||Empresa|organizaciones con requisitos de seguridad, administración y volumen
-Los nombres, límites y precios cambian. **Consulta siempre la página de precios de Anthropic** antes de comprar.
-## ¿Cuántas licencias necesitas?
-Ejemplo: un **despacho contable** de 8 personas.
+Así lo hago con los negocios que acompaño: primero se prueba con pocas personas y una tarea; luego se crece con datos. En esta guía tienes los planes oficiales, cuánto cuestan, cómo se pagan y se facturan, qué revisar de privacidad y un plan de 60 días para contratar sin desperdiciar un peso.
+Revisé cada precio y cada regla en la página de planes y en el centro de ayuda oficial de Claude el 28 de noviembre de 2026. Los precios cambian. Antes de pagar, confirma en claude.com/pricing.
+## La respuesta corta: qué plan contratar según tu equipo
+!tabla Tu situación|Plan que conviene|Costo de referencia (sin impuestos)||Quieres probar|Free|0 dólares||Una persona que lo usa todos los días|Pro|20 dólares al mes, o 17 con pago anual||Una persona que choca con el límite seguido|Max|100 dólares al mes||2 o 3 personas sin datos sensibles|Pro para cada una|40 a 60 dólares al mes||3 o más personas que comparten Proyectos o manejan datos de clientes|Team estándar|25 dólares por persona al mes, o 20 con pago anual||Alguien del equipo lo usa todo el día|Team premium para esa persona|125 dólares al mes, o 100 con pago anual||20 personas o más con requisitos de seguridad|Enterprise|20 dólares por persona al mes con pago anual, más uso
+Si solo te quedas con una idea: **la licencia se compra cuando alguien la usa todos los días, no cuando alguien tiene curiosidad.**
+## Los planes de Claude, explicados sin tecnicismos
+!captura cap-contratar-claude-1.jpg|Página oficial de planes de Claude con las opciones individuales y de equipo
+### Free: para probar
+Cuesta 0 dólares. Incluye Proyectos (hasta cinco), Artifacts, conectores, búsqueda web y memoria, con límites de uso. No incluye Claude Code, Claude en Chrome ni Research, según la tabla oficial de planes.
+Sirve para que tú, como dueño, pruebes una tarea antes de pagar. No sirve para trabajar a diario ni para subir información de clientes sin revisar tu configuración de privacidad.
+### Pro: para una persona que lo usa a diario
+Cuesta 20 dólares al mes, o 17 al mes si pagas el año por adelantado (200 dólares). Según la ayuda oficial, da más uso por sesión que Free, acceso prioritario en horas de alta demanda, Claude Code y tareas largas de varios pasos. También incluye Research, Claude en Chrome, Claude para Excel y la integración con Microsoft 365.
+Tiene un límite cada cinco horas y otro semanal. La ayuda aclara que el plan Pro **no incluye uso de la API**: si tu desarrollador va a conectar Claude con tus sistemas, eso se paga aparte.
+### Max y Ultra: para quien lo usa todo el día
+Max cuesta 100 dólares al mes y da 5 veces el uso de Pro. Ultra cuesta 200 dólares al mes y da 10 veces el uso de Pro por semana. Los dos se pagan solo mes a mes e incluyen créditos mensuales para la API: 100 dólares en Max y 200 en Ultra, según la página de planes.
+Son para una persona, no para un equipo. Tiene sentido para el dueño o el analista que pasa el día entero con Claude, no para la recepción.
+### Team: para equipos de 2 a 150 personas
+Es el plan que más recomiendo cuando ya hay equipo. Según la ayuda oficial del plan Team:
+- **Asiento estándar:** 25 dólares por persona al mes, o 20 con pago anual. Da 1.25 veces el uso por sesión de Pro.
+- **Asiento premium:** 125 dólares por persona al mes, o 100 con pago anual. Da 6.25 veces el uso por sesión de Pro.
+- **Se pueden mezclar** asientos estándar y premium en el mismo equipo.
+- **Mínimo 2 personas y máximo 150.**
+- **Administración central:** facturación en un solo lugar, permisos por rol, inicio de sesión único (SSO) y controles de gasto para toda la organización.
+- **Conectores** con Google Drive, Gmail, Google Calendar, GitHub, Microsoft 365 y Slack, y búsqueda empresarial.
+- **Proyectos compartidos** con permisos de "puede ver" y "puede editar".
+- **Créditos de API compartidos** de hasta 500 dólares al mes, según la página de planes.
+!captura cap-contratar-claude-2.jpg|Artículo oficial de ayuda del plan Team con precios de asientos, mínimo y máximo de personas y funciones de administración
+### Enterprise: para organizaciones desde 20 personas
+Cuesta 20 dólares por persona al mes con pago anual, **más el uso cobrado a tarifas de API**, con mínimo de 20 asientos y compromiso anual. Suma lo que Team no tiene: aprovisionamiento automático de usuarios (SCIM), registros de auditoría, controles de retención de datos y una configuración lista para HIPAA con contrato especial, según la página oficial de Enterprise. Los planes con ventas incluyen pago contra factura.
+Para la mayoría de las pymes del Bajío, Enterprise llega después. Primero se ordena el uso con Team.
+## ¿Cuántas licencias necesitas? Calcúlalo con este método
+La pregunta correcta no es "¿cuántas personas tengo?". Es **"¿quién va a usarlo todos los días en una tarea que ya elegimos?"**.
+1. **Lista las tareas** que quieres pasar por Claude y cuántas horas a la semana toman hoy.
+1. **Asigna cada tarea a una persona.** Si nadie es dueño de la tarea, no hay licencia.
+1. **Clasifica a cada persona:** diario (licencia), semanal (empieza usando instrucciones que prepara alguien con licencia), ocasional (no necesita).
+1. **Compra solo las de uso diario.** Las demás se suman cuando la pidan dos semanas seguidas.
+1. **Revisa a los 60 días** quién la usa de verdad.
+### Ejemplo: un despacho contable de 8 personas en Celaya
 - Las 2 personas que redactan reportes y revisan documentos lo usan todos los días: **licencia**.
-- Las 3 de captura lo usan una vez por semana: **empiezan compartiendo instrucciones** que prepara alguien con licencia.
-- Los socios lo usan para revisar escenarios: **licencia** cuando lo pidan dos semanas seguidas.
-Empiezan con 2 o 3 licencias, no con 8. A los 60 días se revisa quién lo usa de verdad.
-!lista Antes de pagar, revisa esto|Elegiste **una tarea** con la que vas a medir el ahorro;Sabes **quiénes** la van a usar todos los días;Revisaste el plan en la página oficial de Anthropic;Leíste la **política de privacidad** y la configuración de datos;Decidiste **qué información no se sube** (contraseñas, datos bancarios, expedientes sin permiso);Tienes **un responsable** de las instrucciones guardadas;Pusiste fecha para revisar el uso a los 60 días
-## Privacidad: lo que tienes que saber
-- En los planes de **equipo y empresa**, Anthropic indica que no usa tus conversaciones para entrenar sus modelos.
-- En los planes personales, **revisa la configuración de privacidad** y decide si compartes tus datos.
-- Aunque el plan sea seguro, **define reglas internas**: qué se puede subir y qué no.
-- En clínicas y despachos, quita nombres y datos sensibles cuando no hagan falta.
-## Cómo saber si está pagando su costo
-Usa la [calculadora de tiempo](que-es-claude-para-empresas.html) con tus números. Si una licencia le regresa a una persona **más horas al mes de lo que cuesta una hora de su sueldo multiplicada por el precio**, se paga sola. Si no, todavía no.
+- Las 3 de captura lo usan una vez por semana: **empiezan con instrucciones** que prepara alguien con licencia.
+- Los 2 socios lo usan para revisar escenarios: **licencia** cuando lo pidan dos semanas seguidas.
+- La recepción no lo necesita todavía.
+Empiezan con 3 asientos, no con 8. Con Team estándar y pago anual: 3 × 20 = **60 dólares al mes**. Si hubieran comprado 8 desde el primer día: 8 × 20 = 160 dólares al mes. La diferencia, 100 dólares al mes, se queda en la caja mientras se demuestra el uso.
+!tabla Escenario|Asientos|Costo mensual (Team estándar, pago anual)|Costo mensual (pago mensual)||Arranque con quien lo usa a diario|3|60 dólares|75 dólares||A los 60 días, si se suman los socios|5|100 dólares|125 dólares||Licencias para todos el primer día|8|160 dólares|200 dólares
+Ojo con un detalle de la ayuda oficial de facturación de Team: **agregar asientos a mitad del ciclo se cobra prorrateado al momento, pero quitar a alguien no genera reembolso ni crédito**; el asiento queda libre para asignarlo a otra persona. Es otra razón para crecer de a poco.
+## Cuánto cuesta en pesos y cómo se paga
+Los precios oficiales están en dólares y no incluyen impuestos. Para saber cuánto vas a pagar:
+1. **Multiplica el precio en dólares** por el tipo de cambio de tu banco ese día.
+1. **Suma el impuesto** que aparece al pagar. La ayuda oficial explica que Anthropic calcula los impuestos con tu dirección de facturación, que debe ser donde tu negocio opera.
+1. **Revisa la comisión de tu banco** por compras en moneda extranjera, si la cobra.
+Ejemplo hipotético para que veas la cuenta: si tu banco cobra el dólar a 18.50 pesos, un plan Pro de 20 dólares serían 370 pesos antes de impuestos y comisiones. Tres asientos Team con pago anual, 60 dólares, serían 1,110 pesos al mes antes de impuestos. Haz la cuenta con el tipo de cambio real del día.
+Si contratas desde la app de iPhone o Android, el cobro lo hace la tienda de aplicaciones, con sus propios precios en pesos, y los recibos los emite la tienda, no Anthropic.
+### Formas de pago
+Para el plan Team, la ayuda oficial indica que se aceptan **tarjetas de crédito, débito o prepago**. Por ahora no acepta transferencias ACH. En Enterprise con ventas se puede pagar contra factura.
+### Facturas y datos fiscales
+- **Dónde se descargan:** en Configuración, Facturación, sección de facturas. También llegan a tu correo con el asunto "Your receipt from Anthropic".
+- **Nombre de tu empresa:** al agregar o actualizar tu forma de pago, marca la opción de usar un nombre distinto en las facturas.
+- **Identificador fiscal:** puedes agregarlo en el formulario de pago si tu dirección lo permite.
+- **No es retroactivo:** los cambios solo aplican a facturas futuras. Las facturas ya emitidas no se pueden editar ni volver a emitir.
+La ayuda oficial no menciona CFDI. Antes de deducir el gasto, **pregúntale a tu contador** qué comprobante necesitas y cómo tratar una compra a un proveedor extranjero.
+!captura cap-contratar-claude-3.jpg|Ayuda oficial sobre facturas de Claude: dónde descargarlas, nombre de empresa e identificador fiscal
+!captura cap-contratar-claude-4.jpg|Preguntas frecuentes oficiales de facturación del plan Team: formas de pago, prorrateo y facturas
+### Si ya pagas Pro y te pasas a Team
+La ayuda de facturación de Team explica que, si compraste tu plan individual directo con Anthropic, se cancela automáticamente al crear el equipo y recibes un **reembolso prorrateado** de lo que no usaste, normalmente unas 24 horas después del pago de Team. Si quieres conservar tu cuenta personal aparte, elige la opción para mantenerla separada al crear el equipo.
+## Paso a paso para contratar Claude Team
+1. **Crea o entra a tu cuenta** en claude.ai con el correo de tu empresa, no con uno personal.
+1. **Ve a la página de planes** y elige Team. Decide si pagas mensual o anual.
+1. **Elige cuántos asientos** estándar y, si alguien lo necesita, premium.
+1. **Pon la dirección de facturación** de tu negocio, el nombre de la empresa y tu identificador fiscal, si aplica.
+1. **Invita a las personas** con su correo de trabajo.
+1. **Configura lo básico** en la organización: qué conectores se habilitan, si se pueden compartir Proyectos y si la búsqueda web está activa. En Team, el dueño o propietario principal habilita estas funciones primero.
+1. **Crea el primer Proyecto compartido** con las instrucciones y archivos de la tarea elegida.
+1. **Agenda la revisión** de uso a los 30 y a los 60 días.
+!captura cap-contratar-claude-5.jpg|Ayuda oficial de conectores: el propietario del equipo los habilita y cada persona se conecta con su usuario
+## Privacidad: lo que tienes que saber antes de subir información
+!tabla Plan|¿Anthropic entrena con tus datos?|Fuente oficial||Free, Pro, Max, Ultra|solo si dejas activada la opción de mejorar los modelos en Configuración, Privacidad|centro de privacidad de Claude||Team y Enterprise|no, por defecto|centro de privacidad: productos comerciales||API|no, por defecto|centro de privacidad: productos comerciales
+Detalles que importan:
+- En planes personales, si permites el entrenamiento, tus chats se conservan **hasta 5 años**; si no, el periodo es de 30 días, según el anuncio de Anthropic de agosto de 2025.
+- Si alguien da retroalimentación con el pulgar arriba o abajo, esa conversación se guarda hasta 5 años, desvinculada del usuario. En Team y Enterprise, el propietario puede desactivar esa opción.
+- Los chats borrados salen del historial de inmediato y de los servidores en un máximo de 30 días, en planes personales.
+- Enterprise agrega controles de retención y registros de auditoría que Team no tiene.
+!captura cap-contratar-claude-6.jpg|Centro de privacidad de Claude: los productos comerciales no se usan para entrenar modelos por defecto
+### Reglas internas que recomiendo escribir antes de empezar
+Aunque el plan sea seguro, **la regla la pones tú**. Una página basta:
+- **Lo que sí se sube:** listas de precios, políticas, plantillas, reportes sin datos personales, documentos públicos.
+- **Lo que se sube con cuidado:** contratos y estados de cuenta, quitando nombres y datos que no hagan falta para la tarea.
+- **Lo que nunca se sube:** contraseñas, datos bancarios completos, expedientes clínicos con nombre, identificaciones oficiales.
+- **Quién decide las dudas:** una persona con nombre y apellido.
+- **Qué se revisa siempre:** todo lo que sale a un cliente, todo número y toda cita a un documento.
+En clínicas y despachos, recuerda que la protección de datos personales de tus clientes sigue siendo tu responsabilidad con o sin IA.
+!lista Antes de pagar, revisa esto|Elegiste **una tarea** con la que vas a medir el ahorro;Sabes **quiénes** la van a usar todos los días;Revisaste el plan en la página oficial de Anthropic;Leíste la **política de privacidad** y revisaste la configuración de datos;Escribiste **qué información no se sube**;Le preguntaste a tu contador **qué comprobante** necesitas;Tienes **un responsable** de los Proyectos e instrucciones;Pusiste fecha para revisar el uso a los 60 días
+## Cómo saber si la licencia está pagando su costo
+La cuenta es sencilla. Una licencia se paga sola cuando **las horas que libera, multiplicadas por lo que cuesta una hora de esa persona, superan el precio de la licencia**.
+Ejemplo hipotético: una asesora de una inmobiliaria gana el equivalente a 100 pesos la hora con cargas. Si Claude le deja listas las fichas de propiedades y las respuestas a interesados, y eso le libera 3 horas por semana, son unas 13 horas al mes, que valen alrededor de 1,300 pesos. Un asiento Team estándar con pago anual cuesta 20 dólares, unos 370 pesos con un dólar a 18.50, más impuestos. Se paga varias veces.
+Si en cambio la persona lo abre una vez al mes, no libera nada. La licencia es gasto.
+Usa la [calculadora de tiempo](que-es-claude-para-empresas.html) con tus números: pones las horas por tarea, lo que cuesta una hora de tu equipo y el porcentaje que la IA deja listo, y te dice cuánto valen esas horas al mes.
+!captura cap-contratar-claude-7.jpg|Calculadora de tiempo del sitio con un ejemplo de 3 horas semanales liberadas y una hora de 100 pesos
+## Plan de 60 días para contratar sin desperdiciar
+1. **Días 1 a 7:** elige una tarea, mide cuánto tarda hoy y pruébala con el plan gratis, sin datos sensibles.
+1. **Días 8 a 14:** contrata Pro o Team solo para las personas de uso diario. Escribe las reglas internas.
+1. **Días 15 a 30:** crea el Proyecto de esa tarea con instrucciones y archivos. Corrige la instrucción cada vez que algo salga mal.
+1. **Día 30:** mide de nuevo. ¿Bajó el tiempo? ¿Cuántas veces a la semana se usa?
+1. **Días 31 a 60:** suma una segunda tarea o una segunda persona, solo si la primera funcionó.
+1. **Día 60:** revisión de licencias. Quien no la usa, la libera. Quien choca con el límite, sube a premium.
 !caso Ejemplo práctico|Empezar con dos licencias, no con seis
-Imagina una inmobiliaria de Querétaro con 6 asesores que quiere “IA para todos”. Mi recomendación sería empezar con dos licencias: la coordinadora y el asesor con más propiedades.
+Imagina una inmobiliaria de Querétaro con 6 asesores que quiere "IA para todos". Mi recomendación sería empezar con dos asientos Team: la coordinadora y el asesor con más propiedades. Con pago anual, 2 × 20 = 40 dólares al mes, en lugar de 120.
 - **Tarea elegida:** fichas de propiedades y respuestas a los interesados.
-- **Instrucción guardada** con el tono de la marca, la zona y los datos que nunca se prometen.
-- **Revisión a los 60 días:** se suman licencias solo para quienes la piden cada semana.
+- **Proyecto compartido** con el tono de la marca, las zonas que manejan y los datos que nunca se prometen, como plusvalía o rendimientos.
+- **Regla de privacidad:** sin nombres ni teléfonos de clientes; solo los datos de la propiedad.
+- **Revisión a los 60 días:** se suman asientos solo para quienes lo piden cada semana.
 Así el gasto crece con el uso, no con el entusiasmo del primer día.
 !fin
+## ¿Me conviene contratar a alguien que lo implemente?
+La licencia es barata. Lo caro es el tiempo de armarla bien: elegir tareas, escribir instrucciones, preparar archivos, entrenar al equipo y medir.
+- **Hazlo tú** si tienes a una persona con tiempo y gusto por ordenar procesos. Empieza por [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html) y [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
+- **Busca ayuda** si nadie tiene tiempo, si manejas datos sensibles o si quieres conectar Claude con tu CRM, tu correo o tu página web.
+Si quieres que lo implementemos juntos, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo. Y si todavía estás decidiendo entre herramientas, lee [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).
+## Errores comunes al contratar Claude
+1. **Comprar para todos el primer día.** Quitar asientos no genera reembolso.
+1. **Usar cuentas personales con datos de clientes.** Para eso existe Team.
+1. **Contratar Max para todo un equipo.** Max es individual. Para equipos, Team con asientos premium solo donde se necesiten.
+1. **Pensar que Pro incluye la API.** No la incluye; si tu desarrollador va a conectar sistemas, se paga aparte.
+1. **No poner los datos de facturación desde el principio.** Las facturas ya emitidas no se corrigen.
+1. **No nombrar un responsable.** Sin alguien que cuide los Proyectos y las instrucciones, cada quien trabaja a su manera.
 > Una licencia que nadie abre **es un gasto, no una herramienta**.
 ## Preguntas frecuentes
+### ¿Cuánto cuesta Claude para una empresa?
+Según la página oficial, Claude Team cuesta 25 dólares por persona al mes, o 20 con pago anual, con asientos premium de 125 o 100 dólares. Enterprise cuesta 20 dólares por persona al mes con pago anual, más el uso a tarifas de API, desde 20 personas. Todo más impuestos.
+### ¿Cuál es el mínimo de personas para el plan Team?
+Dos personas. El máximo es 150; si necesitas más, el siguiente paso es Enterprise.
 ### ¿Puedo facturar el plan a mi empresa?
-Los planes pagados se cobran con tarjeta y emiten recibo. Consulta con tu contador cómo deducirlo en tu país.
+Puedes poner el nombre de tu empresa y tu identificador fiscal en las facturas desde Configuración, Facturación, al actualizar tu forma de pago. Solo aplica a facturas futuras. Consulta con tu contador cómo deducirlo y qué comprobante necesitas.
+### ¿Con qué se paga?
+El plan Team acepta tarjetas de crédito, débito o prepago, según la ayuda oficial. Enterprise con ventas puede pagarse contra factura.
+### ¿Qué pasa si quito a una persona del equipo?
+Su asiento queda libre para otra persona, pero quitarla no genera reembolso ni crédito. Agregar asientos a mitad del ciclo sí se cobra prorrateado.
+### ¿Anthropic usa la información de mi empresa para entrenar?
+En Team y Enterprise, por defecto no. En planes personales, solo si dejas activada la opción de mejorar los modelos en Configuración, Privacidad.
+### ¿El plan Pro incluye la API?
+No. La ayuda oficial aclara que Pro no incluye uso de la API. Los planes Max, Ultra y Team sí incluyen créditos mensuales de API.
 ### ¿Qué pasa con la información si cancelo?
-Revisa en la página oficial cómo exportar y borrar tus datos antes de cancelar.
-### ¿Me conviene contratar a alguien que lo implemente?
-Si tu equipo no tiene tiempo de escribir las instrucciones y entrenarse, sí. La herramienta es barata; el tiempo de armarla bien no.
+Antes de cancelar, descarga lo que necesites. En planes personales, los chats que borras salen de los servidores de Anthropic en un máximo de 30 días. Revisa la página oficial de privacidad para tu plan.

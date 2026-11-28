@@ -1,41 +1,121 @@
-TITULO: Cuánto tienes que vender para que tu publicidad sea rentable
+TITULO: Cuánto vender para que tu publicidad sea rentable (ROAS)
 CATEGORIA: Herramientas · Google Ads
 FECHA: 28 de noviembre de 2026
-DESC: Calcula tu punto de equilibrio en publicidad: cuántas ventas necesitas, qué retorno mínimo (ROAS) te sirve y cuánto puedes pagar por cada cliente.
-RESP: Para que la publicidad sea rentable divide lo que inviertes en anuncios (y en su gestión) entre lo que te deja cada venta, no entre el precio. Ese es tu punto de equilibrio. El retorno mínimo (ROAS) es 100 dividido entre tu margen: con 25 % necesitas 4x.
+DESC: Calcula tu punto de equilibrio en publicidad: cuántas ventas necesitas, qué ROAS mínimo te sirve y cuánto puedes pagar por cliente o mensaje. Con ejemplos.
+RESP: Para que la publicidad sea rentable divide lo que inviertes en anuncios, más su gestión, entre lo que te deja cada venta después de costos y comisiones, no entre el precio. Ese es tu punto de equilibrio. Tu ROAS mínimo es 1 entre tu margen: con 25 % necesitas 4x; con 40 %, 2,5x.
 ALT: Gráfica de resultados de ventas subiendo en la pantalla de una laptop
 ---
-“Gasté 10 000 pesos en anuncios y vendí 15 000. ¿Gané?” **Casi seguro que no.** Y esa confusión es la razón número uno por la que los negocios dejan de anunciarse.
-Vender 15 000 no es ganar 15 000. De cada venta se va el costo del producto, el material, las comisiones. La publicidad se paga con **lo que queda**, no con lo que entra.
+“Gasté 10 000 pesos en anuncios y vendí 15 000. ¿Gané?” **Casi seguro que no.** Y esa confusión es la razón número uno por la que los negocios dejan de anunciarse, o siguen anunciándose mientras pierden dinero.
+Vender 15 000 no es ganar 15 000. De cada venta se va el costo del producto o del servicio, el envío, el material, la comisión de la terminal. La publicidad se paga con **lo que queda**, no con lo que entra.
+En esta guía te enseño a sacar tu punto de equilibrio en publicidad: cuántas ventas necesitas para no perder, qué retorno mínimo (ROAS) te sirve, cuánto puedes pagar por cada cliente y por cada mensaje, y qué hacer cuando la cuenta no da. Con ejemplos en pesos de una agencia de viajes, una tienda de ropa en línea y una clínica de estética.
+Más abajo tienes la calculadora para hacerlo con tus números.
 ## La cuenta que casi nadie hace
-!cifras 1|Lo que te deja cada venta|2|Lo que inviertes en publicidad|3|Las ventas que necesitas para cubrirla
-**Ventas para no perder = inversión en publicidad ÷ lo que te deja cada venta.**
-## Un ejemplo con números
-Una agencia de viajes invierte 8 000 pesos al mes en Google Ads. Su paquete promedio cuesta 12 000 pesos y le deja 15 %:
-!tabla Cálculo|Resultado||Le queda por venta (12 000 × 15 %)|$1 800||Ventas para cubrir la publicidad (8 000 ÷ 1 800)|5||Facturación mínima de esas campañas|$53 333||Retorno mínimo (ROAS)|6,7x
-Con un margen de 15 %, **necesita vender casi siete pesos por cada peso de publicidad** solo para no perder. Una tienda con margen de 50 % lo logra con dos.
-## Calcula tu punto de equilibrio
-!widget punto-equilibrio
-## ¿Qué es el ROAS?
+!cifras 1|Lo que te deja cada venta|2|Lo que inviertes en publicidad y su gestión|3|Las ventas que necesitas para cubrirla|4|El ROAS mínimo para no perder
+**Ventas para no perder = (inversión en publicidad + gestión) ÷ lo que te deja cada venta.**
+**ROAS mínimo = 1 ÷ tu margen.** Con un margen de 25 %, 1 ÷ 0,25 = 4. Necesitas vender cuatro pesos por cada peso de anuncios solo para quedar en cero.
+Es la misma fórmula que usa Amazon Ads en su guía de matemáticas de la publicidad: el ROAS de equilibrio es 1 dividido entre el margen de ganancia bruta. Con 40 % de margen, el equilibrio es 2,5.
+!captura cap-publicidad-rentable-1.jpg|Guía de Amazon Ads con la fórmula del ROAS de equilibrio: 1 dividido entre el margen de ganancia bruta
+## ¿Qué es el ROAS y por qué no basta con verlo?
 ROAS es el retorno de la inversión publicitaria: **lo que vendes dividido entre lo que inviertes en anuncios**. Un ROAS de 4x significa que por cada peso en publicidad vendiste cuatro.
-Pero un ROAS “bueno” no existe en abstracto. **El bueno es el que está por encima de tu mínimo**, y tu mínimo depende de tu margen. En los negocios que acompaño he llegado a un retorno de hasta 12,3x, y siempre empezamos por esta cuenta.
+Google Ads lo define así para su estrategia de puja de ROAS objetivo: el valor de conversión medio que esperas obtener por cada unidad que inviertes en anuncios. Meta lo muestra como "ROAS de compras" cuando mides ventas con el píxel o la API de Conversiones.
+El problema es que el ROAS mide **ventas, no ganancia**. Un ROAS de 4x puede ser buenísimo para una tienda con 50 % de margen y una pérdida para una agencia de viajes que se queda con 15 %. **No existe un ROAS "bueno" en abstracto. El bueno es el que está por encima de tu mínimo**, y tu mínimo depende de tu margen. En los negocios que acompaño he llegado a un retorno de hasta 12,3x, y siempre empezamos por esta cuenta.
+!captura cap-publicidad-rentable-2.jpg|Ayuda oficial de Google Ads sobre la estrategia de ROAS objetivo y su definición
+### ROAS, ROI y CPA: tres números distintos
+- **ROAS**: ventas ÷ inversión en anuncios. Te dice cuánto vendes por cada peso.
+- **ROI**: (ganancia − inversión) ÷ inversión. Te dice cuánto ganas, ya descontados los costos.
+- **CPA o costo por adquisición**: inversión ÷ número de ventas. Te dice cuánto pagas por cada cliente.
+Los tres sirven, pero solo si los comparas con tu margen. Si no, son números bonitos en un reporte.
+## ¿Qué ROAS necesitas según tu margen?
+!tabla Te queda de cada venta|ROAS mínimo para no perder|Rubros donde suele pasar||10 %|10x|Agencias de viajes con paquetes de terceros, comercio con márgenes cortos||15 %|6,7x|Agencias de viajes, comercio de alto volumen||20 %|5x|Tiendas de electrónica, restaurantes con delivery por plataforma||25 %|4x|Tiendas online con envío incluido||30 %|3,3x|Hoteles con comisiones de agencias en línea||40 %|2,5x|Tiendas de ropa y accesorios con marca propia||50 %|2x|Escuelas y cursos, despachos||60 %|1,7x|Servicios profesionales, clínicas de estética
+Los rubros son orientativos: tu margen puede estar en otra fila. Lo que importa es tu número, que sale de restar al precio todo lo que gastas para entregar esa venta.
+### Cómo calcular lo que te deja cada venta
+Al precio réstale todo lo que se va **por cada venta**, no los gastos fijos del mes:
+- Costo del producto o del servicio (lo que pagas al proveedor, el material, el laboratorio, la hora de quien atiende).
+- Envío y empaque, si los pagas tú.
+- Comisión de la terminal o la pasarela de pago: Clip, por ejemplo, cobra 3,6 % más IVA.
+- Sobretasa de meses sin intereses si la ofreces: según Tiendanube, desde 4,57 % más IVA a tres meses con Clip.
+- Comisión de vendedor o de marketplace.
+- Devoluciones y cancelaciones, en promedio.
+Lo que queda, dividido entre el precio, es tu margen. Si vendes servicios y no sabes cuánto te cuesta entregarlos, empieza por [calcular el precio de tu servicio](como-calcular-el-precio-de-un-servicio.html). En salud, usa [cuánto cobrar una consulta](cuanto-cobrar-una-consulta.html).
+## Ejemplo 1: agencia de viajes con Google Ads
+Una agencia de viajes en Querétaro invierte $8 000 al mes en Google Ads. Su paquete promedio cuesta $12 000 y le deja 15 % después de pagar hotel, vuelo y traslados.
+!tabla Cálculo|Sin gestión|Con gestión de $4 000||Le queda por venta (12 000 × 15 %)|$1 800|$1 800||Inversión total|$8 000|$12 000||Ventas para cubrirla|5|7||Facturación mínima de esas campañas|$53 333|$80 000||ROAS mínimo sobre lo invertido en anuncios|6,7x|10x
+Con un margen de 15 %, **necesita vender casi siete pesos por cada peso de publicidad** solo para no perder. Y si paga a alguien que le gestione la campaña, el mínimo sube a 10x, porque esa gestión también sale de las ventas.
+Una tienda con margen de 50 % llega al equilibrio con 2x. Por eso no tiene sentido comparar el ROAS de tu negocio con el de otro rubro.
+## Ejemplo 2: tienda de ropa en línea en León con Meta Ads
+Imagina una tienda de ropa de marca propia que vende un ticket promedio de $900.
+!tabla Concepto|Por pedido||Precio de venta|$900||Costo de las prendas|$360||Envío que paga la tienda|$120||Comisión de la pasarela (4 %)|$36||Empaque|$24||Lo que deja cada pedido|$360 (40 %)
+- ROAS mínimo: 1 ÷ 0,40 = **2,5x**.
+- Si invierte $15 000 al mes en Meta Ads, necesita **42 pedidos** y $37 500 en ventas de esas campañas para no perder.
+- Si el administrador de anuncios reporta un ROAS de 3,2x, vendió $48 000. Le quedan $19 200 de margen; menos $15 000 de anuncios, **$4 200 de ganancia** antes de gastos fijos.
+Ahora el detalle que casi nadie revisa: **los meses sin intereses**. Si un pedido se paga a tres meses con una sobretasa de 4,57 % más IVA (unos 5,3 %), ese pedido deja 34,7 % en vez de 40 %, y su ROAS mínimo sube a 2,9x. Si muchos clientes usan meses, tu equilibrio real está por encima del que crees.
+## Ejemplo 3: clínica de estética que vende por mensajes
+Muchos negocios de servicios no venden en una página: venden en WhatsApp. Ahí no mides ROAS directo, mides **mensajes y citas**. La cuenta cambia un poco:
+**Costo máximo por cliente = lo que te deja cada venta.**
+**Costo máximo por mensaje = costo máximo por cliente × tu tasa de cierre.**
+Supongamos una clínica de estética en Querétaro con un paquete de $4 500 que le deja 55 %, es decir, $2 475. De cada 100 personas que escriben por el anuncio, 15 compran el paquete.
+!tabla Cálculo|Resultado||Lo máximo que puede pagar por cliente|$2 475||Tasa de cierre de los mensajes|15 %||Lo máximo que puede pagar por mensaje|$371||Si cada mensaje le cuesta $120|cada cliente le cuesta $800||Ganancia por cliente después de publicidad|$1 675
+Ahora mira la palanca escondida: si la tasa de cierre baja a 5 % porque nadie contesta en la noche, el mismo mensaje de $120 hace que cada cliente cueste $2 400. **Casi toda la ganancia desaparece sin que el anuncio haya cambiado.** Por eso, en negocios que venden por chat, la rentabilidad de la publicidad depende tanto del anuncio como de quien contesta.
+## Ejemplo 4: escuela de idiomas que cobra colegiatura
+En una escuela la venta no es una sola: es una colegiatura que se repite. Supongamos una escuela de inglés en Irapuato que cobra $1 800 al mes y, después de pagar maestros y material, le quedan $900 por alumno al mes. Sus alumnos se quedan, en promedio, ocho meses.
+!tabla Cálculo|Resultado||Lo que deja un alumno en el primer mes|$900||Lo que deja un alumno en ocho meses|$7 200||Inversión en Meta Ads en temporada de inscripciones|$10 000||Alumnos nuevos que trajo la campaña|6||Costo por alumno|$1 667||Resultado si solo cuentas el primer mes|−$4 600||Resultado en ocho meses|+$33 200
+Si la escuela mide solo el primer mes, apaga una campaña que en el ciclo deja más de $33 000. Si mide el ciclo completo, sabe que puede pagar mucho más por alumno. La condición es que el dato de los ocho meses sea **suyo y medido**, no un supuesto.
+## Calcula tu punto de equilibrio
+Pon lo que inviertes en publicidad, lo que pagas por gestionarla, el precio promedio de una venta y cuánto te queda de cada 100 que cobras. La calculadora te dice cuántas ventas necesitas, la facturación mínima, tu ROAS mínimo y lo máximo que puedes pagar por cada venta.
+!widget punto-equilibrio
+!captura cap-publicidad-rentable-3.jpg|Calculadora de punto de equilibrio con el ejemplo de la agencia de viajes: $8 000 de inversión, $4 000 de gestión, ticket de $12 000 y 15 % de margen
+## ¿Y si quiero ganar, no solo no perder?
+El equilibrio es el piso. Para fijar una meta de ROAS que deje ganancia, resta al margen la ganancia que quieres quedarte después de la publicidad:
+**ROAS objetivo = 1 ÷ (margen − ganancia que quieres sobre cada venta).**
+En la tienda de ropa, con 40 % de margen y una meta de quedarse con 10 % de cada venta después de anuncios: 1 ÷ (0,40 − 0,10) = **3,3x**. Ese es el número que le pides a tu campaña, y el que puedes poner como ROAS objetivo en Google Ads cuando tengas datos suficientes. Google pide al menos 15 conversiones en los últimos 30 días para usar esa estrategia en campañas de Shopping.
+## El cliente que vuelve paga la publicidad dos veces
+Todo lo anterior supone que el cliente compra una vez. En muchos negocios no es así: la tienda de ropa vende otra vez en tres meses, la clínica tiene pacientes que regresan, la escuela cobra colegiatura todo el año.
+Si un cliente de la tienda compra en promedio 2,5 veces al año, lo que puedes pagar por conseguirlo no es $360, sino **$360 × 2,5 = $900**. Una campaña que en la primera compra parece estar en pérdida puede ser rentable en el año.
+Ojo: esto solo vale si **mides** las recompras. Si no tienes un registro de clientes que diga quién volvió y cuándo, no lo supongas.
+## El ROAS de la plataforma no es tu ROAS real
+Meta y Google te reportan ventas que ellos atribuyen a sus anuncios, con sus propias reglas y ventanas de tiempo. Esos números sirven para comparar campañas entre sí, pero no siempre coinciden con lo que entró al banco.
+- **Una venta puede contarse dos veces**: Meta y Google pueden atribuirse la misma.
+- **Las ventas por WhatsApp no aparecen** si no las registras de vuelta en la plataforma.
+- **Las devoluciones y cancelaciones** no se descuentan solas.
+Meta mismo anunció en junio de 2025 que los anunciantes que optimizaron por valor de conversión obtuvieron, en una prueba, un ROAS promedio 12 % más alto que los que optimizaron por número de conversiones, y que está probando un ROAS basado en el margen de ganancia que el anunciante envía con la API de Conversiones. La dirección es clara: **las plataformas también están dejando de mirar solo ventas para mirar margen**.
+!captura cap-publicidad-rentable-4.jpg|Anuncio de Meta de junio de 2025 sobre optimización por valor y ROAS basado en margen de ganancia
+La regla práctica: cada mes cruza lo que dice la plataforma con **las ventas reales que cerraste de cada campaña**. Ese es el ROAS que va en la cuenta.
 !caso Caso práctico · Eventia|Cuánto cuesta conseguir cada cliente, por canal
-En Eventia, el sistema de administración que construimos para David Roche Photography, el módulo de **inversión en marketing** cruza lo que se gasta en cada canal con los contratos que entran.
-- **Meta, Google, recomendados y clientes que vuelven**, cada uno con su número de eventos y su costo por cliente.
-- Los **anticipos de eventos futuros se congelan**, para no gastar en publicidad dinero que todavía no es ganancia.
-- Cada evento muestra su **ganancia real**, y con ella se decide cuánto se puede pagar por el siguiente cliente.
-Con esa vista, subir o bajar la inversión es una decisión con números. Mira el [tablero de muestra](eventia.html).
+En Eventia, el sistema de control total que construimos para David Roche Photography (fotografía y video de bodas y XV años en el Bajío) con Google Sheets, Apps Script e IA, el módulo de **inversión en marketing por canal** cruza lo que se gasta en cada canal con los contratos que entran.
+- **Meta, Google, recomendados y clientes que vuelven**, cada uno con su número de eventos contratados y su costo por cliente.
+- Los **anticipos de eventos futuros quedan en cuentas congeladas**, para no gastar en publicidad dinero que todavía no es ganancia: una boda de junio no paga los anuncios de noviembre.
+- El módulo de **gastos por evento** muestra la ganancia real de cada fecha, y con ella se decide cuánto se puede pagar por el siguiente cliente.
+Con esa vista, subir o bajar la inversión es una decisión con números y no con sensaciones. Mira el [tablero de muestra](eventia.html), con datos ficticios.
 !fin
-## Si no te da el número
-- **Sube el margen** antes de subir el presupuesto: precio, paquetes, costo del producto.
-- **Mejora el cierre**: contestar rápido y dar seguimiento vale más que más clics.
-- **Cuenta la segunda compra**: un cliente que vuelve paga la publicidad dos veces.
-- **Corta lo que no vende**: palabras clave, anuncios y públicos que gastan sin cerrar.
+!captura cap-publicidad-rentable-5.jpg|Tablero de muestra de Eventia, sección Marketing: inversión por canal, conversaciones, costo por cliente y retorno (datos ficticios)
+## Qué hacer si la cuenta no da
+Si tus ventas están por debajo del equilibrio, no siempre la respuesta es apagar los anuncios. Revisa en este orden:
+1. **Sube el margen antes de subir el presupuesto.** Precio, paquetes, costo del producto, envío. Un punto de margen baja tu ROAS mínimo para siempre.
+1. **Mejora el cierre.** Contestar en minutos y dar seguimiento vale más que más clics. Revisa tu [proceso de ventas](proceso-de-ventas.html) y tu [embudo de ventas](embudo-de-ventas.html).
+1. **Sube el ticket.** Un complemento, un paquete, envío gratis a partir de cierto monto.
+1. **Cuenta la segunda compra.** Y trabaja para que pase: recordatorios, novedades, programa para clientes.
+1. **Corta lo que no vende.** Palabras clave, anuncios, públicos y ubicaciones que gastan sin cerrar.
+1. **Revisa el canal.** Algunos productos venden mejor con búsqueda (Google) y otros con descubrimiento (Facebook e Instagram). Según el Estudio de Venta Online 2026 de la AMVO, las redes sociales siguen superando a los buscadores como fuente de información para decidir una compra en línea en México.
+!captura cap-publicidad-rentable-6.jpg|Estudio de Venta Online 2026 de la AMVO: comercio electrónico de $941 mil millones de pesos en 2025 y redes sociales como principal fuente de información
+!lista Antes de decir que la publicidad "no funciona", revisa|Sé cuánto me deja cada venta, no solo el precio;Conozco mi ROAS mínimo;Incluí la gestión de la publicidad en la cuenta;Cruzo lo que dice la plataforma con las ventas reales;Mido cuántos mensajes se convierten en venta;Contestamos en minutos;Sé cuántos clientes vuelven a comprar;Revisé meses sin intereses y devoluciones
+## ¿Cuánto invertir en publicidad para empezar?
+Con tu punto de equilibrio ya sabes cuánto tienes que vender. Para decidir cuánto invertir, parte de las ventas que tu negocio puede atender y de lo que cuesta cada clic o mensaje en tu rubro. Te lo explico en [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+Y si quieres que alguien revise tus campañas con esta cuenta en la mano, conoce cómo trabajo [Google Ads](experta-google-ads.html) y [Meta Ads](experta-meta-ads.html).
 > **Sin ventas no hay negocio.** Y sin margen, las ventas no pagan la publicidad.
 ## Preguntas frecuentes
+### ¿Cómo calculo cuánto tengo que vender para que la publicidad sea rentable?
+Divide lo que inviertes en anuncios, más lo que pagas por gestionarlos, entre lo que te deja cada venta después de costos, envío y comisiones. El resultado es el número de ventas para no perder. Por encima de él, la publicidad deja ganancia.
+### ¿Cuál es un buen ROAS?
+El que está por encima de tu ROAS mínimo, que es 1 entre tu margen. Con 25 % de margen necesitas más de 4x; con 50 %, más de 2x. Un "4x" que se repite como regla general puede ser una pérdida para un negocio con margen bajo.
 ### ¿Cuento la gestión de la agencia en el cálculo?
-Sí. La calculadora tiene un campo para eso. Lo que pagas por gestionar la publicidad también sale de tus ventas.
-### ¿Cada cuánto reviso esta cuenta?
-Cada mes, con las ventas reales que trajo cada campaña.
+Sí. Lo que pagas por gestionar la publicidad también sale de tus ventas. La calculadora tiene un campo para eso y ajusta el ROAS mínimo.
+### ¿Qué es el ROAS de equilibrio?
+Es el retorno mínimo para que las ventas de una campaña cubran exactamente lo que costó. Se calcula como 1 entre el margen. Con 40 % de margen es 2,5x.
 ### ¿Y si vendo servicios y no productos?
-Funciona igual. Lo que te deja cada venta es el precio menos el costo de entregarlo. Si no lo tienes claro, empieza por [calcular el precio de tu servicio](como-calcular-el-precio-de-un-servicio.html).
+Funciona igual. Lo que te deja cada venta es el precio menos lo que cuesta entregarla. Si vendes por mensajes, multiplica lo máximo que puedes pagar por cliente por tu tasa de cierre y tendrás lo máximo que puedes pagar por mensaje.
+### ¿Por qué el ROAS de Meta o Google no coincide con mis ventas?
+Porque cada plataforma atribuye ventas con sus propias reglas y ventanas de tiempo, puede contar la misma venta que otra plataforma y no ve las ventas que cierras por WhatsApp. Úsalo para comparar campañas y cruza cada mes con tus ventas reales.
+### ¿Cada cuánto reviso esta cuenta?
+Cada mes, con las ventas reales que trajo cada campaña. Y cada vez que cambie tu precio, tu costo o tu envío.
+### ¿Cuánto tiempo espero antes de decidir si una campaña es rentable?
+Lo suficiente para tener ventas que comparar. Google, por ejemplo, pide al menos 15 conversiones en 30 días para usar el ROAS objetivo en Shopping. Con muy pocas ventas, cualquier ROAS es casualidad.

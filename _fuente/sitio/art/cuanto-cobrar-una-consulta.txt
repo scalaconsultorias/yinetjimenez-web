@@ -1,39 +1,142 @@
-TITULO: Cuánto cobrar una consulta en tu consultorio
+TITULO: Cuánto cobrar una consulta: cálculo para tu consultorio
 CATEGORIA: Herramientas
 FECHA: 28 de noviembre de 2026
-DESC: Calcula cuánto vale una hora de tu consultorio y cuánto cobrar cada cita para que la clínica deje ganancia, con una calculadora gratis.
-RESP: Para saber cuánto cobrar una consulta divide tus gastos del mes entre las horas que de verdad vendes, suma lo que gastas en cada cita y divide el resultado entre lo que queda después de honorarios, impuestos, comisiones y ganancia. Sumar porcentajes en vez de dividir deja corta a la clínica.
+DESC: Calcula cuánto cobrar una consulta con tus números: horas vendidas, gastos fijos, material, honorarios, IVA y comisiones. Ejemplos en pesos y calculadora gratis.
+RESP: Para saber cuánto cobrar una consulta divide tus gastos fijos del mes entre las horas que de verdad vendes, suma el material de cada hora y divide el resultado entre lo que queda después de honorarios, impuestos, comisión y ganancia. En México una consulta privada va de $400 a $1 200, pero tu precio sale de tu agenda.
 ALT: Médico atendiendo a una paciente en su consultorio
 ---
 Si tu agenda está llena y aun así no alcanza, **el problema no es cuántos pacientes atiendes. Es cuánto vale cada hora.**
-La mayoría de los consultorios fijan el precio de la consulta mirando al colega de enfrente. Pero el colega no paga tu renta, ni tu asistente, ni tus horas vacías.
-Aquí te explico cómo sacar el precio de la consulta con tus números. Sirve para clínica dental, estética, fisioterapia, psicología, consulta médica y veterinaria.
-## Lo que de verdad cuesta una hora de consultorio
-Una hora de atención carga con tres cosas:
-1. **Los gastos fijos**: renta, sueldos, luz, software, contador. Se pagan aunque no llegue nadie.
-1. **Lo que se gasta en cada cita**: material, insumos, desechables, esterilización.
-1. **Lo que se lleva quien atiende**: un porcentaje o un monto fijo por hora.
-Y encima van los impuestos, las comisiones de la terminal y la ganancia que quieres que quede.
-## El error que deja a la clínica corta
-El error típico es **sumar** porcentajes al costo. Lo correcto es **dividir**.
-Si quien atiende se lleva 35 %, entre impuestos y comisiones se va otro 8,5 % y quieres que quede 20 %, de cada peso que cobras solo quedan 36,5 centavos para pagar la hora. Por eso el precio es el costo dividido entre 0,365, no el costo más 63,5 %.
-!tabla Forma de calcular|Precio de una hora que cuesta $500||Sumando porcentajes (lo que hace casi todo el mundo)|$818||Dividiendo (lo correcto)|$1 370
-La diferencia sale de tu bolsillo todos los meses.
-## Las horas vacías también se pagan
-Los gastos del mes se reparten entre las horas que **vendes**, no entre las que abres. Con la agenda a la mitad, cada hora carga el doble de renta. Un paciente que no llega cuesta lo mismo que uno que sí llega.
-Por eso, antes de subir el precio, revisa la agenda: confirmaciones, reagendas y huecos.
+La mayoría de los consultorios fijan el precio mirando al colega de enfrente. Pero el colega no paga tu renta, ni a tu asistente, ni tus horas vacías. Y si él está cobrando mal, tú copias su error.
+En esta guía te explico cómo sacar el precio de una consulta con tus números, paso a paso. Vas a ver cuánto se cobra hoy en México, qué carga una hora de consultorio, el error de cálculo que deja cortas a casi todas las clínicas, qué pasa con el IVA en salud y ejemplos completos de una clínica dental, un consultorio de psicología y uno de fisioterapia.
+Sirve para clínica dental, estética, fisioterapia, psicología, consulta médica y veterinaria. Al final tienes la calculadora de hora clínica, que hace toda la cuenta contigo.
+## ¿Cuánto cuesta una consulta en México en 2026?
+Primero, el mercado. No para copiarlo, sino para saber dónde estás parado.
+!tabla Tipo de consulta|Rango que paga el paciente||Consultorio de farmacia|$50 a $120||Telemedicina|$99 a $500||Médico general en consultorio privado|$400 a $1 200||Médico a domicilio|$800 a $2 500||Hospital privado de alto nivel|$1 200 a $3 500
+Fuente: cuantomecuesta.com, precios de mayo de 2026 en varias ciudades de México.
+!captura cap-consulta-6.jpg|Rangos de precio de una consulta con médico general en México en 2026, de la farmacia al hospital privado
+En odontología pasa lo mismo. En la primera página de Doctoralia para limpieza dental en Querétaro, los precios publicados van de **$450 a $1 000**. Más del doble de diferencia por el mismo tratamiento, en la misma ciudad.
+!captura cap-consulta-1.jpg|Precios publicados de limpieza dental en Querétaro en Doctoralia: de $450 a $1 000 por el mismo tratamiento
+¿Quién tiene razón? Nadie puede saberlo mirando solo el precio. Una clínica con renta baja, sin asistente y con la agenda llena puede cobrar $450 y ganar. Otra con dos sillones, recepción y estacionamiento puede cobrar $1 000 y perder. **El precio correcto sale de tu estructura y de tu agenda, no de la lista.**
+## ¿Qué carga una hora de consultorio?
+Cada hora de atención tiene que pagar tres cosas:
+1. **Los gastos fijos**: renta, sueldos del equipo, luz, agua, internet, software de agenda, contador, mantenimiento de equipo, publicidad. Se pagan aunque no llegue nadie.
+1. **Lo que se gasta en cada hora de atención**: material, insumos, desechables, esterilización, guantes, anestesia. Solo se gasta cuando hay un paciente en el sillón o en la camilla.
+1. **Lo que se lleva quien atiende**: un porcentaje de lo que se cobra o un monto fijo por hora.
+Y encima van los impuestos, la comisión de la terminal y la ganancia que quieres que quede en el negocio para cambiar equipo, capacitarte y aguantar los meses flojos.
+!cifras 1|Gastos fijos repartidos entre horas vendidas|2|Material de cada hora|3|Pago a quien atiende|4|Impuestos, comisión y ganancia
+## Paso 1: cuenta las horas que de verdad vendes
+Este es el punto donde nacen casi todos los precios equivocados.
+No importa cuántas horas abres. Importa cuántas **se ocupan**. Si abres nueve horas al día y la agenda se llena al 65 %, vendes menos de seis. Y los gastos del mes se reparten entre esas seis, no entre las nueve.
+La cuenta es: **sillones o consultorios × horas que abres al mes × porcentaje de ocupación**. Si no conoces tu ocupación, revisa tu agenda de los últimos tres meses y cuenta las horas con paciente atendido. No las agendadas: las atendidas.
+### El paciente que no llega también cuesta
+Las inasistencias son horas vendidas que nadie paga. Medesk recopila estudios de países desarrollados que ubican la inasistencia a citas médicas **entre 5 y 25 %**. En un consultorio que vende 129 horas al mes, un 15 % de inasistencia son unas 19 horas perdidas. Si cada hora carga $325 de estructura, se van más de $6 000 al mes sin que nadie lo vea.
+!captura cap-consulta-2.jpg|Artículo de Medesk sobre inasistencia a citas médicas, con el rango de 5 a 25 % que reportan los estudios
+## Paso 2: suma tus gastos fijos completos
+Haz la lista sin olvidar nada. Lo que no se anota no se cobra.
+!lista Gastos fijos de un consultorio|Renta del local o del consultorio compartido;Sueldo completo de asistente y recepción (con IMSS, aguinaldo y vacaciones);Tu propio sueldo si eres dueño y no cobras honorarios aparte;Luz, agua, gas, internet y teléfono;Software de agenda, expediente y facturación;Contador;Mantenimiento de equipo (autoclave, sillón, unidad, compresor);Renovación de equipo dividida entre los meses que dura;Seguro de responsabilidad profesional;Publicidad mensual en Google o Meta;Limpieza, residuos peligrosos biológico-infecciosos y lavandería;Cursos, congresos y colegiaturas
+Un detalle importante: **si eres dueño y ya pusiste tu sueldo en los gastos fijos, no lo vuelvas a cobrar como honorario**. Se contaría dos veces y el precio saldría inflado. Es una de las advertencias que trae la calculadora.
+## Paso 3: calcula el gasto de cada hora de atención
+Toma lo que compraste de material e insumos en un mes normal y divídelo entre las horas atendidas. Si no lo tienes medido, pon un aproximado. Siempre es mejor que dejarlo en cero.
+En tratamientos con laboratorio externo o materiales caros (coronas, implantes, alineadores, toxina botulínica) el costo no va en la hora: se suma aparte al precio de ese tratamiento.
+## Paso 4: decide cómo cobra quien atiende
+En clínicas con varios especialistas lo común es pagar **un porcentaje de lo que se cobra** o **un monto fijo por hora**. Las dos formas sirven, pero cambian el cálculo:
+- **Porcentaje**: se resta del precio, igual que los impuestos. Si el especialista se lleva 35 %, ese 35 % entra en el divisor.
+- **Monto fijo por hora**: se suma al costo de la hora, como el material.
+## Paso 5: divide entre lo que queda, no sumes porcentajes
+Aquí está **el error que deja corta a la clínica todos los meses**.
+Lo típico es tomar el costo y sumarle porcentajes: 35 % del especialista, 5 % de impuestos, 3,5 % de comisión y 20 % de ganancia. Pero todos esos porcentajes se calculan **sobre el precio que cobras**, no sobre el costo.
+Si de cada peso que cobras se va 35 % a quien atiende, 8,5 % a impuestos y comisiones y quieres que quede 20 % de ganancia, solo quedan **36,5 centavos** para pagar la hora. Por eso el precio es el costo dividido entre 0,365.
+!tabla Forma de calcular|Precio de una hora que cuesta $500||Sumando porcentajes (lo que hace casi todo el mundo)|$818||Dividiendo entre 0,365 (lo correcto)|$1 370||Diferencia por hora|$552
+> Los porcentajes se calculan sobre el precio. Si los sumas al costo, la diferencia sale de tu bolsillo.
+## Paso 6: lleva el precio por hora a cada tipo de cita
+Con el precio de la hora, el de cada cita sale solo: multiplica por la fracción de hora que dura. Una cita de 45 minutos es 0,75 de hora. Una de 30, la mitad.
+Tómalo como piso. Si el tratamiento suma laboratorio o un material caro, va por encima.
+## Ejemplo completo: clínica dental en Irapuato
+Supongamos una clínica con un sillón, una asistente y la dentista dueña que se paga con un porcentaje de lo que atiende.
+!tabla Concepto|Al mes||Horas que abre (9 h × 22 días)|198 h||Ocupación real de la agenda|65 %||Horas vendidas|129 h||Renta|$15 000||Asistente (costo completo)|$12 000||Luz, agua, internet|$3 000||Software y contador|$4 000||Mantenimiento de equipo|$2 000||Publicidad|$6 000||Total gastos fijos|$42 000||Gastos fijos por hora vendida|$326||Material por hora|$120||Costo de una hora|$446
+Ahora el reparto: la dentista se lleva 35 %, impuestos 5 %, terminal 3,5 % y la clínica quiere dejar 20 % de ganancia. Quedan 36,5 centavos de cada peso para la estructura.
+**Precio de una hora: $446 ÷ 0,365 = $1 221.**
+!tabla Duración de la cita|Precio mínimo||30 minutos|$610||45 minutos (limpieza)|$916||60 minutos|$1 221||90 minutos|$1 832
+Mira la limpieza: $916. Está dentro del rango de Querétaro, pero muy lejos de los $450. Si esta clínica cobrara $450, cada limpieza le costaría dinero, aunque la agenda estuviera llena.
+Y así se reparten los $1 221 de esa hora:
+!tabla Destino|De cada hora cobrada||Pago a la dentista (35 %)|$427||Impuestos (5 %)|$61||Comisión de la terminal (3,5 %)|$43||Ganancia de la clínica (20 %)|$244||Estructura y material|$446
+## ¿Qué pasa si la agenda está a la mitad?
+La misma clínica, con distintos niveles de ocupación:
+!tabla Ocupación|Horas vendidas|Costo por hora|Precio por hora||40 %|79 h|$652|$1 785||65 %|129 h|$446|$1 221||85 %|168 h|$370|$1 014
+Con la agenda al 40 % tendría que cobrar casi 50 % más por la misma hora que con la agenda al 65 %. Por eso, **antes de subir el precio, revisa la agenda**: confirmaciones, reagendas, huecos entre citas y pacientes que no regresan a su siguiente cita.
+## Ejemplo 2: consultorio de psicología en León
+Imagina una psicóloga que trabaja sola en un consultorio compartido. No tiene empleados y no cobra honorarios aparte: su sueldo va en los gastos fijos.
+- Lo que necesita para vivir: $28 000.
+- Renta del consultorio compartido: $6 000. Agenda en línea: $800. Contador: $1 500. Supervisión clínica y cursos: $1 700. Publicidad: $3 000.
+- Total a cubrir: **$41 000**.
+- Ofrece 5 sesiones al día, 20 días al mes: 100 espacios. Ocupa 70 %: **70 sesiones**.
+- Costo por sesión: $41 000 ÷ 70 = **$586**.
+- Quiere 15 % de ganancia, paga 1,5 % de ISR en RESICO y la mitad de sus pacientes paga con tarjeta (unos 2,1 % de comisión sobre el total).
+- Precio: $586 ÷ 0,814 = **$720 por sesión**.
+Si hoy cobra $550 porque "es lo que se cobra", cada sesión le cuesta dinero, y su sueldo real queda muy por debajo de los $28 000 que necesita.
+## Ejemplo 3: fisioterapia en Querétaro, con IVA
+Un centro de fisioterapia calcula que su sesión de 50 minutos debe costar $700 para cubrir todo. Pero la fisioterapia no está exenta de IVA (lo vemos abajo), así que **el precio al público es $812**. Si publica $700 "IVA incluido", en realidad cobra $603 y pierde casi $100 por sesión.
+## ¿Las consultas pagan IVA?
+Depende de quién presta el servicio y de qué servicio es. Este punto cambia el precio final y casi ninguna guía lo menciona.
+- **Exentas**: el artículo 15, fracción XIV, de la Ley del IVA exenta los servicios profesionales de medicina que requieren título de médico, cuando los presta una persona física o una sociedad civil. El artículo 41 del Reglamento incluye a médicos, médicos veterinarios y cirujanos dentistas.
+- **Con IVA al 16 %**: si la clínica opera como sociedad anónima, o si el servicio no requiere título de médico. IDC explica que la fisioterapia prestada por licenciados en la materia causa IVA.
+- **Revisa tu caso**: en psicología, nutrición, estética y cosmetología la regla depende del servicio y del título. Pide a tu contador que te lo confirme por escrito.
+!captura cap-consulta-3.jpg|Explicación del artículo 15, fracción XIV, de la Ley del IVA: exención para servicios que requieren título de médico, prestados por persona física o sociedad civil
+Si tu servicio causa IVA y le cobras a pacientes, el precio que publicas debe incluirlo: la Ley Federal de Protección al Consumidor pide informar el monto total a pagar.
+## La comisión de la terminal va dentro del precio
+Si cobras con tarjeta, esa comisión sale de tu margen. Clip, por ejemplo, cobra 3,6 % más IVA por transacción. Y no la puedes pasar al paciente: Profeco recordó en 2025 que **está prohibido cobrar comisión por pagar con tarjeta**. Por eso está en el divisor desde el principio.
 ## Calcula el precio de tu consulta
-Seis pasos. Al final ves cuánto te cuesta cada hora, cuánto cobrarla, el precio según la duración de la cita y un informe en PDF.
+Seis pasos: tipo de consultorio, horas que vendes, gastos fijos, gasto por hora, cómo cobra quien atiende, y impuestos con ganancia. Al final ves cuánto te cuesta cada hora, cuánto cobrarla, el precio según la duración de la cita, cómo cambia con la ocupación y un informe en PDF. Todo se calcula en tu navegador y no se envía a ningún lado.
 !herramienta calculadora-de-hora-clinica|1150
+!captura cap-consulta-4.jpg|Calculadora de hora clínica: el paso de horas de atención que vendes al mes, con sillones, días y horas por día
+!captura cap-consulta-5.jpg|Pantalla de inicio de la calculadora de hora clínica: eliges el tipo de consultorio y la moneda
+## ¿Cómo poner precio a cada tipo de consulta?
+No todas las citas valen lo mismo. Algunas reglas que funcionan en los consultorios que acompaño:
+- **Primera vez o valoración**: dura más y tiene más riesgo de inasistencia. Cóbrala completa o descuéntala del tratamiento si el paciente lo inicia. Gratis atrae curiosos.
+- **Seguimiento**: más corta, pero no regalada. Calcúlala con su duración real.
+- **Plan de tratamiento**: presenta el total, no cita por cita. En ortodoncia o rehabilitación, el plan con anticipo y mensualidades ordena la agenda y el flujo.
+- **Urgencias y fuera de horario**: cuestan más porque desacomodan la agenda. Ponles un recargo claro.
+- **En línea**: no pagas sillón ni material, pero sí tu tiempo y tu software. No la cobres a la mitad por costumbre.
+- **A domicilio**: suma traslado y el tiempo que no puedes atender a nadie más.
+## Inasistencias: la fuga que se tapa antes de subir el precio
+Si vas a subir el precio para compensar huecos, primero intenta llenarlos. Es más barato y no asusta a los pacientes.
+!caso Caso práctico · Kommo|Del recordatorio a la lista de espera
+En consultorios que acompaño, antes de tocar el precio revisamos qué pasa entre que el paciente agenda y el día de la cita. Lo ordenamos en Kommo, el CRM que junta WhatsApp, Instagram y Facebook en una sola bandeja.
+- Cada cita tiene su etapa en el embudo: **agendada, confirmada, asistió, no asistió**. Nada queda en el chat personal de la asistente.
+- Un día antes sale un **recordatorio con plantilla aprobada por Meta**, con botones para confirmar o reagendar. El paciente responde en un toque.
+- Si alguien cancela, una **tarea automática** le avisa a recepción que hay un hueco y le muestra la lista de pacientes que pidieron una cita antes.
+- Los que no asistieron pasan a una etapa propia con un mensaje de reagenda, en vez de perderse.
+Cada hora que se recupera así baja el costo de todas las demás. Eso permite un precio más competitivo sin sacrificar ganancia.
+!fin
+## Errores comunes al fijar el precio de una consulta
+1. **Copiar el precio del colega.** No conoces su renta, su agenda ni si está ganando.
+1. **Dividir entre las horas que abres.** Los gastos se reparten entre las horas que vendes.
+1. **Sumar porcentajes al costo.** El honorario, los impuestos, la comisión y la ganancia se dividen.
+1. **Contar tu sueldo dos veces.** O como gasto fijo o como honorario, no las dos.
+1. **Olvidar el material.** Guantes, desechables y esterilización parecen poco hasta que los multiplicas por todas las citas del mes.
+1. **Ignorar el IVA.** Si tu servicio lo causa y publicas el precio sin él, el 16 % sale de tu ganancia.
+1. **Regalar la valoración.** Llena la agenda de citas que no se convierten.
+1. **No revisar.** La renta, los sueldos y los insumos suben cada año.
 ## Qué hacer con el resultado
-- **Si tu precio está por debajo**: súbelo por tratamiento, empezando por los que más tiempo te toman.
-- **Si el precio sale muy alto**: el problema es la agenda. Llena primero las horas vacías.
-- **Si ya estás bien**: usa el número para saber cuánto puedes invertir en traer pacientes nuevos.
+- **Si tu precio actual está por debajo del mínimo**: súbelo por tratamiento, empezando por los que más tiempo toman. A los pacientes actuales avísales con anticipación.
+- **Si el precio sale muy alto**: el problema es la agenda, no el precio. Llena primero las horas vacías.
+- **Si ya estás bien**: usa la ganancia por paciente para saber cuánto puedes invertir en traer pacientes nuevos sin perder. Esa cuenta está en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html) y, para odontología, en [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html).
+Si quieres que tu consultorio llene la agenda con pacientes que sí llegan, en [marketing médico](marketing-medico.html) te explico cómo trabajo con clínicas. Y si estás pensando en usar herramientas para la agenda y los mensajes, revisa [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html).
 > **Sin ventas no hay negocio.** En salud, vender es llenar la agenda con pacientes que sí llegan.
 ## Preguntas frecuentes
+### ¿Cuánto se cobra por una consulta médica en México?
+Según precios de mayo de 2026, una consulta con médico general en consultorio privado va de $400 a $1 200, la telemedicina de $99 a $500 y los consultorios de farmacia de $50 a $120. Pero tu precio debe salir de tus gastos y tu agenda, no del promedio.
+### ¿Cómo calculo cuánto cobrar por mi consulta?
+Divide tus gastos fijos del mes entre las horas que de verdad vendes, suma el material de cada hora y divide el total entre lo que queda después del pago al profesional, impuestos, comisión y ganancia. Después multiplícalo por la duración de cada cita.
 ### ¿Cobro por consulta o por hora?
-Por consulta, pero calculado desde la hora. Si una limpieza dura 45 minutos, su precio sale de la hora multiplicada por 0,75, más el material.
+Por consulta, pero calculado desde la hora. Si una limpieza dura 45 minutos, su precio es la hora multiplicada por 0,75, más el material o laboratorio que lleve.
+### ¿Debo cobrar la primera consulta o la valoración?
+Conviene cobrarla. Si quieres facilitar que el paciente empiece, descuéntala del tratamiento cuando lo inicie. Las valoraciones gratis suelen llenar la agenda de citas que no se convierten.
+### ¿Las consultas médicas pagan IVA?
+Los servicios que requieren título de médico, médico veterinario o cirujano dentista están exentos si los presta una persona física o una sociedad civil. Si la clínica es sociedad anónima, o el servicio no requiere ese título, como la fisioterapia, causa 16 %. Confírmalo con tu contador.
+### ¿Puedo cobrar más si el paciente paga con tarjeta?
+No. Profeco prohíbe cobrar comisión por pagar con tarjeta. La comisión debe estar incluida en tu precio.
 ### ¿Cada cuánto actualizo el precio?
-Cada seis meses o cuando suba un gasto fijo grande, como la renta o un sueldo.
-### ¿Y cuántos pacientes necesito al mes?
-Eso lo resuelve la [calculadora de pacientes para clínicas dentales](cuantos-pacientes-necesita-una-clinica-dental.html), que parte de tu meta de facturación.
+Cada seis meses o cuando suba un gasto fijo grande, como la renta o un sueldo. Enero es buen momento para revisarlo.
+### ¿Sirve para estética, fisioterapia o veterinaria?
+Sí. La calculadora cambia las palabras según el tipo de consultorio (sillón, camilla, cabina o box), pero la cuenta es la misma para cualquier negocio que vende tiempo de atención. Para servicios que no son de salud usa la [calculadora del precio de un servicio](como-calcular-el-precio-de-un-servicio.html).

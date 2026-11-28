@@ -1,42 +1,179 @@
-TITULO: Cómo publicar tu negocio en Google gratis
+TITULO: Cómo publicar tu negocio en Google gratis: guía 2026
 CATEGORIA: Estrategias · Google Ads
 FECHA: 28 de noviembre de 2026
-DESC: Paso a paso para dar de alta tu negocio en Google Maps y en el buscador con el Perfil de Empresa, gratis, y la lista para que te encuentren primero.
-RESP: Para publicar tu negocio en Google gratis entra a google.com/business, registra el nombre real, elige la categoría correcta, indica tu dirección o tu área de servicio, verifica el negocio y completa horario, fotos y servicios. Las reseñas y la actividad te suben en el mapa.
+DESC: Cómo dar de alta tu negocio en Google Maps y el buscador gratis con el Perfil de Empresa: verificación, reglas oficiales, reseñas y cómo subir en el mapa.
+RESP: Entra a google.com/business con la cuenta de tu negocio, registra el nombre real, elige la categoría principal, indica tu dirección o tu área de servicio, agrega teléfono y web y verifica (Google revisa en hasta 5 días hábiles). Es gratis. Según Google, un perfil completo hace 70 % más probable que te visiten.
 ALT: Mano sosteniendo un celular con Google Maps abierto
 ---
-Cuando alguien escribe “dentista cerca de mí” o “escuela en Celaya”, lo primero que ve no es una web. **Es el mapa de Google con tres negocios. Si no estás ahí, no existes para ese cliente.**
-Aparecer es gratis. Se hace con el **Perfil de Empresa de Google** (antes Google My Business). Aquí tienes el paso a paso.
-## Paso a paso
-1. Entra a **google.com/business** con la cuenta de Google de tu negocio.
-1. Escribe el **nombre de tu negocio**, tal como lo conoce la gente. Sin agregarle palabras clave.
-1. Elige la **categoría principal**: la que mejor describe lo que haces. Es lo que más pesa.
-1. Indica si tienes **local que recibe clientes** o si vas tú a ellos. Si vas tú, marca tu **área de servicio** y oculta la dirección.
-1. Agrega **teléfono y sitio web**.
-1. **Verifica** tu negocio. Google te dirá cómo: puede ser por video, llamada, mensaje o correo.
-1. Completa todo: horario, servicios, descripción, fotos y atributos.
-## Un ejemplo práctico
-Un despacho contable de Celaya atiende en las oficinas de sus clientes y no recibe gente en su domicilio. Lo da de alta como **negocio de área de servicio**, con Celaya, Apaseo y Villagrán como zonas, y oculta la dirección. Categoría principal: “Contador”. Sube fotos del equipo y de una capacitación, escribe cada servicio (declaraciones, nómina, contabilidad electrónica) y pide reseña a sus 15 clientes de siempre.
-## Lo que te sube en el mapa
-!cifras 1|Que tu categoría sea la correcta|2|Estar cerca de quien busca|3|Reseñas y actividad del perfil
-La cercanía no la controlas. Lo demás, sí.
-## Revisa tu perfil
-!lista Tu Perfil de Empresa de Google|Está verificado.;La categoría principal es la correcta y tiene dos o tres secundarias.;El nombre es el real, sin palabras clave agregadas.;Tiene horario completo, incluidos días festivos.;Tiene al menos 10 fotos reales: fachada, equipo, trabajo terminado.;Cada servicio está escrito con una descripción corta.;Tiene al menos 10 reseñas y todas tienen respuesta.;Publicas una novedad o una oferta cada semana.;El teléfono y la web son los mismos que en tu página y tus redes.;Las preguntas frecuentes están respondidas.
-## Cómo conseguir reseñas sin incomodar
-- **Pídela al terminar**, cuando el cliente está contento.
-- **Manda el enlace directo**: lo encuentras en tu perfil, en “Pedir reseñas”.
-- **Responde todas**, las buenas y las malas, con calma y con nombre.
-- **Nunca compres reseñas**: Google las detecta y puede suspender tu perfil.
-## Errores que te esconden
-- Poner palabras clave en el nombre (“Clínica Dental Sonrisa Dentista Celaya Barato”).
-- Tener dos perfiles del mismo negocio.
-- Cambiar el horario y no actualizarlo.
-- Dejar reseñas negativas sin respuesta.
+Cuando alguien escribe “dentista cerca de mí” o “escuela en Celaya”, lo primero que ve no es una página web. **Es el mapa de Google con tres negocios. Si no estás ahí, no existes para ese cliente.**
+Aparecer es gratis. Se hace con el **Perfil de Empresa de Google** (antes Google My Business). Y no se trata solo de “estar”: Google dice que, cuando la gente encuentra un perfil completo, es **2.7 veces más probable que considere confiable al negocio y 70 % más probable que lo visite**.
+En esta guía te explico, paso a paso y con las reglas oficiales de Google en la mano, cómo dar de alta tu negocio, cómo verificarlo sin que te rechacen, qué llenar para que te elijan, cómo conseguir reseñas sin romper políticas y qué hace que subas en el mapa. Con ejemplos de negocios del Bajío y una lista para revisar tu perfil.
+## ¿Qué es el Perfil de Empresa de Google y cuánto cuesta?
+Es la ficha de tu negocio que aparece en **Google Maps y en el buscador**: nombre, dirección o zona de servicio, horario, teléfono, fotos, reseñas, servicios y un botón para llamarte, pedirte indicaciones o ir a tu web.
+**Cuesta cero pesos.** No hay plan premium que te suba de lugar. Google lo dice directo en su ayuda: **no hay forma de solicitar ni pagar por un mejor posicionamiento local.** Lo que sí existe es Google Ads, que pone anuncios arriba del mapa; eso es otra cosa y te lo explico en [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).
+!cifras 2.7x|más probable que te consideren confiable con un perfil completo|70 %|más probable que te visiten|42 %|más solicitudes de cómo llegar para negocios con fotos|$0|cuesta crear y mantener tu perfil
+Las tres primeras cifras son datos internos de Google, publicados en su ayuda y en su guía oficial de buenas prácticas 2026.
+!captura cap-perfil-google-1.jpg|Ayuda de Google “Completa tu Perfil de Empresa”: los clientes son 2.7 veces más propensos a considerar confiable un negocio con perfil completo y 70 % más propensos a visitarlo.
+## ¿Mi negocio puede tener Perfil de Empresa?
+Casi cualquier negocio que **atiende a clientes en persona** puede tenerlo. Hay dos tipos:
+- **Negocio con local:** recibes clientes en una dirección con horario. Una clínica, un restaurante, una escuela, una tienda, un hotel.
+- **Negocio de área de servicio:** vas tú al cliente. Un despacho contable que trabaja en las oficinas de sus clientes, un fotógrafo de bodas, una agencia de viajes que vende a domicilio. Ocultas tu dirección y marcas las zonas que atiendes.
+- **Híbrido:** tienes local con atención y además vas a domicilio. Muestras la dirección y también el área.
+Lo que Google **no acepta**, según sus lineamientos:
+- **Oficinas virtuales** o direcciones rentadas donde no trabajas.
+- **Apartados postales** o buzones remotos.
+- **Coworkings** sin letrero visible, sin atención presencial en horario y sin personal ahí.
+- Negocios **solo en línea** sin atención en persona. Si vendes solo por internet, te conviene más una [tienda online](cuanto-cuesta-una-tienda-online.html) y Google Ads.
+## Cómo publicar tu negocio en Google paso a paso
+1. Entra a **google.com/business** con la cuenta de Google del negocio (no con tu correo personal si puedes evitarlo). Toca **Administrar ahora**.
+1. Escribe el **nombre de tu negocio**. Si Google te sugiere uno que ya existe, puede ser que alguien lo dio de alta antes; más abajo te digo qué hacer.
+1. Elige la **categoría principal**. Escribe y elige de la lista la que mejor completa la frase “mi negocio **es** un…”.
+1. Indica si tienes **un local donde recibes clientes**. Si dices que sí, escribe la dirección y ajusta el pin en el mapa.
+1. Si vas a domicilio, agrega tu **área de servicio**: ciudades, municipios o códigos postales.
+1. Agrega **teléfono y sitio web**. Si no tienes web, puedes continuar sin ella.
+1. **Verifica** tu negocio con el método que Google te ofrezca.
+1. Completa todo lo demás: horario, servicios, descripción, fotos, atributos y enlaces a redes.
+!captura cap-perfil-google-2.jpg|Página oficial del Perfil de Empresa de Google, donde se empieza el alta del negocio con el botón Administrar ahora.
+Toma 15 minutos dar de alta. Completarlo bien, una tarde. Esa tarde es la mejor inversión gratis que vas a hacer este año en tu negocio.
+## Las reglas de Google que más rechazan perfiles
+Aquí se cae la mayoría. No por mala fe, sino porque nadie las lee. Estas son las del documento oficial “Lineamientos para representar tu negocio en Google”:
+### El nombre
+Va el **nombre real**, el que está en tu letrero, tu web y tus facturas. **Sin palabras clave, sin ciudad, sin eslogan, sin teléfono, sin horario.** Y no en mayúsculas completas.
+!tabla Mal|Bien||CLÍNICA DENTAL SONRISA|Clínica Dental Sonrisa||Clínica Dental Sonrisa Dentista Celaya Barato|Clínica Dental Sonrisa||Despacho Pérez Contadores 24/7 Tel. 461…|Despacho Pérez Contadores||Hotel Casa Real · El mejor de San Miguel|Hotel Casa Real
+Meter palabras clave en el nombre puede funcionar unas semanas. Después, cualquier competidor lo reporta y Google te suspende. No vale la pena.
+!captura cap-perfil-google-3.jpg|Lineamientos oficiales de Google: el nombre debe ser el del mundo real, sin eslóganes, códigos, horarios, teléfonos ni ubicación.
+### La categoría
+Usa **las menos posibles y las más específicas**. Google pide elegir la que completa “este negocio **es** un…”, no la que describe un servicio que das. Puedes tener **hasta 10: una principal y nueve secundarias**, según la guía oficial 2026, pero eso no significa que debas usarlas todas.
+Ejemplo: un hotel boutique en San Miguel de Allende con alberca es “Hotel”, no “Alberca”. Un consultorio de ortodoncia es “Ortodoncista”, y puede tener “Dentista” como secundaria.
+La categoría principal es lo que más pesa para que salgas cuando alguien busca lo que haces. Piénsala bien.
+### El área de servicio
+- Debe estar a **no más de unas 2 horas de manejo** de donde está tu base.
+- Puedes poner **hasta 20 áreas**.
+- Si no recibes clientes en tu dirección, **ocúltala**. Si tu negocio es desde casa, es lo correcto.
+### El teléfono y la web
+- Un teléfono que conteste **ese** negocio. Mejor un número local que un 800 central.
+- La web debe ser la de tu negocio. Google no acepta enlaces que redirigen a otro lado.
+## ¿Cómo verificar mi negocio en Google?
+Sin verificar, tu perfil no aparece completo y no puedes editarlo ni contestar reseñas. Google elige qué métodos te ofrece según tu tipo de negocio, tu zona y tu horario. **Tú no lo eliges**, pero sí puedes prepararte.
+!tabla Método|Cómo funciona|Qué cuidar||Video grabado|Grabas un video en vivo desde el celular, dentro de tu perfil|Mínimo 30 segundos, sin cortes ni edición||Teléfono o SMS|Te llega un código por llamada o mensaje|Los conmutadores automáticos no reciben el código||Correo|Te llega un correo con los pasos|Usa el correo que aparece en la pantalla||Videollamada en vivo|Hablas con alguien de Google y le muestras tu negocio|Solo en horario de tu negocio, estando ahí||Postal|Te llega un código de 5 dígitos por correo|Suele llegar en 14 días; vence a los 30
+Después de enviar, **Google revisa en hasta 5 días hábiles**. Algunos perfiles se verifican al instante si ya verificaste tu web en Google Search Console.
+### El video de verificación: qué tiene que verse
+Google recomienda el video si te lo ofrece. Es el método que más falla por no saber qué grabar. Según la ayuda oficial, el video tiene que mostrar tres cosas, en una sola toma:
+1. **Dónde estás:** letreros de la calle, el número del edificio o negocios vecinos, para que coincida con Google Maps.
+1. **Que el negocio existe:** la fachada o el letrero con el nombre igual al de tu perfil, fijo, no un papel pegado.
+1. **Que tú lo manejas:** algo a lo que solo entra el personal: la caja, la cocina, la bodega, el consultorio, la terminal de cobro.
+Si eres negocio de área de servicio, muestra la calle o un punto conocido de tu colonia, tus herramientas o equipo de trabajo y algo que demuestre que es tuyo: abrir tu camioneta rotulada, un permiso o un recibo a nombre del negocio.
+!captura cap-perfil-google-4.jpg|Ayuda de Google sobre la verificación por video: qué debe mostrar el video según si tienes local o atiendes a domicilio.
+Lo que **no** debe salir: números de cuentas bancarias, RFC, identificaciones o caras de otras personas. Planea la toma antes, porque no puedes subir un video grabado de antes.
+Si el video no pasa, Google te dice por qué en “Revisar problemas”. Graba uno nuevo con todo lo del primero más lo que faltó.
+### Un error que te hace verificar de nuevo
+Cambiar el nombre, la dirección o la categoría justo después de verificar. Google puede pedirte verificar otra vez. Y si esperas la postal, **no edites esos datos ni pidas otro código**: el que viene en camino deja de servir.
+## ¿Qué pasa si mi negocio ya aparece en Google y no lo di de alta yo?
+Pasa mucho: un cliente lo agregó, un exempleado lo creó o una agencia lo dio de alta con su cuenta. Busca tu negocio en google.com/business y, si ya existe:
+- Si **nadie lo ha reclamado**, te deja reclamarlo y verificarlo.
+- Si **otra persona lo administra**, te deja **solicitar acceso**. El dueño actual recibe la solicitud. Si no responde, Google te da opciones para demostrar que el negocio es tuyo.
+Y una vez que lo recuperes, **agrega a dos administradores**: tú y alguien de confianza. La guía de Google lo recomienda para no perder el acceso si alguien deja el equipo.
+## Qué llenar para que te elijan
+Estar en el mapa te pone en la lista. Lo que llenas decide si te eligen a ti o al de al lado.
+### Horario, incluidos días festivos
+Según la guía oficial 2026 de Google, **96 % de los clientes es más probable que visite un negocio que muestra su horario**. Actualiza el horario especial en Semana Santa, el 16 de septiembre, el 2 de noviembre y diciembre. Nada molesta más que llegar y encontrar cerrado.
+Un detalle: en algunos giros, como hoteles o salones de eventos, los lineamientos de Google piden no poner un horario general. Si es tu caso, revísalo antes de llenarlo.
+### Descripción
+Tienes **hasta 750 caracteres**. Escríbela como le hablarías a un cliente: qué haces, para quién, dónde y qué te hace distinto. Sin listas de palabras clave, sin enlaces, sin mayúsculas.
+Ejemplo para una escuela en Celaya: “Primaria bilingüe con grupos de máximo 20 alumnos, inglés diario con maestras certificadas y club de tareas por la tarde. Atendemos familias de Celaya, Apaseo y Villagrán desde 2009. Agenda una visita guiada y conoce las instalaciones.”
+### Servicios y precios
+Agrega cada servicio con una descripción corta y, si puedes, con precio o “desde”. Google tiene un editor de servicios con precios. Un despacho contable que escribe “Declaración anual de personas físicas” tiene más oportunidad de salir en esa búsqueda que uno que solo dice “Contabilidad”.
+### Fotos y videos
+Google reporta que los negocios con fotos reciben **42 % más solicitudes de cómo llegar y 35 % más clics a su web**. Sube fotos reales, con buena luz:
+- **Fachada** de día y de noche, para que te reconozcan al llegar.
+- **Interior:** recepción, consultorio, salón, habitaciones.
+- **Equipo:** caras reales generan confianza.
+- **Trabajo terminado:** un platillo, una sonrisa terminada, una boda, una casa amueblada.
+- **Video corto** de 30 segundos recorriendo el lugar.
+!captura cap-perfil-google-5.jpg|Guía oficial de buenas prácticas del Perfil de Empresa 2026: los negocios con fotos reciben 42 % más solicitudes de indicaciones y 35 % más clics a su sitio web.
+### Atributos
+Estacionamiento, acceso para silla de ruedas, wifi, pago con tarjeta, se habla inglés, citas en línea. Marca solo lo que es verdad: aparecen en Maps y la gente filtra por ellos.
+### Chat y redes sociales
+Puedes agregar un enlace de chat por **WhatsApp o mensaje de texto** y tus redes. Si lo activas, alguien tiene que contestar. Un perfil con WhatsApp que nadie responde es peor que uno sin WhatsApp.
+### Publicaciones
+La guía de Google recomienda **publicar al menos una vez por semana**, combinando novedades, ofertas y eventos. Sirven para que tu perfil se vea vivo y para mostrar promociones de temporada: inscripciones, menú de cuaresma, paquetes de verano.
+### Preguntas de los clientes
+Google retiró en Maps la sección pública de preguntas y respuestas y la está cambiando por un botón **“Preguntar”** con IA, que responde con la información de tu perfil y tus reseñas. Traducido: **lo que no esté escrito en tu perfil, la IA no lo puede contestar.** Otra razón para llenar servicios, horario, atributos y descripción.
+## ¿Cómo subir en Google Maps?
+Google publica cómo decide el orden. Son tres factores:
+!cifras 1|Relevancia: qué tanto tu perfil coincide con lo que buscan|2|Distancia: qué tan cerca estás de quien busca|3|Prominencia: qué tan conocido eres, con reseñas, calificación y enlaces|0|formas de pagar para subir en el mapa
+!captura cap-perfil-google-6.jpg|Ayuda de Google “Cómo mejorar tu posicionamiento local”: los resultados se basan en relevancia, distancia y prominencia, y no se puede pagar por un mejor lugar.
+- **La distancia no la controlas.** Si alguien busca desde el otro lado de Querétaro, va a ver primero lo que tiene cerca.
+- **La relevancia sí:** categoría correcta, servicios escritos con las palabras que usa tu cliente, descripción clara.
+- **La prominencia, también:** más reseñas, buena calificación, respuestas a cada reseña, menciones en otros sitios y una [web](paginas-web.html) que diga lo mismo que tu perfil.
+Si además quieres que tu web salga en los resultados orgánicos, eso es SEO, y lo explico en [posicionamiento SEO](posicionamiento-seo.html).
+## Cómo conseguir reseñas en Google sin romper las reglas
+Las reseñas son la parte de la prominencia que más puedes mover. Según el índice de comportamiento del consumidor 2025 de Soci, que Google cita en su guía, **91 % de los consumidores usa reseñas para evaluar negocios locales y 65 % es más probable que elija uno que responde las reseñas.**
+### Pídelas así
+- **Al terminar**, cuando el cliente está contento: al entregar el trabajo, al salir de la consulta, al pagar la cuenta.
+- **Con el enlace directo o un código QR.** Lo generas desde tu perfil en la computadora, en “Leer reseñas” y luego en obtener más reseñas. Puedes mandarlo por correo o WhatsApp, o imprimir el QR en la recepción o en el ticket.
+- **A todos.** No solo a los que sabes que te van a poner cinco estrellas.
+- **Con una frase simple:** “Nos ayudaría mucho que nos dejes tu opinión en Google. Te comparto el enlace.”
+!captura cap-perfil-google-7.jpg|Ayuda de Google para crear un enlace o código QR que lleva directo a dejar una reseña de tu negocio.
+### Lo que está prohibido
+Google es muy claro: **ofrecer descuentos, regalos o servicios gratis a cambio de reseñas se considera interacción falsa y está estrictamente prohibido.** También lo está pedirle a empleados o familiares que publiquen, comprar reseñas o poner una tablet en el mostrador para que la dejen ahí.
+Si Google detecta interacción falsa, además de borrar las reseñas puede **bloquear tu perfil para recibir reseñas nuevas por un tiempo, ocultar las que ya tienes y mostrar un aviso público** de que se eliminaron reseñas falsas. Ese aviso le quita la confianza a cualquiera.
+### Responde todas
+- **Las buenas:** agradece con nombre y menciona el servicio. “Gracias, Laura. Qué gusto que te haya gustado el menú de degustación.”
+- **Las malas:** con calma, sin pelear, reconociendo lo que pasó y ofreciendo resolver por otro medio. Quien lee tu respuesta no es solo quien se quejó: son los próximos cien clientes.
+- **Las falsas:** repórtalas desde tu perfil. No las contestes con agresión.
+!caso Caso práctico · Kommo|Que pedir la reseña no dependa de la memoria de nadie
+En los embudos de Kommo que implemento para clínicas y negocios de servicios, **pedir la reseña es una etapa del proceso**, no un favor que alguien recuerda.
+Cuando el paciente o cliente pasa a la etapa “atendido”, el sistema crea una **tarea automática** para el responsable y deja lista una **plantilla aprobada por Meta** para WhatsApp, con el enlace directo a la reseña de Google.
+Se manda a todos los que llegaron a esa etapa, sin elegir, sin ofrecer nada a cambio y en el momento en que la experiencia está fresca. Así se cumple la política de Google y la constancia deja de depender del humor del día.
+!fin
+## Ejemplos por rubro en el Bajío
+Estos son ejemplos hipotéticos para que veas cómo cambia la configuración según el negocio:
+!tabla Negocio|Tipo de perfil|Categoría principal|Lo que más le suma||Despacho contable en Celaya que va a las oficinas de sus clientes|Área de servicio, dirección oculta|Contador|Servicios escritos uno por uno: declaraciones, nómina, contabilidad electrónica||Clínica dental en León|Local|Dentista (y Ortodoncista de secundaria)|Fotos del consultorio y del equipo; respuesta a cada reseña||Restaurante en Querétaro|Local|Restaurante mexicano (lo más específico)|Menú con precios, fotos de platillos, horario especial en festivos||Hotel boutique en San Miguel de Allende|Local|Hotel|Fotos de habitaciones, atributos (alberca, estacionamiento), reseñas en inglés y español||Inmobiliaria en Aguascalientes|Local|Agencia inmobiliaria|Publicaciones semanales con propiedades nuevas y fotos del equipo||Fotógrafo de bodas en Irapuato|Área de servicio (hasta 2 h de manejo)|Fotógrafo de bodas|Fotos de bodas reales, zonas: Irapuato, Guanajuato, León, Celaya
+Fíjate que en todos lo que suma no es un truco. Es información completa y real.
+## Errores que te esconden en Google
+- **Poner palabras clave en el nombre.** Es una de las causas más comunes de suspensión.
+- **Tener dos perfiles del mismo negocio.** Si los tienes, pide que se combinen o elimina el duplicado.
+- **Usar una oficina virtual** o la dirección de tu contador.
+- **Cambiar de categoría cada mes** para “probar”. Pierdes relevancia y puedes reactivar la verificación.
+- **Dejar el horario viejo** después de cambiarlo.
+- **No responder reseñas negativas.** El silencio se lee como culpa.
+- **Pedir reseñas a cambio de un descuento.** Te pueden bloquear las reseñas.
+- **Que el teléfono y la dirección sean distintos** en tu perfil, tu web y tus redes. Google y la gente se confunden.
+- **Que solo una persona tenga acceso** y luego se vaya de la empresa.
 > **Sin ventas no hay negocio.** Y en tu ciudad, muchas ventas empiezan en el mapa.
+## ¿Cómo saber si tu perfil está trayendo clientes?
+Tu Perfil de Empresa tiene una sección de **Rendimiento** con lo que importa:
+- **Llamadas** desde el perfil.
+- **Solicitudes de cómo llegar.**
+- **Clics a tu sitio web.**
+- **Búsquedas** con las que te encontraron.
+Revísalo una vez al mes y anótalo. Si las llamadas suben después de agregar fotos o de responder reseñas, ya sabes qué te funciona. Y pregúntale a cada cliente nuevo “¿cómo nos encontraste?”. Si dice “en Google Maps”, anótalo también.
+!captura cap-perfil-google-8.jpg|Panel de Rendimiento del Perfil de Empresa: llamadas, solicitudes de indicaciones, clics al sitio web y búsquedas del mes.
+## Tu plan de 30 días en Google
+- **Semana 1:** da de alta o reclama tu perfil, verifica y corrige el nombre y la categoría.
+- **Semana 2:** completa horario, descripción, servicios con precios, atributos y sube 15 fotos reales.
+- **Semana 3:** genera tu enlace de reseñas y pídelo a tus últimos 20 clientes. Responde todas las que lleguen.
+- **Semana 4:** haz tu primera publicación, revisa el panel de Rendimiento y anota tus números de partida.
+Si quieres complementar con otros caminos gratis, te los explico en [cómo conseguir clientes sin pagar anuncios](como-conseguir-clientes-sin-pagar-anuncios.html).
+## Revisa tu perfil
+!lista Tu Perfil de Empresa de Google|Está verificado y tiene al menos dos administradores.;El nombre es el real, sin palabras clave, ciudad ni eslogan.;La categoría principal es la más específica y las secundarias son pocas.;Si voy a domicilio, la dirección está oculta y el área no pasa de 2 horas de manejo.;El horario está completo, con horario especial en días festivos.;La descripción explica qué hago, para quién y dónde, en menos de 750 caracteres.;Cada servicio está escrito con descripción corta y precio o “desde”.;Tengo al menos 10 fotos reales: fachada, interior, equipo y trabajo terminado.;Marqué los atributos que son verdad.;El teléfono y la web son los mismos que en mi página y mis redes.;Si activé WhatsApp, alguien contesta en minutos.;Tengo mi enlace o QR de reseñas y lo pido a todos los clientes.;Respondo todas las reseñas, buenas y malas.;Publico una novedad u oferta cada semana.;Reviso el panel de Rendimiento cada mes.
 ## Preguntas frecuentes
 ### ¿Cuánto cuesta aparecer en Google Maps?
-Nada. El Perfil de Empresa es gratis. Si quieres salir arriba en los resultados pagados, eso es [Google Ads](cuanto-cuesta-google-ads.html).
+Nada. El Perfil de Empresa es gratis y Google no vende mejores lugares en el mapa. Si quieres salir arriba con anuncios pagados, eso es [Google Ads](cuanto-cuesta-google-ads.html).
 ### ¿Puedo aparecer si trabajo desde casa?
-Sí. Lo das de alta como negocio de área de servicio y ocultas tu dirección.
-### ¿Cuánto tarda en aparecer?
-Después de verificar, suele aparecer en pocos días. Subir en el mapa depende de las reseñas y de la actividad.
+Sí. Lo das de alta como negocio de área de servicio, ocultas tu dirección y marcas las zonas que atiendes, a no más de unas 2 horas de manejo.
+### ¿Cuánto tarda en verificarse mi negocio?
+Google revisa en hasta 5 días hábiles después de que completas el método. Si te toca postal, el código suele llegar en unos 14 días y vence a los 30.
+### ¿Por qué no aparece mi negocio en Google?
+Las causas más comunes: no está verificado, la categoría no corresponde a lo que buscan, el perfil está incompleto, hay un duplicado o fue suspendido por romper los lineamientos (casi siempre por el nombre o la dirección).
+### ¿Puedo poner palabras clave en el nombre para salir más?
+No. Google lo prohíbe y es motivo de suspensión. Pon las palabras clave en tus servicios, tu descripción y tus publicaciones.
+### ¿Cómo quito una reseña falsa?
+Repórtala desde tu perfil. Google la revisa contra sus políticas. Mientras, respóndela con calma: tu respuesta la leen los próximos clientes.
+### ¿Puedo regalar algo a cambio de una reseña?
+No. Google lo considera interacción falsa. Puede borrar las reseñas, bloquear reseñas nuevas por un tiempo y poner un aviso público en tu perfil.
+### ¿Puedo tener un perfil por cada sucursal?
+Sí, uno por cada ubicación con atención al público y su propia dirección. Cada uno se verifica por separado.
+### ¿El Perfil de Empresa sustituye a una página web?
+No. Te ayuda a que te encuentren en tu ciudad, pero una web te deja explicar tus servicios a fondo, medir y anunciarte mejor. Lo ideal es tener los dos y que digan lo mismo.

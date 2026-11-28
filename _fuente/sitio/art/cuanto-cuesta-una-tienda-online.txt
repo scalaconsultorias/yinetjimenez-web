@@ -1,40 +1,176 @@
-TITULO: Cuánto cuesta una tienda online de verdad
+TITULO: Cuánto cuesta una tienda online en México: costos reales
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Todos los costos de una tienda online, los que se ven y los que no, y cuántos pedidos necesitas al mes para no perder dinero. Con calculadora.
-RESP: Una tienda online cuesta la plataforma, el dominio y las apps cada mes, más la comisión de cobro de cada venta, los envíos que absorbes y, sobre todo, la publicidad. Para no perder, divide tus gastos fijos del mes entre lo que te deja cada pedido.
+DESC: Cuánto cuesta una tienda online en México: Shopify, Tiendanube y Mercado Pago con precios reales, costos ocultos y cuántos pedidos necesitas para no perder.
+RESP: Una tienda online en México cuesta de 0 a 999 pesos al mes en Tiendanube o de 299 a 6 299 en Shopify, más 3 a 4 % de comisión por cada cobro, envíos, apps y publicidad. Para no perder, divide tus gastos fijos del mes entre lo que te deja cada pedido. Ejemplo: 10 100 ÷ 484 = 21 pedidos.
 ALT: Mujer empacando pedidos de su tienda online en cajas de cartón
 ---
-Abrir una tienda online es barato. **Mantenerla vendiendo es lo que cuesta.** Y la mayoría de las tiendas cierran porque nadie hizo esta cuenta antes de empezar.
-Aquí tienes todos los costos de un e-commerce, los que se ven y los que no, y una calculadora para saber cuántos pedidos necesitas al mes.
-## Los costos que se ven
-- **La plataforma**: Shopify, Tiendanube, WooCommerce u otra. Casi todas cobran una mensualidad.
-- **El dominio**: tu tienda.com.
-- **Las apps**: reseñas, correos, facturación, envíos.
-- **El diseño**: plantilla o a medida.
-## Los costos que no se ven
-- **La comisión de cobro**: cada venta con tarjeta paga un porcentaje a la pasarela de pago.
-- **Los envíos** que absorbes para competir.
+Abrir una tienda online es barato. **Mantenerla vendiendo es lo que cuesta.** Y muchas tiendas cierran porque nadie hizo esta cuenta antes de empezar.
+La plataforma es la parte más fácil de presupuestar: tiene un precio publicado. Lo difícil es lo demás. La comisión que se queda cada cobro, el envío que absorbes para competir, la devolución, la foto de cada producto y, sobre todo, la publicidad que necesitas para que alguien llegue.
+En esta guía tienes todos los costos de una tienda online en México con precios oficiales revisados hoy, la comparación de Shopify, Tiendanube y Mercado Pago con un pedido real, los costos que no se ven y una calculadora para saber **cuántos pedidos necesitas al mes para no perder dinero**.
+## ¿Vale la pena vender en línea en México?
+Los números del mercado dicen que sí, pero con condiciones. Según el Estudio de Venta Online 2026 de la AMVO (Asociación Mexicana de Venta Online), el comercio electrónico minorista en México llegó en 2025 a **941 mil millones de pesos**, creció **19.2 %** y ya representa el **17.7 % de las ventas minoristas**. Hay **77.2 millones de compradores digitales**.
+!cifras 941 mil M|pesos vendidos en línea en 2025 (AMVO)|19.2 %|crecimiento del e-commerce minorista|77.2 M|compradores digitales en México|70.22 %|de los carritos se abandonan (Baymard)
+La otra cara: el mismo estudio señala que **el costo de envío alto es la principal razón para abandonar un carrito**. Y el Baymard Institute, que promedia 50 estudios, calcula que **70.22 % de los carritos se abandonan** antes de pagar. Hay demanda. Pero se pierde en los detalles.
+!captura cap-tienda-1.jpg|La nota sobre el Estudio de Venta Online 2026 de la AMVO: 941 mil millones de pesos, 19.2 % de crecimiento y 77.2 millones de compradores digitales.
+## Los costos de una tienda online, uno por uno
+Divido los costos en tres grupos: los fijos que se ven, los variables que se van con cada pedido y los que casi nadie presupuesta.
+### Costos fijos que se ven
+- **La plataforma:** Shopify, Tiendanube, WooCommerce u otra. Casi todas cobran una mensualidad.
+- **El dominio:** tutienda.com o tutienda.mx, cada año.
+- **Las apps:** reseñas, correos, facturación, envíos, chat.
+- **El diseño:** plantilla gratis, plantilla de pago o a medida.
+### Costos variables, en cada pedido
+- **La comisión de cobro:** cada venta con tarjeta paga un porcentaje y una cuota fija a la pasarela de pago.
+- **El cargo de la plataforma** si cobras con una pasarela externa.
+- **El costo del producto** y su empaque.
+- **El envío** que absorbes, total o parcial.
+### Costos que no se ven
+- **La publicidad.** Sin ella, casi nadie llega. Es casi siempre el gasto más grande.
 - **Las devoluciones.**
-- **La publicidad**: sin ella, nadie llega. Es casi siempre el gasto más grande.
 - **Las fotos y los textos** de cada producto.
 - **El tiempo** de quien contesta, empaca y envía.
-## Un ejemplo con números
-Una tienda de regalos con pedido promedio de 900 pesos:
+- **Las promociones:** el descuento del Buen Fin también es un costo.
+## Plataformas: precios oficiales 2026
+### Shopify México
+Precios publicados en su página de México, en pesos, con pago anual. Si pagas mes a mes, cada plan sale más caro.
+!tabla Plan|Precio al mes (pago anual)|Pago mensual|Tarjeta en línea con Shopify Payments|Cargo si usas otra pasarela||Basic|299 MXN|399 MXN|3.5 % + 3 MXN|2 %||Grow|829 MXN|949 MXN|3.4 % + 3 MXN|1 %||Advanced|6 299 MXN|6 999 MXN|3.3 % + 3 MXN|0.6 %||Plus|desde 2 300 USD|—|3.1 % + 3 MXN|0.2 %
+!captura cap-tienda-2.jpg|La página oficial de planes de Shopify México con los precios en pesos y las tarifas de tarjeta en línea de cada plan.
+### Tiendanube México
+Precios publicados en su página de planes. Si cobras con Pago Nube, su pasarela, no pagas costo por transacción externa; si cobras con otra pasarela, sí.
+!tabla Plan|Precio al mes|Comisión con Pago Nube|Costo si usas otra pasarela||Gratis|0 MXN|desde 3.99 % + 3 MXN + IVA|No disponible (solo Pago Nube)||Básico|149 MXN|desde 3.49 % + 3 MXN + IVA|2 %||Tiendanube|374 MXN|desde 3.39 % + 3 MXN + IVA|1 %||Avanzado|999 MXN|desde 3.29 % + 3 MXN + IVA|0.7 %||Evolución|A consultar|Negociable|Negociable
+!captura cap-tienda-3.jpg|La página de planes y precios de Tiendanube México: del plan Gratis al Avanzado, con la comisión de Pago Nube y el costo por transacción externa.
+### Mercado Pago como pasarela
+Si cobras con el Checkout de Mercado Pago, la comisión depende de **cuándo quieres tu dinero**. Según su página oficial: 3.49 % + IVA si lo quieres al instante, 3.19 % a 14 días, 2.95 % a 30 días, 3.79 % en efectivo y 3.49 % por SPEI. A eso se suman **4 pesos por venta**.
+!captura cap-tienda-4.jpg|Las comisiones del Checkout de Mercado Pago en México según el plazo en que recibes el dinero: al instante, a 14 y a 30 días.
+### WooCommerce
+WooCommerce es gratis como software, pero necesitas hosting, dominio, certificado, pasarela de pago y, casi siempre, plugins de pago y alguien que lo mantenga. Es más flexible y también más trabajo. Para entender esos costos, revisa [cuánto cuesta una página web](cuanto-cuesta-una-pagina-web.html).
+## El mismo pedido en tres plataformas
+Supongamos un pedido de **900 pesos** pagado con tarjeta. Hagamos la cuenta solo de lo que se queda la plataforma y la pasarela. Calculo el IVA sobre la comisión cuando la fuente lo indica.
+!tabla Opción|Cálculo|Te cobran por el pedido||Shopify Basic con Shopify Payments|900 × 3.5 % + 3|34.50 MXN||Tiendanube Básico con Pago Nube|(900 × 3.49 % + 3) + IVA|unos 39.90 MXN||Tiendanube Básico con Mercado Pago al instante|(900 × 3.49 % + 4) + IVA, más 2 % de Tiendanube|unos 59 MXN||Shopify Basic con Mercado Pago al instante|(900 × 3.49 % + 4) + IVA, más 2 % de Shopify|unos 59 MXN
+Son ejemplos con las tasas “desde” de cada página; tu tasa real puede variar. La lección: **la pasarela propia de cada plataforma suele salir más barata que una externa, porque te ahorras el cargo por transacción.** Pero compara también tiempos de depósito, meses sin intereses y qué prefieren tus clientes.
+Un dato para elegir pasarela: según la AMVO, la **tarjeta de débito es el medio más usado en línea (69 %)** y el crédito sigue creciendo (54 %). Asegúrate de aceptar ambas.
+## ¿Cuánto cuesta abrir una tienda online? Tres presupuestos
+Escenarios **hipotéticos** con los precios de arriba, para que veas el orden de magnitud del primer mes.
+### Arranque mínimo
+Una diseñadora de bolsas en León que vende pocos modelos.
+- Tiendanube Gratis: 0 pesos al mes, cobrando con Pago Nube.
+- Dominio: unos cientos de pesos al año.
+- Fotos con su celular y luz natural.
+- Publicidad: lo que decida invertir.
+**Costo fijo mensual: casi cero.** Pero cada venta paga la comisión más alta y la publicidad sigue siendo necesaria.
+### Tienda pequeña en serio
+Una tienda de regalos en Querétaro con 60 productos.
+- Shopify Basic anual: 299 pesos.
+- Apps de reseñas y correos: supongamos 500 pesos.
+- Dominio y correo: supongamos 300 pesos al mes prorrateados.
+- Publicidad: 6 000 pesos.
+- Otros fijos (parte del sueldo de quien empaca, empaques): 3 000 pesos.
+**Costo fijo mensual: alrededor de 10 100 pesos.** Es el ejemplo que vamos a usar en la calculadora.
+### Marca en crecimiento
+Una marca de ropa con varios cientos de pedidos al mes.
+- Shopify Grow o Tiendanube Avanzado: 829 o 999 pesos.
+- Apps, correo y herramientas de inventario: varios miles de pesos.
+- Publicidad: la parte más grande del presupuesto.
+- Personal de atención y logística.
+Aquí la plataforma pesa poco. Lo que define si ganas es el margen por pedido y el costo de conseguir cada cliente.
+## ¿Cuántos pedidos necesitas para no perder?
+Esta es la cuenta que casi nadie hace antes de abrir. Se llama **punto de equilibrio**:
+**Pedidos para no perder = Gastos fijos del mes ÷ Lo que te deja cada pedido**
+Y lo que te deja cada pedido es: precio − costo del producto − comisión de cobro − envío que pagas tú.
+### Un ejemplo con números
+La tienda de regalos con pedido promedio de 900 pesos:
 !tabla Concepto|Al mes||Plataforma, apps y dominio|$1 100||Publicidad|$6 000||Otros fijos|$3 000||Te queda por pedido (900 − 380 de producto − 4 % de comisión)|$484||Pedidos para no perder|21
+- Gastos fijos: 1 100 + 6 000 + 3 000 = **10 100 pesos**.
+- Te queda por pedido: 900 − 380 − 36 = **484 pesos**.
+- Punto de equilibrio: 10 100 ÷ 484 = **20.9, o sea 21 pedidos al mes**.
 **21 pedidos al mes es menos de uno al día.** Ese es su piso. Todo lo que venda arriba es ganancia.
+### El mismo ejemplo si absorbe el envío
+Supongamos que, para competir, la tienda paga 120 pesos de envío en cada pedido.
+- Te queda por pedido: 900 − 380 − 36 − 120 = **364 pesos**.
+- Punto de equilibrio: 10 100 ÷ 364 = **27.7, o sea 28 pedidos**.
+Ofrecer envío gratis le cuesta **7 pedidos más al mes** para quedar igual. Por eso el envío gratis se pone **a partir de un monto**, no en todo.
 ## Haz tu cuenta
+Pon tus montos en pesos. Los que vienen cargados son un ejemplo, no precios de ninguna plataforma.
 !widget tienda-costos
+!captura cap-tienda-5.jpg|La calculadora de tienda online de este artículo con el ejemplo de la tienda de regalos: gastos fijos de 10 100 pesos y 21 pedidos al mes para no perder.
+Si quieres afinar cuánto puedes invertir en anuncios según tu margen, sigue con [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html) y [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+## Los costos ocultos que más duelen
+### Envíos
+Es el costo que más mueve el carrito. La AMVO lo pone como el principal motivo de abandono. Decide desde el inicio quién lo paga, a partir de qué monto es gratis y cuánto pesa en tu margen. Cotiza con dos o tres paqueterías y mide cuánto te cuesta en promedio por pedido.
+### Devoluciones
+En México, la Ley Federal de Protección al Consumidor, en su artículo 56, da al cliente **5 días hábiles para revocar** una compra hecha fuera del establecimiento, contados desde la entrega del producto o la firma del contrato, lo que ocurra al final. Publica tu política de cambios y devoluciones con claridad y presupuesta un porcentaje de devoluciones, sobre todo si vendes ropa o calzado.
+### Abandono de carrito
+Según Baymard, entre quienes abandonan un carrito por algo distinto a “solo estaba viendo”, el **40 % lo hace por costos extra** como envío, impuestos o cargos, el **18 %** porque le pedían crear una cuenta, el **17 %** porque el pago era largo o complicado y el **19 %** porque no confiaba en dejar su tarjeta. Cada uno de esos motivos se arregla en la tienda, no con más anuncios.
+!captura cap-tienda-6.jpg|La investigación de Baymard Institute sobre abandono de carrito: 70.22 % de tasa promedio y las razones más comunes en el proceso de pago.
+### Publicidad
+Una tienda nueva no tiene tráfico. Lo compras con anuncios, lo construyes con [SEO](posicionamiento-seo.html) y contenido, o lo pides prestado a redes e influencers. Si trabajas con creadoras de contenido, revisa antes el [contrato con influencers](contrato-con-influencers.html).
+### Fotos y textos
+Cada producto necesita fotos que se entiendan en el celular y una descripción que resuelva dudas: medidas, material, cuidados, tiempos de entrega. Es trabajo que se paga con dinero o con tiempo.
+### Tu tiempo
+Contestar mensajes, empacar, ir a la paquetería, resolver un pedido que no llegó. Si no lo cuentas, el negocio parece más rentable de lo que es.
+!tabla Costo oculto|Cómo se nota|Cómo controlarlo||Envíos|Carritos abandonados al ver el total|Envío gratis desde un monto; mostrar el costo antes del pago||Devoluciones|Margen que se evapora en ropa y calzado|Guía de tallas, fotos reales, política clara||Abandono de carrito|Muchas visitas, pocos pagos|Compra sin cuenta, pago corto, correo de recuperación||Publicidad|Ventas que no cubren el gasto en anuncios|Medir costo por compra, no por clic||Comisiones|Diferencia entre lo vendido y lo depositado|Usar la pasarela propia o negociar tasa||Tiempo|Dueña agotada y respuestas lentas|Respuestas preparadas, horarios, ayuda
 ## Cómo bajar el número de pedidos que necesitas
-- **Sube el pedido promedio**: paquetes, envío gratis desde cierto monto, productos complementarios.
-- **Recupera carritos abandonados** con correos automáticos.
-- **Haz que vuelvan**: una clienta que repite no te cuesta publicidad.
+- **Sube el pedido promedio:** paquetes, envío gratis desde cierto monto, productos complementarios en el carrito.
+- **Recupera carritos abandonados** con correos o mensajes automáticos.
+- **Haz que vuelvan:** una clienta que repite no te cuesta publicidad.
 - **Mide qué anuncio vende**, no cuál tiene más clics.
+- **Revisa tu precio.** Si tu margen por pedido es muy chico, ningún volumen te salva. Te explico cómo en [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html); la lógica de costos y margen es la misma.
+- **Usa la pasarela que te cobre menos** por pedido, sin sacrificar formas de pago.
+### Ejemplo: subir el pedido promedio
+Supongamos que la tienda de regalos pone **envío gratis desde 1 200 pesos** y arma paquetes de dos productos. Si el pedido promedio sube de 900 a 1 100 pesos con el mismo margen de producto (42 % de costo):
+- Producto: 1 100 × 0.42 = 462 pesos.
+- Comisión 4 %: 44 pesos.
+- Te queda: 1 100 − 462 − 44 = **594 pesos**.
+- Punto de equilibrio: 10 100 ÷ 594 = **17 pedidos**.
+Cuatro pedidos menos al mes para cubrir lo mismo, sin gastar más en anuncios.
+## Ejemplos por tipo de tienda
+### Moda
+El costo que más pesa son las devoluciones por talla. Invierte en guía de tallas con medidas reales, fotos en modelo y política de cambios clara. Si quieres usar inteligencia artificial para descripciones, atención o recomendaciones, revisa [IA para tiendas online](ia-para-tiendas-online.html).
+### Regalos y detalles
+Fechas como San Valentín, Día de las Madres y Navidad concentran ventas. Calcula el punto de equilibrio por temporada, no solo por mes.
+### Comercio local que abre su tienda en línea
+Una papelería o una tienda de decoración en Aguascalientes que ya vende en mostrador. Aquí la tienda online suma pedidos a un negocio que ya tiene gastos fijos cubiertos. Considera recoger en tienda: elimina el costo de envío.
+### Restaurantes y repostería
+Pedidos para recoger o entregar en la zona. La tienda sirve como menú con pago anticipado. Lo crítico son los horarios de entrega y la confirmación del pedido.
+!caso Caso real · EVENTIA|Cuando todos los números viven en un solo lugar
+EVENTIA no es una tienda online. Es el sistema de control que armamos para David Roche Photography, un negocio de fotografía de bodas y XV años en el Bajío. Pero resuelve el mismo problema que tiene cualquier tienda: **saber cuánto entra, cuánto sale y cuánto te deja cada venta**.
+- Se construyó en Google Sheets con Apps Script e IA aplicada a negocios: **16 módulos, 24 pestañas, 5 sistemas integrados y 0 planillas sueltas**.
+- Tiene **esquema de precios con margen**, para saber qué deja cada paquete antes de venderlo.
+- Registra la **inversión en marketing por canal** y los **gastos por evento**, la versión de servicios del costo por pedido.
+- Separa las **cuentas congeladas**: los anticipos quedan apartados hasta el evento y no se confunden con dinero disponible.
+- Suma flujo de caja, suscripciones, inventario, calendario, registro de clientes, entregas y avisos push.
+En una tienda online la lógica es igual: los cobros de la pasarela, el costo de cada producto, los envíos, las apps y la publicidad en una sola vista. Puedes ver el ejemplo en [EVENTIA](eventia.html) y el negocio en el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
+!fin
+## Errores comunes al abrir una tienda online
+1. **Elegir plataforma por la mensualidad.** La comisión por pedido pesa más que la mensualidad cuando vendes.
+1. **No calcular el punto de equilibrio** antes de invertir en anuncios.
+1. **Dar envío gratis en todo** sin saber cuánto cuesta.
+1. **Obligar a crear cuenta** para comprar.
+1. **Fotos que no se entienden en el celular.**
+1. **No tener política de devoluciones visible.**
+1. **Medir clics en lugar de compras.**
+1. **Olvidar el aviso de privacidad.** Una tienda recaba datos personales; la ley vigente desde marzo de 2025 pide tenerlo disponible desde que los recabas.
+1. **No contar tu tiempo** como costo.
+!lista Antes de abrir tu tienda, confirma…|Sabes cuánto te deja cada pedido después de producto, comisión y envío.;Calculaste cuántos pedidos al mes necesitas para no perder.;Elegiste quién paga el envío y desde qué monto es gratis.;Comparaste la comisión de la pasarela propia y de una externa.;Aceptas tarjeta de débito y de crédito.;Tu tienda permite comprar sin crear cuenta.;Tienes política de cambios y devoluciones publicada.;Tienes aviso de privacidad.;Tus fotos se ven bien en el celular.;Sabes cuánto vas a invertir en publicidad el primer mes.;Puedes medir qué anuncio trajo cada compra.;Tienes un plan para recuperar carritos abandonados.
+Si quieres que tu tienda se administre con números claros desde el primer día, en [gestión de e-commerce](gestion-ecommerce.html) te explico cómo lo trabajo.
 > **Sin ventas no hay negocio.** Una tienda bonita sin pedidos es un catálogo caro.
 ## Preguntas frecuentes
+### ¿Cuánto cuesta abrir una tienda online en México?
+Puedes abrir con 0 pesos al mes en el plan Gratis de Tiendanube o desde 299 pesos al mes en Shopify Basic con pago anual. A eso súmale dominio, apps, fotos, la comisión de cada cobro y la publicidad.
 ### ¿Shopify o Tiendanube?
-Depende de tu país, tus pagos y cuánto quieres crecer. Lo importante es que puedas medir cada venta y conectarla con tu publicidad.
-### ¿Puedo vender solo por Instagram?
-Puedes, pero dependes de una red que no controlas. La tienda te da datos, carritos y clientes que son tuyos.
+Tiendanube tiene un plan gratis y planes de pago desde 149 pesos; Shopify parte de 299 pesos con pago anual. Compara la comisión por pedido con la pasarela que vas a usar, no solo la mensualidad.
+### ¿Cuánto cobra Shopify por venta?
+Con Shopify Payments en el plan Basic, 3.5 % + 3 pesos por pago con tarjeta en línea. Si usas otra pasarela, Shopify cobra además un 2 % en Basic, 1 % en Grow y 0.6 % en Advanced.
+### ¿Cuánto cobra Mercado Pago en una tienda online?
+En su Checkout: 3.49 % + IVA si quieres el dinero al instante, 3.19 % a 14 días o 2.95 % a 30 días, más 4 pesos por venta. Efectivo, 3.79 %.
+### ¿Cuántos pedidos necesito para no perder dinero?
+Divide tus gastos fijos del mes entre lo que te deja cada pedido. Con 10 100 pesos de gastos fijos y 484 pesos de margen por pedido, necesitas 21 pedidos al mes.
+### ¿Puedo vender solo por Instagram o WhatsApp?
+Puedes, pero dependes de redes que no controlas. La tienda te da datos, carritos y clientes que son tuyos, y cobra sin que tengas que mandar datos de cuenta en cada chat.
 ### ¿Cuánto invierto en publicidad al empezar?
-Calcúlalo con la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html): parte de lo que te deja cada pedido.
+Calcúlalo con la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html): parte de lo que te deja cada pedido y de cuántos pedidos necesitas.
+### ¿Tengo que aceptar devoluciones?
+La Ley Federal de Protección al Consumidor da 5 días hábiles para revocar una compra hecha fuera del establecimiento. Publica tu política clara y presupuesta un porcentaje de devoluciones.
+### ¿Por qué la gente abandona el carrito?
+Según Baymard, la razón más común son los costos extra como el envío (40 % de quienes abandonan por algo distinto a solo mirar). Muestra el costo total antes del pago y permite comprar sin cuenta.

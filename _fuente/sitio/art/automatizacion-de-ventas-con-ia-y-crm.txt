@@ -1,44 +1,189 @@
-TITULO: Automatización de ventas con IA y CRM: el seguimiento que nunca se olvida
+TITULO: Automatización de ventas con IA y CRM: guía paso a paso 2026
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Cómo automatizar el seguimiento de ventas con un CRM e inteligencia artificial: qué mensajes se mandan solos, qué hace la IA y qué sigue haciendo tu equipo.
-RESP: Automatizar ventas es que el CRM mande el mensaje correcto en el momento correcto según la etapa de cada cliente, y que la IA ayude a escribirlos, resumir conversaciones y sugerir el siguiente paso. Tu equipo se queda con lo que más vende: hablar con quien está listo para comprar.
+DESC: Cómo automatizar ventas con un CRM e IA: qué se automatiza en cada etapa, secuencias por rubro, reglas de WhatsApp, costos y los errores que queman tu base.
+RESP: Automatizar ventas es que el CRM mande el mensaje correcto en el momento correcto según la etapa de cada cliente, y que la IA ayude a escribirlos, resumir conversaciones y sugerir el siguiente paso. Empieza con bienvenida, recordatorios y seguimientos a los 2 y 7 días. En WhatsApp, después de 24 horas solo se escribe con plantillas aprobadas por Meta.
 ALT: Pantalla con indicadores de ventas y gráficas de conversión
 ---
-La mayoría de las ventas no se pierden por precio. **Se pierden porque nadie volvió a escribir.** El cliente estaba interesado, se distrajo y nadie le dio seguimiento.
+La mayoría de las ventas no se pierden por precio. **Se pierden porque nadie volvió a escribir.** El cliente estaba interesado, se distrajo, y nadie le dio seguimiento.
+No es falta de ganas del equipo. Es que con 40 conversaciones abiertas, cotizaciones pendientes y citas que confirmar, **lo urgente le gana a lo importante**. Un estudio publicado en Harvard Business Review en 2011 (Oldroyd, McElheran y Elkington) ya lo decía: la mayoría de las empresas no responde lo bastante rápido a los contactos que llegan en línea.
+Automatizar ventas no es mandar más mensajes. Es que **ningún contacto se quede sin siguiente paso**.
+En esta guía te explico qué se automatiza en cada etapa del embudo y qué no, cómo usar la IA dentro del seguimiento, secuencias completas por tipo de negocio, las reglas de WhatsApp que tienes que respetar, cuánto cuesta, cómo medirlo y un plan de cuatro semanas para implementarlo.
+## ¿Qué es la automatización de ventas con IA y CRM?
+Son tres piezas que trabajan juntas:
+- **El CRM** guarda a cada contacto con su historia: de dónde llegó, qué pidió, en qué etapa va, qué se le prometió.
+- **La automatización** ejecuta reglas: “si el contacto entra a esta etapa, manda este mensaje”, “si no responde en 2 días, crea una tarea”.
+- **La IA** ayuda a escribir los mensajes, resume conversaciones largas, sugiere el siguiente paso y responde preguntas frecuentes.
+La automatización hace lo repetitivo. La IA hace lo que antes requería leer y redactar. **Tu equipo se queda con lo que más vende: hablar con quien está listo para comprar.**
 ## ¿Cuánto te cuesta no dar seguimiento?
+Antes de automatizar, haz la cuenta. Cambia los números por los de tu negocio.
 !widget seguimiento
-## Qué se automatiza y qué no
-!tabla Tarea|Quién la hace||Mensaje de bienvenida|automático||Recordatorio de cita o visita|automático||Seguimiento a los 2 y 7 días sin respuesta|automático, con texto aprobado||Resumen de la conversación para la asesora|IA||Sugerencia del siguiente paso|IA, la asesora decide||Negociar, cerrar, resolver una queja|persona
-## Una secuencia que funciona
-Ejemplo para una **inmobiliaria** que recibe interesados por anuncios:
-1. **Minuto 0:** mensaje de bienvenida con la ficha de la propiedad.
+!captura cap-auto-ventas-1.jpg|La calculadora de seguimiento de este artículo con otro ejemplo: 220 contactos al mes, 35 de cada 100 sin seguimiento y $3,500 de ganancia por venta
+Con los valores de ejemplo, son 45 contactos al mes que nadie siguió. Si 12 de cada 100 con seguimiento compran, se pierden más de 5 ventas al mes. Y dar tres seguimientos a mano a 150 contactos son 45 horas de trabajo. **Esa es la cuenta que justifica automatizar.**
+## Qué se automatiza en cada etapa del embudo
+Esta es la parte que casi ninguna guía explica: no se automatiza “ventas”, se automatiza **cada etapa por separado**.
+!tabla Etapa|Qué se automatiza|Qué hace la IA|Qué hace la persona||Captura|el contacto entra al CRM con su origen (anuncio, sitio, Instagram)|nada|nada||Primera respuesta|mensaje de bienvenida en segundos|responde preguntas frecuentes con tu base de conocimiento|toma la conversación cuando hay intención||Calificación|preguntas cortas y etiqueta según la respuesta|entiende respuestas libres y llena campos|revisa a los calificados||Cita o visita|recordatorio 24 horas antes y confirmación|reagenda dentro de horarios libres|atiende la cita||Cotización|tarea de seguimiento a los 2 días|resume la conversación y sugiere el mensaje|negocia y cierra||Cierre|cambio de etapa y aviso al equipo de entrega|nada|cobra y entrega||Postventa|encuesta y pedido de reseña|resume comentarios|resuelve quejas||Reactivación|mensaje a quien no compró en 30, 60 o 90 días|personaliza según lo que pidió|habla con quien responde
+Para entender cada etapa a fondo, lee [el embudo de ventas](embudo-de-ventas.html) y el [proceso de ventas](proceso-de-ventas.html). **No automatices una etapa que no tienes clara.**
+## Las 10 automatizaciones que más ayudan a un negocio de servicios
+1. **Bienvenida inmediata** con la información que más piden.
+1. **Etiqueta de origen** automática según el anuncio o el canal.
+1. **Reparto automático** de cada contacto nuevo a una asesora, por turno o por zona.
+1. **Tarea de llamar** si el contacto calificado no agenda en una hora.
+1. **Recordatorio de cita** 24 horas antes, con opción de confirmar o cambiar.
+1. **Seguimiento a los 2 días** de enviar una cotización.
+1. **Pregunta corta a los 7 días** sin respuesta.
+1. **Paso a “frío”** a los 30 días y entrada a una comunicación mensual.
+1. **Encuesta y reseña** después del servicio.
+1. **Alerta al responsable** cuando un contacto lleva demasiados días en la misma etapa.
+Con estas diez, la mayoría de los negocios que acompaño cubren casi todo su seguimiento. Lo demás es ajuste fino.
+## Secuencias completas por tipo de negocio
+Cada paso **se detiene en cuanto la persona responde** y la conversación pasa a una persona.
+### Inmobiliaria que recibe interesados por anuncios
+1. **Minuto 0:** bienvenida con la ficha de la propiedad.
 1. **Hora 1:** si no agenda, la asesora recibe la tarea de llamar.
 1. **Día 2:** mensaje con otras dos opciones en la misma zona.
 1. **Día 7:** pregunta corta: “¿Sigues buscando en Juriquilla?”
-1. **Día 30:** si no respondió, pasa a una lista de nutrición con novedades cada mes.
-Cada paso se detiene **en cuanto la persona responde**.
+1. **Día 30:** si no respondió, pasa a una lista con novedades una vez al mes.
+### Clínica o consultorio
+1. **Minuto 0:** bienvenida, ubicación y pregunta por el servicio que busca.
+1. **Al agendar:** confirmación con fecha, hora y cómo llegar.
+1. **24 horas antes:** recordatorio con opción de confirmar o reagendar.
+1. **Día siguiente a la cita:** encuesta de una pregunta.
+1. **Según el tratamiento:** recordatorio de la siguiente cita o revisión.
+Todo lo que sea síntoma, tratamiento o resultado lo responde una persona. Para clínicas tengo una guía específica en [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html).
+### Escuela particular
+1. **Día 0:** información del nivel, requisitos y fechas de visita.
+1. **Día 1:** invitación a agendar una visita guiada.
+1. **Después de la visita:** mensaje con el proceso de inscripción y documentos.
+1. **Día 7 sin inscripción:** pregunta por dudas sobre colegiaturas o becas, que contesta una persona.
+1. **Antes del cierre de inscripciones:** aviso de fecha límite.
+### Hotel o agencia de viajes
+1. **Al cotizar:** opciones con fechas, tarifas y lo que incluye.
+1. **Día 2:** seguimiento con una pregunta: “¿Te aparto alguna de las opciones?”
+1. **Al reservar:** confirmación y lista de lo que necesita llevar.
+1. **3 días antes del viaje:** recordatorio con datos útiles.
+1. **Al regresar:** encuesta y pedido de reseña.
+### Despacho de abogados o contadores
+1. **Día 0:** confirmación de que recibiste su consulta y qué documentos traer.
+1. **Al agendar:** recordatorio de la reunión y de los documentos.
+1. **Después de la propuesta:** seguimiento a los 3 días.
+1. **Clientes con iguala:** recordatorio mensual de documentos antes de la fecha de corte.
+### Tienda online
+1. **Carrito abandonado:** recordatorio a las pocas horas, solo si la persona aceptó recibir mensajes.
+1. **Pedido pagado:** confirmación y número de guía.
+1. **Entregado:** pregunta por la talla o el producto.
+1. **Día 30:** recomendación según lo que compró.
+## Las reglas de WhatsApp que tu automatización debe respetar
+Si tu seguimiento es por WhatsApp, estas reglas de Meta no son sugerencias:
+- **Ventana de 24 horas.** Desde el último mensaje del cliente tienes 24 horas para responder libremente. Después, solo puedes escribir con **plantillas aprobadas por Meta**.
+- **Permiso previo.** Solo puedes escribirle a quien te dio su número y aceptó tus mensajes. La política de WhatsApp Business lo exige.
+- **Bajas.** Si alguien pide que no le escribas, se detiene toda la secuencia. Configúralo como regla automática.
+- **Plantillas con categoría correcta.** Utilidad para lo que el cliente pidió (recordatorio, confirmación, estatus); marketing para lo que vende.
+- **Revisión de hasta 24 horas.** Meta indica que la aprobación de una plantilla puede tardar hasta un día. Prepáralas antes de lanzar.
+- **Calidad.** Si tus clientes bloquean o reportan tus mensajes, Meta puede pausar la plantilla o limitar tus envíos.
+!captura cap-auto-ventas-2.jpg|Política de mensajería de WhatsApp Business: permiso previo, bajas y uso de plantillas fuera de la ventana de 24 horas
+### Lo que cuesta cada mensaje automático
+Meta cobra **por mensaje entregado** desde julio de 2025, según la categoría y el país:
+- **Plantillas de marketing:** la categoría más cara. Úsalas para reactivación y novedades, no para todo.
+- **Plantillas de utilidad:** recordatorios, confirmaciones, estatus. Desde el 1 de octubre de 2026 también se cobran dentro de la ventana de 24 horas.
+- **Mensajes de servicio** (respuestas libres dentro de la ventana): 1,000 gratis al mes por número desde el 1 de octubre de 2026; después se cobran.
+- **Anuncios de clic a WhatsApp:** abren una ventana gratuita de hasta 7 días para todos los tipos de mensaje.
+La tarifa exacta por país está en la tabla oficial de Meta y cambia varias veces al año; la de marketing para México cambió el 1 de octubre de 2026. Kommo indica en su ayuda que no agrega cargos a los mensajes: pagas lo que cobra Meta.
+!captura cap-auto-ventas-3.jpg|Página oficial de precios de WhatsApp Business: cobro por mensaje, categorías y cambios del 1 de octubre de 2026
+Regla práctica: **diseña la secuencia para que la mayoría de los mensajes caigan dentro de la ventana de 24 horas**, haciendo preguntas que inviten a responder. Cada respuesta del cliente reabre la ventana.
+## ¿Qué automatizo primero? Depende de dónde pierdes la venta
+No empieces por todo. Empieza por el punto donde hoy se te va el dinero.
+!tabla Si tu problema es…|Automatiza primero|Mide||Contestas tarde|bienvenida inmediata y reparto automático|tiempo de primera respuesta||Te llegan muchos curiosos|tres preguntas de calificación y etiqueta|porcentaje de calificados||Te dejan plantado en citas|recordatorio 24 horas antes con opción de reagendar|asistencia a citas||Cotizas y nadie contesta|seguimiento a los 2 y 7 días|respuesta después de cotizar||Clientes que compraron y no volvieron|reactivación a los 60 o 90 días|recompra||No sabes qué anuncio vende|etiqueta de origen automática|ventas por campaña
+Una sola automatización bien hecha, medida durante un mes, enseña más que diez prendidas el mismo día.
+## Cómo escribir mensajes automáticos que sí reciben respuesta
+El mensaje automático compite con los chats de la familia y del trabajo. Si parece publicidad, se ignora. Estas reglas cambian la tasa de respuesta:
+- **Máximo tres líneas.** Si no cabe en la pantalla sin deslizar, es demasiado.
+- **Una sola pregunta al final,** fácil de contestar: sí o no, mañana o tarde, opción 1 o 2.
+- **Nombre y contexto:** “Hola Carla, te escribo por la casa en El Refugio que viste el martes.”
+- **Nada de mayúsculas, signos de más ni “¡última oportunidad!”.**
+- **Firma con una persona,** no con “el equipo”.
+### Antes y después
+**Antes:** “Estimado cliente, le recordamos que tenemos excelentes promociones en todos nuestros servicios. No deje pasar esta oportunidad. Contáctenos para más información.”
+**Después:** “Hola Carla, ¿pudiste ver las dos casas que te mandé en El Refugio? Si quieres, te aparto una visita el sábado en la mañana. Soy Mariana.”
+El primero es un anuncio. El segundo es una conversación. Además, el segundo invita a responder, y **cada respuesta reabre la ventana de 24 horas** para seguir hablando sin plantilla.
+### Qué decir en cada seguimiento
+1. **Primer seguimiento (día 2):** retoma lo que pidió y ofrece un paso pequeño.
+1. **Segundo (día 7):** una pregunta de sí o no: “¿Sigues buscando para diciembre?”
+1. **Tercero (día 14 o 21):** aporta algo nuevo: una opción, una fecha libre, una respuesta a una duda común.
+1. **Cierre (día 30):** “Te dejo de escribir por ahora. Si más adelante te sirve, aquí estoy.” Muchas respuestas llegan justo con este mensaje.
+## Reactivar la base que ya tienes
+Casi todos los negocios tienen cientos de contactos que preguntaron y no compraron, o que compraron una vez y no volvieron. Es la base más barata para vender: **ya te conocen**.
+1. **Filtra en el CRM:** contactos con más de 60 días sin actividad y que aceptaron recibir mensajes.
+1. **Sepáralos por lo que pidieron:** no es lo mismo quien cotizó una boda que quien preguntó por una sesión de fotos.
+1. **Escribe un mensaje por grupo,** con una novedad real: nueva fecha disponible, nuevo servicio, nueva sucursal.
+1. **Usa una plantilla de marketing aprobada** y manda en grupos pequeños, para cuidar la calidad de la plantilla.
+1. **Quien responde, pasa a una persona.** Quien pide baja, sale de la lista para siempre.
+Ejemplo hipotético: un **estudio de fotografía en Aguascalientes** filtra a las parejas que cotizaron boda para el año siguiente y no apartaron fecha. Les escribe cuando se liberan fechas en temporada alta. Es un mensaje útil, no una promoción genérica.
+## Cómo usar la IA dentro del seguimiento
+La IA no debe mandar mensajes que nadie revisó. Donde más ayuda es en **preparar** lo que tu equipo manda y en **resumir** lo que ya pasó.
+!prompts Instrucciones para tu equipo de ventas|Resumen de conversación::Resume esta conversación de WhatsApp con un cliente [pega]. Dime qué busca, qué objeción tiene, qué se le prometió, qué fecha mencionó y cuál debería ser el siguiente paso. Máximo 5 líneas.;;Seguimiento sin presionar::Escribe un mensaje de seguimiento para alguien que pidió información de [servicio] hace 5 días y no respondió. Máximo 3 líneas, con una pregunta fácil de contestar con sí o no.;;Objeción de precio::Un cliente dice que [servicio] está caro. Dame 3 respuestas que expliquen el valor sin bajar el precio, con el tono de [tu negocio]. Ninguna debe sonar a presión.;;Secuencia completa::Escribe una secuencia de seguimiento para [tipo de negocio] en [ciudad]: bienvenida, día 2, día 7 y día 30. Cada mensaje de máximo 3 líneas, en tuteo, que termine con una pregunta. Indica cuáles irían como plantilla de utilidad y cuáles de marketing.;;Revisión mensual::Te paso el reporte de respuestas de mis mensajes automáticos del mes [sube el archivo]. Dime cuáles tienen menos respuesta, cuáles generan bajas y qué cambiarías en cada uno.
+Si vas a usar IA para responder directamente a clientes en WhatsApp, lee primero [cómo poner un chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html). Ahí explico las reglas de traspaso a persona y lo que la IA nunca debe hacer.
+### Agentes de IA dentro del CRM
+En Kommo, los agentes de IA responden con tu base de conocimiento y, según su ayuda oficial, pueden **cambiar la etapa del contacto, cambiar al responsable, poner etiquetas, crear tareas y transferir a una persona**. Dos límites importantes: el agente **solo responde mensajes entrantes** (no inicia conversaciones) y consume créditos de IA, alrededor de 15 por respuesta. Si se acaban, deja de responder. Lo explico a fondo en [agentes de IA para empresas](agentes-de-ia-para-empresas.html).
+!captura cap-auto-ventas-4.jpg|Ayuda de Kommo: acciones que puede ejecutar un agente de IA, como cambiar etapa, asignar responsable y transferir a una persona
 !caso Caso práctico · Kommo|Etapas que trabajan solas
 Así armamos el seguimiento en Kommo para un negocio que vendía por WhatsApp y perdía contactos entre turnos:
-- **Campos obligatorios por etapa:** nadie pasa un contacto a “cotizado” sin monto y fecha de decisión, y el seguimiento usa esa fecha para escribir en el momento justo.
-- **Plantillas aprobadas por Meta** para escribir después de 24 horas sin que se bloquee el número.
-- **Sin respuesta en 7 días**, el contacto pasa a “frío” y entra a una secuencia de nutrición, en vez de quedarse olvidado.
-- **Tablero semanal** con contactos sin tarea: la regla es que esa columna esté vacía cada lunes.
+- **Campos obligatorios por etapa:** nadie pasa un contacto a “cotizado” sin monto y fecha de decisión. El seguimiento usa esa fecha para escribir en el momento justo, no al azar.
+- **Tareas automáticas por etapa:** cada vez que un contacto cambia de etapa, la asesora responsable recibe la tarea que le toca, con fecha.
+- **Plantillas aprobadas por Meta** para retomar la conversación después de 24 horas sin arriesgar el número.
+- **Sin respuesta en 7 días,** el contacto pasa a “frío” y entra a una comunicación mensual, en vez de quedarse olvidado.
+- **Regla del lunes:** la lista de contactos sin tarea programada tiene que estar vacía al empezar la semana.
 El cambio no fue más mensajes. Fue que ningún contacto quedó sin siguiente paso.
 !fin
-## Cómo usar la IA dentro del seguimiento
-!prompts Instrucciones para tu equipo de ventas|Resumen de conversación::Resume esta conversación de WhatsApp con un cliente [pega]. Dime qué busca, qué objeción tiene, qué se le prometió y cuál debería ser el siguiente paso.;;Seguimiento sin presionar::Escribe un mensaje de seguimiento para alguien que pidió información de [servicio] hace 5 días y no respondió. Máximo 3 líneas, con una pregunta fácil de contestar.;;Objeción de precio::Un cliente dice que [servicio] está caro. Dame 3 respuestas que expliquen el valor sin bajar el precio, con el tono de [tu negocio].
-## Errores que queman tu base
-- **Mandar lo mismo a todos**, sin importar la etapa.
+## ¿Cuánto cuesta automatizar ventas?
+Hay tres costos: el CRM, los mensajes y el tiempo de armarlo.
+### El CRM
+En Kommo, el CRM con el que trabajo, los precios oficiales son en dólares por usuario al mes, con contratación mínima de 6 meses:
+!tabla Plan|Precio por usuario al mes|Para automatizar ventas||Básico|US$20|bandeja unificada, embudos e IA básica; la automatización del embudo empieza en Avanzado||Avanzado|US$30|embudo automático, bots sin código, difusiones y hasta 3 agentes de IA||Pro|US$45|todo lo anterior, gestión de citas, reportes de ROI y modo Analista||Empresarial|a cotizar|seguridad y soporte para equipos grandes
+!captura cap-auto-ventas-5.jpg|Comparación de planes de Kommo: funciones de automatización, bots y agentes de IA por plan
+!captura cap-auto-ventas-6.jpg|Guía de precios de Kommo IA: créditos incluidos por plan, consumo por respuesta del agente y paquetes adicionales
+Ojo con un detalle: según la ayuda de Kommo, la condición “el cliente no ha respondido en…” para los agentes de IA no está disponible en el plan Básico. Si tu seguimiento depende de eso, necesitas Avanzado o superior. Para comparar con otros CRM, revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+### Los mensajes
+Lo que cobra Meta por cada plantilla y por los mensajes de servicio después de los 1,000 gratis. Calcúlalo por categoría con la tabla de tarifas vigente.
+### El tiempo de armarlo
+Escribir las etapas, los mensajes, las plantillas y las reglas. Es lo que más tarda y lo que más importa. Un CRM con automatizaciones mal pensadas es más caro que no tenerlo.
+### Ejemplo de cuenta
+Imagina un **salón de eventos en Irapuato** con dos asesoras en Kommo Avanzado: US$30 × 2 usuarios × 6 meses = US$360 por el semestre, más los mensajes de Meta. Si la calculadora de arriba te dice que se pierden 3 ventas al mes por falta de seguimiento y cada evento deja $15,000 de ganancia, la automatización tiene que rescatar menos de una venta al semestre para pagarse.
+## Cómo medir si tu automatización funciona
+!tabla Indicador|Cómo se calcula|Qué te dice||Tiempo de primera respuesta|minutos entre el primer mensaje y la primera respuesta|si nadie espera||Contactos sin tarea|contactos activos sin siguiente paso programado|si algo se está quedando olvidado (meta: cero)||Respuesta por mensaje|respuestas ÷ mensajes enviados en cada paso de la secuencia|qué mensajes funcionan y cuáles sobran||Conversión por etapa|contactos que avanzan ÷ contactos que entraron a la etapa|dónde se atora la venta||Bajas y bloqueos|solicitudes de baja ÷ mensajes enviados|si estás molestando||Días en etapa|promedio de días que pasa un contacto en cada etapa|dónde hace falta una alerta
+Revísalos cada lunes. Si un mensaje casi no recibe respuesta, cámbialo. Si las bajas suben, escribe menos.
+## Errores que queman tu base de contactos
+- **Mandar lo mismo a todos,** sin importar la etapa ni lo que pidieron.
 - **Seguir escribiendo** a quien ya dijo que no.
+- **Usar plantillas de marketing para todo.** Cuestan más y molestan más.
 - **Automatizar sin revisar** los textos cada mes.
-- **No medir**: cuántos respondieron a cada mensaje.
-Revisa también cómo se arma un [proceso de ventas](proceso-de-ventas.html) antes de automatizarlo.
+- **No detener la secuencia** cuando la persona responde.
+- **No medir** cuántos respondieron a cada mensaje.
+- **Dejar que la IA prometa** precios, fechas o descuentos.
+- **Automatizar un proceso que no está escrito.** Primero se ordena, después se automatiza.
 > Lo que no tiene siguiente paso **no es un cliente: es un contacto perdido**.
+!lista Antes de encender tus automatizaciones|Mis etapas del embudo están escritas y el equipo las usa igual;Cada etapa tiene un responsable;Mis mensajes tienen máximo 3 líneas y terminan con pregunta;Mis plantillas están aprobadas y bien clasificadas;La secuencia se detiene cuando el cliente responde;Las bajas se registran solas;Sé cuántos mensajes de cada categoría voy a mandar;Tengo un tablero con contactos sin tarea
+## Plan de implementación en 4 semanas
+1. **Semana 1 · Ordena.** Escribe tus etapas, qué significa cada una y qué tiene que pasar para avanzar. Define campos obligatorios por etapa.
+1. **Semana 2 · Escribe.** Mensajes de bienvenida, seguimiento y recordatorio. Envía las plantillas a aprobación.
+1. **Semana 3 · Automatiza lo básico.** Bienvenida, reparto, recordatorio de cita y tarea de seguimiento. Nada más.
+1. **Semana 4 · Mide y ajusta.** Revisa respuestas, bajas y contactos sin tarea. Agrega el seguimiento de 7 días y el paso a frío.
+Después de un mes funcionando, suma la IA: resúmenes para las asesoras, sugerencias de respuesta y, si tiene sentido, un agente para preguntas frecuentes.
+Si tus contactos llegan por anuncios, la automatización tiene que estar lista antes de subir el presupuesto. Lo trabajo en [Meta Ads](experta-meta-ads.html) y [Google Ads](experta-google-ads.html). Y si quieres que armemos tu proceso y tu CRM juntos, eso hago en [consultoría de ventas](consultoria-de-ventas.html).
 ## Preguntas frecuentes
 ### ¿Qué CRM sirve para automatizar por WhatsApp?
-Uno que se conecte a la API oficial de WhatsApp Business y tenga automatizaciones por etapa. Yo trabajo con Kommo.
+Uno que se conecte a la API oficial de WhatsApp Business y tenga automatizaciones por etapa, bots y plantillas. Yo trabajo con Kommo; la automatización del embudo y los bots están desde el plan Avanzado.
 ### ¿La IA puede escribir los mensajes sola?
-Puede proponerlos. Los que salen automáticos deben estar aprobados antes por una persona.
+Puede proponerlos. Los que salen automáticos deben estar aprobados antes por una persona, y las plantillas de WhatsApp además por Meta.
 ### ¿Cuántos mensajes de seguimiento son demasiados?
-Más de 4 sin respuesta suele molestar. Después, pásalo a una comunicación mensual.
+Más de 4 sin respuesta suele molestar. Después, pásalo a una comunicación mensual. Si las bajas suben, es señal de que escribes de más.
+### ¿Puedo mandar mensajes automáticos por WhatsApp a cualquier contacto?
+No. Solo a quien te dio su número y aceptó recibir tus mensajes. Fuera de la ventana de 24 horas, solo con plantillas aprobadas.
+### ¿Cuánto cuesta cada mensaje automático por WhatsApp?
+Depende de la categoría y del país. Las plantillas de marketing son las más caras; las de utilidad, más baratas. Las respuestas libres dentro de la ventana tienen 1,000 gratis al mes por número desde octubre de 2026. Consulta la tabla oficial de Meta.
+### ¿Automatizar ventas sirve para un negocio pequeño?
+Sí, sobre todo si una o dos personas contestan todo. Empieza con bienvenida, recordatorio de cita y tarea de seguimiento. Con eso ya cambia la operación.
+### ¿Qué pasa con los clientes que prefieren hablar con una persona?
+Siempre debe haber una salida a una persona. La automatización saluda, recuerda y avisa; la venta la cierra alguien de tu equipo.
+### ¿Cuánto tarda en armarse?
+Lo básico, unas cuatro semanas si las etapas ya están claras. Lo que más tarda no es la configuración: es ponerse de acuerdo en el proceso y escribir los mensajes.

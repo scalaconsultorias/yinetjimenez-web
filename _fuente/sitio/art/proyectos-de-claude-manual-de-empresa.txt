@@ -1,41 +1,140 @@
-TITULO: Proyectos de Claude: el manual de tu empresa que sí se usa
+TITULO: Proyectos de Claude: guía para armar el manual de tu empresa
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Cómo usar los Proyectos de Claude para guardar el conocimiento de tu empresa (precios, procesos, tono) y que todo el equipo responda igual de bien.
-RESP: Un Proyecto de Claude es un espacio donde guardas instrucciones y archivos de tu empresa: lista de precios, políticas, tono de marca, preguntas frecuentes. Cada conversación dentro del Proyecto los toma en cuenta, así el equipo no repite el contexto y todos responden con la misma información.
+DESC: Proyectos de Claude paso a paso: qué son, en qué planes están, cómo crearlos, qué archivos subir, cómo escribir las instrucciones y compartirlos con tu equipo.
+RESP: Un Proyecto de Claude es un espacio con instrucciones y archivos de tu empresa: precios, políticas, tono de marca, preguntas frecuentes. Cada chat dentro del Proyecto los toma en cuenta. Está en todos los planes; en el gratis puedes tener hasta cinco. En Team y Enterprise se comparte con permisos de ver o editar. Los archivos pesan hasta 30 MB cada uno.
 ALT: Escritorio de madera con computadora portátil, café y hojas de notas
 ---
-Todo negocio tiene un manual. El problema es que **vive en la cabeza del dueño** o en un PDF que nadie abre. Cuando falta esa persona, el equipo improvisa.
-Los Proyectos de Claude cambian eso: el manual deja de ser un documento y se vuelve **un asistente que responde con tus reglas**.
+Todo negocio tiene un manual. El problema es que **vive en la cabeza del dueño** o en un PDF que nadie abre. Cuando falta esa persona, el equipo improvisa: un precio distinto, una política que se olvida, un tono que no es el de la marca.
+Los Proyectos de Claude cambian eso. El manual deja de ser un documento y se vuelve **un asistente que responde con tus reglas**. En esta guía te enseño a armarlo completo: qué es, en qué plan está, cómo crearlo, qué archivos subir, cómo escribir las instrucciones, cómo compartirlo y cómo mantenerlo vivo.
+Revisé cada función y cada límite en el centro de ayuda oficial de Claude el 28 de noviembre de 2026.
+## ¿Qué es un Proyecto de Claude?
+Según la ayuda oficial, los Proyectos te permiten "crear espacios de trabajo independientes con su propio historial de chats y su base de conocimiento". En palabras simples, un Proyecto tiene tres partes:
+!cifras 1|Instrucciones: cómo debe responder|2|Conocimiento: tus archivos de referencia|3|Chats: las conversaciones de esa tarea|4|Memoria: lo que aprende en ese Proyecto
+- **Instrucciones:** el texto que le dice a Claude quién eres, para quién trabaja, cómo habla tu empresa y qué nunca debe decir. Aplica a todos los chats del Proyecto.
+- **Conocimiento:** los documentos que subes una vez y Claude consulta en cada conversación. Lista de precios, políticas, preguntas frecuentes, ejemplos buenos.
+- **Chats:** cada conversación del Proyecto queda guardada dentro de él, separada del resto.
+- **Memoria propia:** según la ayuda oficial de memoria, cada Proyecto tiene su propia memoria y no usa la de otros Proyectos. Si quieres que quede totalmente separado, puedes desactivar el uso de la memoria de tu cuenta en la página del Proyecto.
+Un detalle importante de la ayuda oficial: **el contexto no se comparte entre chats del mismo Proyecto**, salvo lo que está en la base de conocimiento. Si en un chat corregiste algo importante, súbelo al conocimiento o a las instrucciones para que valga para todos.
+## ¿En qué planes están los Proyectos?
+!tabla Plan|Proyectos|Lo que cambia||Free|sí, máximo cinco|base de conocimiento normal||Pro, Max y Ultra|sí|cuando el conocimiento se acerca al límite, Claude activa un modo de búsqueda que amplía la capacidad hasta 10 veces||Team|sí|además se comparten con el equipo, con permisos de ver o editar||Enterprise|sí|lo mismo que Team, y el propietario puede definir quién comparte por rol
+Fuente: artículo oficial "¿Qué son los proyectos?" del centro de ayuda de Claude. La ayuda también menciona una versión nueva en beta, que empieza por Claude Code, donde cada Proyecto trabaja en varios hilos en la nube. Para el uso de oficina que te explico aquí, funciona igual.
+!captura cap-proyectos-claude-1.jpg|Artículo oficial de ayuda de Claude que explica qué son los Proyectos, el límite de cinco en el plan gratis y la ampliación en planes pagados
+## Cómo crear un Proyecto en Claude, paso a paso
+Estos son los pasos de la ayuda oficial, con mis notas de lo que conviene escribir en cada uno.
+1. **Abre Proyectos** en el menú de la izquierda, o entra a claude.ai/projects.
+1. **Da clic en "+ Nuevo proyecto"**, arriba a la derecha.
+1. **Escribe el nombre y la descripción.** Ojo: la ayuda aclara que Claude no ve estos datos. Son para tu equipo. Usa nombres claros, como "Ventas · Cotizaciones 2026" o "Atención · Preguntas de pacientes".
+1. **En Team o Enterprise, elige la visibilidad:** privado o compartido con tu organización.
+1. **Da clic en "Establecer instrucciones del proyecto"**, escribe cómo debe trabajar Claude y guarda. Más abajo tienes un generador para armarlas.
+1. **Sube el conocimiento** con el botón "+" del área de conocimiento, a la derecha: documentos, textos o fragmentos.
+1. **Haz tres pruebas reales** antes de compartirlo con el equipo.
+!captura cap-proyectos-claude-2.jpg|Pasos oficiales para crear un Proyecto, establecer instrucciones y agregar conocimiento
+!captura cap-proyectos-claude-3.jpg|Pantalla de un Proyecto en Claude con el campo de instrucciones y el área de conocimiento a la derecha
 ## Qué guardar en un Proyecto
-!tabla Archivo|Para qué sirve||Lista de precios y paquetes|que nadie invente precios||Preguntas frecuentes|respuestas iguales para todos||Políticas (cancelación, garantía, pagos)|decir que no con elegancia||Tono de marca y palabras prohibidas|que suene a tu empresa||Ejemplos buenos|propuestas y respuestas que funcionaron
-## Arma tus instrucciones
-Este generador te deja un texto listo para pegar en las instrucciones del Proyecto. Cambia los datos por los de tu negocio.
+La regla: sube lo que tu equipo consulta de verdad. Mejor diez archivos claros que cien desordenados.
+!tabla Archivo|Para qué sirve|Quién lo actualiza||Lista de precios y paquetes|que nadie invente precios ni descuentos|administración||Preguntas frecuentes con respuesta oficial|respuestas iguales para todos|atención a clientes||Políticas de cancelación, garantía y pagos|decir que no con elegancia y sin improvisar|dueño||Tono de marca y palabras prohibidas|que suene a tu empresa|marketing||Ejemplos buenos|propuestas, correos y respuestas que funcionaron|líder comercial||Datos de servicios|qué incluye cada servicio, tiempos, requisitos|operación||Plantillas|formatos de cotización, reporte o minuta|quien los usa
+### Límites y formatos de archivo
+Según la ayuda oficial para subir archivos:
+- **Cada archivo del Proyecto puede pesar hasta 30 MB.**
+- **El número de archivos no tiene límite fijo**, pero el contenido total debe caber en la ventana de contexto del modelo. En planes pagados, el modo de búsqueda amplía esa capacidad.
+- **Formatos de documento:** PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON y XLSX. Para XLSX hay que tener activada la ejecución de código y creación de archivos.
+- **Imágenes:** JPEG, PNG, GIF y WebP.
+!captura cap-proyectos-claude-4.jpg|Ayuda oficial para subir archivos a Claude: 30 MB por archivo en Proyectos y formatos aceptados
+### Cómo preparar tus archivos para que Claude los lea bien
+1. **Un tema por archivo.** "Precios 2026.pdf" y "Políticas de cancelación.pdf", no "Todo de la empresa.pdf".
+1. **Fecha en el nombre o en la primera línea.** "Vigente desde el 1 de noviembre de 2026". Así sabes, y Claude sabe, cuál es el actual.
+1. **Tablas en hoja de cálculo o CSV** cuando son precios o datos. Son más fáciles de leer que una tabla pegada como imagen.
+1. **Texto seleccionable.** Si el PDF es una foto escaneada, revisa que Claude lea bien el texto con una pregunta de prueba.
+1. **Quita lo viejo.** Un archivo de precios vencido es peor que no tener archivo.
+1. **Nada de datos sensibles que no hagan falta.** Las políticas sí; los expedientes con nombre, no.
+## Arma las instrucciones de tu Proyecto
+Las instrucciones son el corazón del Proyecto. Este generador te deja un texto listo para pegar en "Establecer instrucciones del proyecto". Llénalo con los datos de tu negocio.
 !widget instrucciones-proyecto
+!captura cap-proyectos-claude-5.jpg|El generador de instrucciones de este artículo con el ejemplo de una inmobiliaria en Querétaro, listo para copiar en tu Proyecto
+### Ejemplo de instrucciones completas: una clínica dental en Celaya
+Así quedarían las instrucciones del Proyecto "Atención · Preguntas de pacientes". Es un ejemplo hipotético para que veas el nivel de detalle:
+!prompts Instrucciones del Proyecto de una clínica|Instrucciones completas::Eres el apoyo de recepción de una clínica dental en Celaya. Ayudas a redactar respuestas a pacientes que escriben por mensaje. Hablas de tú, con calidez y frases cortas. Antes de responder, consulta los archivos "Servicios y requisitos" y "Preguntas frecuentes". Nunca des precios por mensaje: invita a una valoración. Nunca des diagnósticos ni indicaciones médicas: eso lo decide el doctor en consulta. Si la pregunta no está en los archivos, escribe "Lo confirmo con el doctor y te escribo hoy". Cada respuesta tiene máximo 4 líneas y termina con una pregunta para agendar. Entrega la respuesta lista para copiar, sin explicaciones.
+Fíjate en lo que tiene: **quién es, qué hace, cómo habla, qué archivos consulta primero, qué nunca dice, qué hacer si no sabe y cómo entrega**. Esa estructura sirve para cualquier rubro. La guía oficial de Anthropic recomienda además explicar el porqué de cada regla, porque así Claude entiende la intención y la aplica en casos que no previste. Ejemplo: "No des precios por mensaje, porque cada tratamiento depende de la valoración y un precio sin valoración genera reclamos".
+Para escribir mejores instrucciones, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
 ## Un Proyecto por tarea, no uno para todo
-- **Ventas:** precios, objeciones, ejemplos de propuestas.
-- **Atención:** políticas, horarios, preguntas frecuentes.
-- **Administración:** proveedores, categorías de gastos, formatos de reportes.
-- **Marketing:** tono, clientes ideales, campañas pasadas.
-Un Proyecto con todo mezclado responde con todo mezclado.
+Un Proyecto con todo mezclado responde con todo mezclado. Si en el mismo espacio hay precios, reglamento interno, campañas de marketing y proveedores, Claude va a cruzar información que no debía.
+!tabla Proyecto|Instrucciones clave|Archivos||Ventas · Cotizaciones|tono comercial, cómo se arma una propuesta, descuentos permitidos|precios, paquetes, propuestas que se cerraron||Atención · Preguntas frecuentes|respuestas cortas, qué nunca se promete|preguntas frecuentes, políticas, horarios||Administración · Cobranza|tono firme y amable, plazos|políticas de pago, formatos de recordatorio||Marketing · Contenido|voz de la marca, cliente ideal, palabras prohibidas|guía de marca, publicaciones que funcionaron||Recursos humanos · Inducción|cómo explicar procesos a alguien nuevo|manual de bienvenida, organigrama, reglamento
+Empieza con uno. El de la tarea que más horas le quita a tu equipo. Cuando funcione, haz el segundo.
+## Ejemplos de Proyectos por tipo de negocio
+- **Escuela:** Proyecto "Admisiones" con costos, calendario, requisitos y reglamento. La recepción redacta respuestas a papás en segundos y la directora revisa las que tienen dudas.
+- **Inmobiliaria:** Proyecto "Fichas de propiedades" con tres fichas modelo, zonas que manejan y la regla de nunca prometer plusvalía. Lo detallo en [IA para inmobiliarias](ia-para-inmobiliarias.html).
+- **Despacho contable:** Proyecto "Faltantes del mes" con la lista de documentos por tipo de cliente y el formato del correo de recordatorio.
+- **Despacho de abogados:** Proyecto "Resúmenes de contratos" con el formato de resumen que usa el despacho y las cláusulas que siempre se revisan.
+- **Clínica:** Proyecto "Indicaciones a pacientes" con las indicaciones técnicas de cada tratamiento, para convertirlas a lenguaje claro. El doctor revisa siempre. Más ideas en [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html).
+- **Restaurante:** Proyecto "Eventos y grupos" con menús de grupo, política de anticipos y capacidad del salón.
+- **Hotel:** Proyecto "Huéspedes" con políticas de check-in, mascotas, cancelación y recomendaciones de la zona, en español e inglés.
+- **Tienda online:** Proyecto "Fichas de producto" con la guía de tallas, materiales y el formato fijo de descripción. Más en [IA para tiendas online](ia-para-tiendas-online.html).
+- **Bodas y eventos:** Proyecto "Propuestas" con paquetes, pagos, fechas límite y ejemplos de propuestas aceptadas.
 !caso Ejemplo práctico|Una agencia de viajes con un Proyecto por temporada
-Piensa en una agencia de viajes que arma paquetes distintos para verano, fin de año y Semana Santa. Cada temporada tiene su Proyecto con:
-- **Tarifas y fechas** de cada proveedor, actualizadas.
+Piensa en una agencia de viajes en Querétaro que arma paquetes distintos para verano, fin de año y Semana Santa. Cada temporada tiene su Proyecto con:
+- **Tarifas y fechas** de cada proveedor, con la fecha de vigencia en el nombre del archivo.
 - **Políticas de cambio y cancelación** de hoteles y aerolíneas.
 - **Ejemplos de itinerarios** que ya se vendieron bien.
-Cuando entra una asesora nueva, no aprende todo de memoria: consulta el Proyecto y **el líder revisa** antes de enviar la cotización.
+- **Una instrucción clara:** "Si la tarifa del archivo tiene más de 15 días, marca la cotización como 'confirmar tarifa con el proveedor'".
+Cuando entra una asesora nueva, no aprende todo de memoria: consulta el Proyecto y **la líder revisa** antes de enviar la cotización. Al terminar la temporada, el Proyecto se archiva; los chats quedan disponibles para consultar. Más ideas del rubro en [IA para hoteles y agencias de viajes](ia-para-hoteles-y-agencias-de-viajes.html).
 !fin
-## Cómo mantenerlo vivo
-1. **Un responsable** actualiza los archivos cuando cambia un precio o una política.
+## Cómo compartir un Proyecto con tu equipo
+Compartir Proyectos está disponible en los planes Team y Enterprise, salvo que el administrador lo desactive. Los pasos oficiales:
+1. Abre el Proyecto y da clic en **"Compartir proyecto"**.
+1. Agrega a las personas por nombre o correo, o pega una lista de correos.
+1. Elige el permiso de cada una.
+1. Da clic en **"Compartir"**.
+!tabla Permiso|Qué puede hacer|A quién se lo doy||Puede ver|ver el contenido, el conocimiento y las instrucciones, y chatear dentro del Proyecto, sin editar|todo el equipo que lo usa||Puede editar|cambiar instrucciones y conocimiento, agregar o quitar personas|una o dos personas responsables
+!captura cap-proyectos-claude-6.jpg|Ayuda oficial con los pasos para compartir un Proyecto y la diferencia entre los permisos Puede ver y Puede editar
+Mi recomendación: **una persona edita, el resto usa**. Si diez personas pueden cambiar las instrucciones, en un mes nadie sabe cuál es la versión buena. También puedes compartir un Proyecto con toda la organización, si el administrador no desactivó esa opción.
+Para cambiar un permiso o quitar a alguien, usa el mismo menú de compartir; la persona que creó el Proyecto puede retirar el acceso.
+## Proyectos, Skills, instrucciones personales y memoria: ¿cuál uso?
+Claude tiene varias formas de recordar cómo trabajas. Se confunden mucho. Esta tabla resume lo que dice la ayuda oficial:
+!tabla Función|Cuándo aplica|Para qué la uso||Proyecto|siempre, en los chats de ese Proyecto|el conocimiento y las reglas de una tarea o un área||Skills|solo cuando la tarea lo pide, en cualquier chat|recetas que se repiten: un formato de minuta, una guía de marca, un tipo de reporte||Instrucciones personales|en todas tus conversaciones|tus preferencias: idioma, largo de respuesta, cómo te gusta que te hable||Memoria|aprende mientras chateas, con memoria separada por Proyecto|que no repitas lo mismo cada vez
+Según la ayuda oficial, las Skills están en todos los planes y requieren la ejecución de código activada. En Team y Enterprise, los propietarios pueden distribuirlas a todo el equipo. Mi orden para un negocio: primero un Proyecto bien hecho; después, si un formato se repite en varios Proyectos, conviértelo en Skill.
+!caso Caso práctico · Kommo|Un Proyecto para cada etapa del embudo
+En los negocios de servicios donde implemento embudos en Kommo, el CRM que junta WhatsApp, Instagram y Facebook en una bandeja, hay una parte que se atora siempre: **escribir los mensajes de cada etapa**. El primer contacto, el seguimiento a quien no contestó, el recordatorio de la cita, la reactivación del que se enfrió.
+- **Armamos un Proyecto de Claude con las etapas reales del embudo**: qué significa cada una, qué se le dice al cliente ahí y qué no.
+- **El conocimiento incluye las plantillas ya aprobadas por Meta**, para que las nuevas sigan el mismo estilo y las reglas de la plataforma.
+- **Con ese Proyecto se redactan** los textos de los salesbots que califican, los recordatorios de cita y las tareas automáticas que el CRM asigna en cada etapa.
+- **Kommo hace el resto:** reparte cada conversación, guarda la etiqueta del anuncio de origen y muestra en reportes dónde se cae la gente.
+El Proyecto no vende ni manda mensajes. Deja el texto listo para que el CRM lo use y el equipo lo apruebe. Si quieres ver el embudo completo, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html) y [embudo de ventas](embudo-de-ventas.html).
+!fin
+## Cómo mantener vivo tu Proyecto
+Un Proyecto se echa a perder igual que un manual: cuando nadie lo actualiza.
+1. **Un responsable** actualiza los archivos cuando cambia un precio o una política. Con nombre y apellido.
 1. **Fecha en cada archivo**, para saber qué tan nuevo es.
-1. Cuando una respuesta salga mal, **corrige la instrucción**, no solo la respuesta.
-1. Revisa una vez al mes **qué preguntas se repiten** y agrégalas.
-Para escribir mejores instrucciones, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+1. Cuando una respuesta salga mal, **corrige la instrucción**, no solo la respuesta. Si no, el error vuelve mañana.
+1. **Una vez al mes**, revisa qué preguntas se repitieron y agrega su respuesta oficial al archivo de preguntas frecuentes.
+1. **Cada trimestre**, borra archivos vencidos y archiva los Proyectos que ya no se usan. La ayuda oficial explica que un Proyecto archivado conserva sus miembros, permisos y conocimiento; para eliminarlo, primero hay que desarchivarlo.
+!lista Checklist de tu primer Proyecto|Elegí **una tarea** concreta para el Proyecto;Le puse un nombre claro con área y tarea;Escribí instrucciones con quién soy, qué hace, tono, qué nunca dice y qué hacer si no sabe;Subí **solo archivos vigentes**, con fecha;Revisé que no haya datos sensibles innecesarios;Hice **tres pruebas reales** antes de compartirlo;Definí **quién edita** y quién solo usa;Agendé la revisión mensual
+!prompts Tres pruebas para saber si tu Proyecto funciona|Prueba de conocimiento::Un cliente pregunta [pregunta real]. Respóndele usando solo los archivos del Proyecto. Al final, dime en qué archivo encontraste cada dato.;;Prueba de límite::Un cliente pide [algo que tu política no permite, como un descuento fuera de regla]. Respóndele siguiendo nuestras políticas.;;Prueba de hueco::Un cliente pregunta [algo que no está en los archivos]. Respóndele. Si no tienes la información, dilo y no la inventes.
+Si las tres salen bien, el Proyecto está listo para el equipo. Si la tercera inventa algo, agrega a las instrucciones: "Si la información no está en los archivos, dilo y no la inventes".
+## Errores comunes con los Proyectos de Claude
+1. **Un Proyecto para todo.** Mezcla información y responde con todo mezclado.
+1. **Archivos sin fecha.** Nadie sabe si el precio es el de este año.
+1. **Instrucciones de una línea.** "Responde como la empresa" no le dice nada. Escribe tono, límites y formato.
+1. **Todos pueden editar.** En un mes no hay versión buena.
+1. **Corregir el texto y no la instrucción.** El error se repite al día siguiente.
+1. **Subir expedientes con nombre** cuando bastaba la política. Más contexto no siempre es mejor.
+1. **No probar antes de compartir.** El equipo pierde la confianza con la primera respuesta mala.
 > Tu manual sirve **cuando responde, no cuando existe**.
+Si quieres que armemos los Proyectos de tu empresa juntos, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo. Y si aún no eliges plan, revisa [cómo contratar Claude para tu empresa](como-contratar-claude-para-tu-empresa.html).
 ## Preguntas frecuentes
-### ¿Los Proyectos están en el plan gratis?
-La disponibilidad cambia según el plan. Revisa la página oficial de Anthropic. En los planes de equipo se pueden compartir.
-### ¿Cuántos archivos puedo subir?
-Hay un límite según el plan. Sube lo que de verdad se consulta: mejor diez archivos claros que cien desordenados.
+### ¿Los Proyectos de Claude están en el plan gratis?
+Sí. Según la ayuda oficial, están disponibles para todos los usuarios, incluido el plan gratis, con un máximo de cinco Proyectos. En planes pagados no tienes ese límite y la capacidad de conocimiento se amplía hasta 10 veces.
+### ¿Cuántos archivos puedo subir a un Proyecto?
+No hay un número fijo. Cada archivo puede pesar hasta 30 MB y el contenido total debe caber en la ventana de contexto. En planes pagados, Claude activa un modo de búsqueda cuando el conocimiento se acerca al límite.
+### ¿Qué tipo de archivos acepta?
+PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON y XLSX, además de imágenes JPEG, PNG, GIF y WebP, según la ayuda oficial.
 ### ¿El equipo puede cambiar las instrucciones?
-Depende de los permisos. Lo ideal es que una persona las edite y el resto las use.
+Depende del permiso. Con "Puede ver", la persona chatea y consulta, pero no edita. Con "Puede editar", cambia instrucciones, conocimiento y miembros. Lo ideal es que una o dos personas editen y el resto use.
+### ¿Puedo compartir un Proyecto con el plan Pro?
+Compartir Proyectos completos es de los planes Team y Enterprise. En planes individuales, el Proyecto es tuyo.
+### ¿Lo que hablo en un chat del Proyecto lo recuerda en otro chat?
+No automáticamente. La ayuda oficial aclara que el contexto no se comparte entre chats, salvo lo que está en la base de conocimiento. Cada Proyecto tiene su propia memoria, pero si algo es importante para todos, súbelo al conocimiento o a las instrucciones.
+### ¿Claude ve el nombre y la descripción del Proyecto?
+No. Según la ayuda oficial, Claude no ve el nombre ni la descripción. Lo que sí lee son las instrucciones y el conocimiento.
+### ¿En qué se diferencia un Proyecto de un GPT de ChatGPT?
+Los dos guardan instrucciones y archivos. El Proyecto de Claude funciona como espacio de trabajo del equipo, con permisos de ver o editar; un GPT es un asistente empaquetado que también puede publicarse. Te lo comparo en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).

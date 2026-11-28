@@ -1,44 +1,133 @@
-TITULO: Cuántos pacientes necesita tu clínica dental al mes
+TITULO: Cuántos pacientes necesita una clínica dental al mes
 CATEGORIA: Herramientas
 FECHA: 28 de noviembre de 2026
-DESC: Calcula cuántos pacientes de cada tratamiento necesita tu clínica dental para llegar a tu meta y cuánta publicidad hace falta para conseguirlos.
-RESP: Los pacientes que necesita una clínica dental salen de su meta de facturación dividida entre la ganancia por paciente de cada tratamiento, no entre el precio de lista. Después hay que restar los pacientes que regresan y calcular cuántos mensajes nuevos y cuánta publicidad hacen falta.
+DESC: Calcula cuántos pacientes de cada tratamiento necesita tu clínica dental, si caben en tus horas de sillón y cuántos mensajes y publicidad hacen falta.
+RESP: Los pacientes que necesita una clínica dental salen de su meta del mes repartida por tratamiento y dividida entre lo que deja cada paciente, no entre el precio. Después se restan los que regresan solos, se revisa que quepan en las horas de sillón y se calcula cuántos mensajes y cuánta publicidad hacen falta.
 ALT: Consultorio dental con sillón color naranja y equipo de odontología
 ---
 “Quiero facturar más” no es una meta. **Una meta es un número de pacientes por tratamiento, con fecha.**
-Cuando una clínica dental me dice que quiere crecer, la primera pregunta es: ¿cuántos pacientes necesitas al mes? Casi nadie lo sabe. Y sin ese número, la publicidad se vuelve un gasto a ciegas.
-Aquí te enseño a sacarlo, y abajo tienes la calculadora que lo hace por ti.
-## De la meta al paciente
-El camino tiene cuatro pasos:
-1. **Tu meta de facturación del mes.**
-1. **La ganancia por paciente de cada tratamiento**, no el precio de lista.
-1. **Cuántos pacientes atiendes hoy**, para saber cuánto te falta.
-1. **Las horas de sillón que tienes**, para saber si la meta cabe en tu agenda.
-## Por qué la ganancia y no el precio
-Un implante y una limpieza no dejan lo mismo. Si calculas con el precio, la cuenta parece fácil. Si calculas con lo que queda después del laboratorio, el material y las comisiones, aparece el número real.
-!tabla Tratamiento|Lo que suele quedar de cada peso||Limpieza y consulta|la mayor parte||Resinas|más de la mitad||Ortodoncia|depende del plan de pagos||Implantes y prótesis|menos de lo que parece, por el laboratorio
-## No todos los que escriben agendan
-Los pacientes que ya son tuyos regresan. Los nuevos hay que salir a buscarlos. Y de cada 100 personas que escriben, solo una parte agenda y llega.
-Por eso la calculadora traduce tu plan en **mensajes que necesitas al mes** y en **presupuesto de publicidad**. Así sabes cuánto invertir antes de gastar.
-## Calcula tu plan de pacientes
-Cinco preguntas. Al final tienes tu plan de ventas por tratamiento, tu plan de marketing y un PDF para compartir con tu equipo.
-!herramienta calculadora-para-clinicas|1150
-!caso Caso práctico · Kommo|Cuando faltan pacientes, primero se revisa el chat
-En una clínica dental que acompaño, el plan decía que faltaban pacientes nuevos. Antes de subir la publicidad abrimos Kommo y miramos las conversaciones.
-- La mitad de los mensajes de la noche se contestaban al día siguiente. Pusimos **un bot que responde en segundos** y pregunta tratamiento, zona y horario.
-- Las valoraciones se agendaban, pero muchas no llegaban. Agregamos **recordatorio automático** un día antes y el mismo día.
-- Cada anuncio deja **su etiqueta de origen**, así sabemos qué campaña trae valoraciones y cuál solo trae curiosos.
-La primera palanca no fue el presupuesto: fue el chat. Por eso la calculadora pide tu tasa de cierre.
+Cuando una clínica dental me dice que quiere crecer, la primera pregunta es: ¿cuántos pacientes necesitas al mes? Casi nadie lo sabe. Y sin ese número la publicidad se vuelve un gasto a ciegas: se sube el presupuesto, llegan mensajes, la agenda no se llena y nadie sabe por qué.
+En esta guía te enseño a sacar ese número paso a paso, con un ejemplo completo de una clínica en Celaya. Vas a ver cómo pasar de la meta a pacientes por tratamiento, cómo saber si caben en tus horas de sillón, cuántos tienen que ser nuevos, cuántos mensajes necesitas y cuánto hay que invertir en anuncios para conseguirlos.
+Al final tienes la calculadora que hace todo esto en cinco preguntas, con un plan en PDF para tu equipo.
+## ¿Por qué hay que saber cuántos pacientes necesitas?
+En México hay mucha competencia. Según Data México, de la Secretaría de Economía, el directorio de negocios del INEGI (DENUE) registraba **76 188 consultorios dentales en mayo de 2026**, contra 59 930 en el Censo Económico de 2019. Son más de 16 000 consultorios nuevos en pocos años.
+!captura cap-pacientes-dental-1.jpg|Perfil de consultorios dentales en Data México: 76 188 unidades económicas en el DENUE de mayo de 2026
+Y la necesidad está ahí. El Sistema de Vigilancia Epidemiológica de Patologías Bucales (SIVEPAB) de la Secretaría de Salud reportó que **92,5 % de los adultos examinados en 2021 tenía caries** y cerca de 60 % mostraba algún signo de enfermedad periodontal. El mismo reporte señala que muchas personas llegan de urgencia, por dolor, y no a revisión.
+!captura cap-pacientes-dental-2.jpg|Resultados del SIVEPAB 2021: 92,5 % de los adultos examinados presentó caries dental
+La conclusión es simple: **pacientes que necesitan tratamiento sobran; lo que escasea es la clínica que sabe cuántos necesita y cómo traerlos**. Sin ese número no sabes si te falta publicidad, si te falta agenda o si te falta cerrar mejor los mensajes que ya llegan.
+## De la meta al paciente: el método en seis pasos
+!cifras 1|Tu meta del mes|2|Lo que deja cada tratamiento|3|Pacientes que necesitas de cada uno|4|Mensajes y publicidad para conseguir los nuevos
+1. **Define tu meta mensual.** Un número en pesos, con fecha.
+1. **Calcula lo que deja cada paciente** de cada tratamiento, no el precio de lista.
+1. **Reparte la meta** entre tus tratamientos según cómo vendes hoy y divide entre lo que deja cada uno.
+1. **Revisa las horas de sillón**: si la meta no cabe, el problema no es de publicidad.
+1. **Separa nuevos y recurrentes**: los que ya son tuyos regresan; los nuevos hay que buscarlos.
+1. **Calcula mensajes y presupuesto**: cuántas personas tienen que escribir para que agenden los nuevos, y cuánto cuesta que escriban.
+## Paso 1: ¿cuál es tu meta del mes?
+La meta tiene que ser **un número**, no una sensación. Y tiene que ser realista: parte de lo que factura la clínica hoy en un mes normal (ni el mejor ni el peor) y decide cuánto quieres crecer.
+Si no sabes cuánto facturas hoy, la calculadora te lo saca: le dices cuántos pacientes atiendes de cada tratamiento y lo que deja cada uno, y ella multiplica.
+## Paso 2: ¿cuánto te deja cada paciente?
+Aquí está el primer error de casi todas las clínicas: **calcular con el precio de lista**.
+Un implante y una limpieza no dejan lo mismo, pero tampoco dejan lo que dice el precio. Al implante le restas el laboratorio, el aditamento, la corona, el material y, si atiende un especialista externo, su porcentaje. A la limpieza le restas material y desechables. Lo que queda es lo que sirve para pagar la clínica y dejar ganancia.
+!tabla Tratamiento|Lo que deja cada paciente (punto de partida)|Horas de sillón por paciente||Limpieza|$700|0,75||Resina|$1 100|1||Extracción|$1 200|0,75||Odontopediatría|$900|0,75||Blanqueamiento|$3 000|1||Endodoncia|$3 500|1,5||Corona|$6 000|2||Prótesis|$9 000|2,5||Brackets (inicio de tratamiento)|$12 000|1,5||Implante|$18 000|2
+Estos números son los **valores de arranque de la calculadora**, no promedios del mercado. Sirven para que veas la cuenta funcionando. Cámbialos por los tuyos en cuanto los tengas: tu contador, tus facturas de laboratorio y tu agenda te los dan.
+Si no sabes cuánto debería costar cada hora de tu sillón, empieza por la guía de [cuánto cobrar una consulta](cuanto-cobrar-una-consulta.html), que calcula el precio de la hora clínica con tus gastos fijos, material, honorarios e impuestos.
+## Paso 3: ¿cuántos pacientes de cada tratamiento?
+Con la meta y lo que deja cada tratamiento, la cuenta es: **meta de ese tratamiento ÷ lo que deja cada paciente**.
+¿Y cómo repartes la meta entre tratamientos? Lo más sensato es empezar con tu mezcla actual: si hoy las coronas son la cuarta parte de lo que entra, que sigan siéndolo en la meta. Después, si quieres empujar ortodoncia o implantes, mueves el reparto a propósito.
+## Ejemplo completo: clínica dental en Celaya
+Supongamos una clínica con un sillón, abierta 8 horas al día, 22 días al mes. Hoy atiende esto en un mes normal:
+!tabla Tratamiento|Pacientes hoy|Deja cada uno|Entra hoy||Limpieza|60|$700|$42 000||Resina|40|$1 100|$44 000||Corona|8|$6 000|$48 000||Brackets (inicios)|4|$12 000|$48 000||Total|112||$182 000
+Su meta es llegar a **$300 000 al mes**. Le faltan $118 000. Repartiendo la meta con la misma mezcla de hoy:
+!tabla Tratamiento|Meta del tratamiento|Pacientes que necesita|Le faltan||Limpieza|$69 231|99|39||Resina|$72 527|66|26||Corona|$79 121|13|5||Brackets (inicios)|$79 121|7|3||Total|$300 000|185|73
+**Necesita 185 pacientes al mes, 73 más que hoy.** Pero eso no dice todavía si los puede atender ni de dónde van a salir.
+## Paso 4: ¿caben en tus horas de sillón?
+Este es el paso que casi nadie hace antes de subir la publicidad.
+Multiplica los pacientes de cada tratamiento por las horas de sillón que lleva cada uno. En la clínica de Celaya:
+!tabla Tratamiento|Pacientes|Horas por paciente|Horas al mes||Limpieza|99|0,75|74||Resina|66|1|66||Corona|13|2|26||Brackets (inicios)|7|1,5|10||Total|||176 h
+Con un sillón, 8 horas y 22 días, la clínica tiene **176 horas al mes**. La meta pide 176. **Cabe justo, sin un solo hueco**: ni una cancelación, ni una urgencia, ni una hora para comer fuera de horario.
+En la práctica no cabe. Ninguna agenda funciona al 100 %. Si la meta llena el sillón entero, tienes cuatro opciones antes de gastar en anuncios:
+- **Más horas**: abrir sábados o extender el horario.
+- **Otro sillón** o un segundo turno con otro dentista.
+- **Mover la mezcla** hacia tratamientos que dejan más por hora. En este ejemplo, una corona deja $3 000 por hora de sillón y una limpieza deja $933.
+- **Subir lo que deja cada tratamiento**: revisar precios, laboratorio y material.
+> Si la meta no cabe en tus horas de sillón, más publicidad solo te trae pacientes que no puedes atender.
+## Paso 5: ¿cuántos tienen que ser nuevos?
+No todos los pacientes del plan hay que conseguirlos. Muchos ya son tuyos: regresan a su limpieza cada seis meses, a su ajuste de brackets, a terminar un tratamiento.
+La calculadora usa un porcentaje de pacientes nuevos por tratamiento como punto de partida: 40 % en limpieza, 35 % en resina, 25 % en coronas y 70 % en inicio de brackets (casi todo el que empieza ortodoncia es nuevo). Con esos valores, la clínica de Celaya necesita:
+!tabla Tratamiento|Pacientes del plan|Nuevos|Regresan||Limpieza|99|40|59||Resina|66|23|43||Corona|13|3|10||Brackets (inicios)|7|5|2||Total|185|71|114
+**De los 185 pacientes, unos 71 tienen que ser nuevos.** Los otros 114 salen de tu base de pacientes, si los cuidas: recordatorios de limpieza, seguimiento de tratamientos pendientes y mensajes a quienes no han vuelto.
+Por eso conviene trabajar la base antes que la publicidad. Cada paciente que regresa es uno que no tienes que pagar para conseguir.
+## Paso 6: ¿cuántos mensajes y cuánta publicidad?
+De cada 100 personas que escriben, solo una parte agenda y llega. Esa es tu **tasa de cierre**, y cambia por tratamiento: casi la mitad de quienes preguntan por una limpieza agenda; en ortodoncia, que es una decisión más grande, agendan muchos menos.
+La cuenta es: **pacientes nuevos ÷ tasa de cierre = mensajes que necesitas**. Y después: **mensajes × costo por mensaje = presupuesto de publicidad**.
+Supongamos que a esta clínica cada mensaje desde sus anuncios le cuesta $90 (el valor de arranque de la calculadora; el tuyo está en tu administrador de anuncios):
+!tabla Tratamiento|Nuevos|De cada 100 que escriben, agendan|Mensajes necesarios|Publicidad al mes||Limpieza|40|45|88|$7 912||Resina|23|40|58|$5 192||Corona|3|30|11|$989||Brackets (inicios)|5|20|23|$2 077||Total|71||180|$16 170
+**Necesita unos 180 mensajes al mes y unos $16 200 de publicidad** para traer los 71 pacientes nuevos. Con eso ya puedes decidir si el plan te conviene, antes de gastar un peso.
+!captura cap-pacientes-dental-3.jpg|Primer paso de la calculadora para clínicas: cuánto quieres facturar al mes
+## La palanca más barata: cerrar mejor los mensajes que ya llegan
+Mira qué pasa si la clínica mejora su tasa de cierre 10 puntos en cada tratamiento, contestando más rápido y dando seguimiento:
+!tabla Escenario|Mensajes necesarios|Publicidad al mes||Tasa de cierre actual|180|$16 170||10 puntos más de cierre|142|$12 767||Ahorro al mes||$3 403
+Mismos pacientes nuevos, **más de $3 400 menos de publicidad al mes**, solo por atender mejor el chat. En un año son más de $40 000.
+Las palancas de cierre que mejor funcionan en las clínicas que acompaño:
+- **Contestar en minutos, no en horas.** El paciente que pregunta por una limpieza le escribe a tres clínicas. Agenda con la primera que le contesta bien.
+- **Preguntar antes de dar el precio.** Qué tratamiento busca, desde cuándo tiene la molestia, qué horario le acomoda. Un precio sin contexto se compara; una valoración con contexto se agenda.
+- **Dar seguimiento a los presupuestos.** En ortodoncia, coronas e implantes, la decisión tarda días. Sin seguimiento, ese paciente se pierde.
+- **Confirmar la cita.** Un recordatorio un día antes y el mismo día reduce las inasistencias.
+Rework, una consultora estadounidense de crecimiento para clínicas, cita a la American Dental Association para ubicar la aceptación promedio de planes de tratamiento entre 25 y 35 %. Es decir: de cada tres o cuatro presupuestos, solo uno se acepta. Cada punto que subas ahí vale más que cualquier anuncio.
+!captura cap-pacientes-dental-4.jpg|Modelo de crecimiento de Rework con las cuatro palancas de una clínica dental y la tasa de aceptación de casos de 25 a 35 %
+!caso Caso práctico · Kommo|Presupuestos que no se quedan en el cajón
+En una clínica dental que acompaño, el plan de pacientes mostraba que la ortodoncia era el tratamiento que más mensajes necesitaba. Al revisar el embudo en Kommo encontramos que el problema no era que no escribieran: **los presupuestos entregados se quedaban sin seguimiento**.
+- Armamos un embudo propio para tratamientos grandes: **valoración agendada, valoración realizada, presupuesto entregado, en decisión, aceptó**.
+- Al mover a un paciente a "presupuesto entregado", Kommo crea **una tarea automática** para recepción a los tres y a los siete días, con el nombre del paciente y el tratamiento.
+- Los mensajes de seguimiento salen con **plantillas aprobadas por Meta**, para poder escribirle aunque hayan pasado más de 24 horas desde su último mensaje.
+- El **reparto automático** asigna cada conversación nueva a la persona de recepción que está en turno, para que ningún mensaje quede sin dueño.
+- Cada mes el **reporte por etapa** muestra cuántos presupuestos se entregaron y cuántos se aceptaron. Ese porcentaje es el que se carga en la calculadora.
+El plan dejó de suponer la tasa de cierre: ahora la mide.
 !fin
+## Calcula tu plan de pacientes
+Cinco preguntas: tu meta, tus tratamientos con lo que deja cada uno, cuántos pacientes atiendes hoy, cuánto abre la clínica y cuánto cuesta un mensaje. Al final tienes tu plan de ventas por tratamiento, tu plan de marketing con mensajes y presupuesto, y un PDF para compartir con tu equipo.
+!herramienta calculadora-para-clinicas|1150
+!captura cap-pacientes-dental-5.jpg|Calculadora para clínicas dentales: los tratamientos que hace tu clínica, seleccionados con un clic
 ## Cómo leer tu resultado
-- **Si la meta no cabe en tus horas de sillón**, no necesitas más publicidad: necesitas más horas, otro sillón o tratamientos de más valor.
-- **Si te faltan muchos pacientes nuevos**, revisa primero cuánto tardas en contestar. Responder en minutos vale más que duplicar el presupuesto.
-- **Si el presupuesto de publicidad sale alto**, mejora la tasa de cierre: confirmaciones, seguimiento y recordatorios.
+- **Si la meta no cabe en tus horas de sillón**, no necesitas más publicidad: necesitas más horas, otro sillón o tratamientos que dejen más por hora.
+- **Si te faltan muchos pacientes nuevos**, revisa primero tu base: cuántos pacientes no han vuelto a su limpieza en más de seis meses y cuántos tratamientos quedaron a medias.
+- **Si el presupuesto de publicidad sale alto**, mejora la tasa de cierre antes de subir la inversión: respuesta rápida, preguntas antes del precio, seguimiento y recordatorios.
+- **Si todo cuadra**, ya tienes el número de mensajes que tu publicidad tiene que traer cada mes. Ese número es el que se le pide a quien maneja tus anuncios, no "más likes".
+## ¿De dónde salen los pacientes nuevos?
+Con el número de mensajes que necesitas, eliges los canales. En clínicas dentales los que más pacientes traen suelen ser:
+- **Perfil de Empresa en Google y búsquedas locales.** Quien busca "dentista cerca de mí" o "endodoncia en Celaya" ya tiene la necesidad. Si tu ficha no está completa, con fotos, horarios y reseñas, ese paciente se va con otra clínica. Te explico cómo hacerlo en [cómo publicar mi negocio en Google](como-publicar-mi-negocio-en-google.html).
+- **Google Ads** para tratamientos con búsqueda activa: urgencias, endodoncia, implantes. Más en [Google Ads para negocios](experta-google-ads.html).
+- **Meta Ads** (Facebook e Instagram) con anuncios de mensajes a WhatsApp para limpieza, blanqueamiento y ortodoncia. Revisa antes [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html) y cómo trabajo en [Meta Ads](experta-meta-ads.html).
+- **Recomendados y pacientes que regresan.** El canal más barato y el que más se descuida.
+Y para que cada canal se pueda medir, cada mensaje tiene que llegar etiquetado con su origen. Si no sabes cuál anuncio trae valoraciones y cuál solo trae curiosos, estás repartiendo el presupuesto a ciegas. Un CRM resuelve eso; revisa [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+## ¿Cuánto puedes pagar por cada paciente nuevo?
+El plan te dice cuánto cuesta traer a los nuevos. La otra pregunta es si te conviene pagarlo. En el ejemplo de Celaya, $16 170 de publicidad traen 71 pacientes nuevos: unos **$228 por paciente nuevo**.
+Una limpieza deja $700. Una corona, $6 000. Pagar $228 por cualquiera de los dos es rentable, y más si ese paciente regresa cada seis meses durante años. Pero si un tratamiento deja poco y cuesta mucho conseguirlo, la cuenta se voltea. Para hacer esa revisión usa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Errores comunes al planear pacientes
+1. **Calcular con el precio de lista.** El laboratorio y el material se comen buena parte de los tratamientos grandes.
+1. **Poner una meta que no cabe en el sillón.** Primero agenda, después publicidad.
+1. **Olvidar a los pacientes que regresan.** Son la mitad o más del plan y no cuestan publicidad.
+1. **Suponer la tasa de cierre.** Mídela con tus mensajes reales del mes anterior.
+1. **Medir likes en vez de mensajes y citas.** El número que importa es cuántos agendaron y llegaron.
+1. **No recalcular.** El plan se revisa cada mes con los datos reales.
+!lista Antes de subir tu presupuesto de publicidad, revisa|Conozco lo que deja cada tratamiento, no solo el precio;La meta cabe en mis horas de sillón con margen para huecos;Sé cuántos pacientes regresan solos cada mes;Contestamos los mensajes en minutos, también en la noche y en fin de semana;Cada presupuesto entregado tiene seguimiento;Las citas se confirman un día antes;Sé qué anuncio trajo cada paciente
+Si quieres revisar tu plan con alguien que trabaja con clínicas todos los días, en [marketing médico](marketing-medico.html) te cuento cómo lo hago. Y si te interesa automatizar respuestas y seguimiento, mira [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html).
 > **Sin ventas no hay negocio.** En una clínica, la venta empieza en el primer mensaje.
 ## Preguntas frecuentes
+### ¿Cuántos pacientes al mes necesita una clínica dental?
+Depende de tu meta y de lo que deja cada tratamiento. Divide la meta de cada tratamiento entre lo que deja cada paciente. En el ejemplo de este artículo, una clínica de un sillón que quiere llegar a $300 000 necesita 185 pacientes al mes, de los cuales unos 71 son nuevos.
+### ¿Cuántos pacientes al día puede atender un dentista?
+Depende de la duración de cada tratamiento. Con un sillón, 8 horas al día y citas de 45 minutos a 1 hora, entran entre 8 y 10 pacientes si no hay huecos. Con tratamientos largos, como coronas o prótesis, menos. Por eso la calculadora mide horas de sillón y no solo pacientes.
+### ¿Cuántos pacientes nuevos necesita una clínica dental al mes?
+Los que no cubren los pacientes que regresan. En el ejemplo de Celaya son 71 de 185. Cuanto mejor cuides tu base con recordatorios y seguimiento, menos pacientes nuevos tienes que pagar con publicidad.
+### ¿Cuánto debo invertir en publicidad para una clínica dental?
+Multiplica los mensajes que necesitas por lo que te cuesta cada mensaje en tu cuenta de anuncios. En el ejemplo, 180 mensajes a $90 son unos $16 200 al mes. El costo por mensaje cambia según tu ciudad, tu competencia y tu anuncio: mídelo el primer mes y ajusta.
 ### ¿Los números que trae la calculadora son promedios del mercado?
-No. Son un punto de partida. Cámbialos por los tuyos en cuanto los tengas: tu administrador de anuncios y tu agenda te los dan.
+No. Son un punto de partida para que veas la cuenta funcionando. Cámbialos por los tuyos en cuanto los tengas: tu administrador de anuncios, tu agenda y tus facturas te los dan.
+### ¿Qué hago si la meta no cabe en mis horas de sillón?
+Antes de invertir en publicidad, amplía el horario, suma un sillón o un turno, o mueve la mezcla hacia tratamientos que dejan más por hora. Traer pacientes que no puedes atender solo los manda con tu competencia.
 ### ¿Sirve para estética o fisioterapia?
-La lógica sirve para cualquier clínica que vende tratamientos. Para el precio de cada cita, usa la [calculadora de hora clínica](cuanto-cobrar-una-consulta.html).
-### ¿Cada cuánto conviene recalcular?
-Una vez al mes, con los pacientes reales del mes anterior.
+La lógica sirve para cualquier clínica que vende tratamientos con cita. Para sacar el precio de cada cita usa la [calculadora de hora clínica](cuanto-cobrar-una-consulta.html).
+### ¿Cada cuánto conviene recalcular el plan?
+Una vez al mes, con los pacientes reales, los mensajes reales y la tasa de cierre real del mes anterior.

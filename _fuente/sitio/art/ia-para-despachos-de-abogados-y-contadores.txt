@@ -1,31 +1,148 @@
-TITULO: IA para despachos de abogados y contadores
+TITULO: IA para despachos de abogados y contadores: guía en México
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Cómo usar la inteligencia artificial en un despacho legal o contable: leer documentos, resumir expedientes, pedir papeles al cliente y explicar en lenguaje simple.
-RESP: En un despacho, la IA lee y resume documentos largos, compara versiones de contratos, prepara listas de documentos para el cliente, redacta correos y explica temas técnicos en lenguaje simple. El abogado o contador revisa y firma. Bien usada, quita horas de lectura y captura sin bajar el cuidado profesional.
+DESC: IA para despachos legales y contables en México: resumir contratos, pedir documentos y explicar en simple. Secreto profesional, LFPDPPP, tesis y costos.
+RESP: En un despacho, la IA lee y resume documentos largos, compara versiones de contratos, prepara la lista de documentos del mes, redacta correos y explica temas técnicos en lenguaje simple. El abogado o contador revisa y firma. En México todo profesionista debe guardar el secreto de sus clientes (Ley de Profesiones, art. 36), así que se usa un plan de empresa y se quitan datos que no hacen falta.
 ALT: Persona revisando documentos impresos en una mesa de trabajo
 ---
-Un despacho vende criterio. Pero buena parte del día se va en **leer, copiar, pedir papeles y explicar lo mismo**. Ese trabajo la IA lo prepara; el criterio se queda donde está.
-## Tareas que puedes pasarle hoy
-!tabla Despacho legal|Despacho contable||Resumir contratos y escritos|Resumir estados de cuenta||Comparar dos versiones de un contrato|Ordenar gastos por categoría||Listar plazos y obligaciones|Lista de documentos del mes por cliente||Borrador de correos al cliente|Explicar una declaración en simple||Preguntas para la primera consulta|Recordatorios de fechas fiscales
-!prompts Instrucciones para tu despacho|Resumen de contrato::Lee este contrato [sube el archivo]. Haz una tabla con: partes, objeto, pagos y fechas, penalizaciones, causas de terminación y cláusulas inusuales. Al final, preguntas que debería hacerle a mi cliente.;;Comparar versiones::Compara la versión 1 [pega] con la versión 2 [pega] de este contrato. Lista cada cambio, quién se beneficia y si cambia alguna obligación o plazo.;;Documentos del mes::Escribe un correo amable a [cliente] pidiendo los documentos de [mes]: [lista]. Usa viñetas, pon la fecha límite [fecha] y explica en una línea por qué la necesitamos.;;Explicar en simple::Explica a un dueño de negocio sin formación contable qué significa [concepto] y cómo le afecta, en 5 líneas y con un ejemplo de una tienda.
+Un despacho vende criterio. Pero buena parte del día se va en **leer, copiar, pedir papeles y explicar lo mismo** por quinta vez en la semana.
+Ese trabajo la IA lo prepara. El criterio se queda donde está: con el abogado o el contador que firma y responde.
+Esta guía es para despachos jurídicos y contables pequeños y medianos en México. Vas a ver qué tareas sí pasarle a la IA, cuáles nunca, qué dice la ley mexicana sobre el secreto profesional y los datos de tus clientes, qué dicen los tribunales sobre usar IA, cuánto cuestan las herramientas, un plan de 30 días y las instrucciones exactas para copiar.
+## ¿Qué es la IA aplicada a un despacho?
+Hablo de **IA aplicada a negocios**: asistentes como Claude o ChatGPT que leen, resumen, comparan, ordenan y redactan. No hablo de un software que "gana juicios" ni de un sistema que presenta declaraciones solo.
+En un despacho, la IA sirve en tres capas:
+- **Lectura:** resumir contratos, escritos, sentencias, estados de cuenta y correos largos.
+- **Producción:** borradores de correos, cartas, listas de documentos, minutas de reunión, preguntas para la primera consulta.
+- **Comunicación:** explicar al cliente en lenguaje simple qué significa algo técnico y qué tiene que hacer.
+Lo que **no** hace: firmar, decidir una estrategia, interpretar la ley por ti ni presentar nada ante una autoridad.
+## ¿Cuántos despachos y empresas en México ya usan IA?
+No encontré una estadística oficial solo de despachos en México. Estos son los datos generales más sólidos que verifiqué:
+!cifras 48%|de las empresas en México ya usa IA (AWS, 2026)|46%|no sabe medir si le funciona|27.4%|de las empresas de servicios con más de 100 trabajadores la usa o planea usarla (Banxico, 2025)|61%|de los líderes de pymes en México la ve como forma de ahorrar tiempo (Microsoft, 2025)
+El estudio de AWS sobre IA en México 2026, reportado por Expansión en agosto, muestra que casi la mitad de las empresas ya la usa, pero 63% en un nivel básico y solo 24% tiene una estrategia formal. La encuesta de pymes de Microsoft de 2025 encontró que 64% de las pymes mexicanas usa IA, y que 61% de los líderes la ven, sobre todo, para ahorrar tiempo.
+Para un despacho, la lectura es directa: **tus clientes ya están usando IA**. Algunos llegan con "preguntas que le hice a ChatGPT". Te conviene usarla mejor que ellos, con reglas.
+## Tareas que puedes pasarle hoy a la IA
+!tabla Despacho legal|Despacho contable||Resumir contratos, escritos y sentencias|Resumir estados de cuenta y movimientos bancarios||Comparar dos versiones de un contrato|Ordenar gastos por categoría y marcar lo que no cuadra||Listar plazos, obligaciones y penalizaciones|Lista mensual de documentos por cliente||Borrador de correos y cartas al cliente|Explicar una declaración o un requerimiento en simple||Preguntas para la primera consulta|Recordatorios de fechas fiscales||Minuta de una junta a partir de notas|Minuta de una reunión de cierre de mes||Cronología de hechos a partir de documentos|Comparar dos meses y explicar variaciones||Borrador de propuesta de honorarios|Borrador de propuesta de servicios
+Lo que tienen en común: **son tareas de preparación**. La IA hace el primer 70% en minutos y el profesional dedica su tiempo al 30% que necesita criterio.
+## ¿Qué dice la ley mexicana sobre usar IA con información de clientes?
+Esta es la sección que casi ningún artículo sobre IA para despachos incluye. Revisé las fuentes oficiales. No es asesoría legal, y tú, mejor que nadie, sabes que conviene revisarlo para tu caso.
+### El secreto profesional
+La Ley Reglamentaria del Artículo 5o Constitucional, relativo al ejercicio de las profesiones, dice en su artículo 36: "Todo profesionista estará obligado a guardar estrictamente el secreto de los asuntos que se le confíen por sus clientes, salvo los informes que obligatoriamente establezcan las leyes respectivas". Aplica a abogados y a contadores por igual.
+!captura cap-ia-despachos-1.jpg|Artículo 36 de la Ley Reglamentaria del Artículo 5o Constitucional, en el sitio de la Cámara de Diputados: la obligación de guardar el secreto de los asuntos que confían los clientes.
+Pegar un contrato completo con nombres, RFC y montos en una IA de uso personal, sin saber qué hace el proveedor con esa información, es difícil de defender frente a ese artículo.
+### La nueva LFPDPPP (2025)
+La nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares se publicó en el DOF el 20 de marzo de 2025 y su autoridad ahora es la Secretaría Anticorrupción y Buen Gobierno. Para un despacho importa:
+- **Eres responsable** de los datos personales que te entregan tus clientes y debes tener **aviso de privacidad** (arts. 14 y 15).
+- **Tu proveedor de software o de IA es una "persona encargada"** (art. 2, fr. XII): trata los datos por cuenta tuya, pero la responsabilidad sigue siendo tuya.
+- **Debes tener medidas de seguridad** administrativas, técnicas y físicas (art. 18), y avisar de vulneraciones importantes (art. 19).
+- **Hay deber de confidencialidad** para quien trata los datos (art. 20).
+- **Si manejas datos sensibles**, como información de salud en un asunto laboral o familiar, necesitas consentimiento expreso y por escrito (art. 8).
+- **Las multas** van de 100 a 320,000 UMA según la falta y pueden duplicarse con datos sensibles (art. 59). Con la UMA de 2026 en $117.31, el tope supera los 37 millones de pesos.
+!captura cap-ia-despachos-2.jpg|Texto vigente de la LFPDPPP en la Cámara de Diputados: artículos 18 a 20 sobre medidas de seguridad, vulneraciones y deber de confidencialidad.
+### ¿Qué dicen los tribunales sobre usar IA?
+Recientemente se publicaron en el Semanario Judicial de la Federación dos tesis de tribunales colegiados sobre IA en procesos jurisdiccionales (registros digitales 2031639 y 2031640). Una reconoce la IA como herramienta válida para **calcular el monto de garantías** en juicios de amparo. La otra fija elementos mínimos para su **uso ético y responsable**: que no sustituya la función de decidir, que no comprometa los datos personales del expediente, que se informe que se usó y se explique la metodología.
+!captura cap-ia-despachos-3.jpg|Tesis con registro digital 2031640 en el Semanario Judicial de la Federación: elementos mínimos para el uso ético y responsable de la inteligencia artificial en procesos jurisdiccionales.
+Son criterios dirigidos a juzgadores, pero el mensaje sirve para cualquier despacho: **la IA calcula, ordena y prepara; la decisión y la responsabilidad son humanas**, y hay que poder explicar cómo se usó.
+### Reglas prácticas para cumplir
+1. **Usa un plan de empresa.** En Claude, los planes comerciales (Team, Enterprise y API) no usan tus conversaciones para entrenar modelos por defecto.
+1. **Quita lo que no hace falta.** Para resumir las cláusulas de un arrendamiento no necesitas el nombre del arrendatario ni su RFC. Usa "Arrendador A" y "Arrendatario B".
+1. **Nunca pegues contraseñas, e.firma ni CIEC.** Ni en la IA, ni en un correo, ni en un chat.
+1. **Actualiza tu aviso de privacidad** para mencionar el uso de proveedores tecnológicos.
+1. **Verifica toda cita legal o fiscal** en la fuente oficial: la IA puede equivocarse con artículos, fechas y tesis.
+1. **Documenta cómo la usas.** Una política interna de una página basta.
+!captura cap-ia-despachos-4.jpg|Centro de privacidad de Claude: los productos comerciales no usan por defecto las entradas ni las salidas para entrenar modelos.
+!lista Antes de usar IA en tu despacho|Revisaste la **privacidad del plan** que usas;Tienes reglas escritas de **qué datos no se suben**;Nadie pega **contraseñas, e.firma ni CIEC**;Cada cita legal o fiscal **se verifica** en la fuente oficial;Las instrucciones están **guardadas y compartidas** por área;Tu **aviso de privacidad** menciona proveedores tecnológicos;El cliente sabe que su información **se trata con confidencialidad**
+## ¿Cuánto cuesta la IA para un despacho?
+!tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Claude Pro|Un profesional que lee y redacta|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo con Proyectos compartidos, sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Claude Team Premium|Uso intensivo del equipo|125 USD por usuario al mes (100 USD anual)||Claude Enterprise|Despachos grandes con controles avanzados|20 USD por asiento al mes más uso, mínimo 20 asientos, pago anual||Kommo Básico|Bandeja de WhatsApp y correo para atender prospectos|20 USD por usuario al mes, mínimo 6 meses
+!captura cap-ia-despachos-5.jpg|Página de precios de Claude con los planes Pro, Team y Enterprise, sus precios por usuario y las condiciones de entrenamiento.
+Supongamos un despacho contable en Celaya con tres contadores y una auxiliar. Claude Team Standard para los cuatro, en pago anual, son 80 USD al mes. Si cada persona recupera aunque sea dos horas a la semana de lectura y correos, son más de 30 horas al mes del equipo. La cuenta se hace sola.
+## Instrucciones listas para tu despacho
+Guárdalas en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) por área (laboral, mercantil, civil, fiscal, nómina) con tus formatos y tu tono. Así todos trabajan igual.
+!captura cap-ia-despachos-6.jpg|Proyecto de Claude de un despacho con instrucciones personalizadas y archivos de referencia (formatos y políticas internas, sin datos de clientes).
+!prompts Instrucciones para tu despacho|Resumen de contrato::Lee este contrato [sube el archivo, con nombres reemplazados por Parte A y Parte B]. Haz una tabla con: partes, objeto, pagos y fechas, vigencia, penalizaciones, causas de terminación, jurisdicción y cláusulas inusuales. Al final, 5 preguntas que debería hacerle a mi cliente. No interpretes la ley: solo describe lo que dice el documento.;;Comparar versiones::Compara la versión 1 [pega] con la versión 2 [pega] de este contrato. Lista cada cambio en una tabla: cláusula, texto anterior, texto nuevo, a quién beneficia y si cambia alguna obligación, monto o plazo.;;Cronología de hechos::Con estos documentos y notas [pega], arma una cronología de hechos en orden de fecha: fecha, hecho, documento que lo prueba. Marca con [SIN PRUEBA] lo que no tenga documento.;;Primera consulta::Soy abogado en materia [materia]. Un posible cliente viene por [tema general]. Escribe 12 preguntas para la primera consulta, ordenadas de lo general a lo específico, y la lista de documentos que debe traer.;;Documentos del mes::Escribe un correo amable a [cliente] pidiendo los documentos de [mes]: [lista]. Usa viñetas, pon la fecha límite [fecha] y explica en una línea por qué la necesitamos. Máximo 120 palabras.;;Recordatorio a quien no ha enviado::Escribe un recordatorio breve y cordial para un cliente que no ha enviado sus documentos de [mes]. Recuerda la fecha límite [fecha] y lo que puede pasar si se retrasa, sin alarmar. Máximo 60 palabras.;;Gastos que no cuadran::Te paso los movimientos bancarios del mes [pega, sin nombres de cuenta] y la lista de facturas recibidas [pega]. Cruza ambos y dime qué cargos no tienen factura, qué facturas no tienen pago y qué montos no coinciden.;;Explicar en simple::Explica a un dueño de negocio sin formación contable qué significa [concepto] y cómo le afecta, en 5 líneas y con un ejemplo de una tienda o un restaurante.;;Minuta::Con estas notas de la junta [pega], escribe una minuta: asistentes (por cargo), temas, acuerdos, responsables y fechas. Máximo una página.
+¿Quieres que el despacho redacte mejor sus peticiones? La guía de [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html) trae la fórmula paso a paso.
 ## Ejemplo: un despacho contable en Celaya con 40 clientes
-Cada mes, la misma historia: perseguir facturas y estados de cuenta. Con IA, el mes se puede ver así:
-1. **El día 1** sale un correo a cada cliente con su lista de documentos, preparado con una instrucción guardada.
-1. **El día 5**, un recordatorio solo a quien no ha mandado nada.
-1. Al recibir los archivos, **la IA ordena los gastos** por categoría y marca lo que no cuadra.
-1. **El contador revisa** y se concentra en los casos con diferencias.
-## Las reglas del despacho
-- **Secreto profesional primero:** quita nombres y datos personales cuando no hagan falta. Usa un plan de empresa.
-- **Nunca citar leyes sin verificar:** la IA puede equivocarse con artículos y fechas. Revisa siempre la fuente oficial.
-- **El escrito final lo firma una persona**, que responde por él.
-- **Guarda las instrucciones** en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) por área: laboral, mercantil, fiscal.
-!lista Antes de usar IA en tu despacho|Revisaste la **privacidad del plan** que usas;Tienes reglas de **qué datos no se suben**;Cada cita legal o fiscal **se verifica** en la fuente;Las instrucciones están **guardadas y compartidas**;El cliente sabe que su información **se trata con confidencialidad**
+Imagina un despacho contable con 40 clientes, la mayoría personas morales. Cada mes, la misma historia: perseguir facturas y estados de cuenta, y correr para los pagos provisionales, que para las personas morales, según el artículo 14 de la Ley del ISR, se presentan a más tardar el día 17 del mes siguiente.
+!captura cap-ia-despachos-7.jpg|Artículo 14 de la Ley del Impuesto sobre la Renta en la Cámara de Diputados: los pagos provisionales mensuales se presentan a más tardar el día 17 del mes inmediato posterior.
+Con IA, el mes se puede ver así:
+1. **Día 1:** sale un correo a cada cliente con su lista de documentos, preparado con una instrucción guardada y personalizado por régimen.
+1. **Día 5:** un recordatorio solo a quien no ha mandado nada.
+1. **Día 8:** al recibir los archivos, la IA cruza movimientos bancarios contra facturas y marca lo que no cuadra.
+1. **Día 10 a 15:** el contador revisa y se concentra en los casos con diferencias.
+1. **Antes del 17:** la IA prepara, para cada cliente, un resumen de tres líneas en lenguaje simple de lo que se va a declarar. El contador lo revisa y lo manda.
+Ningún paso sustituye al contador. Cada paso le quita una hora de captura o de correo.
+## Ejemplo: un despacho legal en Querétaro
+Supongamos un despacho de tres abogados que lleva asuntos civiles, mercantiles y de arrendamiento. La IA ayuda así:
+- **Antes de la primera consulta:** genera las preguntas y la lista de documentos según el tema.
+- **Al recibir un contrato:** entrega la tabla de cláusulas y las preguntas para el cliente en minutos.
+- **En la negociación:** compara la versión del cliente con la de la contraparte y lista cada cambio.
+- **En el litigio:** arma la cronología de hechos con sus pruebas, que el abogado revisa.
+- **Con el cliente:** redacta el correo que explica en simple en qué etapa está su asunto y qué sigue.
+El abogado revisa fondo, forma y fundamentos de todo. La IA no presenta nada.
+!caso Caso práctico · Kommo|Prospectos de despacho que ya no se enfrían
+En los despachos, el prospecto suele escribir por WhatsApp con prisa: "me llegó un citatorio", "me quieren despedir", "me llegó una carta del SAT". Si nadie contesta en una hora, busca a otro. Así lo ordeno en Kommo para despachos de servicios:
+- **Bandeja única** para WhatsApp, Facebook, Instagram y formulario web.
+- **Salesbot de primer contacto** que pregunta el tema general (laboral, familiar, fiscal, mercantil) y la urgencia, sin pedir detalles confidenciales por chat.
+- **Reparto por materia:** cada abogado o contador recibe los prospectos de su área.
+- **Etapas claras:** primer contacto, consulta agendada, propuesta enviada, contratado.
+- **Tarea automática** si una propuesta lleva tres días sin respuesta.
+La conversación delicada ocurre en la consulta, no en el chat. El CRM se encarga de que esa consulta suceda.
+!fin
+Para entender cómo se arma un embudo así, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html) y [embudo de ventas](embudo-de-ventas.html).
+## ¿Cómo revisar lo que entrega la IA?
+El riesgo más grande en un despacho no es que la IA tarde. Es que **se equivoque con seguridad**. Una tesis que no existe, un artículo con el número cambiado, un monto mal sumado. Este es el método de revisión que propongo a los despachos que acompaño:
+1. **Revisa contra el documento.** Todo lo que la IA dice que "dice el contrato" debe poder señalarse en el contrato. Pídele que cite la cláusula o la página de donde sacó cada dato.
+1. **Revisa contra la fuente oficial.** Toda cita de ley, reglamento, NOM o tesis se abre en el sitio de la Cámara de Diputados, el DOF o el Semanario Judicial antes de usarla. Si no la encuentras, no existe.
+1. **Revisa los números.** Sumas, porcentajes y fechas se recalculan en una hoja de cálculo. La IA es buena ordenando, no siempre sumando.
+1. **Revisa el tono.** Lo que va al cliente debe sonar a tu despacho. Si suena genérico, ajústalo.
+Un truco útil: al final de cada instrucción agrega "Si no estás seguro de algo, escribe [VERIFICAR] en lugar de suponer". Te ahorra sorpresas.
+## Plantilla de política de IA para tu despacho
+Una página basta. Esta es la estructura que uso; adáptala con tu abogado o tu socio:
+!tabla Punto|Qué dice tu política||Herramienta autorizada|Solo el plan de empresa del despacho; nada de cuentas personales||Datos que nunca se suben|Contraseñas, e.firma, CIEC, identificaciones completas, números de cuenta||Datos que se reemplazan|Nombres, RFC, CURP y domicilios cuando la tarea no los necesita||Datos sensibles|Salud, origen, creencias: solo con consentimiento expreso y por escrito||Quién revisa|El profesional responsable del asunto, antes de enviar o presentar||Citas legales y fiscales|Siempre verificadas en la fuente oficial||Registro|Se anota en el expediente cuándo se usó IA y para qué||Incidentes|Si se sube algo por error, se avisa al socio el mismo día
+Esa política también te sirve para explicarle al cliente cómo cuidas su información.
+## ¿Cómo le explico al cliente que uso IA?
+Con transparencia y sin tecnicismos. Supongamos que un cliente pregunta si "su contrato lo revisó una máquina". Un mensaje como este funciona:
+> Usamos herramientas de IA para leer más rápido y no perder detalles. **La revisión y la firma son nuestras.**
+Puedes incluir un párrafo parecido en tu propuesta de servicios y en tu aviso de privacidad. Lo que el cliente quiere saber es que **alguien con cédula responde por su asunto** y que su información no anda suelta.
+## ¿Qué no debe hacer la IA en un despacho?
+- **Decidir la estrategia** de un juicio o de una planeación fiscal.
+- **Interpretar la ley** como si fuera la última palabra.
+- **Presentar o enviar** algo a una autoridad sin revisión.
+- **Calcular impuestos definitivos** sin que el contador valide cada cifra.
+- **Prometer resultados** al cliente ("este juicio se gana").
+- **Guardar contraseñas** o accesos del cliente.
+## Un plan de 30 días para tu despacho
+1. **Semana 1 · Reglas.** Escribe tu política de una página: qué plan se usa, qué datos nunca se suben, quién revisa. Actualiza el aviso de privacidad.
+1. **Semana 2 · Instrucciones.** Crea un Proyecto por área con tus formatos y 5 instrucciones guardadas: resumen, comparación, documentos del mes, recordatorio y explicación en simple.
+1. **Semana 3 · Piloto.** Usa la IA en 10 asuntos o 10 clientes. Anota cuánto tiempo toma cada tarea antes y después.
+1. **Semana 4 · Ajuste.** Corrige las instrucciones que fallaron y extiende el uso al resto del equipo.
+Si quieres ver más tareas de oficina que puedes pasarle, lee [tareas de administración con Claude](tareas-de-administracion-con-claude.html).
+## Errores comunes que veo en despachos
+- **Citar artículos que la IA "recordó".** La IA puede inventar artículos, fechas y tesis con total seguridad. Todo se verifica en la fuente oficial.
+- **Subir documentos completos sin necesidad.** Para resumir cláusulas no hace falta el nombre de nadie.
+- **Usar la cuenta personal de un empleado.** Si se va, se lleva el historial. Usa un plan de equipo.
+- **Mandar al cliente lo que escribió la IA sin leerlo.** El escrito final lo firma una persona, que responde por él.
+- **No medir el tiempo.** Si no sabes cuántas horas te tomaba antes, no sabes cuánto ganaste.
+- **Darle a la IA la decisión.** Estrategia, interpretación y firma son tuyas.
 > La IA **lee rápido. El despacho responde.**
+Si quieres que revisemos cómo aplicar IA en tu despacho con orden, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo.
 ## Preguntas frecuentes
 ### ¿La IA puede redactar una demanda?
-Puede preparar un borrador con la estructura y los hechos que le das. El abogado revisa fondo, forma y fundamentos.
+Puede preparar un borrador con la estructura y los hechos que le das. El abogado revisa fondo, forma, fundamentos y pruebas, y firma.
 ### ¿Puede hacer declaraciones de impuestos?
-No las presenta ni las firma. Ayuda a ordenar la información y a explicarla.
+No las presenta ni las firma. Ayuda a ordenar la información, cruzar movimientos con facturas y explicar al cliente lo que se declara.
+### ¿Usar IA viola el secreto profesional?
+No por sí mismo. Lo que puede violarlo es subir información confidencial a una herramienta sin condiciones claras de privacidad. Usa un plan de empresa y quita los datos que no hacen falta.
+### ¿Qué pasa si la IA se equivoca en un artículo de ley?
+Pasa seguido. Por eso toda cita legal o fiscal se verifica en el texto vigente de la Cámara de Diputados, el DOF o el Semanario Judicial.
+### ¿Puedo subir el contrato completo?
+Si tu plan es de empresa y tu aviso de privacidad lo contempla, puedes. Aun así, si no necesitas nombres ni RFC para la tarea, reemplázalos.
+### ¿Los tribunales aceptan que se use IA?
+Hay tesis de tribunales colegiados que reconocen su uso como herramienta auxiliar, con transparencia y sin sustituir la decisión humana (registros 2031639 y 2031640).
 ### ¿Mis clientes lo verán como algo malo?
-Si se usa para responder más rápido y explicar mejor, lo agradecen. Lo importante es cuidar su información.
+Si la usas para responder más rápido y explicar mejor, lo agradecen. Lo importante es cuidar su información y decírselo con claridad.
+### ¿Sirve la IA para atender requerimientos del SAT?
+Sirve para leer el requerimiento, listar qué te piden y en qué plazo, y preparar el borrador de la respuesta y la lista de documentos. La respuesta final la revisa y la presenta el contador, después de verificar cada fundamento.
+### ¿Cuánto tiempo ahorra de verdad?
+Depende de cuánto lees y escribes hoy. Por eso el plan de 30 días incluye medir el tiempo de cada tarea antes y después en 10 asuntos. Con tus propios números sabrás si vale la pena extenderlo, sin depender de promesas de nadie.
+### ¿Qué plan me conviene para empezar?
+Si estás solo, Claude Pro a 20 USD al mes. Si son dos o más, Claude Team para compartir instrucciones y tener condiciones comerciales de privacidad.

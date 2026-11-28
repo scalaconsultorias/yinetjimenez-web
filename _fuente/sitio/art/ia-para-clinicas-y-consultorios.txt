@@ -1,38 +1,165 @@
-TITULO: IA para clínicas y consultorios: usos que sí ayudan
+TITULO: IA para clínicas y consultorios: guía práctica y legal en México
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Usos prácticos de la inteligencia artificial en clínicas y consultorios: atención por WhatsApp, indicaciones al paciente, agenda, reseñas y reportes, sin tocar el criterio médico.
-RESP: En una clínica, la IA sirve para contestar rápido por WhatsApp, escribir indicaciones claras para el paciente, preparar recordatorios, responder reseñas y leer los números del mes. No diagnostica ni reemplaza al médico. Lo que libera es el tiempo de recepción y coordinación, que es donde se pierden pacientes.
+DESC: IA para clínicas y consultorios en México: recepción, WhatsApp, agenda y reseñas, qué dicen la LFPDPPP y la NOM-004, costos reales e instrucciones listas.
+RESP: En una clínica, la IA sirve para contestar rápido por WhatsApp, confirmar citas, escribir indicaciones claras, responder reseñas y leer los números del mes. No diagnostica ni firma recetas. En México, los datos de salud son sensibles (LFPDPPP 2025, art. 2 fr. VI) y piden consentimiento expreso y por escrito (art. 8). Un plan de empresa como Claude Team cuesta 25 USD por usuario al mes.
 ALT: Médico y doctora revisando información en una tableta en el consultorio
 ---
-En una clínica, el paciente no se pierde en el sillón. **Se pierde antes**: en el mensaje que nadie contestó, en la cita que olvidó, en la duda que no se resolvió.
-Ahí es donde la inteligencia artificial ayuda. El criterio médico se queda con el médico.
-## Dónde ayuda y dónde no
-!tabla Tarea|¿IA?||Responder dudas frecuentes por chat|sí, con respuestas aprobadas||Indicaciones antes y después de un tratamiento|sí, revisadas por el médico||Recordatorios de cita y de control|sí, automáticos||Responder reseñas de Google|sí, con revisión||Análisis de valoraciones y cierres del mes|sí||Diagnóstico, receta o presupuesto clínico|no, siempre el médico
-!prompts Instrucciones para tu clínica|Indicaciones al paciente::Soy [especialidad]. Escribe las indicaciones para después de [tratamiento] en lenguaje sencillo, en pasos cortos: qué hacer, qué evitar, qué es normal sentir y cuándo llamar a la clínica. Lo reviso antes de enviarlo.;;Respuesta a reseña::Un paciente dejó esta reseña en Google [pega]. Escribe una respuesta breve y cálida, sin datos clínicos ni nombres, que agradezca y, si hay una queja, invite a escribirnos por privado.;;Guion de recepción::Escribe un guion para que recepción responda a quien pregunta por [tratamiento]: saludo, 2 preguntas para entender el caso, explicación de la valoración y dos horarios. Sin precios por chat.;;Números del mes::Te paso los datos del mes [pega]: mensajes, valoraciones agendadas, asistencias y tratamientos iniciados. Calcula cada porcentaje y dime en qué paso se pierden más pacientes.
-!caso Caso práctico · Kommo|Recepción con memoria
-En un consultorio que acompaño, cada recepcionista atendía desde su celular y nadie sabía qué se le había dicho a cada paciente. En Kommo lo ordenamos así:
-- **Ficha por paciente** con su tratamiento de interés y el historial de la conversación, aunque cambie la recepcionista.
-- **Respuestas guardadas** para las preguntas de todos los días, escritas con ayuda de IA y aprobadas por la doctora.
-- **Lista de pacientes en control** que reciben un mensaje cuando les toca volver.
-Cuando una paciente regresa seis meses después, recepción sabe en segundos qué se hizo y qué le toca.
+En una clínica, el paciente no se pierde en el sillón ni en la camilla. **Se pierde antes**: en el mensaje que nadie contestó a las 9 de la noche, en la cita que olvidó, en la duda sobre el precio que nadie resolvió.
+Ahí es donde la inteligencia artificial ayuda. El criterio médico se queda con el médico. Lo que la IA libera es el tiempo de recepción y coordinación, que es donde se cae la mayoría de los pacientes nuevos.
+Esta guía es para dueños de clínicas, consultorios de uno o varios médicos, clínicas dentales, estéticas, de fisioterapia o de nutrición en México. Vas a encontrar qué tareas sí conviene pasarle a la IA, cuáles nunca, qué dice la ley mexicana sobre datos de salud, cuánto cuesta de verdad, un plan de 30 días y las instrucciones exactas para copiar.
+## ¿Qué es la IA aplicada a una clínica (y qué no es)?
+Cuando hablo de **IA aplicada a negocios** en salud no hablo de un robot que diagnostica radiografías. Eso existe, pero es otro mundo: software médico regulado, validado y caro.
+Hablo de asistentes como Claude o ChatGPT, y de las funciones de IA que ya vienen dentro de un CRM como Kommo. Herramientas que leen, escriben, resumen y ordenan texto. En una clínica eso se traduce en cuatro cosas:
+- **Comunicación con el paciente:** responder dudas frecuentes, confirmar citas, mandar indicaciones de preparación y de cuidados.
+- **Trabajo de recepción:** guiones, plantillas de mensajes, listas de pacientes para control.
+- **Reputación:** responder reseñas en Google con tono profesional.
+- **Números:** leer cuántos mensajes llegaron, cuántos agendaron, cuántos asistieron y cuántos iniciaron tratamiento.
+Lo que **no** es: un médico de reemplazo, un sistema de expediente clínico ni una herramienta para decidir tratamientos.
+## ¿Las clínicas en México ya usan IA?
+Cada vez más negocios sí, pero casi todos lo hacen de forma básica. Estos son los datos más recientes que pude verificar:
+!cifras 48%|de las empresas en México ya adoptó IA (AWS, 2026)|63%|de ellas solo la usa en tareas básicas|64%|de las pymes mexicanas usa IA (Microsoft, 2025)|27.4%|de las empresas de servicios con más de 100 trabajadores la usa o planea usarla (Banxico, 2025)
+El estudio de AWS "Desbloqueando el potencial de la IA en México 2026", reportado por Expansión en agosto de 2026, encontró que 48% de las empresas ya usa IA, contra 38% un año antes. Pero 63% se queda en lo básico y 46% no tiene una forma confiable de medir si le está funcionando.
+Banxico preguntó a empresas de más de 100 trabajadores si usan o planean usar IA en los próximos 12 meses: 24.3% dijo que sí a nivel nacional, 27.4% en servicios y 28.0% en la región centro, que incluye buena parte del Bajío.
+La lectura para una clínica es simple: **la IA ya no es una ventaja por tenerla. Es una ventaja por usarla bien**, con procesos claros y respetando la ley.
+## ¿Dónde ayuda la IA en una clínica y dónde no?
+Esta es la tabla que uso para decidir con cada clínica que acompaño qué se automatiza y qué no se toca.
+!tabla Tarea|¿IA?|Quién revisa||Responder dudas frecuentes por chat (horarios, ubicación, qué incluye la valoración)|Sí, con respuestas aprobadas|Recepción||Confirmar y recordar citas|Sí, automático desde el CRM|Recepción||Indicaciones antes y después de un tratamiento|Sí, como borrador|El médico, siempre||Responder reseñas de Google|Sí, como borrador|Dirección o médico||Guion para llamadas y mensajes|Sí|Dirección||Textos para anuncios y redes|Sí|Dirección (sin promesas de resultado)||Resumen de los números del mes|Sí, con datos sin nombres|Dirección||Diagnóstico, receta o plan de tratamiento|No|Solo el médico||Decidir si un síntoma es urgencia|No|Solo personal de salud
+La regla es una: **la IA prepara, la persona decide**. Si una tarea afecta la salud del paciente, la IA solo hace el borrador y un profesional lo revisa.
+## ¿Qué dice la ley mexicana sobre usar IA con datos de pacientes?
+Esta es la parte que casi ningún artículo explica y la que más te puede costar. Revisé los textos oficiales; aquí va lo esencial. No es asesoría legal: para tu caso, consulta a un abogado.
+### La nueva LFPDPPP (2025)
+México tiene una **nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares**, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025. La autoridad que la vigila ya no es el INAI: ahora es la **Secretaría Anticorrupción y Buen Gobierno** (art. 2, fr. XV).
+!captura cap-ia-clinicas-1.jpg|Texto vigente de la LFPDPPP en el sitio de la Cámara de Diputados: el artículo 2, fracción VI, define los datos personales sensibles e incluye el estado de salud presente o futuro.
+Lo que más importa para una clínica:
+- **Los datos de salud son datos sensibles** (art. 2, fr. VI). La ley incluye expresamente el "estado de salud presente o futuro".
+- **Para tratarlos necesitas consentimiento expreso y por escrito** del paciente (art. 8), con firma autógrafa, firma electrónica o algún mecanismo de autenticación.
+- **Tu aviso de privacidad debe decir qué datos sensibles tratas** y para qué (art. 15). Si vas a usar herramientas externas para procesar información, debe quedar claro en las finalidades.
+- **Debes tener medidas de seguridad** administrativas, técnicas y físicas (art. 18) y avisar de vulneraciones importantes (art. 19).
+- **Quien trata datos por ti** (un proveedor de software, por ejemplo) es una "persona encargada" (art. 2, fr. XII). Tú sigues siendo responsable.
+Las multas no son simbólicas. El artículo 59 marca de 100 a 160,000 UMA o de 200 a 320,000 UMA según la falta, y **pueden duplicarse cuando hay datos sensibles**. Con la UMA de 2026 en $117.31 diarios, 320,000 UMA son más de 37 millones de pesos.
+### La NOM-004-SSA3-2012 del expediente clínico
+La norma del expediente clínico sigue vigente y dice tres cosas que chocan directamente con el uso descuidado de la IA:
+- **El expediente es propiedad de la institución o del prestador** que lo genera, y el paciente tiene derechos sobre su información (numeral 5.4).
+- **Se conserva mínimo 5 años** desde el último acto médico (numeral 5.4).
+- **Solo se da a terceros** con solicitud escrita del paciente o en los casos que marca la ley (numeral 5.5.1). Para publicar datos que identifiquen al paciente se necesita su autorización por escrito (numeral 5.5).
+!captura cap-ia-clinicas-2.jpg|NOM-004-SSA3-2012 en el Diario Oficial de la Federación: numerales 5.4 y 5.5 sobre propiedad, conservación y confidencialidad del expediente clínico.
+La norma también permite usar medios electrónicos para el expediente, de manera optativa (numeral 5.12). Pero eso se refiere a un sistema de expediente, no a pegar notas clínicas en un chat de IA de uso personal.
+### Secreto profesional
+Además, la Ley Reglamentaria del Artículo 5o Constitucional, relativo al ejercicio de las profesiones, dice en su artículo 36 que todo profesionista debe "guardar estrictamente el secreto de los asuntos que se le confíen por sus clientes". Para un médico, eso incluye cualquier cosa que el paciente le cuente.
+### ¿Entonces se puede o no se puede?
+Sí se puede, con estas reglas prácticas:
+1. **Para la mayoría de las tareas no necesitas datos clínicos.** Un guion de recepción, una respuesta a una reseña o las indicaciones generales de un tratamiento se escriben sin nombres ni expedientes.
+1. **Si necesitas analizar algo, quita lo que identifica**: nombre, teléfono, CURP, fecha de nacimiento, fotos. Usa "Paciente A, 42 años, valoración de ortodoncia".
+1. **Usa un plan de empresa** con condiciones claras de privacidad. En Claude, los planes comerciales (Team, Enterprise y API) no usan tus conversaciones para entrenar modelos por defecto.
+1. **Actualiza tu aviso de privacidad** y tu formato de consentimiento para incluir el uso de herramientas tecnológicas de terceros.
+1. **El expediente se queda en tu sistema de expediente**, no en el chat.
+!lista Revisión legal mínima antes de usar IA|Tu **aviso de privacidad** menciona datos de salud y el uso de proveedores tecnológicos;Tienes **consentimiento expreso y por escrito** para tratar datos de salud;Recepción sabe **qué datos nunca se pegan** en una herramienta de IA;Usas un **plan de empresa** que no entrena con tus datos;El **expediente** vive en tu sistema, no en chats;Un abogado revisó tu **contrato con proveedores** (CRM, software, IA)
+## ¿Qué herramientas de IA necesita una clínica y cuánto cuestan?
+No necesitas diez herramientas. Necesitas un asistente para escribir y analizar, y un lugar donde vivan las conversaciones con pacientes. Estos son los precios publicados que revisé en noviembre de 2026:
+!tabla Herramienta|Para qué|Precio publicado||Claude Pro|Uso individual: textos, guiones, análisis|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo de recepción y dirección, sin entrenar con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Kommo Básico|CRM con bandeja de WhatsApp, Instagram y Facebook, funciones básicas de IA|20 USD por usuario al mes, mínimo 6 meses||Kommo Avanzado|Salesbots ilimitados y hasta 3 agentes de IA|30 USD por usuario al mes, mínimo 6 meses||Kommo Pro|Suite de IA, agenda de citas con IA, hasta 50 agentes|45 USD por usuario al mes, mínimo 6 meses||WhatsApp Business Platform|Mensajes de plantilla (recordatorios, campañas)|Por mensaje; los de servicio son gratis dentro de la ventana de 24 horas
+!captura cap-ia-clinicas-3.jpg|Página de planes de Claude: Team Standard y Team Premium con precio por usuario y la nota de que no se entrena con tu contenido por defecto.
+!captura cap-ia-clinicas-4.jpg|Planes de Kommo en dólares: Básico, Avanzado y Pro, con los créditos de IA por usuario y el pago mínimo de seis meses.
+Supongamos un consultorio con dos recepcionistas y una doctora. Con Kommo Avanzado para las tres (90 USD al mes) y Claude Team para dos (50 USD al mes), el gasto es de unos 140 USD mensuales más los mensajes de plantilla. La pregunta correcta no es si es caro. Es **cuántos pacientes nuevos necesitas recuperar al mes para pagarlo**. Si una valoración que se convierte en tratamiento deja más que eso, con un paciente al mes ya está pagado.
+### ¿Cuánto cuestan los mensajes de WhatsApp?
+Desde el 1 de julio de 2025, Meta cobra por mensaje de plantilla, no por conversación. Lo importante para una clínica:
+- **Responder dentro de las 24 horas** desde el último mensaje del paciente es gratis.
+- **Una plantilla de utilidad** (confirmación o recordatorio de cita) es gratis si va dentro de esa ventana abierta. Fuera de ella, se cobra.
+- **Las plantillas de marketing** (promociones) siempre se cobran.
+- Si el paciente llega desde un anuncio que abre WhatsApp, la ventana gratuita es de **72 horas**.
+!captura cap-ia-clinicas-5.jpg|Documentación oficial de precios de WhatsApp Business Platform: categorías de plantillas (marketing, utilidad, autenticación) y mensajes de servicio gratis en la ventana de atención.
+Traducido: **contesta rápido**. Además de vender más, te sale más barato.
+## ¿Cómo se usa la IA en recepción, paso a paso?
+Recepción es el corazón comercial de una clínica. Así se ve un día con IA bien aplicada.
+### 1. El primer mensaje
+Un paciente escribe a las 10 de la noche: "¿Cuánto cuesta la limpieza facial?". Sin sistema, esa pregunta espera hasta mañana y para entonces ya escribió a otras tres clínicas.
+Con un CRM con IA, el paciente recibe en segundos una respuesta aprobada por la clínica: qué incluye la valoración, cuánto dura, el rango de precio si decidiste darlo y dos horarios disponibles. Si pregunta algo médico, el bot no responde: lo marca para que recepción lo atienda a primera hora.
+### 2. La calificación
+Dos o tres preguntas amables bastan: ¿qué zona o qué te preocupa?, ¿ya tuviste un tratamiento antes?, ¿qué día te acomoda? Las respuestas se guardan en la ficha del paciente. La recepcionista de la mañana no vuelve a preguntar lo mismo.
+### 3. La cita y el recordatorio
+La cita se agenda y el CRM programa un recordatorio un día antes y otro dos horas antes, con las indicaciones de preparación. Si el paciente no confirma, se crea una tarea para llamarle.
+### 4. Después de la consulta
+Al día siguiente sale un mensaje con los cuidados escritos por el médico. A los días, otro preguntando cómo se siente. Y cuando le toca control, el sistema lo avisa.
+### 5. La reseña
+Cuando la experiencia fue buena, se pide la reseña con un enlace directo. Ojo con la regla de Google que veremos abajo: **se le pide a todos, no solo a los contentos**.
+!caso Caso práctico · Kommo|Una bandeja, tres recepcionistas, cero pacientes olvidados
+En un consultorio que acompaño, cada recepcionista atendía desde su propio celular. Si una faltaba, nadie sabía qué se le había prometido a cada paciente. Lo ordenamos en Kommo así:
+- **Bandeja única:** WhatsApp, Instagram y Facebook entran al mismo lugar, y cada conversación se asigna sola a quien está de turno.
+- **Ficha por paciente** con el tratamiento de interés, el origen (qué anuncio o qué red lo trajo) y la conversación completa.
+- **Respuestas guardadas** para las preguntas de todos los días, redactadas con ayuda de IA y aprobadas por la doctora antes de usarse.
+- **Etapas del embudo:** primer contacto, valoración agendada, asistió, tratamiento iniciado, en control.
+- **Tareas automáticas:** si un paciente pasa dos días sin respuesta en "valoración agendada", se crea un recordatorio para recepción.
+Lo que cambió no fue la cantidad de mensajes. Fue que **ninguno se queda sin dueño**.
 !fin
-## Ejemplo: una clínica estética en Celaya
-Recibe mensajes de noche preguntando por un tratamiento facial. La IA ayuda a:
-1. **Responder en segundos** con qué incluye la valoración.
-1. **Preguntar** la zona y si tuvo un tratamiento antes.
-1. **Ofrecer dos horarios** y dejar la tarea a recepción.
-1. **Mandar indicaciones** de preparación un día antes.
-## Cuidados que no se negocian
-- **Quita nombres y datos clínicos** de lo que subas, salvo que el plan y tu aviso de privacidad lo permitan.
-- **El médico revisa** todo texto con indicaciones de salud.
-- **Nada de promesas de resultado** en mensajes ni anuncios.
-Para saber cuántos pacientes necesitas, usa la [calculadora para clínicas](cuantos-pacientes-necesita-una-clinica-dental.html).
+Si quieres ver cómo se arma un embudo así de principio a fin, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html) y [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+## ¿Puede un chatbot de IA responder a mis pacientes por WhatsApp?
+Sí, con límites claros. Un bot bien configurado contesta horarios, ubicación, estacionamiento, formas de pago, qué incluye la valoración y cómo prepararse. Y agenda.
+Lo que un bot **nunca** debe hacer en salud:
+- **Diagnosticar** o sugerir qué tiene el paciente.
+- **Recomendar medicamentos** o dosis.
+- **Decidir si algo es urgencia.** Ante cualquier síntoma de alarma, el bot debe dar el teléfono de la clínica o indicar acudir a urgencias, y avisar a una persona.
+- **Prometer resultados** ("quedarás sin manchas en tres sesiones").
+- **Pedir datos clínicos de más** por chat. Lo mínimo para agendar.
+Para configurar las reglas del bot y el momento en que pasa la conversación a una persona, lee [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+## Instrucciones listas para tu clínica
+Cópialas, cambia lo que está entre corchetes y guárdalas en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) para que todo el equipo use las mismas.
+!prompts Instrucciones para tu clínica|Indicaciones al paciente::Soy [especialidad]. Escribe las indicaciones para después de [tratamiento] en lenguaje sencillo, en pasos cortos: qué hacer, qué evitar, qué es normal sentir y cuándo llamar a la clínica. No incluyas medicamentos ni dosis: yo los agrego. Lo reviso antes de enviarlo.;;Preparación para la cita::Escribe un mensaje de WhatsApp, máximo 60 palabras, para un paciente que mañana tiene [estudio o tratamiento]. Incluye qué traer, cómo prepararse [pega mis indicaciones] y que responda "Confirmo". Tono cálido, sin emojis.;;Respuesta a reseña positiva::Un paciente dejó esta reseña en Google [pega]. Escribe una respuesta breve y cálida, de máximo 50 palabras. No menciones el tratamiento, ningún dato clínico ni su nombre completo.;;Respuesta a reseña negativa::Un paciente dejó esta reseña [pega]. Escribe una respuesta pública que agradezca, reconozca la molestia sin confirmar que fue paciente ni dar datos clínicos, y lo invite a comunicarse por privado con [nombre del puesto]. Máximo 70 palabras.;;Guion de recepción::Escribe un guion para que recepción responda a quien pregunta por [tratamiento]: saludo, 2 preguntas para entender el caso, explicación de la valoración y dos horarios. Sin precios por chat si el precio depende de la valoración.;;Preguntas frecuentes::Con esta información de la clínica [horarios, ubicación, estacionamiento, formas de pago, qué incluye la valoración], escribe 12 preguntas frecuentes con respuestas de máximo 40 palabras para usar en WhatsApp y en la página web.;;Números del mes::Te paso los datos del mes, sin nombres [pega]: mensajes recibidos, valoraciones agendadas, asistencias, tratamientos iniciados y origen de cada paciente. Calcula cada porcentaje, compáralo con el mes anterior y dime en qué paso se pierden más pacientes y qué revisarías primero.
+Si es la primera vez que le pides cosas a una IA, te sirve [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html): ahí explico la estructura de una buena instrucción.
+## ¿Cómo responder reseñas con IA sin romper las reglas?
+Las reseñas de Google son la vitrina de una clínica. La IA ayuda a contestar todas, rápido y con el mismo tono. Pero hay dos reglas que no se negocian.
+### Regla 1: nada de datos clínicos en la respuesta
+Una respuesta pública que dice "lamentamos que tu tratamiento de ortodoncia no avanzara" confirma que esa persona es tu paciente y qué tratamiento tiene. Eso es información de salud. **Responde sin confirmar diagnósticos ni tratamientos** e invita a hablar por privado.
+!captura cap-ia-clinicas-6.jpg|Ayuda oficial de Google Perfil de Empresa: pasos para responder una reseña y aviso de que Google revisa la respuesta antes de publicarla.
+Según la ayuda oficial de Google, para responder necesitas tener tu perfil verificado, y Google revisa cada respuesta antes de publicarla; suele tardar unos 10 minutos, pero puede llevar hasta 30 días.
+### Regla 2: no compres ni filtres reseñas
+La política de contribuciones de Google considera participación falsa **ofrecer pagos, descuentos o servicios gratis a cambio de reseñas**, exigir al personal que consiga cierto número de reseñas y **pedir reseñas positivas de forma selectiva**. Es decir, el famoso "si te gustó, déjanos 5 estrellas; si no, escríbenos a nosotros" está prohibido.
+!captura cap-ia-clinicas-7.jpg|Política de contribuciones de Google: la sección de participación falsa que prohíbe incentivos por reseñas y pedirlas solo a clientes satisfechos.
+Tampoco le pidas a la IA que invente reseñas o testimonios. Además de violar la política, es publicidad engañosa.
+## Un plan de 30 días para empezar
+No intentes hacerlo todo la primera semana. Así lo ordeno con las clínicas que acompaño:
+1. **Semana 1 · Reglas y orden.** Actualiza aviso de privacidad y consentimiento. Define qué datos nunca se pegan en una IA. Elige un solo lugar para las conversaciones (un CRM).
+1. **Semana 2 · Respuestas aprobadas.** Con IA, redacta las 12 preguntas frecuentes, el guion de recepción y las indicaciones de los 5 tratamientos que más haces. El médico las revisa y aprueba.
+1. **Semana 3 · Automatización.** Configura recordatorios de cita, el mensaje de cuidados del día siguiente y la lista de pacientes en control.
+1. **Semana 4 · Números.** Mide mensajes, valoraciones agendadas, asistencias y tratamientos iniciados. Pide a la IA que te diga dónde se pierden más pacientes.
+!lista Checklist para tu primer mes|Aviso de privacidad y **consentimiento** actualizados;Todas las conversaciones en **un solo lugar**;**12 preguntas frecuentes** aprobadas por el médico;Indicaciones de tus **5 tratamientos** principales revisadas;**Recordatorios** de cita automáticos funcionando;Reporte del mes con **4 números** clave
+## Ejemplos por tipo de consultorio
+### Clínica estética en Celaya
+Imagina una clínica estética que recibe la mayoría de sus mensajes de noche, después de que la gente ve los anuncios. La IA ayuda a responder en segundos qué incluye la valoración, preguntar la zona de interés, ofrecer dos horarios y mandar las indicaciones de preparación un día antes. Lo que no hace: prometer resultados ni dar precios cerrados de un tratamiento que depende de la valoración.
+### Consultorio dental en Querétaro
+Supongamos un consultorio dental con muchos pacientes en ortodoncia. La IA redacta los recordatorios de ajuste mensual, el mensaje para quien faltó y las indicaciones de higiene con brackets. El CRM guarda la lista de pacientes activos y avisa a quién le toca. Para saber cuántos pacientes nuevos necesitas al mes, usa la [calculadora de pacientes para clínicas dentales](cuantos-pacientes-necesita-una-clinica-dental.html).
+!captura cap-ia-clinicas-8.jpg|Calculadora de pacientes del blog: el paso donde pones la ganancia que te deja cada tratamiento
+### Consultorio de un solo médico en León
+Aquí es donde más se nota. El médico suele ser también quien contesta los mensajes entre consultas. Con respuestas guardadas y recordatorios automáticos, el celular deja de interrumpir cada diez minutos. La IA también le ayuda a convertir sus notas sueltas en indicaciones claras para el paciente, que él revisa antes de mandar.
+### Fisioterapia o nutrición en Irapuato
+Son tratamientos de varias sesiones. El reto es que el paciente no abandone a la mitad. La IA escribe mensajes de seguimiento entre sesiones, recordatorios de ejercicios en casa (que el especialista aprueba) y un resumen mensual de cuántos pacientes terminaron su plan.
+## ¿Puedo usar IA en los anuncios de mi clínica?
+Sí, para escribir y probar textos. Pero en salud el anuncio tiene reglas extra. Además de las normas de Meta y Google sobre salud, en México la publicidad de servicios de salud está regulada por la autoridad sanitaria, y la Ley Federal de Protección al Consumidor exige que la información sea veraz, comprobable y clara (art. 32).
+En la práctica: **nada de antes y después sin autorización por escrito del paciente**, nada de "garantizado", nada de "el mejor de la ciudad" sin prueba. Si quieres profundizar en cómo anunciar una clínica, revisa mi página de [marketing médico](marketing-medico.html) y la guía de [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+## Errores comunes que veo en clínicas
+- **Pegar el expediente completo en un chat personal** para "que la IA lo resuma". Es el error más caro y el más fácil de evitar.
+- **Dejar que el bot conteste todo.** El bot contesta lo frecuente. Lo clínico lo contesta una persona.
+- **Usar respuestas que el médico no aprobó.** Si el texto habla de salud, pasa por el médico.
+- **Automatizar sin un solo lugar para las conversaciones.** Si cada recepcionista atiende desde su celular, la IA solo acelera el desorden.
+- **Pedir reseñas solo a los contentos.** Está prohibido por Google y se nota.
+- **No medir.** Si no sabes cuántos mensajes llegan y cuántos agendan, no sabes si la IA está ayudando.
 > En una clínica, **la primera consulta empieza en el chat**.
+## ¿Qué sigue después del primer mes?
+Cuando ya tienes orden, puedes ir más lejos: un agente de IA que agenda solo dentro de tu calendario, análisis de qué anuncio trae pacientes que sí inician tratamiento, o campañas de reactivación para pacientes que no han vuelto en un año. Te lo explico en [agentes de IA para empresas](agentes-de-ia-para-empresas.html) y en [analizar ventas con IA](analizar-ventas-con-ia.html).
+Si quieres que revisemos juntos cómo aplicarlo en tu clínica, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo.
 ## Preguntas frecuentes
 ### ¿Puedo usar IA con expedientes clínicos?
-Solo con las protecciones que pide la ley de tu país y un plan de empresa. Para la mayoría de las tareas no hace falta subir el expediente.
+Solo con las protecciones que pide la ley: consentimiento expreso y por escrito para datos de salud (LFPDPPP, art. 8), aviso de privacidad que lo contemple, medidas de seguridad y un proveedor con condiciones claras. Para la mayoría de las tareas de recepción y marketing no necesitas el expediente.
 ### ¿La IA puede dar precios por chat?
-Puede dar rangos aprobados si así lo decides. En tratamientos que dependen de la valoración, mejor invitar a la valoración.
+Puede dar rangos que tú apruebes. En tratamientos que dependen de la valoración, es mejor explicar qué incluye la valoración y agendarla.
 ### ¿Sirve para consultorios de un solo médico?
-Sí. Ahí es donde más se nota, porque el médico suele ser también el que contesta los mensajes.
+Sí, y ahí se nota más, porque el médico suele contestar también los mensajes. Con respuestas guardadas y recordatorios automáticos recupera horas a la semana.
+### ¿Qué plan de IA conviene para una clínica?
+Para uso de equipo, uno de empresa. Claude Team cuesta 25 USD por usuario al mes en pago mensual y, como plan comercial, no usa tus conversaciones para entrenar modelos por defecto.
+### ¿Un chatbot puede agendar citas solo?
+Sí, si está conectado a tu agenda o a tu CRM. Kommo Pro, por ejemplo, incluye programación de citas con IA. Aun así, revisa cada semana las citas que agendó el bot.
+### ¿Puedo pedirle a la IA que me ayude a diagnosticar?
+No como herramienta de diagnóstico para tus pacientes. Los asistentes de uso general no son dispositivos médicos validados. El diagnóstico y el tratamiento son responsabilidad del médico.
+### ¿Qué pasa si recepción pega datos de un paciente por error?
+Borra la conversación, documenta el incidente y revisa si es una vulneración que debas notificar al paciente (LFPDPPP, art. 19). Después, refuerza la regla con todo el equipo.
+### ¿Cuánto tiempo tarda en verse el cambio?
+Las respuestas guardadas y los recordatorios se notan desde la primera semana. Para medir el efecto en pacientes que inician tratamiento, dale al menos un mes completo de datos.

@@ -1,44 +1,143 @@
-TITULO: 10 tareas de administración que Claude te ahorra cada semana
+TITULO: Tareas de administración con Claude: 20 que puedes delegar
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Diez tareas administrativas que puedes pasarle a Claude desde hoy: cobros, conciliaciones, reportes, gastos y procesos, con instrucciones listas para copiar.
-RESP: Claude puede preparar recordatorios de cobro, ordenar gastos, conciliar pagos contra facturas, resumir estados de cuenta, armar reportes para socios y escribir procesos. Tú revisas y apruebas. En un negocio pequeño, eso suele liberar varias horas a la semana de la persona que lleva la administración.
+DESC: 20 tareas de administración que Claude te ayuda a hacer: cobranza, conciliación, gastos, CFDI, reportes y procesos, con instrucciones listas y reglas claras.
+RESP: Claude puede preparar recordatorios de cobro, conciliar pagos contra facturas, ordenar gastos del estado de cuenta, revisar fórmulas de Excel, armar el reporte del mes y escribir procesos. Funciona desde el plan gratuito con archivos de hasta 30 MB; Pro cuesta US$20 al mes. Tú revisas y apruebas todo lo que sale a un cliente, al banco o al SAT.
 ALT: Documentos administrativos y una pluma sobre un escritorio claro
 ---
 La administración no se ve, pero se come el día. **Cada hora que alguien pasa copiando datos de un lado a otro es una hora que no pasa cobrando.**
-Estas son las diez tareas que más le paso a Claude en los negocios que acompaño. Todas se revisan antes de enviarse.
-## Las 10 tareas
-1. **Recordatorios de cobro** con el tono justo: amable la primera vez, firme la tercera.
-1. **Ordenar gastos** de un estado de cuenta por categoría.
-1. **Conciliar pagos** contra la lista de facturas emitidas.
-1. **Resumir un estado de cuenta** en cinco líneas para el dueño.
-1. **Reporte mensual para socios** con ventas, gastos y pendientes.
-1. **Escribir un proceso** a partir de lo que cuenta la persona que lo hace.
-1. **Revisar fórmulas** de una hoja de cálculo que da resultados raros.
-1. **Comparar cotizaciones** de proveedores en una tabla.
-1. **Preparar la agenda** de la semana con entregas y vencimientos.
-1. **Contestar correos** de proveedores con datos de tu sistema.
-!prompts Copia, pega y cambia lo que está entre corchetes|Cobro amable::Escribe un mensaje de recordatorio de pago para [cliente] por [monto] con vencimiento el [fecha]. Es el primer aviso: tono amable, breve, con los datos para pagar [datos] y sin sonar a amenaza.;;Gastos por categoría::Te paso mi estado de cuenta [pega o sube]. Ordena cada gasto en estas categorías: nómina, renta, publicidad, proveedores, impuestos, otros. Dame el total por categoría y marca los cargos que no reconozcas.;;Conciliación::Aquí están los pagos recibidos [pega] y las facturas emitidas [pega]. Dime qué facturas están pagadas, cuáles están pendientes y qué pagos no coinciden con ninguna factura.;;Proceso escrito::Te voy a contar cómo hacemos [proceso]. Conviértelo en pasos numerados, con quién hace cada paso, qué herramienta usa y qué revisar al final. Pregúntame lo que no quede claro.
+En los negocios que acompaño casi siempre pasa lo mismo: la persona que lleva la administración es también la que contesta al proveedor, persigue al cliente que no ha pagado, arma el reporte para el dueño y busca la factura que nadie encuentra. Todo urgente. Todo a mano.
+Claude no sustituye a esa persona. **Le quita el trabajo de copiar, ordenar y redactar**, para que use su tiempo en revisar y decidir.
+En esta guía te doy 20 tareas concretas, agrupadas por área, con la instrucción lista para copiar, la herramienta de Claude que conviene para cada una, lo que cuesta, las reglas de seguridad y una semana de administración armada de principio a fin.
+## ¿Qué tareas de administración puede hacer Claude?
+Claude es un asistente de IA de Anthropic. En administración sirve para tres tipos de trabajo:
+- **Leer y ordenar:** estados de cuenta, listas de pagos, facturas en PDF, cotizaciones, hojas de cálculo.
+- **Calcular y comparar:** totales por categoría, pagos contra facturas, cotizaciones contra presupuesto, este mes contra el anterior.
+- **Redactar:** recordatorios de cobro, respuestas a proveedores, procesos, resúmenes para el dueño o los socios.
+Según el centro de ayuda de Anthropic, Claude puede crear y editar archivos de Excel, Word, PowerPoint y PDF, analizar archivos CSV y escribir código de Python para hacer los cálculos. El límite es de **30 MB por archivo** y la función está disponible en todos los planes, incluido el gratuito.
+!captura cap-admin-claude-1.jpg|Centro de ayuda de Anthropic: Claude crea y edita hojas de cálculo, documentos y presentaciones, con un límite de 30 MB por archivo
+Lo que **no** hace: no declara impuestos, no timbra facturas, no tiene acceso a tu banco a menos que tú le pases el archivo, y no decide por ti. Esa línea es la que hace que funcione.
+## Las 20 tareas, por área
+Las agrupé como se ven en el día a día de un negocio pequeño. No tienes que hacer las 20. Elige las tres que más tiempo te quitan hoy.
+### Cobranza
+1. **Recordatorios de cobro por nivel de atraso.** Un texto amable al día 1, uno claro al día 7 y uno firme al día 15. Claude los escribe con el nombre, el monto y los datos de pago de cada cliente.
+1. **Lista de cuentas por cobrar ordenada.** Le pasas las facturas emitidas y te devuelve quién debe, cuánto, desde cuándo y a quién llamar primero.
+1. **Respuesta a un cliente que pide plazo.** Una propuesta de pagos en partes con fechas, para que tú solo ajustes el monto.
+### Bancos y conciliación
+1. **Conciliar pagos contra facturas.** Cruza los depósitos del banco con las facturas emitidas y te dice cuáles están pagadas, cuáles no y qué depósitos no encuentran factura.
+1. **Clasificar el estado de cuenta.** Cada cargo en su categoría: renta, nómina, publicidad, proveedores, impuestos, comisiones, otros.
+1. **Detectar cargos raros.** Suscripciones duplicadas, comisiones que no reconoces, cargos que subieron sin aviso.
+1. **Resumen del mes en cinco líneas** para el dueño: entró, salió, quedó, lo que preocupa.
+### Facturación y SAT (preparación, no trámite)
+1. **Lista de facturas que necesitan complemento de pago.** Si facturas a crédito o en parcialidades, la guía de llenado del SAT indica que el CFDI con complemento de pagos se emite **a más tardar el quinto día natural del mes siguiente** al del pago. Claude te arma la lista de pagos recibidos en el mes para que tu contador o tu sistema los emitan a tiempo.
+1. **Revisar que los datos del cliente estén completos** antes de facturar: RFC, razón social, régimen, código postal, uso del CFDI.
+1. **Preparar el paquete del mes para tu contador:** facturas emitidas, recibidas, pagos y dudas, en una sola carpeta con un índice.
+### Gastos y proveedores
+1. **Comparar cotizaciones** de tres proveedores en una tabla: precio, tiempo de entrega, condiciones de pago, garantía.
+1. **Control de suscripciones:** qué pagas cada mes, en qué fecha y quién lo usa de verdad.
+1. **Responder correos de proveedores** con los datos de tu hoja: fechas de pago, folios, montos.
+### Nómina y equipo (preparación)
+1. **Concentrar incidencias** del periodo: faltas, horas extra, vacaciones, para que quien calcula la nómina no tenga que preguntar uno por uno.
+1. **Calendario de vacaciones** sin choques en las fechas fuertes del negocio.
+1. **Manual de bienvenida** para alguien nuevo a partir de lo que le explicas en voz alta.
+### Reportes y control
+1. **Reporte mensual para socios:** ventas, gastos, flujo, pendientes y decisiones que tomar.
+1. **Revisar fórmulas** de una hoja que da resultados raros y explicar en palabras simples qué hace cada una.
+1. **Escribir un proceso** a partir de lo que cuenta la persona que lo hace: pasos, responsable, herramienta y qué revisar al final.
+1. **Agenda de la semana** con vencimientos, pagos, entregas y citas, en orden de prioridad.
+## ¿Qué herramienta de Claude conviene para cada tarea?
+Claude ya no es solo un chat. Hoy tiene varias formas de trabajar y cada una sirve para algo distinto.
+!tabla Herramienta|Para qué te sirve en administración|Plan||Chat con archivos|conciliar, clasificar, redactar cobros, comparar cotizaciones|desde Gratis||Proyectos|guardar tus categorías, tus textos de cobro y tus reglas para no repetirlas cada vez|Gratis hasta 5; ilimitados en planes de pago||Claude para Excel|revisar fórmulas, encontrar el origen de un #REF! o #DIV/0!, armar tablas dinámicas|Pro, Max, Team y Enterprise||Claude en Google Sheets|escribir fórmulas, crear pestañas y gráficas dentro de tu hoja|beta en planes de pago||Cowork|tareas de varios pasos con tus archivos y tareas programadas cada semana|planes de pago
+### Proyectos: tu manual de administración dentro de Claude
+Un Proyecto es un espacio con sus propias conversaciones y su propia base de conocimiento. Ahí subes tu catálogo de cuentas, tus categorías de gasto, los textos de cobro aprobados y las reglas del negocio. Anthropic indica que en el plan gratuito puedes crear hasta cinco y que en los planes de pago la capacidad de conocimiento se amplía hasta diez veces. En el plan Team se comparten con el equipo con permiso de ver o de editar.
+!captura cap-admin-claude-2.jpg|Página de ayuda de Proyectos de Claude: base de conocimiento, instrucciones y opciones para compartir en Team
+Te explico cómo armar uno paso a paso en [Proyectos de Claude: el manual de tu empresa](proyectos-de-claude-manual-de-empresa.html).
+### Claude dentro de Excel y de Google Sheets
+Si tu administración vive en Excel, Claude para Excel es un complemento que se instala desde la tienda de Microsoft. Según su documentación, responde preguntas sobre el libro abierto con citas a la celda exacta, cambia supuestos sin romper las fórmulas y encuentra el origen de errores. La misma página advierte que **no se recomienda para entregables finales sin revisión humana ni para cálculos críticos de auditoría sin verificación**, y que no trabaja con macros ni VBA.
+!captura cap-admin-claude-3.jpg|Documentación de Claude para Excel: qué puede hacer y la sección de limitaciones actuales
+Si trabajas en Google Sheets, desde octubre de 2026 Claude tiene una barra lateral en beta para Docs, Sheets y Slides en los planes de pago. En Sheets escribe fórmulas, arma tablas dinámicas y gráficas nativas, y agrega pestañas. Solo trabaja con el archivo abierto y cada operación tiene un límite de seis minutos.
+### Cowork y tareas programadas
+Cowork lleva a Claude a hacer tareas de varios pasos: abre tus archivos, los procesa y te entrega el resultado. Funciona en los planes de pago y, según Anthropic, **pide tu permiso explícito antes de borrar archivos**. Además puedes programar tareas cada hora, cada día, cada semana o solo en días hábiles. Por ejemplo: cada lunes a las 8, revisar la carpeta de pagos y dejar listo el resumen de cuentas por cobrar.
+!captura cap-admin-claude-4.jpg|Ayuda de Cowork: opciones de frecuencia para programar una tarea recurrente
+Mi recomendación: empieza en el chat. Cuando una instrucción te funcione tres semanas seguidas, guárdala en un Proyecto. Cuando el Proyecto te funcione un mes, prográmala.
+## ¿Cuánto cuesta usar Claude para la administración?
+Precios oficiales en la página de planes de Claude al 28 de noviembre de 2026, en dólares y sin impuestos:
+!tabla Plan|Precio|Para quién||Gratis|US$0|probar con una o dos tareas||Pro|US$20 al mes o US$17 al mes pagando el año|una persona que lleva la administración||Max|desde US$100 al mes|uso muy intenso de una sola persona||Team Estándar|US$25 por persona al mes o US$20 pagando el año, de 2 a 150 personas|administración y dirección que comparten Proyectos||Enterprise|US$20 por persona al mes, anual, más uso; mínimo 20|empresas con requisitos de seguridad y auditoría
+!captura cap-admin-claude-5.jpg|Página de precios de Claude con los planes Gratis, Pro, Max, Team y Enterprise
+### Haz la cuenta antes de pagar
+Una forma simple de saber si te conviene: **horas que se liberan al mes × lo que cuesta la hora de esa persona**, contra el precio del plan.
+Supongamos que la administradora de un despacho contable en Celaya gana $16,000 al mes por 192 horas. Su hora cuesta alrededor de $83. Si la conciliación, los recordatorios y el reporte del mes le toman hoy 20 horas y con Claude bajan a 8, se liberan 12 horas: unos $1,000 al mes de su tiempo. El plan Pro cuesta US$20. La cuenta es clara, **siempre que esas horas se usen en cobrar y revisar**, no en otra pila de copiado.
+Si quieres hacer esta cuenta con tus números, tengo una explicación completa en [cómo contratar Claude para tu empresa](como-contratar-claude-para-tu-empresa.html).
+## Instrucciones listas para copiar
+Cambia lo que está entre corchetes. Pega tus datos o sube el archivo.
+!prompts Copia, pega y cambia lo que está entre corchetes|Cobro amable::Escribe un mensaje de recordatorio de pago para [cliente] por [monto] con vencimiento el [fecha]. Es el primer aviso: tono amable, máximo 4 líneas, con los datos para pagar [datos] y sin sonar a amenaza. Dame también la versión del segundo aviso (día 7) y del tercero (día 15), cada una un poco más firme.;;Cuentas por cobrar::Te paso la lista de facturas emitidas [sube el archivo]. Hazme una tabla con cliente, folio, monto, fecha de vencimiento y días de atraso. Ordénala de mayor a menor atraso y marca en una columna a quién conviene llamar hoy.;;Conciliación::Aquí están los depósitos del banco [sube el archivo] y las facturas emitidas [sube el archivo]. Dime qué facturas están pagadas, cuáles siguen pendientes y qué depósitos no coinciden con ninguna factura. Si un depósito podría corresponder a dos facturas, no adivines: ponlo en una lista aparte de dudas.;;Gastos por categoría::Te paso mi estado de cuenta [sube el archivo]. Clasifica cada cargo en: renta, nómina, publicidad, proveedores, impuestos, comisiones bancarias, suscripciones y otros. Dame el total por categoría, compara contra el mes pasado [dato] y marca los cargos que no se repiten o que subieron.;;Complementos de pago::De esta lista de pagos recibidos en [mes] [sube el archivo], dime cuáles corresponden a facturas emitidas a crédito o en parcialidades y que por lo tanto necesitan complemento de pago. Dame la lista para mandarla a mi contador.;;Revisar fórmulas::Esta hoja calcula [qué calcula] y el resultado de [celda] no cuadra [sube el archivo]. Explícame en palabras simples qué hace cada fórmula de esa columna, dónde está el error y cómo corregirlo.;;Proceso escrito::Te voy a contar cómo hacemos [proceso]. Conviértelo en pasos numerados, con quién hace cada paso, qué herramienta usa y qué se revisa al final. Pregúntame lo que no quede claro antes de escribir la versión final.;;Reporte para socios::Con estos datos de [mes] [sube el archivo], escribe un reporte de una página: ventas, gastos, utilidad antes de impuestos, saldo en banco, cuentas por cobrar y tres decisiones que conviene tomar. Lenguaje simple, sin adornos.
+Si quieres aprender a escribir tus propias instrucciones, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+## Una semana de administración con Claude
+Así se ve una semana armada. Es un ejemplo hipotético para una **clínica dental en Querétaro** con una recepcionista y una administradora.
+!tabla Día|Tarea|Qué hace Claude|Qué hace la persona||Lunes|cuentas por cobrar|lista de pacientes con saldo y textos de recordatorio|revisa casos especiales y envía||Martes|conciliación|cruza depósitos de terminal y transferencias contra recibos|resuelve las dudas que Claude marcó||Miércoles|proveedores|compara cotizaciones de material y redacta la respuesta|decide y autoriza la compra||Jueves|incidencias del equipo|concentra faltas y horas extra en una tabla|valida y manda a quien calcula la nómina||Viernes|reporte|resumen de la semana para el doctor en cinco líneas|agrega contexto y lo entrega
+Cada tarea toma minutos con la instrucción guardada en un Proyecto. **La administradora no deja de trabajar: deja de copiar.**
+## Ejemplos por tipo de negocio
+### Escuela con 300 alumnos
+La administradora exporta los pagos del banco y la lista de alumnos por grupo. Claude cruza las dos listas y devuelve quién pagó la colegiatura, quién pagó de menos y quién no ha pagado, por nivel de atraso. Ella revisa los casos con beca o convenio, que Claude no conoce, y manda los recordatorios con el texto de cada nivel.
+### Despacho de abogados
+Cada mes alguien arma el estado de horas por cliente para cobrar. Claude toma el registro de horas, lo agrupa por asunto y redacta la nota de cobro con el detalle. El socio revisa que las horas correspondan y que no se cobre lo que se pactó como cuota fija.
+### Restaurante en León
+El gerente recibe facturas de cinco proveedores de insumos. Claude compara precios unitarios contra el mes pasado y marca los que subieron más de lo normal. El gerente decide si negocia o cambia de proveedor.
+### Hotel boutique en San Miguel de Allende
+Las reservaciones llegan por varias plataformas y por depósito directo. Claude cruza el reporte de reservaciones con los depósitos recibidos y separa los anticipos de estancias futuras de los pagos de estancias ya realizadas.
+### Tienda online de moda
+Claude revisa el reporte de la pasarela de pago contra los pedidos enviados, encuentra pedidos pagados sin envío y envíos sin pago confirmado, y calcula cuánto se fue en comisiones en el mes.
 !caso Caso práctico · Eventia|Los anticipos que ya no se gastan por error
-En un negocio de eventos, el anticipo de una boda de junio llega en enero. Si entra a la misma cuenta que todo, **se gasta antes de tiempo**. En Eventia, el sistema que armamos con David Roche Photography, lo resolvimos así:
+En un negocio de eventos, el anticipo de una boda de junio llega en enero. Si entra a la misma cuenta que todo, **se gasta antes de tiempo**. En [Eventia](eventia.html), el sistema que armamos con [David Roche Photography](portafolio-david-roche-photography.html) en Google Sheets, Apps Script e IA, lo resolvimos así:
 - **Cuentas congeladas:** cada anticipo queda apartado hasta la fecha del evento y no cuenta como dinero disponible.
-- **Flujo de caja real:** el tablero muestra lo que se puede gastar hoy, no lo que entró en el banco.
+- **Flujo de caja real:** el tablero muestra lo que se puede gastar hoy, no lo que entró al banco.
 - **Suscripciones y gastos fijos** registrados con su fecha de cobro, para que nada sorprenda.
-- **Fórmulas revisadas con IA:** Claude ayudó a escribir y probar cada cálculo, y a explicarlo en lenguaje simple.
-David dejó de preguntarse “¿cuánto tengo?”. El tablero se lo dice.
+- **Inventario y gastos por evento** en su propia pestaña, conectados al dashboard.
+- **Fórmulas revisadas con IA:** Claude ayudó a escribir y probar cada cálculo, y a explicarlo en lenguaje simple para quien lo usa.
+Son 16 módulos y 24 pestañas en un solo sistema, sin planillas sueltas. David dejó de preguntarse “¿cuánto tengo?”. El tablero se lo dice.
 !fin
-## Reglas para que salga bien
-- **Datos limpios primero.** Si tu estado de cuenta llega en foto borrosa, el resultado será borroso.
-- **Una persona revisa** todo lo que sale a un cliente o a hacienda.
-- **Guarda las instrucciones** que funcionan en un Proyecto de Claude. Te explico cómo en [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
-- **No subas contraseñas** ni datos bancarios completos.
-## Ejemplo: una escuela con 300 alumnos
-Si la administradora de una escuela pasa los lunes revisando quién pagó la colegiatura, puede exportar los pagos del banco y la lista de alumnos y pedirle a Claude la conciliación. Ella **revisa los casos dudosos** y manda los recordatorios con el texto que Claude preparó para cada nivel de atraso.
+## Reglas de seguridad antes de subir un archivo
+La administración maneja información delicada. Estas reglas no son opcionales.
+### Qué no subir nunca
+- **Contraseñas,** tokens del banco ni claves de la e.firma o del CSD.
+- **Números completos de tarjeta.**
+- **Expedientes clínicos** o datos de salud de pacientes con nombre.
+- **Datos personales que no necesitas** para la tarea. Si solo vas a conciliar montos, quita nombres y teléfonos.
+### Cómo maneja Anthropic tus datos
+En los planes Gratis, Pro y Max tú eliges si tus conversaciones se usan para mejorar el modelo. Anthropic informó en agosto de 2025 que, si lo aceptas, los datos se conservan cinco años; si no, el periodo de 30 días sigue igual. **Revisa esa opción en la configuración de privacidad** antes de subir información del negocio. Los planes Team y Enterprise se rigen por términos comerciales y no entran en ese cambio.
+!captura cap-admin-claude-6.jpg|Anuncio de Anthropic sobre la opción de uso de datos para entrenamiento en los planes Free, Pro y Max
+En México, la Ley Federal de Protección de Datos Personales en Posesión de los Particulares se renovó en marzo de 2025. Si manejas datos de clientes o pacientes, tu aviso de privacidad debe contemplar las herramientas con las que los procesas. Consúltalo con tu abogado.
+### Cuidado con los archivos de terceros
+La documentación de Claude para Excel advierte que un archivo descargado de fuera, como la plantilla de un proveedor, puede traer instrucciones ocultas que intenten manipular a la IA. **Trabaja con tus propios archivos** y revisa cada confirmación que Claude te pida antes de un cambio grande.
+!lista Antes de delegar una tarea administrativa a Claude|La tarea se repite cada semana o cada mes;Tengo los datos en un archivo limpio, sin celdas combinadas ni totales en medio;Quité datos personales que no hacen falta;Revisé la opción de privacidad de mi cuenta;Sé quién revisa el resultado antes de que salga;Guardé la instrucción que funcionó en un Proyecto;Nada de lo que sale va directo al SAT, al banco o a un cliente sin revisión
+## Errores comunes
+- **Subir una foto borrosa** del estado de cuenta. Si el archivo es malo, el resultado también. Descarga el PDF o el Excel del banco.
+- **Pedir “hazme la contabilidad”.** Claude ordena y prepara. Tu contador registra, calcula y declara.
+- **No revisar los casos dudosos.** Pídele siempre que te separe lo que no pudo cruzar. Eso es lo que tú revisas.
+- **Cambiar de instrucción cada mes.** Si cada vez lo pides distinto, cada vez sale distinto. Guarda la que funciona.
+- **Mandar en automático.** Un recordatorio con el monto equivocado cuesta más que el tiempo que ahorraste.
 > Los números ordenados **no son contabilidad: son control**.
+## ¿Por dónde empiezo esta semana?
+1. **Elige una tarea** de la lista: la que más horas te quita.
+1. **Exporta el archivo** desde tu banco, tu sistema o tu hoja de cálculo.
+1. **Usa la instrucción** de esta guía y ajústala a tu negocio.
+1. **Revisa el resultado** contra tu archivo. Cuenta cuánto tiempo te tomó.
+1. **Repite tres semanas.** Si funciona, guárdala en un Proyecto y pasa a la siguiente tarea.
+Si además quieres usar esos datos para decidir qué vender más, sigue con [cómo analizar tus ventas con IA](analizar-ventas-con-ia.html). Si quieres entender primero qué es Claude y qué lo distingue, empieza por [qué es Claude para empresas](que-es-claude-para-empresas.html) o compara opciones en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html). Y si lo que buscas es que alguien lo arme contigo, eso es lo que hago como [consultora de IA para empresas](consultora-ia-empresas.html).
 ## Preguntas frecuentes
 ### ¿Claude puede hacer mi contabilidad?
-No sustituye a tu contador. Ordena, resume y prepara; el contador valida y declara.
-### ¿Puede leer mis facturas en PDF?
-Sí, puedes subir PDF e imágenes. Revisa siempre los montos, sobre todo si el archivo está escaneado.
-### ¿Y si mi información está en Excel?
-Sube el archivo o pega la tabla. Para algo que se repite cada mes, conviene un sistema como Eventia en Google Sheets.
+No. Claude ordena, clasifica, concilia y redacta. El registro contable, el cálculo de impuestos y las declaraciones los hace tu contador con su sistema. Úsalo para llegar con todo ordenado.
+### ¿Puede leer mis facturas en PDF o XML?
+Sí, puedes subir PDF, imágenes, Excel y CSV de hasta 30 MB cada uno. Con los XML del CFDI, lo más práctico es exportar desde tu sistema de facturación un Excel con folio, RFC, fecha y monto. Revisa siempre los montos, sobre todo si el PDF viene escaneado.
+### ¿Qué plan de Claude necesito para la administración?
+Para probar, el gratuito. Para una persona que lo usa todos los días, Pro (US$20 al mes). Si dos o más personas comparten Proyectos e instrucciones, Team Estándar desde US$20 por persona al mes pagando el año.
+### ¿Es seguro subir mi estado de cuenta?
+Quita lo que no necesitas, nunca subas contraseñas ni números completos de tarjeta, y revisa en tu configuración si permites que tus chats se usen para entrenamiento. En Team y Enterprise aplican términos comerciales.
+### ¿Claude puede trabajar directo en mi Excel o en Google Sheets?
+Sí. Claude para Excel es un complemento para Pro, Max, Team y Enterprise. En Google Sheets hay una barra lateral en beta para planes de pago. En ambos casos revisa los cambios antes de darlos por buenos.
+### ¿Puede hacer tareas solo cada semana?
+Con Cowork puedes programar tareas cada hora, día, semana o días hábiles en los planes de pago. Empieza con tareas que preparan algo para revisar, no que envían algo por su cuenta.
+### ¿Sirve para la nómina?
+Sirve para preparar: concentrar incidencias, revisar que no falten datos y redactar avisos. El cálculo final, las retenciones y el timbrado los hace tu sistema de nómina o tu contador.
+### ¿Reemplaza a mi asistente administrativa?
+No. Le quita el trabajo de copiar y redactar. La que conoce a los clientes, sabe qué convenio tiene cada uno y detecta lo raro es ella.

@@ -1,38 +1,145 @@
-TITULO: Cómo pagar publicidad en Instagram desde el celular
+TITULO: Cómo pagar publicidad en Instagram desde el celular (2026)
 CATEGORIA: Meta Ads
 FECHA: 28 de noviembre de 2026
-DESC: Paso a paso para promocionar una publicación en Instagram desde el celular, cómo pagarla, qué objetivo elegir y cuándo conviene pasar al Administrador de anuncios.
-RESP: Para pagar publicidad en Instagram desde el celular necesitas una cuenta profesional: abre la publicación, toca Promocionar, elige objetivo, público, presupuesto y duración, agrega tu tarjeta y confirma. Para servicios, el objetivo que más vende suele ser mensajes.
+DESC: Cómo pagar publicidad en Instagram paso a paso: tarjeta, OXXO, SPEI o Mercado Pago, la comisión de Apple del 30 %, cuándo te cobran, IVA y factura.
+RESP: Necesitas una cuenta profesional. Abre la publicación, toca Promocionar, elige objetivo, público, presupuesto y duración, y agrega tu pago. En México Meta acepta Visa, Mastercard, American Express, PayPal y, en cuentas en pesos, OXXO, SPEI y Mercado Pago. En iPhone, paga desde instagram.com para evitar la comisión de Apple del 30 %.
 ALT: Persona pagando con el celular en una terminal de cobro
 ---
 Promocionar una publicación en Instagram toma cinco minutos. **Hacerlo bien toma cinco minutos más, y esa diferencia es la que separa un gasto de una venta.**
-Aquí tienes el paso a paso desde el celular y lo que tienes que elegir para que tu dinero traiga clientes, no solo likes.
-## Antes de empezar
-- Tu cuenta tiene que ser **profesional** (de empresa o de creador). Se cambia en Configuración.
-- Conviene que esté **conectada a tu página de Facebook**, para manejar mensajes y pagos en un solo lugar.
-- Ten a mano una **tarjeta de débito o crédito**.
-## Paso a paso
-1. Abre la publicación o el reel que quieres promocionar. Elige uno que ya haya funcionado solo.
-1. Toca **Promocionar**.
-1. Elige el **objetivo**: más visitas al perfil, más visitas al sitio web o más mensajes.
-1. Elige el **público**: automático o uno que crees tú con ciudad, edad e intereses.
-1. Define el **presupuesto diario y la duración**.
-1. Agrega tu **forma de pago** y revisa el resumen.
-1. Toca **Promocionar publicación**. Instagram la revisa antes de mostrarla.
-## Qué objetivo elegir
-!tabla Si quieres…|Elige||Que te escriban para cotizar o agendar|Más mensajes||Que compren en tu tienda|Más visitas al sitio web||Que te conozcan en tu ciudad|Más visitas al perfil
-Para la mayoría de mis clientes de servicios, **mensajes** es el objetivo que más vende. Pero solo si alguien contesta rápido.
-## Un ejemplo práctico
-Una agencia de viajes de León quiere vender un paquete a Huatulco para Semana Santa. Promociona el reel donde la dueña muestra el hotel, con objetivo **más mensajes**, público en León y 40 km a la redonda, de 30 a 55 años, durante 7 días. Antes de pagar, deja listas tres respuestas: precio por persona, fechas y qué incluye. Así cada mensaje se contesta en minutos y se mide cuántos reservan.
-## Revisa antes de pagar
-!lista Antes de tocar “Promocionar”|La cuenta es profesional y está conectada a Facebook.;La publicación ya funcionó sin pagar.;El objetivo es mensajes o sitio web, no solo visitas.;El público está en tu ciudad o en tu zona de servicio.;El presupuesto sale de cuántos clientes quieres, no de lo que sobra.;Alguien va a contestar los mensajes en minutos.;Sabes cómo vas a medir cuántos de esos mensajes compraron.
+Y hay un detalle que casi nadie te dice: **si pagas desde la app de Instagram en iPhone, puedes pagar hasta 30 % más por lo mismo.** No es de Meta, es una comisión de Apple. Y se evita fácil.
+En esta guía te explico, paso a paso y desde el celular, cómo promocionar y pagar, qué métodos de pago acepta Meta en México (incluidos OXXO y SPEI), cuándo te cobran, cómo poner tu RFC, qué hacer si te rechazan el pago o el anuncio, y qué elegir para que tu dinero traiga clientes, no solo “me gusta”.
+## Lo que necesitas antes de pagar publicidad en Instagram
+!cifras 1|cuenta profesional (empresa o creador)|30 %|comisión de Apple que evitas pagando fuera de la app de iPhone|24 h|tarda normalmente la revisión del anuncio|US$5|al día es el mínimo que Meta recomienda para empezar
+Antes de tocar el botón, revisa cuatro cosas:
+- **Cuenta profesional.** Instagram solo deja promocionar a cuentas de empresa o de creador. Se cambia gratis en Configuración, en “Tipo de cuenta y herramientas”.
+- **Cuenta publicitaria.** La primera vez, Instagram te pregunta si quieres conectar una cuenta publicitaria de Meta (la de tu página de Facebook) o pagar por separado. Abajo te explico qué conviene.
+- **Método de pago.** Una tarjeta, PayPal o saldo cargado por OXXO, SPEI o Mercado Pago.
+- **Una publicación que valga la pena.** Si un reel no le interesó a nadie gratis, pagar no lo arregla. Promociona lo que ya funcionó solo.
+## ¿Conviene conectar Instagram a tu página de Facebook?
+Según la ayuda de Instagram, puedes promocionar **con o sin una cuenta publicitaria de Meta**. Si es tu primera vez, Instagram te deja pagar sin conectar nada.
+!tabla |Sin cuenta publicitaria|Con cuenta publicitaria de Meta||Dónde ves los anuncios|Solo en Instagram|En Instagram y en el Administrador de anuncios||Método de pago|Lo capturas en Instagram|El mismo de tu página de Facebook||Públicos guardados|No|Sí||Remarketing y medición avanzada|No|Sí||Para quién|Prueba rápida, una sola vez|Cualquier negocio que va a anunciarse cada mes
+!captura cap-pagar-ig-1.jpg|Ayuda de Instagram: puedes promocionar con una cuenta publicitaria de Meta o sin ella; sin ella no tienes públicos guardados ni las funciones del Administrador de anuncios.
+Mi recomendación: **conéctala desde el principio.** Así todo tu gasto en Facebook e Instagram queda en un solo lugar, con un solo método de pago, una sola facturación y un solo historial. Y cuando quieras pasar al Administrador de anuncios, ya tienes los datos.
+Un cuidado importante que la propia ayuda de Instagram advierte: **cualquiera que tenga acceso a tu perfil profesional puede usar tu cuenta publicitaria y ver tu información de pago.** Si le diste acceso a un sobrino, a un exempleado o a una agencia, revísalo hoy.
+## Cómo pagar publicidad en Instagram paso a paso desde el celular
+Estos son los pasos oficiales de Instagram para promocionar desde la app:
+1. Ve a tu **perfil**.
+1. Toca la **publicación o el reel** que quieres promocionar.
+1. Abajo de la imagen, toca **Promocionar**.
+1. Elige el **objetivo**: qué quieres que haga la gente al ver tu anuncio.
+1. Elige el **público**: automático, o uno que crees tú con ubicación, edad e intereses.
+1. Define el **presupuesto diario** y la **duración**.
+1. Toca **Siguiente** y revisa la **vista previa** del anuncio en cada ubicación.
+1. Agrega o elige tu **forma de pago**.
+1. Toca **Promocionar publicación**. Meta lo revisa y te avisa cuando lo aprueba.
+!captura cap-pagar-ig-2.jpg|Pantalla de Promocionar en la app de Instagram: objetivo, público, presupuesto diario y duración antes de pagar.
+!captura cap-pagar-ig-3.jpg|Ayuda oficial de Instagram con los pasos para promocionar una publicación desde la app y desde instagram.com.
+Si no ves el botón Promocionar, casi siempre es una de estas tres: la cuenta no es profesional, la publicación no es apta (por ejemplo, un reel con elementos interactivos o un video de baja resolución) o tu cuenta no tiene la configuración de anuncios completa.
+## La comisión de Apple: cómo no pagar 30 % de más
+Esto es lo que más dinero le ahorra a quien tiene iPhone. La ayuda de Instagram lo dice así: cuando promocionas en la app de Instagram para iOS, **pagas a través de la App Store y Apple agrega una comisión de servicio**. Esa comisión se la queda Apple, no Meta.
+Instagram explica que, si promocionas desde **instagram.com**, ahorras **30 % de tu pago total** (antes de impuestos). Además, en la app de iPhone los reels solo se pueden promocionar con saldo de fondos disponibles.
+!captura cap-pagar-ig-4.jpg|Ayuda de Instagram: promocionar desde instagram.com en lugar de la app de iOS ahorra 30 % del pago total por la comisión de Apple.
+En números: si quieres invertir 1,000 pesos, la comisión de Apple equivale a 300 pesos que no se convierten en un solo anuncio. En un año de 3,000 pesos al mes, son **10,800 pesos que se quedan en la tienda de aplicaciones**.
+Cómo evitarla, según Instagram:
+- **Promociona desde instagram.com** en el navegador de tu celular (Safari o Chrome) o en la computadora. Tiene las mismas funciones que la app.
+- **Usa la app de Meta Business Suite** o la del **Administrador de anuncios**. Ahí no aplica la comisión.
+- **Carga saldo desde la computadora** o desde la app del Administrador de anuncios y usa ese saldo para promocionar en la app de Instagram.
+Aunque no tengas iPhone, te conviene manejar todo desde Meta Business Suite para tener tus pagos, tus recibos y tus anuncios en un solo lugar.
+## ¿Con qué puedo pagar publicidad en Instagram en México?
+Meta publica la lista oficial por país. Para México, estos son los métodos aceptados:
+!tabla Método|Cómo funciona|Detalle importante||Visa y Mastercard (crédito o débito)|Pago automático: te cobran después de que corren los anuncios|La tarjeta de débito debe aceptar cargos recurrentes en línea||American Express|Pago automático|No sirve para cargar saldo prepago||PayPal|Pago automático|Vinculas tu cuenta de PayPal||OXXO|Fondos disponibles: pagas antes y luego se gasta|Solo cuentas con país México y moneda en pesos||SPEI (transferencia)|Fondos disponibles|Solo cuentas en México y en pesos||Mercado Pago|Fondos disponibles|Solo cuentas en México y en pesos
+!captura cap-pagar-ig-5.jpg|Lista oficial de Meta de métodos de pago aceptados en México: tarjetas Visa, Mastercard y American Express, y los métodos manuales OXXO, SPEI y Mercado Pago.
+Dos letras chiquitas que te pueden costar un dolor de cabeza:
+- **OXXO, SPEI y Mercado Pago solo aparecen si tu cuenta publicitaria está configurada en México y en pesos (MXN).** Si la creaste en dólares, no los vas a ver.
+- **El primer método que eliges define cómo te cobran.** Meta lo aclara: si empiezas con tarjeta o PayPal, tu cuenta queda en pago automático; si empiezas con un método manual, queda en fondos disponibles. Algunos anunciantes tienen los dos, pero no todos.
+## Pago automático o saldo prepago: ¿cuál te conviene?
+### Pago automático (tarjeta o PayPal)
+Meta te cobra cuando tu gasto llega a un monto llamado **umbral de pago**, y otra vez en tu **fecha de facturación mensual** por lo que quede pendiente. Tus anuncios no se detienen al llegar al umbral: solo te cobran y siguen.
+Es lo más cómodo. Lo malo: si la tarjeta rechaza el cobro, tus anuncios se pausan hasta que pagues el saldo.
+### Fondos disponibles (OXXO, SPEI, Mercado Pago)
+Cargas saldo antes, como una recarga, y Meta lo descuenta **hasta una vez al día** mientras corren tus anuncios. Cuando se acaba, se detienen.
+Es ideal si no tienes tarjeta de crédito, si quieres un tope que no se pase nunca o si manejas el presupuesto mes a mes. Lo malo: si se te olvida recargar, la campaña se detiene a la mitad, justo cuando estaba aprendiendo.
+!tabla Si tú…|Te conviene||Tienes tarjeta empresarial y anuncias cada mes|Pago automático||No tienes tarjeta o no quieres usarla|Fondos disponibles con SPEI u OXXO||Quieres un tope que jamás se pase|Fondos disponibles o límite de gasto de la cuenta||Tienes iPhone y promocionas reels desde la app|Carga saldo desde la computadora y úsalo en la app
+## ¿Cuándo y cuánto me cobran?
+Aquí hay tres números que se confunden. Según la ayuda de Meta:
+- **Presupuesto:** lo que tú quieres gastar por día o en total. El diario es un promedio: Meta puede gastar hasta 75 % más en un día, pero nunca más de 7 veces el diario en la semana.
+- **Límite de gasto diario:** lo pone Meta según tu historial de pagos. En cuentas nuevas suele ser bajo y sube solo si pagas a tiempo y cumples las reglas.
+- **Límite de gasto de la cuenta:** lo pones tú. Cuando se alcanza, todo se detiene. Es tu freno de mano.
+!captura cap-pagar-ig-6.jpg|Ayuda de Meta que explica la diferencia entre presupuesto, límite de gasto diario, límite de gasto de la cuenta y umbral de pago.
+Un ejemplo para que no te asustes con el estado de cuenta: supongamos que promocionas un reel con **150 pesos diarios por 7 días**. Esperas un gasto de 1,050 pesos. Puede que un día veas 260 pesos gastados y otro 90; al final de la semana no pasará de 1,050. A eso súmale el **16 % de IVA**: el cargo total ronda los 1,218 pesos.
+## ¿Qué objetivo elegir al promocionar en Instagram?
+!tabla Si quieres…|Elige|Funciona bien para||Que te escriban para cotizar o agendar|Más mensajes|Clínicas, despachos, escuelas, bodas, agencias de viajes||Que compren en tu tienda|Más visitas al sitio web|Tiendas online, hoteles con reservación directa||Que te conozcan en tu ciudad|Más visitas al perfil|Restaurantes nuevos, comercios que abren sucursal
+Para la mayoría de los negocios de servicios que acompaño, **mensajes** es el objetivo que más vende. Pero solo si alguien contesta rápido. Pagar por un mensaje que contestas al día siguiente es pagar por un cliente que ya le escribió a otro.
+Y sobre “más visitas al perfil”: sirve para que te conozcan, no para vender. Si tu meta es vender este mes, no lo elijas.
+### ¿Qué público elegir?
+- **Automático:** Instagram busca gente parecida a tus seguidores. Funciona si tus seguidores son tus clientes. Si compraste seguidores o te siguen muchos de otros países, no lo uses.
+- **Personalizado:** tu ciudad y unos kilómetros a la redonda, la edad real de tus clientes y dos o tres intereses amplios. No encimes diez intereses: encareces el anuncio.
+### ¿Cuánto presupuesto y por cuántos días?
+Meta recomienda **al menos 5 dólares al día (unos 98 pesos) y más de seis días**. Menos que eso casi no le da al sistema tiempo de aprender. Para saber cuánto necesitas según los clientes que quieres, usa la calculadora de [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+## Un ejemplo práctico: agencia de viajes en León
+Supongamos una agencia de viajes de León que quiere vender un paquete a Huatulco para Semana Santa.
+1. **Publicación:** el reel donde la dueña muestra el hotel, que ya tuvo buenas vistas sin pagar.
+1. **Dónde paga:** desde Meta Business Suite en el celular, no desde la app de Instagram en su iPhone, para no pagar la comisión de Apple.
+1. **Cómo paga:** su cuenta está en pesos y eligió SPEI con saldo de 2,000 pesos, para no pasarse.
+1. **Objetivo:** más mensajes.
+1. **Público:** León y 40 km a la redonda, de 30 a 55 años.
+1. **Presupuesto:** 200 pesos diarios por 10 días.
+1. **Antes de pagar:** deja listas tres respuestas rápidas: precio por persona, fechas y qué incluye.
+Así, cada mensaje se contesta en minutos con la información que la gente pide, y al final de los 10 días sabe cuántos mensajes llegaron, cuántos pidieron cotización formal y cuántos reservaron.
+!caso Caso práctico · Kommo|Cuando la promoción funciona y los mensajes se amontonan
+El problema de una buena promoción no es que no lleguen mensajes. Es que llegan 40 en un fin de semana y nadie da abasto.
+En los embudos de Kommo que configuro, los mensajes de Instagram, Facebook y WhatsApp entran a **una sola bandeja**, y el sistema **los reparte automáticamente** entre quienes están de turno. Nadie se queda con 30 chats mientras otro no tiene ninguno.
+Un **salesbot** contesta al instante con la primera pregunta (fechas, número de personas, ciudad de salida) y, para cuando la persona del equipo entra al chat, ya tiene los datos para cotizar.
+Así el dinero de la promoción no se pierde en mensajes sin contestar.
+!fin
+## ¿Cómo poner tu RFC y obtener tu comprobante?
+Meta le cobra a los anunciantes en México el **16 % de IVA**. Para que tu comprobante sirva en tu contabilidad:
+1. Entra a **Facturación y pagos** desde Meta Business Suite o el Administrador de anuncios.
+1. Busca **Información del negocio** en la configuración de pagos.
+1. Captura el **nombre o razón social, la dirección fiscal y tu RFC**, exactamente como aparecen en tu constancia del SAT.
+1. Hazlo **antes del siguiente cobro**: los recibos ya emitidos no siempre se pueden corregir.
+1. Descarga cada mes tus **recibos** desde la sección de actividad de pagos y guárdalos con tu estado de cuenta.
+!captura cap-pagar-ig-7.jpg|Sección de Facturación y pagos en Meta Business Suite, donde se captura la información del negocio y se descargan los recibos.
+Paga con una tarjeta o cuenta **a nombre de quien factura**. Si pagas con la tarjeta personal de un socio, tu contador tendrá problemas para deducirlo. La forma exacta de acreditar el IVA depende de tu régimen; confírmalo con tu contador.
+## ¿Qué hago si rechazan mi pago?
+- **Tarjeta de débito rechazada:** pide a tu banco que active compras en línea y cargos internacionales o recurrentes. Muchas tarjetas de débito vienen bloqueadas para eso.
+- **Dirección no verificada:** la dirección que capturas debe coincidir con la de tu estado de cuenta.
+- **Saldo pendiente:** si un cobro falló, Meta pausa tus anuncios hasta que pagues el saldo. Ve a Facturación y pagos y toca “Pagar ahora”.
+- **No te aparece OXXO o SPEI:** revisa que tu cuenta esté en México y en pesos. Si la creaste en otra moneda, es posible que tengas que abrir una cuenta publicitaria nueva.
+- **“La información de pago no está disponible”:** la ayuda de Instagram sugiere revisar qué cuenta publicitaria está conectada y, si sigue, promocionar desde instagram.com o Meta Business Suite.
+## ¿Qué hago si rechazan mi anuncio?
+Meta revisa cada anuncio antes de mostrarlo. Según Meta for Business, la revisión **normalmente termina en 24 horas**, aunque puede tardar más, y los anuncios pueden revisarse otra vez después de publicarse.
+Los rechazos más comunes en negocios locales:
+- **Antes y después** en clínicas, estética o nutrición, o textos que señalan un problema del cuerpo de la persona (“¿tienes papada?”).
+- **Promesas exageradas:** “resultados garantizados”, “bájale 10 kilos en un mes”.
+- **Música con derechos** en reels promocionados.
+- **Mucho texto o enlaces rotos** en la página a la que mandas.
+- **Categorías especiales** (crédito, empleo, vivienda, temas sociales): Instagram pide declararlas si te anuncias en ciertos países, como Estados Unidos.
+Si crees que fue un error, puedes **pedir otra revisión** desde el aviso del anuncio. Si no, corrige el texto o la imagen y vuelve a enviarlo. Si trabajas en salud, te explico cómo anunciarte sin problemas en [marketing médico](marketing-medico.html).
+## Revisa antes de tocar “Promocionar”
+!lista Antes de pagar publicidad en Instagram|La cuenta es profesional y está conectada a mi cuenta publicitaria de Meta.;Reviso quién tiene acceso a mi perfil y a mi método de pago.;Si tengo iPhone, voy a promocionar desde instagram.com o Meta Business Suite, no desde la app.;Mi cuenta publicitaria está en México y en pesos.;Elegí método de pago: tarjeta a nombre del negocio, o saldo con OXXO, SPEI o Mercado Pago.;Capturé mi RFC y razón social en la información del negocio.;Puse un límite de gasto de la cuenta para no pasarme.;La publicación ya funcionó sin pagar.;El objetivo es mensajes o sitio web, no solo visitas al perfil.;El público está en mi ciudad o zona de servicio.;El presupuesto es de al menos 98 pesos diarios por más de seis días.;Alguien va a contestar los mensajes en minutos, con respuestas listas.;Sé cómo voy a contar cuántos mensajes compraron.
 ## Cuándo dejar el botón y pasar al Administrador de anuncios
-El botón Promocionar sirve para empezar. Pero cuando ya inviertes cada mes, el **Administrador de anuncios de Meta** te deja probar varios anuncios, elegir mejor a tu público, hacer remarketing y medir ventas. Lo explico en [retargeting en Meta](retargeting-en-meta.html).
-> **Sin ventas no hay negocio.** Un like no paga la renta.
+El botón Promocionar sirve para empezar y para dar empuje a un buen reel. Pero cuando ya inviertes cada mes, el **Administrador de anuncios de Meta** te deja:
+- Probar **varios anuncios** a la vez y quedarte con el que vende.
+- Elegir con más detalle a tu público y **excluir** a quien ya te compró.
+- Hacer **remarketing** a quien vio tu video o visitó tu web.
+- Medir **ventas** con el píxel o la API de conversiones, no solo mensajes.
+Lo explico en [retargeting en Meta](retargeting-en-meta.html). Y si prefieres que lo armemos en equipo, te cuento cómo trabajo en [experta en Meta Ads](experta-meta-ads.html).
+> **Sin ventas no hay negocio.** Un “me gusta” no paga la renta.
 ## Preguntas frecuentes
-### ¿Cuánto debo invertir?
-Calcúlalo desde tu meta con la calculadora de [cuánto cuesta anunciarse en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+### ¿Puedo pagar publicidad de Instagram en OXXO?
+Sí, si tu cuenta publicitaria está configurada en México y en pesos. Meta lo acepta como método de fondos disponibles: generas la referencia, pagas en tienda y el saldo se acredita para tus anuncios. Si tu cuenta está en dólares, no te aparece.
+### ¿Puedo pagar con tarjeta de débito?
+Sí, Visa o Mastercard de débito, siempre que tu banco permita compras en línea y cargos recurrentes. Si te la rechazan, casi siempre es un bloqueo del banco, no de Meta.
+### ¿Por qué me cobraron más en iPhone?
+Porque al pagar desde la app de Instagram para iOS se paga a través de la App Store y Apple agrega su comisión. Promociona desde instagram.com, Meta Business Suite o el Administrador de anuncios para evitarla.
+### ¿Cuándo me cobran la publicidad?
+Con tarjeta o PayPal, cuando llegas a tu umbral de pago y en tu fecha de facturación mensual. Con OXXO, SPEI o Mercado Pago, pagas antes y Meta descuenta del saldo hasta una vez al día.
 ### ¿Por qué no me deja promocionar?
-Casi siempre es porque la cuenta no es profesional, la publicación tiene música con derechos o el contenido no cumple las reglas de publicidad de Meta.
-### ¿Cuándo me cobran?
-Meta cobra según lo que se gasta, cuando llegas a un monto o en una fecha fija del mes. Puedes ver cada cobro en la configuración de pagos.
+Casi siempre es porque la cuenta no es profesional, la publicación no es apta (reel con elementos interactivos, video de baja resolución, música con derechos) o el contenido no cumple las normas de publicidad de Meta.
+### ¿Cuánto tarda en aprobarse mi anuncio?
+Normalmente menos de 24 horas, según Meta, aunque a veces tarda más. Te llega una notificación cuando se aprueba o se rechaza.
+### ¿Meta da factura en México?
+Meta cobra 16 % de IVA y emite recibos que descargas en Facturación y pagos. Para que te sirvan, captura tu RFC y razón social en la información del negocio antes del siguiente cobro, y confirma con tu contador cómo registrarlos según tu régimen.
+### ¿Cómo quito mi tarjeta o detengo los cobros?
+Pausa o elimina las promociones activas y luego quita el método de pago en Facturación y pagos. Si es tu único método de pago y tienes saldo pendiente, primero tendrás que liquidarlo o agregar otro método.

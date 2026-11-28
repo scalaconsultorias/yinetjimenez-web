@@ -1,46 +1,146 @@
-TITULO: Cómo calcular el precio de un servicio sin perder dinero
+TITULO: Cómo calcular el precio de un servicio: fórmula y ejemplos
 CATEGORIA: Herramientas
 FECHA: 28 de noviembre de 2026
-DESC: Calcula el precio de tu servicio con tus propios números: lo que necesitas ganar, lo que cuesta tener el negocio abierto y la ganancia que quieres dejar.
-RESP: Para calcular el precio de un servicio suma lo que necesitas ganar al mes y tus gastos fijos, divídelo entre las horas que de verdad cobras (entre 50 y 75 % de tu jornada) y agrega tu ganancia. Ese es tu precio mínimo por hora; multiplícalo por las horas de cada trabajo.
+DESC: Calcula el precio de tu servicio paso a paso: costo por hora real, impuestos, comisión de terminal y ganancia, con ejemplos en pesos y calculadora gratis.
+RESP: Para calcular el precio de un servicio suma lo que necesitas para vivir y tus gastos fijos del mes, divídelo entre las horas que de verdad cobras, multiplica por las horas del trabajo, suma los gastos directos y divide todo entre lo que queda después de ganancia, impuestos y comisiones. Dividir, no sumar porcentajes.
 ALT: Manos usando una calculadora sobre un escritorio para sacar el precio de un servicio
 ---
 Casi todos ponen el precio igual: miran a la competencia y cobran un poco menos. **Ese es el error que más dinero cuesta en un negocio de servicios.**
-Tu competencia no paga tu renta, no tiene tus horas ni tus gastos. Si copias su precio, copias un número que no es tuyo. Y cuando el mes cierra, no entiendes por qué trabajaste tanto y quedó tan poco.
-Aquí te enseño a sacar el precio con tus números. Y abajo tienes la calculadora para hacerlo en cinco minutos.
-## La fórmula en una línea
-!cifras 1|Lo que necesitas ganar para vivir|2|Lo que cuesta tener el negocio abierto|3|La ganancia que le dejas al negocio
-**Precio = (tu sueldo + gastos fijos) ÷ horas que de verdad cobras + ganancia.**
-Parece simple. El problema está en el divisor.
-## El error de las horas
-Trabajas ocho horas, pero no cobras ocho horas. Contestas mensajes, haces propuestas, persigues pagos, llevas la contabilidad. Ese tiempo también hay que pagarlo, y lo paga el tiempo que sí se cobra.
-En la mayoría de los negocios de servicios **solo se cobra entre el 50 y el 75 % de la jornada**. Si divides tus gastos entre todas las horas que trabajas, tu precio sale bajo y pierdes dinero sin darte cuenta.
-## Un ejemplo real de cálculo
-Un despacho contable de una sola persona:
-!tabla Concepto|Al mes||Lo que necesita para vivir|$30 000||Renta, internet, software y contador|$12 000||Horas trabajadas (20 días × 8 h)|160 h||Horas que se cobran (60 %)|96 h||Costo por hora cobrada|$438||Con 30 % de ganancia|$569 por hora
-Si una declaración anual le lleva cinco horas, **su precio mínimo es de unos $2 850**. Si hoy cobra $1 800, cada declaración le cuesta dinero.
-## Calcula el tuyo
-Elige **El precio de un servicio** y contesta una pregunta a la vez. También calcula cuánto puedes pagarte, el precio de un producto, cuánto cuesta contratar a alguien y hasta dónde puedes descontar.
-!herramienta calculadora-de-precios|1250
+Tu competencia no paga tu renta. No tiene tus horas, ni tu equipo, ni tus gastos. Si copias su precio, copias un número que no es tuyo. Y cuando el mes cierra, no entiendes por qué trabajaste tanto y quedó tan poco.
+En esta guía te enseño a sacar el precio de un servicio con tus números, paso a paso. Vas a ver la fórmula completa, por qué casi todas las guías la explican mal, cómo meter los impuestos y la comisión de la terminal, cómo cobrar por hora, por proyecto o por iguala, y ejemplos con pesos de un despacho contable, una fotógrafa de bodas y una escuela de idiomas.
+Al final tienes una calculadora gratis que hace la cuenta contigo, una pregunta a la vez.
+## ¿Qué significa calcular el precio de un servicio?
+Calcular el precio es encontrar **el número mínimo que cubre todo lo que cuesta entregar ese servicio y además deja ganancia**. No es adivinar cuánto pagaría un cliente. Es saber cuánto no puedes dejar de cobrar.
+En un producto la cuenta parece más fácil: compraste algo a 100 y lo vendes a 160. En un servicio lo que vendes es **tiempo, conocimiento y estructura**. El costo no viene en una factura de proveedor. Está escondido en tus horas, en la renta, en el software, en los mensajes que contestas a las once de la noche.
+Por eso el precio de un servicio se calcula desde adentro hacia afuera: primero tu costo real, después el mercado.
+### Precio mínimo, precio de mercado y precio por valor
+Conviene separar tres números desde el principio:
+- **Precio mínimo**: el que sale de tus costos. Por debajo de él trabajas gratis o pierdes.
+- **Precio de mercado**: el rango en el que cobran otros por algo parecido en tu ciudad. Te dice si tu precio se entiende, no si te conviene.
+- **Precio por valor**: lo que vale el resultado para tu cliente. Una declaración bien hecha que evita una multa vale más que las cinco horas que te llevó.
+Esta guía se enfoca en el primero, porque sin él los otros dos no sirven. Si tu precio mínimo queda por encima del mercado, tienes un problema de costos o de posicionamiento. Si queda muy por debajo, estás dejando dinero en la mesa.
+## La fórmula completa para calcular el precio de un servicio
+!cifras 1|Tu costo por hora real|2|Las horas y gastos de ese trabajo|3|Lo que se va en ganancia, impuestos y comisiones|4|El precio que sí deja dinero
+La fórmula en dos líneas:
+**Costo por hora = (lo que necesitas para vivir + gastos fijos del mes) ÷ horas que de verdad cobras.**
+**Precio = (costo por hora × horas del trabajo + gastos directos) ÷ (1 − ganancia − impuestos − comisiones).**
+Parece simple. Hay dos lugares donde casi todo el mundo se equivoca: en el divisor de la primera línea y en el divisor de la segunda. Vamos por partes.
+## Paso 1: ¿cuánto necesitas ganar al mes?
+Empieza por ti. Si trabajas sola o eres el dueño que también atiende, **tu sueldo es un costo**, no lo que sobra al final. Si no lo metes en el precio, el negocio te usa como mano de obra gratis.
+No pongas lo que sueñas ganar. Pon lo que pagas sí o sí: renta o hipoteca de tu casa, comida, transporte, escuela de los hijos, seguro, un ahorro mínimo. Ese es tu piso personal.
+Si tienes equipo, aquí van también los sueldos con su costo completo: el sueldo en mano no es lo que te cuesta una persona. Encima se pagan cuotas del IMSS, impuestos sobre nómina de tu estado, aguinaldo, vacaciones y prima vacacional. Como referencia, el salario mínimo general en México para 2026 es de **$315.04 diarios** (y $440.87 en la Zona Libre de la Frontera Norte), según el boletín de EY sobre la resolución de la Comisión Nacional de los Salarios Mínimos. Ningún puesto de tu negocio puede costar menos que eso, y cualquier sueldo real te cuesta bastante más que lo que recibe la persona.
+## Paso 2: ¿cuánto cuesta tener el negocio abierto?
+Estos son los **gastos fijos**: los que se pagan aunque en todo el mes no entre un solo cliente. Haz la lista completa, porque lo que no se anota no se cobra.
+!lista Gastos fijos que casi siempre se olvidan|Renta del local o parte proporcional de tu casa;Luz, agua, internet y teléfono;Software y suscripciones (facturación, CRM, diseño, almacenamiento);Contador;Publicidad que pagas todos los meses;Mantenimiento y renovación de equipo (laptop, cámara, sillón);Seguros y cuotas de colegios o asociaciones;Capacitación y cursos;Comisiones bancarias fijas de la cuenta;Papelería, limpieza y cafetería
+Un truco para el equipo: divide lo que cuesta entre los meses que dura. Si tu laptop cuesta $24 000 y la cambias cada cuatro años, son $500 al mes. Ese dinero hay que cobrarlo hoy para tenerlo el día que se descomponga.
+## Paso 3: ¿cuántas horas de verdad cobras?
+Aquí está **el error que más precios deja cortos**.
+Trabajas ocho horas, pero no cobras ocho horas. Contestas mensajes, haces cotizaciones que no se cierran, persigues pagos, llevas la contabilidad, publicas en redes, vas al banco. Ese tiempo también hay que pagarlo, y solo lo puede pagar el tiempo que sí se cobra.
+En los negocios de servicios que acompaño, lo normal es que **se cobre entre la mitad y tres cuartas partes de la jornada**. Muchas guías calculan con el 80 % o con todas las horas del mes. Si divides tus gastos entre horas que no vas a vender, el precio sale bajo y pierdes sin darte cuenta.
+Haz esta prueba durante dos semanas: anota cada bloque de tu día como "se cobra" o "no se cobra". El porcentaje que salga es tu número, no el de un blog.
+!tabla Horas al mes|Si divides entre todas|Si divides entre las que cobras (60 %)||Días hábiles × horas|20 × 8 = 160 h|160 × 60 % = 96 h||Gastos a repartir|$42 000|$42 000||Costo por hora|$263|$438
+Mismo negocio, mismos gastos. Una cuenta te dice que cada hora cuesta $263 y la otra $438. Si cobras $350 creyendo que ganas, en realidad pierdes casi $90 por hora.
+## Paso 4: suma las horas y los gastos directos del trabajo
+Ya tienes tu costo por hora. Ahora mira el servicio concreto que vas a cotizar y descomponlo en tareas. **Cuenta todo, aunque no se vea**: la primera llamada, la visita, los traslados, las revisiones, la entrega, el seguimiento.
+Después suma los **gastos directos**: lo que gastas solo porque existe ese trabajo. Material, un segundo fotógrafo, impresión, casetas, renta de equipo, un proveedor externo. Esos gastos no van en el costo por hora; se suman aparte.
+## Paso 5: divide entre lo que queda, no sumes porcentajes
+Esta es la parte que casi todas las guías explican mal.
+Lo habitual es tomar el costo y "ponerle" 30 % encima. El problema es que la ganancia, los impuestos y la comisión de la terminal **se calculan sobre el precio que cobras**, no sobre tu costo. Si los sumas al costo, el precio queda corto.
+La forma correcta es dividir: si de cada peso que cobras quieres que quede 20 % de ganancia, se va 1,5 % de ISR y 4,2 % de comisión, entonces solo quedan 74,3 centavos para pagar tu costo. **Precio = costo ÷ 0,743.**
+!tabla Forma de calcular|Precio de una hora que cuesta $438||Sumando 25,7 % al costo|$550||Dividiendo entre 0,743 (lo correcto)|$589||Diferencia por hora|$39||Diferencia en un mes de 96 horas cobradas|$3 744
+Casi $3 750 al mes que se pierden solo por cómo se hizo la cuenta. En un año son más de $44 000.
+> El margen se calcula sobre el precio. Si lo sumas al costo, la diferencia la pagas tú.
+## ¿Cómo meto los impuestos y las comisiones en el precio?
+En México hay tres cosas que tocan tu precio y conviene separar:
+### El IVA va aparte
+Si estás dado de alta con actividades que causan IVA, el 16 % se cobra **encima** de tu precio y no es tuyo: lo trasladas al SAT. No lo cuentes como ganancia ni lo uses para calcular tu margen.
+Pero ojo con cómo lo comunicas. La Ley Federal de Protección al Consumidor, en su artículo 7 Bis, obliga a informar de forma notoria **el monto total a pagar**, incluidos impuestos, comisiones y cualquier otro cargo. Si le vendes a consumidores finales, el precio que publicas ya debe traer el IVA. Con empresas que facturan es común cotizar "más IVA", pero dilo claro desde el primer mensaje.
+!captura cap-precio-servicio-1.jpg|Artículo 7 Bis de la Ley Federal de Protección al Consumidor: el precio que publicas debe incluir impuestos y cualquier cargo adicional
+### El ISR sí sale de tu margen
+El impuesto sobre la renta sí es un costo tuyo. Si eres persona física en el Régimen Simplificado de Confianza (RESICO), la tasa depende de lo que cobras al mes y va del 1 % al 2,5 % sobre tus ingresos, sin deducciones, según el artículo 113-F de la Ley del ISR. En otros regímenes la cuenta cambia y conviene que tu contador te dé el porcentaje real.
+!tabla Ingresos cobrados al mes (RESICO personas físicas)|Tasa de ISR||Hasta $25 000|1,0 %||De $25 000.01 a $50 000|1,1 %||De $50 000.01 a $83 333.33|1,5 %||De $83 333.34 a $208 333.33|2,0 %||Más de $208 333.34|2,5 %
+!captura cap-precio-servicio-2.jpg|Tabla del artículo 113-F de la Ley del ISR con las tasas mensuales del RESICO para personas físicas
+### La comisión de la terminal no se le cobra al cliente
+Si cobras con terminal, la comisión sale de tu bolsillo. Clip, por ejemplo, cobra **3,6 % más IVA** por transacción con tarjeta, es decir, cerca de 4,2 % de cada cobro. Si ofreces meses sin intereses se suma una sobretasa que, según Tiendanube, empieza en 4,57 % más IVA a tres meses.
+Y no puedes trasladársela al cliente: Profeco recordó en julio de 2025 que **está prohibido cobrar comisión por pagar con tarjeta**, con multas que van de $733 a $2,3 millones de pesos. La única salida legal es que esa comisión ya esté dentro de tu precio.
+!captura cap-precio-servicio-3.jpg|Comisión de Clip por cobro con tarjeta y sobretasa por meses sin intereses, según la guía de Tiendanube actualizada en 2026
+## Ejemplo 1: el precio de un servicio en un despacho contable
+Supongamos una contadora que trabaja sola desde una oficina en Celaya.
+!tabla Concepto|Al mes||Lo que necesita para vivir|$30 000||Renta, internet, software, equipo y seguros|$12 000||Total a cubrir|$42 000||Horas trabajadas (20 días × 8 h)|160 h||Horas que se cobran (60 %)|96 h||Costo por hora cobrada|$438||Ganancia 20 % + ISR 1,5 % + terminal 4,2 %|divisor 0,743||Precio mínimo por hora|$589
+Una declaración anual de persona física le lleva cinco horas entre reunión, captura, revisión y envío. **Su precio mínimo es de unos $2 945, más IVA.** Si hoy cobra $1 800 porque "así cobran todos", cada declaración le cuesta dinero, aunque no lo note.
+Con el mismo número arma su **iguala mensual**: si la contabilidad de un pequeño negocio le lleva seis horas al mes, la iguala mínima es de $3 534 más IVA. Si el cliente cambia de régimen o empieza a facturar el doble, las horas suben y la iguala también.
+## Ejemplo 2: el paquete de una fotógrafa de bodas en León
+Una boda no se cobra por hora, pero se calcula con horas. Imagina una fotógrafa con un costo por hora de $350:
+!tabla Tarea|Horas||Reuniones con los novios y planeación|3||Sesión previa a la boda|3||Cobertura del evento|10||Traslados|2||Selección y edición|25||Entrega y álbum|3||Total|46 h
+- Tiempo: 46 h × $350 = **$16 100**.
+- Gastos directos: segundo fotógrafo $3 500, álbum $4 000, gasolina y casetas $800 = **$8 300**.
+- Costo total de esa boda: **$24 400**.
+- Con 20 % de ganancia, 1,5 % de ISR y 4,2 % de terminal: $24 400 ÷ 0,743 = **$32 840**.
+Fíjate en la edición: 25 horas que el cliente nunca ve. Si el paquete se calcula "por las diez horas del evento", ese trabajo sale gratis.
 !caso Caso práctico · Eventia|Precios con el margen a la vista
-En David Roche Photography, un estudio de fotografía y video del Bajío, construimos **Eventia**: su sistema de administración en Google Sheets con Apps Script e IA. Uno de sus 16 módulos es el **esquema de precios**.
-- Cada paquete del año (boda, XV años, sesión) tiene su precio y, al lado, **el margen calculado** con el costo real del equipo, la edición y los traslados.
-- Cuando sube un costo, el margen baja en rojo antes de que se venda un paquete más.
-- Al cerrar cada evento, Eventia muestra **lo que cobró, lo que gastó y lo que dejó**.
-Así el precio deja de ser una corazonada. Puedes ver el [tablero de muestra de Eventia](eventia.html), con datos ficticios.
+En David Roche Photography, un estudio de fotografía y video de bodas y XV años en el Bajío, construimos **Eventia**: su sistema de control total en Google Sheets con Apps Script e IA. Son 16 módulos y 24 pestañas conectadas, sin planillas sueltas. Uno de esos módulos es el **esquema de precios con margen**.
+- Cada paquete del año (boda, XV años, sesión) tiene su precio y, al lado, **el margen calculado** con el costo real de equipo, edición, segundo fotógrafo y traslados.
+- El módulo de **gastos por evento** registra lo que de verdad se gastó en cada fecha, así el esquema de precios se ajusta con datos y no con memoria.
+- Los anticipos quedan en **cuentas congeladas** hasta el día del evento: el dinero de una boda de junio no se gasta en noviembre.
+Así el precio deja de ser una corazonada. Puedes ver el [tablero de muestra de Eventia](eventia.html), con datos ficticios, y el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
 !fin
-## Tres reglas para que el precio se sostenga
-### 1. El mínimo no se negocia
-Por debajo del precio mínimo trabajas gratis. Si un cliente no puede pagarlo, ofrécele menos servicio, no menos precio.
-### 2. Los descuentos salen de la ganancia
-Un descuento de 20 % no te quita 20 %: te quita casi toda la ganancia. Calcula hasta dónde puedes bajar antes de decir que sí.
-### 3. Revisa el precio cada seis meses
-La renta sube, el software sube, tu tiempo vale más. Si el precio no se mueve, tu ganancia se achica sola.
+!captura cap-precio-servicio-4.jpg|Tablero de muestra de Eventia, sección Finanzas: cobrado, por cobrar, gastos y ganancia neta mes a mes (datos ficticios)
+## Ejemplo 3: el precio de un curso en una escuela de idiomas en Querétaro
+En una escuela el servicio se reparte entre varios alumnos, así que la pregunta cambia: **¿cuántos alumnos necesito para que el grupo sea rentable?**
+Supongamos un curso trimestral de inglés: la maestra cobra $250 por hora y el curso dura 48 horas ($12 000). La parte de renta, luz y administración que le toca a ese salón en el trimestre es de $9 000. El libro cuesta $300 por alumno.
+!tabla Alumnos en el grupo|Costo por alumno|Precio con 25,7 % fuera (÷ 0,743)||10|$2 400|$3 230||8|$2 925|$3 937||6|$3 800|$5 114
+La lección: antes de publicar el precio, decide **el mínimo de alumnos para abrir un grupo**. Si cobras $3 900 y solo se inscriben seis, ese grupo pierde dinero aunque esté lleno de alumnos contentos.
+## ¿Cómo cobrar: por hora, por proyecto, por paquete o por iguala?
+El costo por hora es la base del cálculo, pero no tiene que ser la forma de cobrar. Elige la que mejor se entienda en tu rubro:
+!tabla Forma de cobro|Cuándo conviene|Riesgo||Por hora|Asesorías, consultas, trabajos que cambian mucho|El cliente siente que el reloj corre y te presiona a ir rápido||Por proyecto|Trabajos con entregables claros: una página, una boda, una mudanza de oficina|Si no defines alcances, el proyecto crece y el precio no||Por paquete|Servicios que se repiten: limpieza dental más blanqueamiento, boda con o sin video|Que el paquete barato se coma al caro||Iguala mensual|Despachos contables y legales, mantenimiento, publicidad|Que el cliente use más horas de las pactadas
+Para proyectos y paquetes escribe siempre **qué incluye y qué no**: número de revisiones, horas máximas, traslados fuera de la ciudad, entregas extra. Lo que no está escrito el cliente lo da por incluido.
+Y pide **anticipo**. En servicios que se entregan semanas o meses después (eventos, remodelaciones, cursos) el anticipo cubre tus gastos directos y filtra a los clientes que no están decididos.
+## ¿Hasta dónde puedo hacer descuento?
+Un descuento no se descuenta de tu precio: **se descuenta de tu ganancia**. Usemos la hora de $589 de la contadora, que deja unos $118 de ganancia:
+!tabla Descuento|Precio|Ganancia que queda|Ganancia perdida||Ninguno|$589|$118|0 %||10 %|$530|$62|47 %||15 %|$501|$35|70 %||20 %|$471|$7|94 %
+Con un 20 % de descuento trabaja prácticamente gratis. Por eso, antes de decir "te lo dejo en", saca la cuenta. La calculadora tiene un apartado justo para eso.
+Si el cliente no puede pagar tu precio, **ofrécele menos servicio, no menos precio**: menos horas, menos entregables, sin álbum, un plan más corto.
+## Calcula el precio de tu servicio
+Elige **El precio de un servicio** y contesta una pregunta a la vez: cuánto necesitas para vivir, cuánto trabajas, qué pagas cada mes y qué tareas lleva el trabajo. También calcula cuánto puedes pagarte, el precio de un producto, cuánto cuesta de verdad contratar a alguien y hasta dónde puedes descontar.
+!herramienta calculadora-de-precios|1250
+!captura cap-precio-servicio-5.jpg|Pantalla de inicio de la calculadora de precios con las cinco opciones: precio de un servicio, sueldo propio, producto, contratación y descuento
+!captura cap-precio-servicio-6.jpg|Primer paso de la calculadora al elegir “El precio de un servicio”: cuánto necesitas para vivir cada mes
+## Errores comunes al calcular el precio de un servicio
+1. **Copiar a la competencia.** Su precio puede salir de otra estructura, de otra ciudad o de un error.
+1. **No contarte como costo.** Si tu sueldo no está en el precio, lo que sobra no es ganancia: es tu sueldo mal pagado.
+1. **Dividir entre todas las horas.** Las horas que no se cobran las pagan las que sí.
+1. **Sumar porcentajes en vez de dividir.** Deja al negocio corto todos los meses.
+1. **Olvidar la terminal.** Un 4 % parece poco hasta que lo multiplicas por todo lo que cobras en el año.
+1. **Confundir IVA con ganancia.** El 16 % no es tuyo.
+1. **Cotizar sin alcances.** El proyecto crece y el precio se queda igual.
+1. **No revisar el precio.** La renta, el software y los sueldos suben cada año. Si tu precio no se mueve, tu ganancia se achica sola.
+## ¿Cómo subir el precio sin perder clientes?
+Si haces la cuenta y descubres que llevas años cobrando por debajo, no tienes que subir todo de golpe. Lo que funciona en los negocios que acompaño:
+- **Clientes nuevos primero.** El precio nuevo aplica desde hoy a quien llega. A los actuales les avisas con 30 a 60 días.
+- **Sube por servicio, no parejo.** Empieza por los que más tiempo te toman y menos dejan.
+- **Explica qué incluye.** El cliente acepta mejor un precio que entiende: "incluye dos revisiones y entrega en cinco días".
+- **Ofrece una versión más corta** para quien no puede pagar la completa.
+- **Revisa cada seis meses** o cuando cambie un gasto grande, como la renta o un sueldo.
+Y recuerda que el precio también depende de cómo vendes. Si tu proceso de venta es débil, cualquier precio te parece caro. En [proceso de ventas](proceso-de-ventas.html) te explico cómo ordenar desde el primer mensaje hasta el cierre, y en [embudo de ventas](embudo-de-ventas.html) cómo medir dónde se te van los clientes.
+## Precio y publicidad: la cuenta que sigue
+Cuando ya conoces tu precio y tu ganancia por servicio, puedes responder la siguiente pregunta: **¿cuánto puedo pagar por conseguir un cliente?** Si cada declaración te deja $500 de ganancia, no puedes gastar $800 en anuncios para conseguirla, a menos que ese cliente regrese cada año.
+Esa cuenta la tienes en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html). Y si vas a invertir en anuncios, revisa antes [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
 > **Sin ventas no hay negocio.** Y sin un buen precio, las ventas no alcanzan.
+Si quieres revisar tus precios, tu proceso de venta y cuánto puedes invertir en traer clientes, en [consultoría de ventas](consultoria-de-ventas.html) te cuento cómo trabajo.
 ## Preguntas frecuentes
+### ¿Cuál es la fórmula para calcular el precio de un servicio?
+Costo por hora = (lo que necesitas para vivir + gastos fijos) ÷ horas que de verdad cobras. Precio = (costo por hora × horas del trabajo + gastos directos) ÷ (1 − ganancia − impuestos − comisiones). La clave es dividir entre lo que queda, no sumar porcentajes al costo.
+### ¿Qué porcentaje de ganancia debo poner a un servicio?
+No hay un número único. Entre 15 y 30 % sobre el precio es un rango común para empezar en servicios profesionales, pero depende de tu riesgo, de cuánto necesitas reinvertir y de cuánto valora el cliente el resultado. Lo importante es calcularlo sobre el precio y no sobre el costo.
 ### ¿Cómo saco el precio si vendo por proyecto y no por hora?
-Divide el proyecto en tareas, estima las horas de cada una y multiplícalas por tu costo por hora. La calculadora lo hace tarea por tarea.
+Divide el proyecto en tareas, estima las horas de cada una, multiplícalas por tu costo por hora y suma los gastos directos. Después divide entre lo que queda tras ganancia, impuestos y comisiones. La calculadora lo hace tarea por tarea.
+### ¿El precio de mi servicio debe incluir IVA?
+Si le vendes a consumidores, el precio que publicas debe mostrar el total con impuestos, como pide el artículo 7 Bis de la Ley Federal de Protección al Consumidor. Con empresas puedes cotizar "más IVA", pero dilo claro. En cualquier caso, el IVA no es ganancia: se lo trasladas al SAT.
+### ¿Puedo cobrar extra si me pagan con tarjeta?
+No. Profeco prohíbe cobrar comisiones por pagar con tarjeta. La comisión de la terminal tiene que estar dentro de tu precio desde el principio.
 ### ¿Debo cobrar igual que mi competencia?
-No. Usa a tu competencia para saber si tu precio se entiende en el mercado, no para decidirlo. Si tu mínimo sale más alto, el trabajo es explicar por qué vales más.
-### ¿Sirve para clínicas y consultorios?
-Sí, aunque para salud conviene la [calculadora de hora clínica](cuanto-cobrar-una-consulta.html), que suma material, laboratorio y comisiones por cada cita.
+No. Usa a tu competencia para saber si tu precio se entiende en el mercado, no para decidirlo. Si tu mínimo sale más alto, tu trabajo es explicar por qué vales más o revisar tus costos.
+### ¿Cada cuánto debo actualizar mis precios?
+Cada seis meses, o cuando suba un gasto fijo grande. En enero conviene revisarlo siempre, porque es cuando suelen subir sueldos, rentas y suscripciones.
+### ¿Sirve este cálculo para clínicas y consultorios?
+La lógica es la misma, pero en salud conviene la [calculadora de hora clínica](cuanto-cobrar-una-consulta.html), que suma material por cita, el pago a quien atiende y las horas vacías de la agenda.

@@ -1,43 +1,147 @@
-TITULO: Plan de marketing en una sola hoja
+TITULO: Plan de marketing: cómo hacerlo en una hoja (con plantilla)
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Cómo hacer un plan de marketing simple y útil en una sola hoja, con una plantilla gratis para llenar, imprimir o guardar en PDF.
-RESP: Un plan de marketing útil cabe en una hoja y responde ocho cosas: la meta con fecha, el cliente ideal, la oferta, máximo tres canales, cómo se convierte en venta, el presupuesto, los números que mides cada semana y quién hace qué.
+DESC: Cómo hacer un plan de marketing paso a paso para un negocio pequeño: las 8 partes, presupuesto desde la meta, métricas semanales, ejemplos y plantilla gratis.
+RESP: Un plan de marketing útil cabe en una hoja y responde ocho cosas: meta con número y fecha, cliente ideal, oferta, máximo tres canales, cómo se convierte en venta, presupuesto calculado desde la meta, cuatro o cinco números que mides cada semana y quién hace qué. Se hace por trimestre y se revisa cada lunes.
 ALT: Agenda de planeación mensual abierta con marcadores de colores
 ---
 Un plan de marketing de 40 páginas que nadie lee **vale menos que una hoja que tu equipo mira cada lunes.**
-No necesitas un documento enorme. Necesitas ocho respuestas claras: qué quieres lograr, a quién le vendes, qué le ofreces, dónde lo encuentras, cómo cierras, cuánto inviertes, qué mides y quién hace qué.
-## Las 8 partes del plan
-### 1. La meta
-Un número con fecha. “Crecer” no es meta. “45 inscripciones nuevas antes del 31 de marzo” sí.
+He visto muchos planes hermosos guardados en una carpeta. Con portada, análisis del mercado, misión, visión y gráficas. Y ninguno decía quién iba a contestar los mensajes del sábado.
+En esta guía te enseño a hacer un plan de marketing que sí se usa: cabe en una hoja, se llena en una tarde y se revisa en 30 minutos cada semana. Con las ocho partes explicadas, cómo calcular el presupuesto desde tu meta, qué números medir, un calendario de 13 semanas, ejemplos por rubro y una plantilla que puedes llenar aquí mismo.
+## ¿Qué es un plan de marketing?
+Es el documento que dice **qué vas a lograr, con quién, con qué oferta, por qué canales, con cuánto dinero, cómo lo vas a medir y quién hace cada cosa**, en un periodo concreto.
+No es lo mismo que la estrategia:
+- **La estrategia** es la decisión de fondo: a quién le vendes y por qué te van a elegir a ti.
+- **El plan** es cómo lo vas a ejecutar este trimestre: acciones, fechas, dinero y responsables.
+Puedes tener una gran estrategia y no vender nada si no hay plan. Y puedes tener un plan lleno de tareas que no sirve de nada si la estrategia está mal. Esta guía te ayuda con los dos, pero en una sola hoja.
+## ¿Por qué hacer un plan de marketing si eres un negocio pequeño?
+Porque con poco presupuesto **cada peso tiene que ir a un lugar que puedas medir**. Las empresas grandes pueden darse el lujo de probar sin rumbo. Tú no.
+!cifras 414 %|más propensos a reportar éxito los que documentan su estrategia (CoSchedule, 2022)|17 %|de los encuestados documenta toda su estrategia|7.7 %|de sus ingresos invierten en marketing las empresas grandes (Gartner, 2025)|1|hoja es suficiente si la revisas cada semana
+El dato de CoSchedule viene de una encuesta a 515 profesionales de marketing de 75 países. Es una correlación, no una garantía: escribir el plan no vende solo. Pero obliga a decidir, y decidir es lo que casi nadie hace.
+!captura cap-plan-marketing-1.jpg|Reporte de tendencias de CoSchedule: quienes documentan su estrategia de marketing son 414 % más propensos a reportar éxito.
+## Antes de llenar el plan: tu diagnóstico en 30 minutos
+No necesitas un estudio de mercado. Necesitas tus números del último trimestre. Saca estos siete datos:
+1. **Ventas totales** del trimestre.
+1. **Clientes nuevos** que llegaron.
+1. **De dónde llegaron**: recomendación, Google, redes, anuncios, pasaban por ahí.
+1. **Ticket promedio**: cuánto deja cada venta.
+1. **Contactos que recibiste** (mensajes, llamadas, formularios) y cuántos compraron.
+1. **Cuánto gastaste en marketing**, incluido lo que pagas a personas.
+1. **Qué clientes te dejan más ganancia** y cuáles te dan más problemas.
+Si no tienes alguno, ese es tu primer hallazgo: **no puedes mejorar lo que no cuentas.** Pon como tarea de este trimestre empezar a registrarlo.
+### Un FODA de una línea por casilla
+!tabla |Lo que te ayuda|Lo que te frena||Interno|**Fortalezas:** ¿qué haces mejor que tu competencia?|**Debilidades:** ¿dónde pierdes clientes?||Externo|**Oportunidades:** ¿qué está cambiando a tu favor en tu ciudad o tu rubro?|**Amenazas:** ¿qué competidor o cambio te puede quitar ventas?
+Una línea por casilla. Si escribes más, ya no es diagnóstico, es ensayo.
+## Las 8 partes del plan de marketing
+### 1. La meta: un número con fecha
+“Crecer” no es meta. “Más ventas” tampoco. **“45 inscripciones nuevas antes del 31 de marzo” sí.**
+Una buena meta tiene cuatro cosas: **qué** (inscripciones, pacientes, ventas, reservaciones), **cuánto** (45), **para cuándo** (31 de marzo) y **cómo la vas a contar** (alumnos con inscripción pagada).
+Para que sea realista, parte de tu histórico. Si el trimestre pasado tuviste 30 clientes nuevos, apuntar a 45 es ambicioso. Apuntar a 150 sin cambiar nada es un deseo.
 ### 2. El cliente ideal
-Quién es, qué le preocupa y dónde busca. Cuanto más concreto, más barata tu publicidad.
+Quién es, qué le preocupa y dónde busca. **Cuanto más concreto, más barata tu publicidad y más fácil tu mensaje.**
+Llena esta frase: “Mi cliente ideal es **[quién]** en **[dónde]** que **[qué problema o deseo tiene]** y que hoy **[qué hace para resolverlo]**.”
+Ejemplos:
+- “Mamás de 30 a 45 años en Celaya que buscan primaria bilingüe con horario extendido y hoy comparan tres escuelas por recomendación.”
+- “Dueños de restaurantes en León con una o dos sucursales que hacen su contabilidad con un conocido y ya tuvieron un problema con el SAT.”
+- “Parejas de Querétaro y Ciudad de México que se casan en San Miguel de Allende y buscan fotógrafo con 8 a 12 meses de anticipación.”
 ### 3. La oferta
-Qué vendes y por qué a ti. Si tu oferta es igual a la de tu competencia, compites por precio.
-### 4. Los canales
-Máximo tres. Un negocio local casi siempre empieza por el [Perfil de Empresa de Google](como-publicar-mi-negocio-en-google.html), Google Ads y una red social.
-### 5. El proceso de venta
-Quién contesta, en cuánto tiempo y qué sigue. Aquí se pierden la mayoría de las ventas. Lo explico en [proceso de ventas](proceso-de-ventas.html).
-### 6. El presupuesto
-Calculado desde la meta, no desde lo que sobra. Te ayuda la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
-### 7. Los números que mides
-Cuatro o cinco, cada semana: contactos, citas, ventas, costo por venta.
+Qué vendes y **por qué a ti**. Si tu oferta es igual a la de tu competencia, compites por precio, y ahí siempre gana el que aguanta más perder.
+Una oferta fuerte tiene: un resultado claro, una forma de empezar fácil y una razón para hacerlo ahora.
+!tabla Oferta débil|Oferta fuerte||“Escuela con excelencia académica”|“Clase muestra gratis y beca de inscripción si te inscribes en enero”||“Contabilidad para empresas”|“Revisamos tu situación fiscal en 30 minutos y te decimos si tienes riesgos”||“Fotografía profesional de bodas”|“Sesión de compromiso incluida si reservas tu fecha este mes”||“Casas en venta en Querétaro”|“Recorrido virtual y asesoría de crédito sin costo antes de visitar”
+Si no sabes cuánto cobrar por tu servicio, empieza por [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html).
+### 4. Los canales: máximo tres
+El error más caro de un negocio pequeño es estar en todos lados a medias. **Elige máximo tres canales y hazlos bien.**
+!tabla Rubro|Canal 1|Canal 2|Canal 3||Clínica o consultorio|Perfil de Empresa de Google|Google Ads|Meta Ads con mensajes||Escuela|Perfil de Empresa de Google|Meta Ads|Eventos y clase muestra||Inmobiliaria|Portales inmobiliarios|Meta Ads|Google Ads||Despacho de abogados o contadores|Referidos y alianzas|Perfil de Empresa de Google|Contenido que responde preguntas||Restaurante|Perfil de Empresa de Google|Instagram|Clientes actuales||Hotel|Perfil de Empresa y Google Hotels|Instagram|Agencias y alianzas||Tienda online de moda|Meta Ads|Instagram|Correo y clientes actuales||Bodas y eventos|Instagram|Alianzas con salones y planners|Expos de bodas
+Un negocio local casi siempre empieza por el [Perfil de Empresa de Google](como-publicar-mi-negocio-en-google.html): es gratis y es lo primero que ve quien te busca. Si todavía no tienes presupuesto para anuncios, revisa [cómo conseguir clientes sin pagar anuncios](como-conseguir-clientes-sin-pagar-anuncios.html).
+### 5. El proceso de venta: cómo se convierte en venta
+Aquí se pierden muchas ventas. El marketing trae el contacto. **Lo que pasa después decide si hay venta.**
+Escribe tres cosas:
+- **Quién contesta** cada canal (con nombre).
+- **En cuánto tiempo**: idealmente minutos, no horas.
+- **Qué sigue**: cita, visita, cotización, prueba. Con fecha.
+Ejemplo: “Los mensajes de Meta los contesta Daniela de 9 a 7 en menos de 15 minutos. Si piden precio, se da precio y se ofrece visita esa semana. Si no contestan, seguimiento a las 24 horas y a los 3 días.”
+Lo explico paso a paso en [proceso de ventas](proceso-de-ventas.html) y en [embudo de ventas](embudo-de-ventas.html).
+### 6. El presupuesto: calculado desde la meta
+La mayoría lo hace al revés: “este mes me sobran 5,000 pesos, los pongo en Facebook”. Así nunca sabes si alcanza.
+Hay dos formas de calcularlo:
+**Por porcentaje de ventas.** Es la referencia de las empresas grandes: según la encuesta de Gartner 2025 a 402 líderes de marketing, en promedio invierten **7.7 % de sus ingresos** en marketing. Ojo: son empresas de más de mil millones de dólares en Norteamérica y Europa. Sirve como referencia, no como regla para tu negocio.
+!captura cap-plan-marketing-2.jpg|Comunicado de Gartner sobre su encuesta de gasto de CMO 2025: los presupuestos de marketing se mantienen en 7.7 % de los ingresos de la empresa.
+**Desde la meta (la que te recomiendo).** Haces el camino de la venta hacia atrás:
+1. ¿Cuántas ventas quieres? 45 inscripciones.
+1. ¿De cada 10 visitas, cuántas se inscriben? 3. Entonces necesitas 150 visitas.
+1. ¿De cada 10 contactos, cuántos agendan visita? 2.5. Entonces necesitas 600 contactos.
+1. ¿Cuántos llegan gratis (recomendación, Google, clientes actuales)? Supongamos 250.
+1. Faltan 350 contactos pagados. Si cada uno cuesta 60 pesos, el presupuesto de anuncios es **21,000 pesos en el trimestre**, unos 7,000 al mes.
+!tabla Paso|Cálculo|Resultado||Inscripciones meta|—|45||Visitas necesarias (30 % se inscribe)|45 ÷ 0.30|150||Contactos necesarios (25 % agenda)|150 ÷ 0.25|600||Contactos que llegan sin pagar|supuesto|250||Contactos que hay que pagar|600 − 250|350||Presupuesto de anuncios (a $60 por contacto)|350 × $60|$21,000 en el trimestre||Costo por inscripción pagada|$21,000 ÷ (45 × 350 ÷ 600)|≈ $800
+Los porcentajes y el costo por contacto de este ejemplo son supuestos: pon los tuyos. Y compara el costo por inscripción con lo que te deja cada alumno en el ciclo. Para saber si la inversión se paga sola, usa la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+!captura cap-plan-marketing-3.jpg|La calculadora de punto de equilibrio con el ejemplo de la escuela: 7,000 pesos al mes, colegiatura de 2,500 y 55 % de margen
+Al presupuesto de anuncios súmale lo que cuesta hacerlo: quién crea el contenido, quién contesta, las herramientas que usas. Y si te anuncias en Meta, el 16 % de IVA; lo explico en [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+### 7. Los números que mides cada semana
+Cuatro o cinco. No veinte. Uno por cada etapa del camino a la venta:
+!tabla Etapa|Qué cuentas|Ejemplo de meta semanal (escuela)||Atracción|Contactos nuevos (mensajes, llamadas, formularios)|46||Respuesta|Porcentaje contestado en menos de 15 minutos|90 %||Cita|Visitas o citas agendadas|12||Venta|Inscripciones o ventas cerradas|3 a 4||Costo|Costo por venta (gasto ÷ ventas)|menos de $800
+Las metas semanales salen de dividir la meta del trimestre entre 13 semanas. 600 contactos ÷ 13 ≈ 46 por semana. 45 inscripciones ÷ 13 ≈ 3.5 por semana. Si a la semana cuatro vas en 8 inscripciones en lugar de 14, sabes que algo está mal **a tiempo para corregirlo**.
 ### 8. Quién hace qué
-Un nombre por tarea. Lo que es de todos no es de nadie.
-## Llena tu plan
+Un nombre por tarea. **Lo que es de todos no es de nadie.**
+!tabla Tarea|Responsable|Cuándo||Publicar en redes y Perfil de Google|Nombre|Lunes y jueves||Revisar y ajustar anuncios|Nombre|Martes||Contestar mensajes|Nombre|Todos los días, de 9 a 7||Dar seguimiento a contactos sin respuesta|Nombre|Diario, 5 p. m.||Pedir reseñas y referidos|Nombre|Al cerrar cada venta||Llenar el tablero de números|Nombre|Viernes||Reunión de revisión|Toda el área|Lunes, 30 minutos
+## Llena tu plan de marketing
+Esta es la plantilla de una hoja. Escribe aquí: se guarda en tu navegador y puedes imprimirla, guardarla en PDF o copiar el texto para tu equipo.
 !widget plan-marketing
-## Un ejemplo: inmobiliaria en Querétaro
-- **Meta**: 6 casas vendidas en el trimestre.
-- **Cliente**: familias que se mudan a Querétaro por trabajo.
-- **Oferta**: recorrido virtual y asesoría de crédito sin costo.
-- **Canales**: Google Ads, Meta Ads y portales.
-- **Proceso**: respuesta en 10 minutos, visita en 72 horas, seguimiento semanal.
-- **Números**: contactos, visitas, apartados y costo por visita.
+!captura cap-plan-marketing-4.jpg|La plantilla del plan de marketing en una hoja, lista para llenar, imprimir o guardar en PDF
+## Ejemplo completo: inmobiliaria en Querétaro
+Supongamos una inmobiliaria de Querétaro con cuatro asesores. Así se vería su hoja:
+- **Meta:** 6 casas vendidas en el trimestre (enero a marzo), contadas como escrituras firmadas.
+- **Cliente ideal:** familias que se mudan a Querétaro por trabajo, con crédito Infonavit o bancario, que buscan casa de 2.5 a 4 millones en el norte de la ciudad.
+- **Oferta:** recorrido virtual de cada casa y asesoría de crédito sin costo antes de visitar.
+- **Canales:** portales inmobiliarios, Meta Ads con formulario y Google Ads para “casas en venta en Juriquilla”.
+- **Proceso:** respuesta en 10 minutos, recorrido virtual el mismo día, visita en 72 horas, seguimiento semanal hasta la firma.
+- **Presupuesto:** calculado hacia atrás desde 6 ventas y el histórico de cierre de visitas.
+- **Números:** contactos, recorridos virtuales, visitas, apartados y costo por visita.
+- **Quién hace qué:** un asesor de guardia por día para contestar; la gerente revisa anuncios los martes; reunión de embudo los lunes.
+Si trabajas en bienes raíces, también te puede servir [IA para inmobiliarias](ia-para-inmobiliarias.html).
+## Ejemplos rápidos por rubro
+!tabla Rubro|Meta del trimestre|Oferta|Número clave||Clínica dental en León|40 pacientes nuevos|Valoración con radiografía incluida|Costo por paciente nuevo||Despacho contable en Celaya|8 clientes de contabilidad mensual|Revisión fiscal de 30 minutos|Reuniones agendadas por semana||Restaurante en San Miguel de Allende|120 reservaciones de grupos|Menú de grupo con precio cerrado|Reservaciones por semana||Hotel en Guanajuato|Ocupación de fin de semana arriba de 80 %|Paquete con cena y tour|Reservaciones directas vs. por agencia||Tienda online de moda|300 pedidos|Envío gratis desde cierto monto|Costo por pedido y recompra||Agencia de viajes en Irapuato|25 paquetes de Semana Santa|Apartado con 10 % y pagos mensuales|Cotizaciones enviadas por semana
+## Tu calendario de 13 semanas
+Un trimestre tiene 13 semanas. Repártelas así:
+!tabla Semanas|Qué haces||1|Diagnóstico, plan en una hoja, metas semanales y responsables||2|Ajustar Perfil de Google, mensajes listos, proceso de respuesta||3 a 4|Lanzar canales y medir la primera línea base||5|Primera revisión fuerte: ¿qué canal trae contactos más baratos?||6 a 8|Mover dinero y tiempo al canal que funciona; cambiar anuncios cansados||9|Segunda revisión: ¿vamos en ritmo para la meta?||10 a 12|Empuje final: clientes actuales, referidos, oferta con fecha límite||13|Cierre: números finales, qué aprendimos y plan del siguiente trimestre
+## Cómo revisar el plan cada lunes en 30 minutos
+Un plan solo sirve si se revisa. Esta es la agenda:
+1. **5 minutos:** números de la semana contra la meta semanal.
+1. **10 minutos:** ¿en qué etapa se cayó? Si faltan contactos, es atracción. Si sobran contactos y faltan citas, es la respuesta o la oferta. Si sobran citas y faltan ventas, es el cierre.
+1. **10 minutos:** una sola decisión para esta semana. No cinco.
+1. **5 minutos:** quién hace qué, para cuándo.
+!caso Caso real · EVENTIA|Cuando el presupuesto de marketing deja de ser una corazonada
+Para David Roche Photography, estudio de fotografía de bodas y XV años en el Bajío, armé **EVENTIA**: un sistema de control total en Google Sheets con Apps Script e IA aplicada a negocios. Son 16 módulos, 24 pestañas y 5 sistemas integrados, con cero planillas sueltas.
+Uno de esos módulos es la **inversión en marketing por canal**: cada peso que se invierte queda registrado según el canal, junto al **registro de clientes** y los **gastos por evento**. El **dashboard** junta todo en una sola vista.
+Eso es lo que hace que un plan de marketing funcione: que la parte 6 (presupuesto) y la parte 7 (números) vivan en el mismo lugar que las ventas, y no en una libreta distinta cada mes.
+Puedes ver una [muestra de EVENTIA](eventia.html) y el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
+!fin
+!captura cap-plan-marketing-5.jpg|Tablero de muestra de Eventia: el panel con eventos, cobros y ventas del año en una sola pantalla (datos ficticios)
+## Errores que hacen que el plan no sirva
+- **Metas sin número ni fecha.** “Posicionar la marca” no se puede revisar un lunes.
+- **Demasiados canales.** Cinco canales a medias rinden menos que dos bien hechos.
+- **Presupuesto “de lo que sobre”.** Si no sale de la meta, nunca sabes si alcanza.
+- **Olvidar el proceso de venta.** Más contactos con la misma respuesta lenta es más dinero perdido.
+- **Medir “me gusta” y seguidores.** Mide contactos, citas, ventas y costo por venta.
+- **No poner nombres.** Si nadie es responsable, nadie lo hace.
+- **Hacer el plan y no revisarlo.** Un plan que se ve una vez al año es un adorno.
+- **Cambiar todo cada semana.** Una decisión por semana. Dale tiempo a cada cambio.
 > **Sin ventas no hay negocio.** Un plan solo sirve si se revisa.
+## Revisa tu plan antes de arrancar
+!lista Tu plan de marketing en una hoja|La meta tiene número, fecha y forma de contarla.;Sé de dónde llegaron mis clientes el trimestre pasado.;El cliente ideal está descrito en una frase concreta.;La oferta tiene un resultado claro y una razón para actuar ahora.;Elegí máximo tres canales.;Cada canal tiene a alguien que contesta, con tiempo de respuesta.;El presupuesto está calculado desde la meta, hacia atrás.;Tengo cuatro o cinco números semanales, uno por etapa.;Dividí la meta del trimestre en metas semanales.;Cada tarea tiene un nombre y un día.;La reunión de los lunes está en el calendario.;Sé qué voy a revisar en las semanas 5 y 9.
 ## Preguntas frecuentes
-### ¿Cada cuánto hago un plan nuevo?
-Cada trimestre. Y lo revisas cada semana.
+### ¿Qué debe llevar un plan de marketing?
+Ocho partes: meta con número y fecha, cliente ideal, oferta, canales (máximo tres), proceso de venta, presupuesto calculado desde la meta, números que mides cada semana y quién hace qué.
+### ¿Cada cuánto hago un plan de marketing nuevo?
+Cada trimestre. Y lo revisas cada semana. Una vez al año conviene una revisión más grande de la estrategia: a quién le vendes y con qué oferta.
+### ¿Cuánto debo invertir en marketing?
+Lo que te pida tu meta. Calcúlalo hacia atrás: ventas que quieres, cuántos contactos necesitas según tu cierre y cuánto cuesta cada contacto. Como referencia, las empresas grandes invierten en promedio 7.7 % de sus ingresos, según Gartner 2025.
 ### ¿Qué hago si no llego a la meta?
-Mira el embudo. Si faltan contactos, es atracción. Si sobran contactos y faltan ventas, es el proceso.
+Mira el embudo. Si faltan contactos, es atracción. Si sobran contactos y faltan citas, es la respuesta o la oferta. Si sobran citas y faltan ventas, es el cierre. Corrige la etapa que falla antes de subir el presupuesto.
 ### ¿Necesito un plan si soy un negocio pequeño?
-Más que nadie. Con poco presupuesto, cada peso tiene que ir a un lugar que puedas medir.
+Más que nadie. Con poco presupuesto, cada peso tiene que ir a un lugar que puedas medir. Y una hoja te toma una tarde.
+### ¿Cuál es la diferencia entre plan y estrategia de marketing?
+La estrategia decide a quién le vendes y por qué te elegirían. El plan dice cómo lo vas a ejecutar este trimestre: acciones, dinero, fechas y responsables.
+### ¿Qué son las 4P del marketing y dónde quedan en este plan?
+Producto, precio, plaza y promoción. En esta hoja, producto y precio están en la oferta; plaza, en los canales y el proceso de venta; promoción, en los canales y el presupuesto.
+### ¿Puedo usar IA para hacer mi plan de marketing?
+Sí, como apoyo: para ordenar tus números, proponer ofertas o redactar mensajes. Pero la meta, el cliente y el presupuesto los decides tú con tus datos. Si quieres ver cómo, lee [analizar ventas con IA](analizar-ventas-con-ia.html).

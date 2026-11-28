@@ -1,35 +1,127 @@
-TITULO: Cómo pedirle las cosas a Claude para que responda bien
+TITULO: Cómo pedirle las cosas a Claude: instrucciones que funcionan
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: La fórmula para escribirle a Claude y obtener respuestas útiles en tu negocio: contexto, tarea, ejemplo y formato, con un generador de instrucciones interactivo.
-RESP: Una buena instrucción tiene cuatro partes: quién eres y para quién es, qué necesitas exactamente, un ejemplo de lo que te gusta y el formato de la respuesta. Con eso, Claude deja de responder en genérico y escribe como tu negocio. Si la respuesta falla, corrige la instrucción, no solo el texto.
+DESC: Cómo escribirle a Claude para que responda bien: fórmula de cuatro partes, técnicas oficiales de Anthropic, ejemplos por rubro y generador de instrucciones.
+RESP: Una buena instrucción tiene cuatro partes: contexto (quién eres y para quién es), tarea exacta, un ejemplo de lo que te gusta y el formato de entrega. La guía oficial de Anthropic suma tres reglas: explica el porqué, dile qué hacer en vez de qué no, y permítele decir "no lo sé". Si falla, corrige la instrucción, no solo el texto.
 ALT: Manos escribiendo en una computadora portátil sobre una mesa de madera
 ---
-“No me sirvió, me dio algo genérico.” Es lo que más escucho. Casi siempre, el problema no es la herramienta: **es que le pidieron algo genérico**.
+"No me sirvió, me dio algo genérico." Es lo que más escucho cuando un dueño prueba la IA por primera vez. Casi siempre el problema no es la herramienta: **es que le pidieron algo genérico**.
+En esta guía te enseño a escribirle a Claude como le escribirías a tu mejor colaborador. Con la fórmula que uso con los negocios que acompaño, las técnicas que recomienda la propia Anthropic en su documentación oficial, ejemplos de antes y después por rubro, un generador para armar tus instrucciones y una tabla para corregir cuando algo sale mal.
+Las técnicas oficiales las revisé en la documentación de Anthropic el 28 de noviembre de 2026. Todo lo que aquí aprendas sirve también en ChatGPT y otras herramientas.
+## ¿Por qué Claude responde en genérico?
+La guía oficial de Anthropic lo explica con una imagen muy clara: piensa en Claude como **"un empleado brillante pero nuevo, al que le falta contexto sobre tus normas y tu forma de trabajar"**. Mientras más precisa sea tu explicación, mejor el resultado.
+Imagina que contratas a alguien muy capaz y el primer día le dices "hazme un correo para un cliente". ¿Qué cliente? ¿Para qué? ¿Con qué tono? ¿Qué precio? Sin esa información, hasta la mejor persona entrega algo promedio. Claude igual.
+Anthropic propone una prueba sencilla, que yo uso con todos los equipos: **enséñale tu instrucción a un compañero que no sabe nada de la tarea y pídele que la siga. Si él se confunde, Claude también.**
 ## La fórmula de las cuatro partes
-!cifras 1|Contexto: quién eres|2|Tarea: qué necesitas|3|Ejemplo: cómo te gusta|4|Formato: cómo entregarlo
-## Antes y después
+!cifras 1|Contexto: quién eres y para quién es|2|Tarea: qué necesitas exactamente|3|Ejemplo: cómo te gusta|4|Formato: cómo entregarlo
+### 1. Contexto: quién eres y para quién es
+Di qué negocio tienes, dónde está, quién va a leer el resultado y para qué. "Soy la recepción de una clínica dental en Celaya y voy a responderle a un paciente por mensaje" ya cambia todo.
+La guía oficial de Anthropic insiste en algo que casi nadie hace: **explica el porqué**. En lugar de "nunca des precios", escribe "no des precios por mensaje, porque cada tratamiento depende de la valoración y un precio sin valoración genera reclamos". Con la razón, Claude entiende la intención y la aplica en casos que no previste.
+### 2. Tarea: qué necesitas exactamente
+Un verbo claro y un resultado concreto. "Escribe la respuesta", "resume en 5 puntos", "compara estas dos cotizaciones", "arma la tabla". Si la tarea tiene varios pasos, enuméralos. El material oficial de Anthropic lo pone así: en lugar de "analiza estas ventas", di "identifica los productos que más venden, compara con el trimestre anterior, señala patrones raros y sugiere posibles causas".
+### 3. Ejemplo: cómo te gusta
+Pega un texto que te haya gustado: un correo que funcionó, una ficha que se vendió bien, una publicación con buena respuesta. El blog oficial de Claude recomienda empezar con **un ejemplo** y sumar más solo si el resultado todavía no se parece a lo que buscas. Para tareas más delicadas, la documentación técnica sugiere de 3 a 5 ejemplos variados.
+!captura cap-pedirle-claude-1.jpg|Blog oficial de Claude con buenas prácticas de instrucciones: empezar con un ejemplo y ajustar
+### 4. Formato: cómo entregarlo
+Largo, estructura y destino. "Máximo 4 líneas", "en una tabla con tres columnas", "en viñetas", "listo para copiar en WhatsApp, sin explicaciones". Si no dices el formato, Claude elige uno, y casi nunca es el que necesitas.
+### Y tres extras que cambian el resultado
+- **Límites:** lo que nunca debe hacer, prometer o decir.
+- **Qué hacer si falta información:** "si no está en lo que te di, escribe [confirmar]".
+- **Un papel:** "actúa como mi asesor comercial" o "como la recepción de la clínica". La guía oficial dice que incluso una sola frase de rol hace diferencia.
+## Antes y después: instrucciones reales por rubro
 Una **clínica dental** quiere responder a quien pregunta por blanqueamiento.
-!tabla Instrucción floja|Instrucción que funciona||Escribe una respuesta sobre blanqueamiento.|Soy la recepción de una clínica dental en Celaya. Un paciente pregunta si el blanqueamiento duele. Respóndele en 4 líneas, cálido y sin tecnicismos, explica que primero hay una valoración y ofrece dos horarios esta semana. No des precios por chat.
-La segunda tiene contexto, tarea, límites y formato. **El resultado casi no se corrige.**
-## Arma tu instrucción
+!tabla Instrucción floja|Instrucción que funciona||Escribe una respuesta sobre blanqueamiento.|Soy la recepción de una clínica dental en Celaya. Un paciente pregunta si el blanqueamiento duele. Respóndele en 4 líneas, cálido y sin tecnicismos, explica que primero hay una valoración y ofrece dos horarios esta semana. No des precios por chat, porque dependen de la valoración.
+La segunda tiene contexto, tarea, límites, formato y el porqué. **El resultado casi no se corrige.** Mira el mismo cambio en otros negocios:
+!tabla Rubro|Instrucción floja|Instrucción que funciona||Inmobiliaria|Hazme un anuncio de una casa.|Soy asesora inmobiliaria en Querétaro. Escribe la descripción de una casa en venta para una familia joven: 3 recámaras, jardín, cerca de escuelas. Máximo 90 palabras, primero el beneficio y después los datos. Sin "espectacular" ni "de lujo".||Despacho contable|Escribe un correo para pedir documentos.|Soy contadora en Irapuato. Escribe un correo amable y firme para un cliente que no ha enviado sus facturas de octubre. Menciona la fecha límite del día 10 y la lista de faltantes que te pego. Máximo 120 palabras.||Restaurante|Hazme una publicación del menú.|Soy gerente de un restaurante en San Miguel de Allende. Escribe una publicación de 60 palabras para el menú de temporada que te pego, dirigida a turistas y locales, en español y debajo en inglés. Termina invitando a reservar.||Escuela|Escribe una circular.|Soy directora de una primaria en León. Escribe una circular para papás sobre el cambio de horario del viernes 5. Tono claro y cálido, máximo 150 palabras, con fecha, horario nuevo y a quién preguntar.||Agencia de viajes|Arma un itinerario a Cancún.|Soy asesora de una agencia de viajes. Arma un itinerario de 4 días en Cancún para una pareja con presupuesto medio, con los hoteles y traslados que te pego. En tabla: día, actividad, horario, qué incluye y qué no.
+## Arma tu instrucción en un minuto
+Llena los campos y el generador arma la instrucción completa, lista para copiar en Claude. Tiene las cuatro partes de la fórmula, más qué evitar y qué hacer si falta información.
 !widget arma-instruccion
+!captura cap-pedirle-claude-2.jpg|El generador de instrucciones de este artículo con el ejemplo de una escuela de inglés en Celaya y la instrucción armada lista para copiar
+## Las técnicas oficiales de Anthropic, traducidas a tu negocio
+La documentación oficial de Anthropic tiene una guía de buenas prácticas para escribirle a Claude. Está pensada para desarrolladores, pero casi todo sirve igual en claude.ai. Estas son las que más impacto tienen en una pyme.
+!captura cap-pedirle-claude-3.jpg|Guía oficial de buenas prácticas de instrucciones de Anthropic, sección "Be clear and direct"
+### Sé claro y directo
+"Claude responde bien a instrucciones claras y explícitas", dice la guía. No le insinúes: pídele. Si quieres que te dé tres opciones, dilo. Si quieres que vaya más allá de lo básico, también dilo.
+### Explica el porqué
+Ya lo vimos: una regla con razón se aplica mejor que una regla sola. Anthropic pone un ejemplo: en lugar de "nunca uses puntos suspensivos", escribe "tu respuesta la va a leer en voz alta un sistema de voz, así que no uses puntos suspensivos porque no sabrá pronunciarlos". Claude generaliza desde la explicación.
+### Dale ejemplos
+Unos pocos ejemplos bien hechos mejoran la precisión y la consistencia. La guía pide que sean **relevantes** (parecidos a tu caso real) y **variados** (que no se parezcan tanto entre sí como para que Claude copie un detalle que no querías).
+### Ordena la información con etiquetas
+Cuando pegas mucho material, separa con etiquetas las instrucciones, los datos y los ejemplos. La guía oficial recomienda etiquetas tipo XML con nombres claros. No te asustes: es solo poner un nombre al inicio y al final de cada bloque. Abajo tienes un ejemplo listo para copiar.
+!prompts Instrucción con material ordenado en bloques|Respuesta con lista de precios::Soy la recepción de un hotel boutique en San Miguel de Allende. Responde el mensaje del huésped usando solo la información de los bloques. <politicas> [pega políticas de check-in, mascotas y cancelación] </politicas> <tarifas> [pega tarifas vigentes con fecha] </tarifas> <mensaje> [pega el mensaje del huésped] </mensaje> Responde en el idioma del huésped, máximo 5 líneas, cálido y profesional. Si algo no está en los bloques, escribe "Lo confirmo con recepción".
+### Documentos largos arriba, pregunta al final
+Este es de los más útiles y de los menos conocidos. La guía oficial dice que conviene **poner los documentos largos al principio y la pregunta al final**, y que en sus pruebas eso mejoró la calidad de la respuesta **hasta 30%**, sobre todo con varios documentos. Si subes un contrato de 30 páginas, primero el archivo y al final "dime qué me obliga a pagar y cuándo".
+### Dile qué hacer, no solo qué no hacer
+"No uses viñetas" funciona peor que "escribe en párrafos corridos". La guía de Anthropic lo recomienda así: di lo que sí quieres. Aplica a todo: en lugar de "no seas formal", escribe "háblale de tú, como a un vecino".
+### Pide que cite antes de responder
+Con documentos largos, pídele que primero copie las partes relevantes y después responda. Según la guía, eso lo ayuda a concentrarse en lo importante e ignorar el resto. En un despacho: "Primero cita textual las cláusulas sobre penalizaciones y después explícamelas".
+### Permítele decir "no lo sé"
+La guía oficial para reducir errores, lo que en IA se llama "alucinaciones", empieza por aquí: **darle permiso explícito de admitir que no sabe** reduce mucho la información falsa. Suma estas tres frases a tus instrucciones importantes:
+- "Si no está en lo que te di, dilo y no lo inventes."
+- "Usa solo la información de los archivos, no tu conocimiento general."
+- "Para cada dato, dime de qué parte del documento lo sacaste."
+La misma guía lo advierte: estas técnicas reducen mucho los errores, pero no los eliminan. **Lo importante, siempre lo revisa una persona.**
+!captura cap-pedirle-claude-4.jpg|Guía oficial de Anthropic para reducir alucinaciones: permitir que diga no lo sé, citas textuales y verificación
+### Pídele que revise su propio trabajo
+El patrón más común de la guía es la autocorrección: Claude hace un borrador, lo revisa contra tus criterios y lo mejora. En claude.ai se hace en dos mensajes: primero pides el texto, después pides la revisión como si fuera un cliente exigente.
+!captura cap-pedirle-claude-5.jpg|Material oficial de Anthropic con las seis técnicas para escribir instrucciones y sus ejemplos de antes y después
+## Cómo corregir cuando la respuesta sale mal
+No escribas "hazlo mejor". Claude no sabe qué es "mejor" para ti. Usa esta tabla.
+!tabla Lo que pasó|Por qué pasa|Qué escribir||Salió genérico|faltó contexto|"Soy [negocio] en [ciudad]; esto es para [quién] y lo voy a usar en [dónde]"||Salió muy largo|no diste formato|"Máximo 80 palabras, en 3 párrafos cortos"||Suena muy formal|no diste tono ni ejemplo|"Háblale de tú, como en este ejemplo [pega]"||Inventó un dato|no le permitiste decir que no sabe|"Usa solo lo que te di; si falta algo, escribe [confirmar]"||Prometió algo que no das|faltaron límites|"Nunca prometas [resultado, descuento, fecha]"||No siguió la estructura|la estructura estaba en medio del texto|"Entrega en este orden: 1… 2… 3…" al final de la instrucción||Cambió datos del documento|no le pediste citar|"Cita textual de dónde sale cada número"
+Y la regla de oro de los negocios que acompaño: **cuando algo sale mal, corrige la instrucción, no solo el texto**. Si solo corriges el texto, mañana vuelve el mismo error.
 ## Cinco trucos que cambian el resultado
-- **Dale un papel:** “actúa como mi asesor comercial” o “como la recepción de la clínica”.
+- **Dale un papel:** "actúa como mi asesor comercial" o "como la recepción de la clínica".
 - **Pega un ejemplo real** de un texto que te gustó.
-- **Di lo que no quieres:** sin emojis, sin precios, sin prometer resultados.
-- **Pide que te pregunte:** “antes de responder, hazme las preguntas que necesites”.
-- **Corrige con detalle:** no “hazlo mejor”, sino “más corto, menos formal, sin la última frase”.
-!prompts Instrucciones base para guardar|Que te pregunte primero::Necesito [tarea]. Antes de hacerla, hazme hasta 5 preguntas sobre mi negocio, mi cliente y lo que espero. Después escribe la primera versión.;;Que revise su trabajo::Revisa tu respuesta anterior como si fueras un cliente exigente de [rubro]. Dime qué no se entiende, qué suena exagerado y qué falta. Luego escribe la versión corregida.;;Que hable como tu marca::Este es un texto que nos representa bien [pega]. Analiza el tono, el largo de las frases y las palabras que usamos. Escribe [nuevo texto] con ese mismo estilo.
-## Ejemplo completo: una inmobiliaria
-En lugar de escribir “Hazme un anuncio de una casa”, una asesora de Querétaro puede escribir:
-!prompts La instrucción de la asesora|Descripción de una casa::Soy asesora inmobiliaria en Querétaro. Escribe la descripción de una casa en venta en Juriquilla para una familia joven: 3 recámaras, jardín, cerca de escuelas. Máximo 90 palabras, primero el beneficio y después los datos. Sin palabras como “espectacular” ni “de lujo”.
-Lo que antes tomaba tres intentos, sale en uno.
-Guarda las instrucciones que funcionan en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) para que todo tu equipo las use.
+- **Di lo que sí quieres:** "frases cortas, de tú, con una pregunta al final".
+- **Pide que te pregunte:** "antes de responder, hazme las preguntas que necesites".
+- **Corrige con detalle:** no "hazlo mejor", sino "más corto, menos formal, sin la última frase".
+!prompts Instrucciones base para guardar|Que te pregunte primero::Necesito [tarea]. Antes de hacerla, hazme hasta 5 preguntas sobre mi negocio, mi cliente y lo que espero. Después escribe la primera versión.;;Que revise su trabajo::Revisa tu respuesta anterior como si fueras un cliente exigente de [rubro]. Dime qué no se entiende, qué suena exagerado y qué falta. Luego escribe la versión corregida.;;Que hable como tu marca::Este es un texto que nos representa bien [pega]. Analiza el tono, el largo de las frases y las palabras que usamos. Escribe [nuevo texto] con ese mismo estilo.;;Que no invente::Usa solo la información que te doy en este mensaje y en los archivos adjuntos. Si algo no está, escribe [confirmar] en lugar de suponerlo. Al final, lista los datos que marcaste para confirmar.
+## Instrucciones listas para tu rubro
+Cópialas, cambia lo que está entre corchetes y guárdalas en un Proyecto.
+!prompts Una instrucción por rubro|Escuela::Soy [puesto] de una [primaria / escuela de idiomas] en [ciudad]. Con el reglamento y la lista de costos que te pego, escribe respuestas para las 10 preguntas que más nos hacen los papás. Cada respuesta de máximo 4 líneas, cálida y clara. Si la respuesta no está en el reglamento, escribe [confirmar con dirección].;;Inmobiliaria::Soy asesor inmobiliario en [ciudad]. Con estas notas [pega medidas, zona, recámaras, amenidades] escribe la ficha de la propiedad: título de 8 palabras, beneficio principal, datos en viñetas y cierre invitando a agendar visita. Máximo 120 palabras. Nunca prometas plusvalía ni rendimientos.;;Despacho::Soy [abogado / contador] en [ciudad]. Lee este documento [sube el archivo]. Primero cita textual las partes sobre pagos, plazos y penalizaciones. Después explícalas en lenguaje claro para el cliente, en máximo 8 viñetas. Marca con [revisar] lo que requiere mi criterio profesional.;;Clínica::Soy [doctor / recepción] de una clínica de [especialidad]. Convierte estas indicaciones técnicas [pega] en una hoja para el paciente: lenguaje sencillo, frases cortas, qué hacer, qué evitar y cuándo llamar a la clínica. No agregues indicaciones que no estén en el texto original.;;Tienda online::Soy dueña de una tienda de [ropa / calzado] en [ciudad]. Con esta tabla de productos [sube el archivo] escribe una descripción por producto con este formato: para quién es, material, tallas, cuidados. Máximo 60 palabras cada una. Entrégalo en una tabla con el código del producto.;;Restaurante::Soy gerente de un restaurante en [ciudad]. Escribe la política de eventos privados con estos datos [capacidad, anticipo, menús, horarios]. Tono amable y claro, máximo 200 palabras, con una lista de lo que incluye y lo que no.;;Hotel o agencia::Soy [recepción / asesora] de [hotel / agencia de viajes] en [ciudad]. Con los datos de proveedores que te pego, arma la cotización para [número] personas del [fecha] al [fecha]. En tabla: concepto, fechas, qué incluye, condiciones de cancelación. Marca con [confirmar] las tarifas con más de 15 días.;;Bodas y eventos::Soy [fotógrafo / organizador] de bodas en [ciudad]. Con las notas de la primera cita [pega], escribe la propuesta para la pareja: lo que entendimos de su boda, el paquete recomendado, qué incluye, calendario de pagos y fecha límite para apartar. Tono cercano, máximo una página.
+## Ejemplo completo: una asesora inmobiliaria
+En lugar de escribir "Hazme un anuncio de una casa", una asesora de Querétaro puede escribir:
+!prompts La instrucción de la asesora|Descripción de una casa::Soy asesora inmobiliaria en Querétaro. Escribe la descripción de una casa en venta en Juriquilla para una familia joven: 3 recámaras, jardín, cerca de escuelas. Máximo 90 palabras, primero el beneficio y después los datos. Usa palabras sencillas y concretas en lugar de "espectacular" o "de lujo", porque nuestros clientes desconfían de los anuncios exagerados.
+Lo que antes tomaba tres intentos, sale en uno. Y si sale algo que no le gusta, no escribe "otra vez": escribe "más corto, quita la última frase y menciona que tiene cochera para dos autos". Más casos del rubro en [IA para inmobiliarias](ia-para-inmobiliarias.html).
+!caso Caso práctico · Eventia|Instrucciones para que la IA explique los números
+En **Eventia**, el sistema de control total que armamos con David Roche Photography en Google Sheets con Apps Script e IA, hay 16 módulos y 24 pestañas: dashboard, flujo de caja, cuentas congeladas, esquema de precios con margen, inversión en marketing por canal, gastos por evento y más. Mucha información. La pregunta era cómo leerla rápido.
+- **La instrucción se escribió con contexto:** qué es cada pestaña y qué significa cada columna. Por ejemplo, que las cuentas congeladas son anticipos apartados hasta el día del evento y no dinero disponible.
+- **Con límites claros:** que la IA no sume anticipos congelados al flujo de caja libre, porque ese dinero todavía no es del negocio.
+- **Con formato fijo:** un resumen de cinco líneas con lo que entró, lo que se debe, lo que está congelado y qué evento deja más margen.
+- **Y con permiso para decir que falta un dato** cuando una pestaña no está actualizada.
+El sistema ya tenía los números. La instrucción bien escrita hizo que se entendieran. Conoce el sistema en [Eventia](eventia.html) y el trabajo en el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
+!fin
+## Cómo guardar las instrucciones que funcionan
+Una instrucción buena que vive en el chat de una persona se pierde. Guárdala donde el equipo la encuentre:
+- **En un Proyecto:** si la instrucción es para una tarea del negocio, va en las instrucciones del Proyecto de esa tarea. Te enseño a armarlo en [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
+- **En tus instrucciones personales:** si es una preferencia tuya, como "respóndeme siempre en español de México y en frases cortas", va en tu configuración y aplica a todas tus conversaciones.
+- **En una Skill:** si es un formato que se repite en varias áreas, como la minuta de juntas o el reporte mensual, la ayuda oficial de Claude explica que las Skills se activan solo cuando la tarea lo pide.
+- **En un documento compartido:** una biblioteca con nombre, para qué sirve, quién la usa y la fecha de la última versión.
+!lista Antes de enviar tu instrucción, revisa|Dije **quién soy** y para quién es;La **tarea** tiene un verbo claro y un resultado concreto;Pegué **un ejemplo** o describí el tono;Dije el **formato**: largo, estructura y destino;Escribí los **límites** con su porqué;Le dije qué hacer **si falta información**;Puse los documentos largos **antes** de la pregunta;Un compañero entendería la instrucción sin preguntarme nada
+## Errores comunes al pedirle cosas a Claude
+1. **Pedir en una línea lo que necesita un párrafo.** El contexto no es relleno: es la mitad del resultado.
+1. **Escribir solo prohibiciones.** Di lo que sí quieres.
+1. **No dar el material.** Si no le pasas tu lista de precios, va a suponer precios.
+1. **Pedir todo en un solo mensaje.** Divide: primero el borrador, luego la revisión.
+1. **Aceptar la primera versión sin leerla.** El blog oficial de Claude lo dice directo: la primera instrucción rara vez sale perfecta. Prueba y ajusta.
+1. **Subir datos sensibles para una tarea que no los necesita.** Quita nombres y datos personales cuando no hagan falta.
+1. **No guardar lo que funcionó.** Cada persona reinventa la misma instrucción cada semana.
+Si quieres que tu equipo aprenda a usar la IA con método, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo. Y si todavía no tienes cuenta, empieza por [qué es Claude y para qué sirve](que-es-claude-para-empresas.html).
+> La instrucción es el trabajo. **La respuesta es la consecuencia.**
 ## Preguntas frecuentes
 ### ¿Tengo que escribirle en inglés?
-No. Claude entiende y escribe muy bien en español.
+No. Claude entiende y escribe muy bien en español. Si quieres español de México, pídelo y dale un ejemplo de cómo habla tu negocio.
 ### ¿Mientras más larga la instrucción, mejor?
-Mejor no: más clara. Lo que importa es que tenga contexto, tarea, ejemplo y formato.
+Mejor no: más clara. Lo que importa es que tenga contexto, tarea, ejemplo y formato. Una instrucción de cinco líneas bien pensadas le gana a una de una página llena de repeticiones.
 ### ¿Qué hago si inventa datos?
-Dale la información en la instrucción y pídele que diga “no lo sé” cuando no esté en lo que le diste.
+Dale la información en la instrucción o en los archivos, pídele que use solo eso, que cite de dónde saca cada dato y que diga "no lo sé" cuando no esté. Es lo que recomienda la guía oficial de Anthropic para reducir errores. Y revisa siempre lo importante.
+### ¿Sirve lo mismo para ChatGPT?
+Sí. La fórmula de contexto, tarea, ejemplo y formato funciona en cualquier asistente de IA. Las etiquetas para ordenar bloques son una recomendación específica de Anthropic para Claude, pero no le hacen daño a ninguna otra.
+### ¿Qué son las etiquetas XML y tengo que usarlas?
+Son nombres que pones al inicio y al final de un bloque de información para separarlo, como poner un título a cada carpeta. Anthropic las recomienda cuando mezclas instrucciones, datos y ejemplos. Para pedidos cortos no hacen falta.
+### ¿Cuántos ejemplos le doy?
+Empieza con uno, como sugiere el blog oficial de Claude. Si el resultado todavía no se parece a lo que quieres, suma más. Para tareas delicadas, la documentación técnica recomienda de 3 a 5 ejemplos variados.
+### ¿Dónde pongo el documento y dónde la pregunta?
+Primero el documento, al final la pregunta. La guía oficial de Anthropic indica que poner la pregunta al final mejoró la calidad hasta 30% en sus pruebas con documentos largos.
+### ¿Cómo hago que todo mi equipo escriba igual de bien?
+Guarda las instrucciones que funcionan en un Proyecto compartido, nombra a un responsable que las cuide y corrige la instrucción cada vez que algo salga mal. Te lo explico en [Proyectos de Claude: el manual de tu empresa](proyectos-de-claude-manual-de-empresa.html).

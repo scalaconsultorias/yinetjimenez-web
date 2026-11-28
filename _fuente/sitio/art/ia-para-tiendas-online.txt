@@ -1,38 +1,179 @@
-TITULO: IA para tiendas online: fichas, atención y ventas que vuelven
+TITULO: IA para tiendas online: guía completa para vender más en México
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Cómo usar la inteligencia artificial en una tienda online: descripciones de productos, atención al cliente, carritos abandonados, correos y análisis de ventas.
-RESP: En una tienda online, la IA escribe fichas de producto que venden, contesta dudas de talla, envío y cambios, prepara los correos de carrito abandonado y de recompra, y analiza qué productos y clientes dejan más. Tú decides el precio, el inventario y las promociones.
+DESC: IA para tiendas online en México: fichas, atención por chat, carritos abandonados, recompra y análisis de ventas, con datos de la AMVO, reglas y costos.
+RESP: En una tienda online, la IA escribe fichas de producto, contesta dudas de talla, envío y cambios, prepara correos de carrito abandonado y de recompra, y analiza qué productos y clientes dejan más. Tú decides precio, inventario y promociones. El comercio electrónico en México vendió 941 mil millones de pesos en 2025, 19.2% más que en 2024 (AMVO), y 30% de quienes usaron IA al comprar valoró las respuestas inmediatas.
 ALT: Persona usando una computadora portátil con una tienda online en pantalla
 ---
 Una tienda online no cierra a las 7. **Las dudas llegan a cualquier hora**, y cada duda sin respuesta es un carrito que se queda a medias.
-## Dónde ayuda la IA en tu tienda
-!tabla Momento|Qué hace la IA||Antes de comprar|fichas de producto, guía de tallas, respuestas a dudas||Al comprar|mensajes de confirmación claros||Carrito abandonado|correos y mensajes que resuelven la duda, no solo recuerdan||Después de comprar|instrucciones de uso, pedido de reseña||Para volver|recomendaciones según lo que compró||Para decidir|análisis de ventas por producto y por canal
-!prompts Instrucciones para tu tienda|Ficha de producto::Escribe la ficha de [producto] para [cliente ideal]. Primero para qué le sirve, luego materiales, medidas y cuidados. Máximo 100 palabras, con 3 viñetas de beneficios. Tono: [tono de tu marca].;;Duda de talla::Con esta guía de tallas [pega], escribe una respuesta para una clienta que mide [x] y duda entre M y L en [prenda]. Breve y segura, con la política de cambio [pega].;;Carrito abandonado::Escribe un correo para alguien que dejó [producto] en el carrito. No ofrezcas descuento. Resuelve las tres dudas más comunes: envío, tallas y cambios.;;Recompra::Escribe un mensaje para clientes que compraron [producto] hace 60 días, con una recomendación que lo complemente y por qué.
-## Ejemplo: cómo lo aplica una tienda de ropa
-Imagina una tienda de Querétaro que vende por su web y por Instagram. Con IA puede:
-1. **Reescribir sus 80 fichas** con el mismo formato en una tarde, revisadas por la dueña.
-1. **Guardar respuestas** para tallas, envíos y cambios, que el equipo usa en el chat.
-1. **Mandar un correo de carrito abandonado** que responde dudas en vez de regalar descuentos.
-1. **Revisar cada mes** qué producto se agota, cuál no se mueve y qué clientas vuelven.
-!caso Caso práctico · Kommo|Pedidos por Instagram que ya no se pierden
-Muchas tiendas venden más por mensaje que por el carrito de la web. Para tiendas que venden por Instagram y WhatsApp, así lo armo en Kommo:
-- **Embudo de pedidos:** consulta, talla confirmada, pago pendiente, pagado, enviado.
-- **Recordatorio de pago** cuando el pedido pasa un día en “pago pendiente”.
-- **Etiqueta por producto** para avisar cuando vuelve una talla agotada.
+La inteligencia artificial no te va a vender sola. Lo que hace es que tu tienda **conteste, explique y dé seguimiento** como si tuvieras el doble de equipo.
+Esta guía es para dueñas y dueños de tiendas online en México: moda, accesorios, belleza, regalos, artículos para el hogar, comercio que vende por su web, por Instagram o por WhatsApp. Vas a ver dónde ayuda la IA en cada momento de la compra, qué reglas de Profeco y de datos personales aplican, cuánto cuesta, un plan de 30 días y las instrucciones exactas para copiar.
+## ¿Qué es la IA aplicada a una tienda online?
+Hablo de **IA aplicada a negocios**: asistentes como Claude o ChatGPT, las funciones de IA que ya vienen dentro de plataformas como Shopify, y las de un CRM como Kommo. Herramientas que escriben, responden, ordenan y analizan.
+En una tienda online eso se traduce en seis tareas:
+1. **Fichas de producto** claras, con medidas, materiales y cuidados.
+1. **Atención al cliente** en chat, Instagram y WhatsApp: tallas, envíos, cambios, pagos.
+1. **Recuperación de carritos** con mensajes que resuelven la duda, no solo recuerdan.
+1. **Postventa:** instrucciones de uso, seguimiento de entrega, petición de reseña.
+1. **Recompra:** recomendaciones según lo que cada cliente compró.
+1. **Análisis:** qué producto se vende, cuál no se mueve, qué canal trae clientes que regresan.
+Lo que **no** decide: tu precio, tu inventario, tus promociones ni tus políticas. Eso es tuyo.
+## ¿Cómo está el comercio electrónico en México?
+!cifras $941 mil millones|vendió el comercio electrónico minorista en México en 2025 (AMVO)|19.2%|creció contra el año anterior|17.7%|de las ventas minoristas ya son en línea|77.2 M|de personas compraron en línea en 2025
+El Estudio de Venta Online 2026 de la Asociación Mexicana de Venta Online (AMVO) reporta que el comercio electrónico minorista llegó a **941 mil millones de pesos en 2025**, con un crecimiento de 19.2%. De cada 100 pesos que se venden en el comercio minorista, 17.7 ya se venden en línea. Y 77.2 millones de personas compraron un producto o servicio por internet.
+!captura cap-ia-tiendas-1.jpg|Estudio de Venta Online 2026 de la AMVO: valor del comercio electrónico minorista en México en 2025, crecimiento anual y participación en las ventas minoristas.
+El mismo estudio preguntó a compradores que usaron herramientas de IA (chatbots, búsqueda inteligente) durante una compra qué les sirvió más: **respuestas inmediatas sobre el producto (30%)**, ayuda para encontrar la mejor oferta (22%), comparar características (20%) y recomendaciones personalizadas (20%). Es decir: lo que el cliente valora de la IA es **que le contesten ya**.
+Dos datos más que importan:
+- Según la ENDUTIH 2025 del INEGI, **37.3% de las personas usuarias de internet compró en línea** y 90.6% de quienes tienen smartphone usa mensajería instantánea.
+- La AMVO reporta que las redes sociales son la fuente de información más influyente para comprar, por encima de los buscadores, y que la tarjeta de débito (69%) y la de crédito (54%) son los medios de pago más usados en línea.
+Del lado de las empresas, el estudio de AWS sobre IA en México 2026 reporta que 48% ya usa IA, aunque 63% en un nivel básico. Y Banxico midió que 24.2% de las empresas de comercio con más de 100 trabajadores usa o planea usar IA en los próximos 12 meses. Si tu tienda la usa bien, todavía estás adelante.
+## ¿Dónde ayuda la IA en cada momento de la compra?
+!tabla Momento|Qué hace la IA|Qué decides tú||Antes de comprar|Fichas de producto, guía de tallas, respuestas a dudas frecuentes|Qué productos, precios y fotos||Al comprar|Mensajes de confirmación claros, respuestas sobre pagos y envíos|Formas de pago y costos de envío||Carrito abandonado|Correos y mensajes que resuelven la duda|Si hay descuento y de cuánto||Después de comprar|Seguimiento de envío, instrucciones de uso, petición de reseña|Política de cambios y devoluciones||Para volver|Recomendaciones según lo que compró|Qué productos promover||Para decidir|Análisis de ventas por producto, canal y cliente|Qué comprar, qué liquidar, dónde invertir
+## Fichas de producto que venden (y no generan devoluciones)
+La ficha es tu vendedora que nunca descansa. La mayoría de las que veo fallan por lo mismo: dicen "hermoso vestido, ideal para cualquier ocasión" y no dicen **cuánto mide, de qué está hecho ni cómo se lava**.
+### La estructura que uso
+1. **Para qué y para quién:** "Vestido midi para eventos de día, fresco para el calor del Bajío".
+1. **Tres beneficios en viñetas:** tela, corte, detalle.
+1. **Datos duros:** materiales, medidas por talla, largo, peso si aplica.
+1. **Cuidados:** lavado, planchado, almacenamiento.
+1. **Envío y cambios:** una línea con enlace a tu política.
+### Cómo se hace con IA, paso a paso
+1. **Arma una hoja** con los datos de cada producto: nombre, material, medidas, colores, tallas, cuidados.
+1. **Escribe la instrucción** una vez, con tu tono y tu estructura (abajo te dejo la mía).
+1. **Pásale los productos** de 10 en 10.
+1. **Revisa cada ficha** contra la hoja: medidas y materiales, sin excepción.
+1. **Publica** y guarda la instrucción para los productos nuevos.
+Imagina una tienda de ropa de Querétaro con 80 productos. Con este método puede reescribir todas sus fichas en una tarde, con el mismo formato, revisadas por la dueña. El cambio no está en el texto bonito. Está en que **la clienta encuentra la medida que necesitaba para decidir**.
+### ¿Y la IA de Shopify?
+Si vendes en Shopify, ya tienes **Sidekick**, el asistente de IA de la plataforma, que escribe descripciones de producto, ayuda con el diseño de la tienda y edita fotos. Según Shopify, viene incluido en tu plan, aunque las funciones y los límites de uso varían de un plan a otro.
+!captura cap-ia-tiendas-2.jpg|Página oficial de Shopify sobre Sidekick: funciones de diseño, edición de fotos y redacción de descripciones, y la aclaración de que viene incluido en el plan.
+Mi recomendación: usa la herramienta que quieras, pero **con tu instrucción y tu revisión**. La IA de cualquier plataforma escribe genérico si no le das tus datos y tu tono.
+## Atención al cliente con IA: tallas, envíos y cambios
+Las preguntas de una tienda online son casi siempre las mismas. Por eso es donde la IA rinde más rápido.
+!tabla Pregunta frecuente|Cómo responde la IA|Qué necesita de ti||¿Qué talla me queda?|Con la guía de tallas y las medidas de la clienta|Guía de tallas por prenda||¿Cuánto tarda el envío?|Con tiempos por zona y paquetería|Tabla de tiempos real||¿Tiene costo el envío?|Con tu regla (gratis desde cierto monto, por ejemplo)|Tu política de envío||¿Puedo cambiarlo?|Con tu política de cambios, tal cual|Política escrita||¿Aceptan pago en efectivo o transferencia?|Con tus formas de pago|Lista de formas de pago||¿Dónde está mi pedido?|Con la guía de rastreo|Número de guía en el pedido
+La regla: **la IA solo responde con lo que tú escribiste**. Si una clienta pregunta algo que no está en tus políticas, el chat pasa la conversación a una persona.
+Para configurar un bot con esas reglas en WhatsApp, lee [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+### ¿Cuánto cuestan los mensajes de WhatsApp?
+Desde el 1 de julio de 2025, Meta cobra por mensaje de plantilla. Para una tienda:
+- **Responder dentro de 24 horas** desde el último mensaje de la clienta es gratis.
+- **Plantillas de utilidad** (confirmación de pedido, aviso de envío) son gratis dentro de esa ventana; fuera de ella se cobran.
+- **Plantillas de marketing** (promociones, carrito abandonado con oferta) siempre se cobran.
+- Si la clienta llega desde un anuncio que abre WhatsApp, tienes **72 horas** gratis.
+!captura cap-ia-tiendas-3.jpg|Documentación oficial de precios de WhatsApp Business Platform: plantillas de marketing, utilidad y autenticación, y mensajes de servicio gratis dentro de la ventana de atención.
+Traducido: **contestar rápido también es más barato**.
+## Carritos abandonados: resolver la duda antes de regalar descuento
+El error más común que veo: el correo de carrito abandonado dice "¡Olvidaste algo! Aquí tienes 10% de descuento". Así entrenas a tus clientas a abandonar el carrito para esperar el cupón.
+Casi siempre el carrito se abandona por una duda: el envío, la talla, el cambio, la forma de pago, la confianza. Un buen mensaje **resuelve esa duda**.
+Una secuencia que funciona:
+1. **A la hora:** recordatorio con la foto del producto y una línea: "¿Te quedó alguna duda de talla o envío? Respóndenos aquí".
+1. **Al día siguiente:** las tres respuestas más comunes (envío, tallas, cambios) en un mensaje breve.
+1. **A los tres días, solo si tu margen lo permite:** un beneficio que no destruya el precio, como envío gratis.
+La IA escribe las tres versiones en tu tono. Tú decides si hay descuento. Para saber si te alcanza el margen, usa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## Recompra: la venta más barata es la segunda
+Conseguir una clienta nueva cuesta anuncios. Que vuelva cuesta un buen mensaje.
+- **Producto que se acaba** (cremas, café, alimento de mascota): mensaje cuando debería estar por terminarse.
+- **Producto que se complementa** (vestido y accesorios, sartén y utensilios): recomendación a los 30 o 60 días.
+- **Talla agotada que regresa:** aviso a quien la pidió.
+- **Temporadas:** Día de las Madres, regreso a clases, Buen Fin, Navidad.
+La IA ayuda a escribir cada mensaje y a decidir a quién mandarlo según lo que compró. Te explico más estrategias que no dependen de anuncios en [cómo conseguir clientes sin pagar anuncios](como-conseguir-clientes-sin-pagar-anuncios.html).
+!caso Caso práctico · Kommo|Pedidos por Instagram y WhatsApp que ya no se pierden
+Muchas tiendas venden más por mensaje que por el carrito de la web. En las tiendas que acompaño, el problema era el mismo: los pedidos vivían en los chats de cada vendedora. Así lo armo en Kommo:
+- **Embudo de pedidos:** consulta, talla confirmada, pago pendiente, pagado, enviado, entregado.
+- **Recordatorio de pago** cuando el pedido pasa un día en "pago pendiente".
+- **Etiqueta por producto y talla** para avisar cuando vuelve lo que estaba agotado.
+- **Etiqueta de origen** para saber qué publicación o anuncio trajo cada pedido.
 - **Mensaje de seguimiento** a los días de la entrega para pedir la reseña.
-Los pedidos dejan de vivir en los chats de cada vendedora.
+Los pedidos dejan de depender de la memoria de cada vendedora y la dueña ve, en un solo lugar, cuánto se vendió por mensaje.
 !fin
-## Cuidados en una tienda online
-- **Las promociones las decides tú**, nunca la IA en automático.
-- **Revisa medidas y materiales**: un error en la ficha es una devolución.
-- **No inventes reseñas** ni testimonios.
-Para saber cuánto te cuesta montar y sostener la tienda, usa la calculadora de [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+## ¿Cómo analizar las ventas de tu tienda con IA?
+Exporta tus pedidos del mes (sin nombres ni correos de clientes) y pídele a la IA que te responda cinco preguntas:
+1. ¿Qué 10 productos dejaron más dinero y cuáles no se vendieron?
+1. ¿Qué porcentaje de las ventas viene de clientas que ya habían comprado?
+1. ¿Cuál es el ticket promedio por canal (web, Instagram, WhatsApp, marketplace)?
+1. ¿Qué días y horarios se vende más?
+1. ¿Qué productos se compran juntos?
+Con eso decides qué reponer, qué liquidar y qué combinar. Te explico el método completo en [analizar ventas con IA](analizar-ventas-con-ia.html).
+## ¿Qué reglas aplican cuando usas IA en una tienda online?
+Revisé los textos oficiales. No es asesoría legal, pero son las reglas que más veo romper sin querer.
+### Ley Federal de Protección al Consumidor
+- **Precio total visible.** El artículo 7 Bis pide informar de forma notoria y visible el monto total a pagar, con impuestos, comisiones y cargos. Si la IA escribe la ficha, revisa que el precio no "olvide" el IVA ni un cargo.
+- **Información veraz.** El artículo 32 pide que la información y la publicidad sean veraces, comprobables y claras. Se considera engañosa la que induce a error, aunque sea verdadera, por su forma exagerada o tendenciosa. "100% algodón" debe ser 100% algodón.
+!captura cap-ia-tiendas-4.jpg|Ley Federal de Protección al Consumidor en el sitio de la Cámara de Diputados: artículo 7 Bis sobre el monto total a pagar y artículo 32 sobre información veraz, comprobable y clara.
+### Reseñas reales, siempre
+Si vendes con Perfil de Empresa de Google, la política de contribuciones de Google prohíbe **ofrecer pagos, descuentos o productos gratis a cambio de reseñas** y pedirlas solo a clientes satisfechos. Y pedirle a la IA que invente reseñas o testimonios, además de violar las reglas de las plataformas, es información engañosa.
+!captura cap-ia-tiendas-5.jpg|Política de contribuciones de Google: la sección de participación falsa que prohíbe incentivos por reseñas y la solicitud selectiva de opiniones positivas.
+### Datos personales de tus clientes
+Nombres, direcciones, teléfonos, correos y compras son datos personales. La nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el DOF el 20 de marzo de 2025, te pide un **aviso de privacidad** (arts. 14 a 16; para tiendas en línea se permite una versión simplificada que remita al aviso completo) y **medidas de seguridad** (art. 18). Las multas van de 100 a 320,000 UMA según la falta (art. 59).
+Reglas prácticas:
+- **Para analizar ventas, quita nombres, correos y direcciones.** La IA no los necesita para decirte qué producto se vende más.
+- **Trabaja con un plan comercial.** Claude Team y Enterprise no entrenan sus modelos con lo que escribes por defecto, así que los datos de tus clientas no alimentan a nadie más.
+- **Pon tu aviso de privacidad** en el pie de la tienda y en el checkout.
+## ¿Cuánto cuesta usar IA en una tienda online?
+!tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Shopify Basic|Tienda en línea con Sidekick incluido|399 MXN al mes (299 MXN en pago anual)||Shopify Grow|Más funciones y menor comisión por tarjeta|949 MXN al mes (829 MXN en pago anual)||Claude Pro|Fichas, correos y análisis de una persona|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo con instrucciones compartidas, sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Kommo Básico|Bandeja de WhatsApp, Instagram y Facebook con IA básica|20 USD por usuario al mes, mínimo 6 meses||Kommo Avanzado|Salesbots ilimitados y hasta 3 agentes de IA|30 USD por usuario al mes, mínimo 6 meses
+!captura cap-ia-tiendas-6.jpg|Página de precios de Shopify México: planes Basic, Grow y Advanced en pesos, con la diferencia entre pago mensual y anual.
+Con Shopify Payments, la comisión por tarjeta estándar en México es de 3.5% + 3 pesos en Basic y 3.4% + 3 pesos en Grow. Si usas otra pasarela, Shopify cobra un cargo extra por transacción (2% en Basic).
+Supongamos una tienda de accesorios en León con la dueña y una vendedora. Shopify Basic en pago anual (299 MXN), Claude Pro para la dueña (20 USD) y Kommo Básico para las dos (40 USD). Son unos 60 USD más 299 pesos al mes. Para ver todos los costos de montar y sostener la tienda, usa la calculadora de [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+!captura cap-ia-tiendas-7.jpg|Calculadora de costos de tienda online del blog con un ejemplo cargado: plataforma, comisiones, envíos y herramientas, con el total mensual.
+## Instrucciones listas para tu tienda
+Guárdalas en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) con tu guía de tallas, tus políticas y tu tono de marca. Así todo el equipo responde igual.
+!prompts Instrucciones para tu tienda|Ficha de producto::Escribe la ficha de [producto] para [cliente ideal]. Primero para qué le sirve, luego 3 viñetas de beneficios, después materiales, medidas por talla y cuidados. Máximo 120 palabras. Tono: [tono de tu marca]. Usa solo los datos que te doy [pega]; si falta alguno, escribe [FALTA DATO].;;Fichas en lote::Te paso 10 productos en esta tabla [pega]. Escribe una ficha por producto con la misma estructura: título de máximo 60 caracteres, descripción de 80 palabras, 3 viñetas y cuidados. No cambies ninguna medida ni material.;;Duda de talla::Con esta guía de tallas [pega], escribe una respuesta para una clienta que mide [x] y duda entre M y L en [prenda]. Breve y segura, con la política de cambio [pega]. Si las medidas no alcanzan para decidir, pídele una medida más.;;Carrito abandonado sin descuento::Escribe un correo para alguien que dejó [producto] en el carrito. No ofrezcas descuento. Resuelve las tres dudas más comunes: envío [pega], tallas [pega] y cambios [pega]. Asunto de máximo 45 caracteres y cuerpo de máximo 90 palabras.;;Seguimiento de envío::Escribe un mensaje de WhatsApp para avisar que el pedido salió, con número de guía [guía], paquetería [paquetería] y tiempo estimado [días]. Máximo 40 palabras, cálido.;;Recompra::Escribe un mensaje para clientes que compraron [producto] hace 60 días, con una recomendación que lo complemente [producto 2] y por qué. Sin presión, máximo 50 palabras.;;Respuesta a reseña negativa::Una clienta dejó esta reseña [pega]. Escribe una respuesta pública que agradezca, reconozca el problema sin culpar a nadie y la invite a escribir por privado para resolverlo. Máximo 60 palabras.;;Análisis del mes::Te paso los pedidos del mes, sin nombres ni correos [pega]. Dime: los 10 productos con más ingresos, los que no se vendieron, ticket promedio por canal, porcentaje de clientas que repiten y qué productos se compran juntos. Al final, 3 decisiones que tomarías.
+Si es la primera vez que le pides cosas a una IA, empieza por [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+## Ejemplos por tipo de tienda
+### Tienda de ropa en Querétaro
+Vende por su web y por Instagram. Con IA reescribe sus fichas con medidas por talla, guarda respuestas para tallas, envíos y cambios, manda un correo de carrito abandonado que resuelve dudas y revisa cada mes qué producto se agota y cuál no se mueve.
+### Tienda de cosmética natural en San Miguel de Allende
+Supongamos una marca pequeña con clientas mexicanas y extranjeras. La IA traduce fichas y respuestas al inglés sin cambiar ingredientes ni cantidades, escribe recordatorios de recompra a los 45 días y prepara instrucciones de uso claras. Ojo: nada de prometer resultados que no puedes comprobar.
+### Tienda de regalos y detalles en Celaya
+Vende mucho por WhatsApp en fechas especiales. La IA ayuda a preparar las respuestas de temporada (horarios de entrega, mensajes en tarjeta, costos de envío por zona), y el CRM ordena los pedidos por fecha de entrega para que no se cruce ninguno.
+### Tienda de artículos para el hogar en Aguascalientes
+Productos con medidas y materiales que generan dudas. La IA convierte las fichas técnicas del proveedor en fichas claras para el cliente final y arma una tabla comparativa entre modelos parecidos para que la clienta decida sin escribir.
+## ¿Cómo saber si la IA está funcionando en tu tienda?
+El estudio de AWS sobre IA en México encontró que 46% de las empresas no tiene una forma confiable de medir si la IA les da resultados. En una tienda online es fácil medir, porque todo deja rastro. Anota estos números el mes antes de empezar y cada mes después:
+!tabla Indicador|Cómo se calcula|Qué te dice||Tiempo de primera respuesta|Minutos entre el mensaje de la clienta y la respuesta|Si estás perdiendo ventas por lentitud||Tasa de conversión|Pedidos ÷ visitas a la tienda|Si tus fichas y tu checkout convencen||Carritos recuperados|Carritos que terminan en compra ÷ carritos abandonados|Si tus mensajes resuelven dudas||Tasa de devolución|Devoluciones ÷ pedidos|Si tus fichas dicen la verdad sobre tallas y materiales||Clientas que repiten|Clientas con 2 o más compras ÷ clientas totales|Si tu recompra funciona||Ticket promedio|Ventas ÷ pedidos|Si tus recomendaciones suman productos
+Fíjate en la tasa de devolución. Es el indicador que más se mueve cuando las fichas mejoran, y el que más dinero te ahorra: cada devolución es envío de ida, envío de vuelta y una clienta que duda en volver.
+## ¿Y si vendo en Mercado Libre o Amazon?
+La IA te sirve igual, con una diferencia: cada marketplace tiene sus propias reglas de títulos, fotos, descripciones y atención. Antes de pegar una ficha escrita con IA, revisa el centro de ayuda para vendedores de cada plataforma.
+Lo que sí puedes hacer en cualquier marketplace:
+- **Adaptar la ficha de tu tienda** al formato del marketplace: título con las palabras que la gente busca, atributos completos, descripción sin enlaces externos.
+- **Responder preguntas** de compradores más rápido, con respuestas basadas en tu ficha.
+- **Leer tus reseñas en lote** y pedirle a la IA que te diga qué quejas se repiten: talla, empaque, tiempo de entrega.
+- **Comparar** tus ventas por canal para saber dónde te conviene invertir más.
+## Vender por Instagram y WhatsApp con IA
+La AMVO reporta que las redes sociales son la fuente de información más influyente para comprar en México. Muchas tiendas pequeñas venden más por mensaje que por el carrito. Aquí la IA ayuda en tres momentos:
+1. **El mensaje del anuncio.** La clienta escribe "precio" desde una publicación. La respuesta sale en segundos con precio, tallas disponibles, tiempo de envío y una pregunta: "¿Qué talla buscas?".
+1. **La confirmación.** Con la talla confirmada, sale el resumen del pedido con el total, incluido el envío, y las formas de pago.
+1. **El seguimiento.** Si el pago no llega en un día, recordatorio amable. Si llega, aviso de envío con guía.
+El texto de cada mensaje lo escribe la IA una vez, tú lo apruebas y el CRM lo usa siempre igual. Para la publicidad que trae esos mensajes, lee [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html).
+!captura cap-ia-tiendas-8.jpg|Reporte de resultados de la ENDUTIH 2025 del INEGI: porcentaje de personas usuarias de internet que compra en línea y uso de mensajería instantánea en smartphone.
+## Un plan de 30 días para tu tienda
+1. **Semana 1 · Base.** Escribe tus políticas (envío, cambios, pagos) en un solo documento. Publica tu aviso de privacidad. Junta todos los chats en un lugar.
+1. **Semana 2 · Fichas.** Con IA, reescribe tus 20 productos más vendidos con la estructura de esta guía. Revisa medidas y materiales.
+1. **Semana 3 · Atención y carritos.** Guarda 15 respuestas frecuentes y configura la secuencia de carrito abandonado sin descuento.
+1. **Semana 4 · Recompra y números.** Configura un mensaje de recompra y pídele a la IA el análisis del mes.
+!lista Checklist para tu tienda|Tus **políticas** de envío, cambios y pagos están escritas;Tus **20 productos** principales tienen medidas, materiales y cuidados;El **precio total** se ve claro, con impuestos y cargos;Tienes **15 respuestas** frecuentes guardadas;El carrito abandonado **resuelve dudas** antes de dar descuento;Las reseñas se piden **a todos**, sin incentivos;Tu **aviso de privacidad** está en la tienda y en el checkout;Revisas el **análisis de ventas** cada mes
+## Errores comunes que veo en tiendas online
+- **Publicar fichas sin revisar.** Un error de medida es una devolución, y una devolución cuesta envío de ida y de vuelta.
+- **Dejar que la IA decida promociones.** Las promociones las decides tú, con tu margen en la mano.
+- **Regalar descuento en cada carrito abandonado.** Resuelve la duda primero.
+- **Inventar reseñas o testimonios.** Está prohibido y destruye la confianza.
+- **Fotos generadas que no son el producto.** Para ropa y productos físicos, las fotos reales generan más confianza y menos devoluciones.
+- **No medir la recompra.** Si no sabes cuántas clientas vuelven, no sabes cuánto vale cada clienta.
 > En una tienda online, **la ficha es el vendedor que nunca descansa**.
+Si tu tienda necesita orden en operación, catálogo y ventas, revisa mi servicio de [gestión de ecommerce](gestion-ecommerce.html). Para lo que cuesta anunciarla, lee [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
 ## Preguntas frecuentes
 ### ¿Sirve con Shopify?
-Sí. Puedes escribir fichas y correos con Claude y pegarlos en Shopify. Algunas funciones de IA vienen dentro de la misma plataforma.
+Sí. Shopify incluye Sidekick, su asistente de IA, en sus planes, con funciones y límites que varían según el plan. También puedes escribir fichas y correos con Claude y pegarlos en Shopify.
 ### ¿Me conviene un chatbot en la web?
 Si recibes muchas dudas repetidas, sí. Lee [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html): las reglas son las mismas.
 ### ¿Puede crear fotos de producto?
-Hay herramientas que lo hacen, pero para ropa y productos físicos, las fotos reales generan más confianza y menos devoluciones.
+Hay herramientas que lo hacen, pero para ropa y productos físicos, las fotos reales generan más confianza y menos devoluciones. Usa la IA para mejorar luz y fondo, no para cambiar el producto.
+### ¿La IA puede poner los precios?
+Puede ayudarte a calcular márgenes y comparar escenarios. El precio lo decides tú. Te explico cómo en [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html); la lógica de margen aplica igual a productos.
+### ¿Qué datos de mis clientes puedo usar con IA?
+Para analizar ventas no necesitas nombres, correos ni direcciones: quítalos. Si usas un plan de empresa y tu aviso de privacidad lo contempla, el riesgo es menor.
+### ¿Funciona si vendo solo por Instagram y WhatsApp?
+Sí, y a veces más, porque ahí todo es conversación. Un CRM con bandeja única y respuestas guardadas ordena los pedidos que hoy viven en los chats.
+### ¿Cuánto tiempo tarda en verse el resultado?
+Las fichas y las respuestas guardadas se notan desde la primera semana. Para medir carritos recuperados y recompra, dale al menos un mes completo de datos.
+### ¿La IA reemplaza a mi equipo de ventas?
+No. Le quita lo repetitivo para que atienda mejor a quien está por comprar y a quien ya compró.

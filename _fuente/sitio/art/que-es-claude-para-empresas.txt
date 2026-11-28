@@ -1,49 +1,162 @@
-TITULO: Qué es Claude y qué puede hacer por tu empresa
+TITULO: Qué es Claude y para qué sirve en tu empresa: guía 2026
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Qué es Claude, la IA de Anthropic, y qué tareas reales resuelve en una empresa: administración, ventas, atención y análisis, con ejemplos por tipo de negocio.
-RESP: Claude es un asistente de inteligencia artificial creado por Anthropic. En una empresa sirve para escribir, leer documentos largos, analizar hojas de cálculo, preparar propuestas y ordenar procesos. No reemplaza a tu equipo: le quita el trabajo repetido para que dedique sus horas a vender y atender.
+DESC: Qué es Claude, la IA de Anthropic: funciones, planes y precios oficiales, privacidad y ejemplos reales por rubro para usarla en tu empresa desde esta semana.
+RESP: Claude es el asistente de inteligencia artificial de Anthropic. Lee documentos, analiza hojas de cálculo, redacta propuestas y trabaja con los archivos de tu empresa en Proyectos. Tiene plan gratis; Pro cuesta 20 dólares al mes y Team desde 20 dólares por persona con pago anual, más impuestos. En planes de empresa, Anthropic no entrena con tus datos por defecto.
 ALT: Máquina de escribir con una hoja que dice Artificial Intelligence
 ---
-Todos hablan de inteligencia artificial, pero pocos dueños saben **qué tarea concreta de su negocio puede hacer hoy**. Esa es la única pregunta que importa.
-Claude es la inteligencia artificial de Anthropic. Es mi herramienta favorita, la uso todos los días con mis clientes, y aquí te cuento qué hace bien, qué no y por dónde empezar.
-## Qué es Claude, en simple
-Es un asistente con el que hablas como con una persona. Le escribes, le subes archivos y te responde. La diferencia con un buscador es que **trabaja con tu información**: tu lista de precios, tu contrato, tu reporte de ventas.
-!cifras Escribe|propuestas, correos y guiones|Lee|contratos y PDF largos|Analiza|hojas de cálculo y reportes|Ordena|procesos y manuales
-## Qué puede hacer en una empresa
-!tabla Área|Lo que Claude deja listo para revisar||Administración|resúmenes de facturas, conciliaciones, recordatorios de cobro||Ventas|cotizaciones, respuestas a objeciones, seguimiento||Atención|respuestas a preguntas frecuentes, guiones para el equipo||Marketing|textos de anuncios, publicaciones, calendarios||Dirección|análisis de ventas, escenarios, reportes para socios
-## Ejemplos por tipo de negocio
-- **Escuela de idiomas:** Claude redacta los correos de inscripción y convierte el reglamento en preguntas frecuentes para recepción.
-- **Clínica:** prepara las indicaciones antes y después de cada tratamiento en lenguaje claro para el paciente.
-- **Inmobiliaria:** escribe la ficha de cada propiedad a partir de las notas del asesor y las fotos.
-- **Despacho contable:** resume el estado de cuenta del cliente y arma la lista de documentos que faltan.
-- **Agencia de viajes:** arma itinerarios día por día con los datos de cada proveedor.
-## ¿Cuánto tiempo le regresa a tu equipo?
+Todos hablan de inteligencia artificial. Pocos dueños saben **qué tarea concreta de su negocio puede hacer hoy**. Esa es la única pregunta que importa.
+Claude es la IA de Anthropic. Es la herramienta que más uso con los negocios que acompaño, y en esta guía te explico todo lo que necesitas para decidir: qué es, qué funciones tiene, cuánto cuesta según la página oficial, qué pasa con tus datos y cómo se usa en una escuela, una clínica, una inmobiliaria o un despacho. Sin promesas. Con pasos.
+Revisé cada dato en la documentación oficial de Anthropic el 28 de noviembre de 2026. Las herramientas de IA cambian cada mes, así que te dejo la fuente para que la confirmes antes de pagar.
+## ¿Qué es Claude, en palabras simples?
+Claude es un asistente con el que hablas como con una persona. Le escribes en español, le subes archivos y te responde. Puedes usarlo en el navegador (claude.ai), en la app de escritorio para Mac y Windows y en el celular.
+La diferencia con un buscador es clave: **un buscador te da enlaces; Claude trabaja con tu información**. Tu lista de precios, tu contrato de arrendamiento, tu reporte de ventas de octubre, tus notas de una junta. Le das el material y te devuelve un borrador listo para revisar.
+Piensa en Claude como un colaborador muy capaz que acaba de llegar a tu empresa. Sabe redactar, resumir, calcular y ordenar. Lo que no sabe es cómo trabajas tú. Por eso la propia Anthropic, en su guía oficial de instrucciones, lo describe como "un empleado brillante pero nuevo, al que le falta contexto sobre tus normas". Mientras más contexto le das, mejor trabaja.
+!cifras Escribe|propuestas, correos y guiones|Lee|contratos y PDF largos|Analiza|hojas de cálculo y reportes|Ordena|procesos, manuales y agendas
+### ¿Quién hace Claude?
+Claude lo desarrolla **Anthropic**, una empresa de investigación y seguridad en inteligencia artificial con sede en Estados Unidos. Anthropic también ofrece Claude a desarrolladores por medio de su API, y a empresas grandes por medio de Amazon Bedrock y Google Cloud. Para un negocio del Bajío, lo normal es usarlo directo en claude.ai con un plan individual o de equipo.
+### ¿Qué modelos tiene Claude hoy?
+"Claude" es el nombre del asistente. Por dentro funciona con varios modelos, como motores de distinto tamaño. Según la página de modelos de Anthropic, estos son los más recientes:
+!tabla Modelo|Fecha de lanzamiento|Para qué conviene en un negocio||Fable 5.2|9 de noviembre de 2026|el más capaz; trabajo técnico muy pesado||Opus 5.5|22 de septiembre de 2026|análisis profundos, documentos largos, tareas de varios pasos||Sonnet 5.5|28 de septiembre de 2026|el día a día: correos, propuestas, resúmenes, hojas de cálculo||Haiku 5.5|7 de octubre de 2026|respuestas rápidas y tareas sencillas en volumen
+No necesitas memorizar esto. En el plan gratis usas los modelos que Anthropic habilita para ese plan; en los pagados eliges en un menú. Para el 90% de las tareas de una pyme, el modelo del día a día alcanza.
+!captura cap-que-es-claude-1.jpg|Página oficial de modelos de Anthropic con Fable 5.2, Opus 5.5, Sonnet 5.5 y Haiku 5.5 y sus fechas
+## ¿Para qué sirve Claude en una empresa?
+Sirve para todo lo que hoy se hace con texto, números y documentos. Si una persona de tu equipo pasa horas escribiendo, copiando, resumiendo o acomodando datos, ahí hay trabajo que Claude puede dejar listo para revisar.
+Un dato que ayuda a dimensionar: en su reporte del Índice Económico de septiembre de 2025, Anthropic encontró que el 77% de las conversaciones de empresas que usan Claude por API muestran patrones de automatización, es decir, le delegan la tarea completa en lugar de solo pedir ideas. En claude.ai, la cifra fue de 49%. Las empresas ya no lo usan para "platicar con la IA": lo usan para sacar trabajo.
+!tabla Área|Lo que Claude deja listo para revisar|Quién lo revisa||Administración|resúmenes de facturas, conciliaciones, recordatorios de cobro, reportes mensuales|administración o contador||Ventas|cotizaciones, propuestas, respuestas a objeciones, guiones de seguimiento|líder comercial||Atención a clientes|respuestas a preguntas frecuentes, guiones para recepción, plantillas|coordinación de atención||Marketing|textos de anuncios, publicaciones, calendarios, descripciones de productos|responsable de marketing||Recursos humanos|vacantes, manuales de bienvenida, evaluaciones|dueño o gerente||Dirección|análisis de ventas, escenarios de precios, reportes para socios|dueño
+Fíjate en la tercera columna. **Claude prepara; una persona aprueba.** Esa regla evita el 90% de los problemas con IA en un negocio.
+Si lo que más te pesa son los números, en [tareas de administración con Claude](tareas-de-administracion-con-claude.html) y en [analizar ventas con IA](analizar-ventas-con-ia.html) te enseño ese uso paso a paso.
+## Las funciones de Claude que tienes que conocer
+Claude ya no es solo una caja de chat. Estas son las funciones que más impacto tienen en una pyme, con el plan en el que aparecen según la documentación oficial.
+!tabla Función|Qué hace|Plan gratis|Planes pagados||Proyectos|guardan instrucciones y archivos de tu empresa|sí, hasta 5|sí, sin ese límite||Artifacts|documentos, presentaciones, tableros y herramientas que se abren junto al chat|sí|sí, con más plantillas||Conectores|conectan Claude con Google Drive, Gmail, Calendar, Slack y más|sí|sí||Búsqueda web|busca en internet y cita las fuentes|sí, con límites|sí||Memoria|recuerda lo que le pediste en otros chats|sí|sí||Research|investigaciones largas con muchas fuentes|no|sí||Claude en Chrome|lee y navega páginas contigo dentro del navegador|no|sí||Claude para Excel|trabaja dentro de tus libros de Excel|no|sí (Pro, Max, Team, Enterprise)||Cowork|ejecuta tareas de varios pasos con tus archivos|no|sí||Claude Code|programa y automatiza|no|sí
+### Proyectos: el conocimiento de tu empresa en un solo lugar
+Un Proyecto es un espacio con su propio historial de chats, sus instrucciones y su base de conocimiento. Subes tu lista de precios, tus políticas y tu tono de marca una vez, y cada conversación dentro del Proyecto los toma en cuenta.
+Según el centro de ayuda de Claude, los Proyectos están disponibles para todos, incluso en el plan gratis, con un máximo de cinco. En los planes pagados, cuando el conocimiento se acerca al límite de memoria del modelo, Claude activa un modo de búsqueda interna que amplía la capacidad **hasta 10 veces**. En los planes Team y Enterprise se comparten con el equipo, con permisos de "puede ver" o "puede editar".
+Es la función que más recomiendo para empezar. Te la explico completa en [Proyectos de Claude: el manual de tu empresa](proyectos-de-claude-manual-de-empresa.html).
+!captura cap-que-es-claude-2.jpg|Artículo oficial del centro de ayuda de Claude que explica qué son los Proyectos y sus límites por plan
+### Artifacts: entregables que se abren junto al chat
+Un artifact es "cualquier cosa que Claude hace para ti y que pondrías frente a alguien", según la ayuda oficial. Un documento, una presentación, un tablero, un diagrama o una pequeña herramienta interactiva. Se abre a un lado de la conversación, lo editas y lo compartes.
+Hay plantillas de Documentos, Presentaciones y Diseño en todos los planes. Las de Datos, Hojas (beta) y Pizarrones (beta) están en Pro en adelante. Los documentos se exportan a Word, PDF o Markdown, y las presentaciones a PowerPoint, PDF o Google Slides.
+Ejemplo: una escuela de idiomas en León le pide a Claude la presentación de bienvenida para papás de nuevo ingreso, con calendario, reglamento y costos. Sale una presentación editable que la coordinadora ajusta y descarga en PowerPoint.
+### Conectores: Claude con tus herramientas
+Los conectores le dan a Claude acceso a tus aplicaciones: buscar en tu Google Drive, leer un correo de Gmail, revisar tu calendario. La ayuda oficial aclara un punto importante: **Claude usa los mismos permisos que tú tienes**, así que no puede ver archivos que tú no puedes ver.
+En los planes Team y Enterprise, el dueño de la cuenta primero habilita cada conector y luego cada persona se conecta con su propio usuario. Incluso puede permitir solo lectura y bloquear escritura.
+### Búsqueda web con fuentes
+Claude puede buscar en internet cuando la pregunta lo necesita. Cada respuesta incluye citas para que verifiques la fuente. Está disponible incluso en el plan gratis, con límites que se reinician cada cinco horas.
+Úsala para revisar la competencia, buscar requisitos de un trámite o comparar proveedores. Y siempre abre la fuente antes de usar el dato.
+### Claude en Chrome
+Es una extensión que le permite a Claude leer páginas, hacer clic y navegar contigo dentro de Google Chrome. Sirve para tareas repetidas en el navegador: llenar un formulario, revisar varias páginas de proveedores o pasar datos de un portal a otro.
+Está en los planes pagados y solo funciona en Google Chrome. La propia Anthropic advierte en su ayuda que, aunque tiene clasificadores de seguridad, **"sigue siendo riesgosa"**, porque actúa en sitios web por ti. No la uses en tu banca ni en portales de pago sin revisar cada paso.
+!captura cap-que-es-claude-3.jpg|Página oficial de Claude en Chrome: extensión que lee, hace clic y navega sitios junto contigo
+### Claude para Excel
+Es un complemento que pone a Claude dentro de Excel. Le preguntas por tu libro y te responde citando las celdas exactas. Puede rastrear de dónde sale un número, corregir errores como #¡REF! o #¡DIV/0!, ordenar, filtrar, editar tablas dinámicas y llenar plantillas.
+Según la documentación oficial, está disponible para Pro, Max, Team y Enterprise, y funciona en Excel en la web, en Windows con Microsoft 365 y en Mac versión 16.46 o posterior. Anthropic aclara que **no se recomienda para entregables finales sin revisión humana** ni para cálculos críticos de auditoría sin verificar, y que no trabaja con macros ni VBA.
+!captura cap-que-es-claude-4.jpg|Documentación oficial de Claude para Excel con versiones compatibles y limitaciones
+### Cowork y Claude Code
+**Cowork** lleva a Claude de responder a ejecutar. Le describes un resultado ("arma el reporte de cobranza de noviembre con los archivos de esta carpeta") y Claude lo divide en pasos, trabaja con tus archivos en la app de escritorio y entrega hojas de cálculo, presentaciones o documentos. También permite programar tareas que se repiten. Está en los planes pagados, y la ayuda oficial aclara que pide tu permiso explícito antes de borrar cualquier archivo.
+**Claude Code** es la herramienta para programar: lee el código de un proyecto, lo edita, corre comandos y se conecta con herramientas de desarrollo. Funciona en la terminal, en editores de código, en la app de escritorio y en la web. Si tu negocio tiene una página web o un sistema propio, tu desarrollador lo va a querer. Si no programas, no lo necesitas para empezar.
+## ¿Cuánto cuesta Claude?
+Estos son los precios publicados en la página oficial de planes de Claude, consultada el 28 de noviembre de 2026. Están en dólares y **no incluyen impuestos**: Anthropic los calcula según tu dirección de facturación.
+!tabla Plan|Precio oficial|Para quién||Free|0 dólares|probar con tareas sencillas, con límites de uso||Pro|20 dólares al mes, o 17 al mes con pago anual (200 por adelantado)|una persona que lo usa todos los días||Max|100 dólares al mes|uso intensivo: 5 veces el uso de Pro||Ultra|200 dólares al mes|uso muy intensivo: 10 veces Pro por semana||Team estándar|25 dólares por persona al mes, o 20 con pago anual|equipos de 2 a 150 personas||Team premium|125 dólares por persona al mes, o 100 con pago anual|personas del equipo que lo usan muchísimo||Enterprise|20 dólares por persona al mes con pago anual, más el uso a tarifas de API|organizaciones desde 20 personas
+!captura cap-que-es-claude-5.jpg|Página oficial de planes y precios de Claude con Free, Pro, Max, Ultra, Team y Enterprise
+Para pasarlo a pesos, usa el tipo de cambio del día y suma el impuesto que aparezca al pagar. Si contratas desde la app del iPhone o Android, el precio lo administra la tienda de aplicaciones y puede ser distinto.
+Mi recomendación general: **empieza con uno o dos planes Pro** para las personas que más escriben y analizan. Cuando tres o más personas lo usan con información de clientes, pasa a Team. Te lo explico con números en [cómo contratar Claude para tu empresa](como-contratar-claude-para-tu-empresa.html).
+## ¿Es seguro usar Claude con información de mi empresa?
+Es la pregunta que más me hacen los dueños de clínicas y despachos. La respuesta corta: **depende del plan y de cómo lo configures**.
+!tabla Tipo de plan|¿Anthropic entrena con tus conversaciones?|Qué tienes que hacer||Free, Pro, Max y Ultra (personales)|solo si dejas activada la opción de ayudar a mejorar los modelos|entra a Configuración, Privacidad, y decide||Team y Enterprise (comerciales)|no, por defecto|define reglas internas de qué se sube||API|no, por defecto|lo configura tu desarrollador
+Lo que dice la fuente oficial:
+- En agosto de 2025, Anthropic actualizó sus términos para usuarios de Free, Pro y Max. Si permites que tus datos se usen para entrenar, **se conservan hasta 5 años**. Si no lo permites, se mantiene el periodo de 30 días.
+- Para sus productos comerciales (Claude for Work, que incluye Team y Enterprise, y la API), su centro de privacidad indica que **por defecto no usa tus entradas ni respuestas para entrenar modelos**.
+- Si das retroalimentación con el botón de pulgar arriba o abajo, esa conversación se guarda hasta 5 años, desvinculada de tu usuario.
+- Enterprise suma controles de retención de datos, registros de auditoría y una configuración lista para HIPAA con contrato especial, según su página oficial.
+!captura cap-que-es-claude-6.jpg|Artículo del centro de privacidad de Claude sobre cómo cambiar la opción de mejora del modelo
+Además de la configuración, pon reglas internas. En clínicas, quita nombres y datos clínicos cuando no hagan falta. En despachos, no subas expedientes completos si basta un fragmento. Nunca subas contraseñas ni datos bancarios. Y recuerda que la Ley Federal de Protección de Datos Personales en Posesión de los Particulares sigue aplicando a lo que hagas con los datos de tus clientes, con o sin IA.
+## Ejemplos de Claude por tipo de negocio
+Aquí es donde la IA deja de ser tema de conversación y se vuelve trabajo terminado. Los ejemplos son hipotéticos, con números para que veas el tamaño de la tarea.
+### Escuelas
+Imagina una escuela primaria en Celaya que recibe 40 solicitudes de información en temporada de inscripciones. La recepción responde lo mismo una y otra vez: costos, horarios, requisitos, uniformes.
+- **Qué le das a Claude:** el reglamento, la lista de costos y el calendario escolar en un Proyecto.
+- **Qué te devuelve:** 15 respuestas tipo para las preguntas más comunes, la circular de inicio de ciclo y un guion para la visita guiada.
+- **Quién revisa:** la directora, una vez. Después la recepción solo copia y ajusta.
+### Inmobiliarias
+Supongamos una inmobiliaria en Querétaro con 30 propiedades activas. Cada ficha le toma al asesor 25 minutos entre notas, medidas y redacción.
+- **Qué le das:** las notas del asesor, las medidas, la zona y tres fichas que se vendieron bien como ejemplo.
+- **Qué te devuelve:** la ficha con beneficio primero, datos después y un texto corto para portales.
+- **Regla:** Claude nunca promete plusvalía ni rendimientos. Va escrito en las instrucciones.
+Más casos del rubro en [IA para inmobiliarias](ia-para-inmobiliarias.html).
+### Despachos de abogados y contadores
+Un despacho contable en Irapuato recibe estados de cuenta, constancias y facturas de 60 clientes cada mes.
+- **Qué le das:** la lista de documentos que necesitas por tipo de cliente y lo que llegó de cada uno.
+- **Qué te devuelve:** la lista de faltantes por cliente y el correo de recordatorio, con el tono del despacho.
+- **Lo que no hace:** no firma ni decide criterios fiscales. Prepara; el contador decide.
+Para abogados, Claude lee un contrato de 30 páginas y te entrega en una lista qué obliga a pagar, cuándo, qué pasa si se cancela y qué cláusulas revisar. El abogado valida. Lo desarrollo en [IA para despachos de abogados y contadores](ia-para-despachos-de-abogados-y-contadores.html).
+### Clínicas y consultorios
+Una clínica dental necesita indicaciones antes y después de cada tratamiento, en lenguaje claro para el paciente.
+- **Qué le das:** las indicaciones técnicas que ya usa el doctor.
+- **Qué te devuelve:** versiones de una página, sin tecnicismos, para imprimir o enviar.
+- **Quién revisa:** el doctor, siempre. Claude no diagnostica ni sustituye el criterio médico.
+Te dejo más ideas en [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html).
+### Tiendas online y moda
+Una tienda de ropa en León sube 50 productos nuevos por temporada. Claude escribe la descripción de cada uno con un formato fijo: para quién es, materiales, tallas, cuidados. Si le pasas la hoja con los datos, te devuelve la tabla lista para importar a tu tienda. Más en [IA para tiendas online](ia-para-tiendas-online.html).
+### Restaurantes
+Un restaurante en San Miguel de Allende recibe turistas que preguntan en inglés. Claude traduce y adapta la carta, prepara respuestas para reservaciones de grupos y redacta la política de eventos privados. El gerente ajusta precios y fechas.
+### Hoteles y agencias de viajes
+Una agencia de viajes arma itinerarios día por día con los datos de cada proveedor. Le das fechas, hoteles, traslados y presupuesto, y Claude entrega el itinerario con horarios, lo que incluye y lo que no. La asesora confirma disponibilidad con el proveedor. Lo amplío en [IA para hoteles y agencias de viajes](ia-para-hoteles-y-agencias-de-viajes.html).
+### Bodas y eventos
+Un salón de eventos o un fotógrafo de bodas manda contratos, cotizaciones y listas de pendientes a cada pareja. Claude convierte las notas de la primera cita en una propuesta clara, con lo que incluye cada paquete, los pagos y las fechas límite.
+## ¿Cuánto tiempo le regresa Claude a tu equipo?
+Esta calculadora usa tus propias horas. Viene con un ejemplo cargado: 6 horas semanales en correos, 5 en cotizaciones, 4 en hojas de cálculo y 3 en textos, una hora de trabajo de 120 pesos y un 40% que la IA deja listo después de revisar. Con esos datos salen unas **31 horas al mes**, que valen cerca de **3,700 pesos al mes** y suman unos **46 días de trabajo al año**.
 !widget ahorro-ia
+!captura cap-que-es-claude-7.jpg|Calculadora de tiempo del sitio con el ejemplo cargado: 18 horas semanales y 40% listo para revisar
+Cambia el porcentaje si tu caso es distinto. En tareas muy repetidas puede ser más alto; en tareas que requieren mucho criterio, más bajo. Lo importante: ese tiempo no se ahorra, se mueve. La pregunta es a qué lo vas a dedicar. Mi respuesta casi siempre es la misma: a vender.
 !caso Caso práctico · Eventia|Control absoluto de un negocio de eventos
-David Roche Photography vivía en planillas sueltas: cobros en una, agenda en otra, gastos en la libreta. Con David armamos **Eventia**, un sistema en Google Sheets con Apps Script e inteligencia artificial.
-- **16 módulos y 5 sistemas integrados:** clientes, agenda, cobros, gastos, inventario y entregas en un solo lugar.
-- **Cero planillas sueltas:** cada dato se escribe una vez y alimenta todos los reportes.
-- **IA aplicada a la administración:** para escribir las fórmulas, revisar errores y explicar qué dicen los números.
-Hoy David abre una pantalla y sabe cuánto entró, cuánto debe y qué evento le deja más. Eso es control absoluto.
+David Roche Photography, fotografía de bodas y XV años en el Bajío, llevaba cobros, agenda y gastos en planillas sueltas. Con David armamos **Eventia**, un sistema de control total en Google Sheets con Apps Script e inteligencia artificial.
+- **16 módulos, 24 pestañas y 5 sistemas integrados:** dashboard, flujo de caja, calendario, registro de clientes, entregas e inventario en un solo archivo.
+- **Cuentas congeladas:** los anticipos quedan apartados hasta el día del evento, para no gastar dinero que todavía no es tuyo.
+- **Esquema de precios con margen** y gastos por evento: cada paquete muestra cuánto deja de verdad.
+- **Inversión en marketing por canal**, suscripciones y registro de trabajo, más avisos push para no olvidar entregas ni cobros.
+- **IA aplicada a la administración:** para escribir fórmulas, revisar errores y explicar en lenguaje claro qué dicen los números.
+**Cero planillas sueltas.** Cada dato se escribe una vez y alimenta todos los reportes. Puedes ver cómo funciona en [Eventia](eventia.html) y el trabajo completo en el [portafolio de David Roche Photography](portafolio-david-roche-photography.html).
 !fin
-## Lo que Claude no hace
+## Lo que Claude no hace (y conviene que sepas)
 - **No conoce tu negocio** hasta que le das tu información. Sin contexto, responde en genérico.
+- **Puede equivocarse.** Escribe con mucha seguridad incluso cuando un dato está mal. Por eso cada número y cada cita se revisan.
 - **No reemplaza el criterio** de un médico, un abogado o un contador. Prepara el borrador; la persona firma.
-- **No es una base de datos.** Tus números viven en tu sistema; Claude los lee y los explica.
-## Por dónde empezar esta semana
-1. Elige **una tarea repetida** que te quite más de 3 horas por semana.
-1. Escribe cómo se hace hoy, paso a paso.
-1. Pídele a Claude que la haga con un ejemplo real y **corrige lo que falle**.
-1. Guarda la instrucción que funcionó para que todo el equipo la use.
-Si quieres aprender a escribirle bien, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+- **No es tu base de datos.** Tus clientes viven en tu CRM y tus números en tu sistema. Claude los lee y los explica.
+- **No es tu estudio de fotografía.** Claude está pensado para texto, análisis, diagramas, tableros y diseños. Para fotos tipo sesión de producto, usa otras herramientas. Lo comparo en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).
+- **Tiene límites de uso.** Incluso en los planes pagados hay un tope cada cinco horas y otro semanal, según la ayuda oficial del plan Pro.
+## Errores comunes al empezar con Claude
+1. **Pagar licencias para todos el primer día.** A los tres meses la mitad no las abre.
+1. **Pedir cosas genéricas.** "Hazme un post" da un post genérico. "Escribe un post de 80 palabras para papás de una primaria en Celaya sobre el inicio de inscripciones" da algo que se publica.
+1. **No guardar lo que funcionó.** Si una instrucción salió bien, guárdala en un Proyecto para que todo el equipo la use.
+1. **Subir datos sensibles sin reglas.** Antes de empezar, decide qué sí y qué no se sube.
+1. **Creer que la IA vende sola.** La IA prepara el trabajo. Las ventas siguen saliendo de un proceso, un seguimiento y una persona que cierra.
+1. **No medir.** Si no sabes cuántas horas te tomaba una tarea antes, no vas a saber si mejoró.
+## Por dónde empezar: plan de 30 días
+1. **Semana 1:** elige una tarea repetida que le quite a alguien más de 3 horas por semana. Mide cuánto tarda hoy.
+1. **Semana 1:** abre una cuenta gratis y prueba esa tarea con un ejemplo real, sin datos sensibles.
+1. **Semana 2:** escribe cómo se hace la tarea paso a paso y crea un Proyecto con esas instrucciones y tus archivos base.
+1. **Semana 2:** si la usas a diario y llegas al límite, contrata un plan Pro para esa persona.
+1. **Semana 3:** corrige la instrucción cada vez que la respuesta falle. Corrige la instrucción, no solo el texto.
+1. **Semana 4:** mide otra vez cuánto tarda la tarea. Si bajó, suma una segunda tarea o una segunda persona.
+!lista Tu checklist para arrancar con Claude|Elegí **una tarea** repetida para medir;Medí cuántas horas toma hoy;Revisé la configuración de **Privacidad** de mi cuenta;Definí qué información **no se sube**;Creé un **Proyecto** con instrucciones y archivos base;Guardé la instrucción que funcionó;Puse fecha para medir el resultado a los 30 días
+!prompts Tres primeras instrucciones para probar hoy|Responder preguntas frecuentes::Soy [puesto] de [tipo de negocio] en [ciudad]. Te paso las 10 preguntas que más nos hacen y nuestra información oficial [pega]. Escribe una respuesta para cada una, de máximo 4 líneas, cálida y clara. Si la respuesta no está en la información que te di, escribe "confirmar con el equipo".;;Resumir un documento::Lee este documento [sube el archivo]. Dame en una lista: de qué trata, qué me obliga a hacer, fechas importantes, montos y tres puntos que debería revisar con un especialista. Cita la página de cada dato.;;Ordenar un reporte::Te paso las ventas de los últimos 3 meses [sube el archivo]. Dime qué producto o servicio vendió más, cuál bajó, qué mes fue el más flojo y tres preguntas que debería hacerme como dueño. No inventes datos que no estén en el archivo.
+Si quieres aprender a escribirle bien desde el primer día, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html). Y si prefieres que alguien lo implemente contigo, en [consultoría de IA para empresas](consultora-ia-empresas.html) te cuento cómo trabajo.
 > La IA no vende por ti. **Te devuelve horas para vender.**
 ## Preguntas frecuentes
 ### ¿Claude es gratis?
-Tiene un plan gratis con límites de uso y planes pagados para personas y equipos. Revisa los precios actuales en la página oficial de Anthropic.
-### ¿Necesito saber programar?
-No. Le escribes en español, como a una persona. Programar solo hace falta para conectarlo con otros sistemas.
+Sí, tiene un plan Free de 0 dólares con límites de uso, que incluye Proyectos (hasta cinco), Artifacts, conectores, búsqueda web y memoria. Los planes pagados empiezan en Pro, de 20 dólares al mes más impuestos, según la página oficial de precios.
+### ¿Claude habla español?
+Sí. Le escribes en español y responde en español. Escribe bien en español de México si se lo pides y le das ejemplos de cómo habla tu negocio.
+### ¿Necesito saber programar para usar Claude?
+No. Le escribes como a una persona. Programar solo hace falta si quieres conectarlo con tus propios sistemas por medio de la API o usar Claude Code.
 ### ¿Es seguro subir información de mi empresa?
-Usa un plan de empresa y revisa la configuración de privacidad. Nunca subas contraseñas ni datos que la ley te pide proteger sin autorización.
+En los planes Team y Enterprise, Anthropic indica que por defecto no entrena con tus datos. En los planes personales, revisa en Configuración, Privacidad, si permites que tus chats se usen para mejorar los modelos. En cualquier plan, define reglas internas y no subas contraseñas ni datos bancarios.
+### ¿Claude se conecta con Google Drive o Gmail?
+Sí, por medio de conectores. Claude usa los mismos permisos que tu cuenta, así que solo ve lo que tú puedes ver. En planes de equipo, el administrador debe habilitar cada conector primero.
+### ¿Claude puede buscar en internet?
+Sí. La búsqueda web está disponible incluso en el plan gratis, con límites, y cada respuesta incluye citas para que verifiques la fuente.
+### ¿Claude puede equivocarse?
+Sí. Puede escribir un dato equivocado con mucha seguridad. Pídele que cite el documento de donde saca cada dato, que diga "no lo sé" cuando no tenga la información, y revisa siempre antes de enviar a un cliente.
 ### ¿En qué se diferencia de ChatGPT?
-Los dos son buenos. Te lo explico en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).
+Los dos son buenos y cuestan parecido en sus planes de entrada. Claude destaca en textos largos, documentos y trabajo con el conocimiento de tu empresa; ChatGPT destaca en imágenes y voz. Te lo explico completo en [Claude o ChatGPT para negocios](claude-o-chatgpt-para-negocios.html).

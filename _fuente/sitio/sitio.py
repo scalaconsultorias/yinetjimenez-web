@@ -55,6 +55,13 @@ def md(body):
         elif l.startswith('!herramienta '):
             x = l[13:].split('|')
             out.append(iframe(x[0], int(x[1]) if len(x) > 1 else 900))
+        elif l.startswith('!captura '):
+            x = l[9:].split('|', 1)
+            fn = x[0].strip(); pie = x[1].strip() if len(x) > 1 else ''
+            if os.path.exists(B + '../img/' + fn):
+                from PIL import Image as _I
+                _w, _h = _I.open(B + '../img/' + fn).size
+                out.append(f'<figure class="cap"><a href="img/{fn}" target="_blank" rel="noopener"><img src="img/{fn}" alt="{H.escape(pie, quote=True)}" width="{_w}" height="{_h}" loading="lazy" decoding="async"></a><figcaption>{inl(pie)}</figcaption></figure>')
         elif l.startswith('!widget '): out.append(widget(l[8:].strip()))
         elif l.startswith('!lista '): out.append(lista(l[7:]))
         elif l.startswith('!prompts '): out.append(prompts(l[9:]))

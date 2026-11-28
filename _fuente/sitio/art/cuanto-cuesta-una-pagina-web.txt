@@ -1,39 +1,159 @@
-TITULO: Cuánto cuesta una página web y qué debe tener
+TITULO: Cuánto cuesta una página web en México y qué debe tener
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Cuánto cuesta una página web para tu negocio, qué gastos fijos tiene y la lista de lo que debe tener para traer clientes.
-RESP: Una página web cuesta una vez su diseño, textos y fotos, y cada año su dominio (10 a 30 dólares) y su hosting (3 a 20 dólares al mes). El precio cambia según cuántas páginas tiene, si vende en línea y si es a medida. Lo que importa es que traiga clientes.
+DESC: Cuánto cuesta una página web en México en 2026: dominio, hosting, correo y diseño con precios reales, costo del primer año y qué debe tener para vender.
+RESP: Una página web en México cuesta una vez su diseño (de 3 000 a más de 10 000 pesos una landing, según GoDaddy) y cada año dominio (desde 135 pesos un .com el primer año), hosting (desde 33 pesos al mes en promoción, que renueva más caro) y correo (desde 126 pesos por usuario). Lo que la hace rentable es que traiga clientes.
 ALT: Laptop con código de una página web sobre un escritorio blanco
 ---
 Una página web bonita que no trae clientes es **el gasto más caro de tu negocio**, porque lo pagas y además te hace creer que ya tienes presencia.
-El precio de una web va desde casi cero hasta mucho dinero. Lo que importa no es cuánto cuesta, sino si te trae clientes. Aquí te explico qué pagas y qué tiene que tener.
-## Lo que pagas por una página web
-### Una vez
-- **El diseño y la construcción.** Depende de cuántas páginas, si vende en línea y si se hace a medida o con plantilla.
-- **Los textos y las fotos.** Casi nadie lo presupuesta y es lo que más vende.
-### Cada año o cada mes
-!tabla Gasto|Rango aproximado||Dominio (.com o .com.mx)|de 10 a 30 dólares al año||Hosting|de 3 a 20 dólares al mes||Correo con tu dominio|de 6 a 12 dólares por usuario al mes||Mantenimiento y cambios|según quién lo haga
-Revisa los precios vigentes de cada proveedor: cambian seguido.
-## De qué depende el precio
-- **Cuántas páginas**: una sola página de aterrizaje cuesta menos que un sitio con servicios, blog y portafolio.
-- **Si vende en línea**: una tienda lleva pagos, envíos e inventario. Lo explico en [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
-- **Si es a medida o con plantilla**.
-- **Si incluye textos, fotos y posicionamiento en Google**.
-## Un ejemplo práctico
-Piensa en una inmobiliaria de Querétaro con una web bonita de una sola página y un número de teléfono. La gente entra desde los anuncios y se va. Lo que necesita es **una página por desarrollo**, con fotos reales, mapa, precio desde, un formulario de tres campos y un botón para agendar recorrido en cada pantalla. No hace falta otro color: hace falta que la web trabaje.
+Me lo preguntan todo el tiempo: “¿cuánto cuesta una página web?”. La respuesta honesta es que va desde casi nada hasta mucho dinero. Pero esa respuesta no te sirve para decidir. Lo que sí te sirve es saber **qué pagas, cuánto cuesta cada pieza hoy, cuánto vas a gastar en el primer año y en los siguientes, y qué tiene que tener para que se pague sola.**
+Para esta guía revisé las páginas oficiales de precios de hosting, dominios y correo en México, y las guías de Google sobre velocidad. Todo con fecha y fuente.
+## ¿Cuánto cuesta una página web en México?
+Una página web tiene **dos tipos de costo**: lo que pagas una vez para construirla y lo que pagas cada mes o cada año para que siga en línea.
+!tabla Concepto|Tipo de pago|Precio de referencia 2026|Fuente||Dominio .com|Anual|Desde 134.82 MXN el primer año|GoDaddy||Dominio .mx|Anual|Desde 349.99 MXN el primer año|GoDaddy||Hosting compartido|Mensual, se paga por adelantado|Desde 32.99 MXN al mes en promoción a 48 meses; renueva a 149.99|Hostinger México||Correo con tu dominio|Por usuario al mes|Google Workspace Business Starter: 126 MXN con compromiso anual o 151.20 flexible|Google||Diseño de una landing con freelance|Una vez|De 3 000 a 10 000 MXN|GoDaddy||Diseño con agencia|Una vez|Más de 10 000 MXN una landing; un e-commerce a medida puede pasar de 100 000|GoDaddy||Textos y fotos|Una vez y al actualizar|Depende de quién los haga|—||Mantenimiento|Mensual o por evento|Depende del alcance|—
+Precios consultados el 28 de noviembre de 2026, antes de impuestos cuando así lo indica cada proveedor. Las promociones cambian casi cada semana: revisa el precio del día y, sobre todo, **el precio de renovación**.
+!captura cap-web-1.jpg|La página oficial de precios de Hostinger México: el plan Premium a 32.99 pesos al mes con contrato de 48 meses y su precio de renovación de 149.99.
+## Lo que pagas una vez
+### El diseño y la construcción
+Es lo que más varía. Depende de cuántas páginas tiene, si usas plantilla o se hace a medida, si incluye formularios, reservas, pagos o integraciones.
+- **Hazlo tú con un constructor** (Wix, Hostinger, Tiendanube, GoDaddy) o con WordPress y una plantilla: pagas poco dinero y mucho tiempo.
+- **Freelance:** según GoDaddy, una landing o página informativa va de **3 000 a 10 000 pesos** en México.
+- **Agencia:** según la misma fuente, una landing parte de **más de 10 000 pesos**, y un sitio de tienda a medida puede superar **100 000**.
+### Los textos y las fotos
+Casi nadie los presupuesta y son lo que más vende. Una web con plantilla de primera y textos de relleno no convierte. Una web sencilla con textos claros y fotos reales de tu trabajo, sí.
+Si los haces tú, apártales tiempo. Es lo que más retrasa cualquier proyecto web.
+### La configuración que nadie ve
+- **Medición:** Google Analytics, Google Search Console y, si te anuncias, los píxeles de Meta y la etiqueta de Google Ads.
+- **Aviso de privacidad:** si tu web tiene un formulario, recabas datos personales. La nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial el 20 de marzo de 2025, pide que el aviso esté disponible **desde el momento en que recabas los datos**. Revísalo con quien te asesore en lo legal.
+- **Perfil de Empresa en Google** conectado con tu web. Te explico cómo en [cómo publicar mi negocio en Google](como-publicar-mi-negocio-en-google.html).
+## Lo que pagas cada mes o cada año
+### Dominio
+Es tu dirección: tunegocio.com o tunegocio.com.mx. Se paga cada año. GoDaddy publica un .com **desde 134.82 pesos el primer año** y un .mx **desde 349.99**, y en su propia guía da rangos anuales de 185 a 445 pesos para .com y .mx. Ojo: el primer año casi siempre es promoción.
+**Regla que no se negocia:** el dominio debe estar **a tu nombre y en tu cuenta**, no en la de quien te hizo la web. Si mañana te cambias de proveedor, el dominio es lo único que no puedes perder.
+!captura cap-web-2.jpg|La guía de GoDaddy con los precios de dominio en México: .com desde 134.82 pesos y .mx desde 349.99 pesos el primer año.
+### Hosting
+Es el espacio donde vive tu web. En Hostinger México, por ejemplo, el plan Premium cuesta **32.99 pesos al mes con contrato de 48 meses**, que se paga por adelantado, e incluye dominio gratis el primer año. Al renovar, el mismo plan pasa a **149.99 pesos al mes**. El plan Single va de 24.99 a 89.99 al renovar.
+Si usas un constructor como Wix, el hosting viene incluido en el plan premium. Wix aclara en su centro de ayuda que sus precios **varían según el país**, que necesitas un plan premium para conectar tu dominio y quitar sus anuncios, y que ofrece garantía de devolución de 14 días.
+### Correo con tu dominio
+contacto@tunegocio.com da más confianza que tunegocio2019@gmail.com. Google Workspace Business Starter cuesta en México **126 pesos por usuario al mes con compromiso anual** o **151.20 con plan flexible**. Business Standard, 280 o 336.
+!captura cap-web-3.jpg|Los planes de Google Workspace para empresas en México con su precio por usuario al mes en pesos.
+### Mantenimiento
+Actualizaciones, copias de seguridad, cambios de textos, nuevas fotos, revisar que los formularios sigan llegando. Puedes hacerlo tú, pagar por evento o contratar una iguala mensual. Lo importante es que **alguien sea responsable**. Una web que nadie revisa se rompe en silencio.
+## Cuánto vas a gastar el primer año: tres escenarios
+Hagamos la cuenta con los precios de arriba. Son escenarios **hipotéticos**, sin impuestos, para que veas el orden de magnitud.
+### Escenario 1: lo haces tú
+Una nutrióloga en Irapuato que arma su web en un constructor o en WordPress.
+- Hosting Premium de Hostinger: 32.99 × 48 = **1 583.52 pesos** por adelantado, que cubren cuatro años. Equivale a unos **396 pesos al año**.
+- Dominio: gratis el primer año con ese plan; después, lo que cobre el registrador cada año.
+- Correo: 1 usuario × 126 × 12 = **1 512 pesos al año**.
+- Diseño: tu tiempo.
+- **Primer año: alrededor de 3 100 pesos** si pagas el hosting completo por adelantado, o unos 1 900 pesos si lo prorrateas.
+### Escenario 2: landing con freelance
+Una inmobiliaria pequeña que necesita una página por desarrollo para sus anuncios.
+- Diseño: entre **3 000 y 10 000 pesos**, según GoDaddy.
+- Hosting, dominio y correo para 2 personas: unos 400 + 300 + 3 024 = **alrededor de 3 700 pesos al año**.
+- **Primer año: entre 6 700 y 13 700 pesos**, más textos y fotos.
+### Escenario 3: sitio de servicios con agencia
+Una clínica con página por cada tratamiento, blog, formulario de cita y medición completa.
+- Diseño: **más de 10 000 pesos**, según el alcance.
+- Hosting de mejor nivel, dominio y correo para 4 personas: el correo solo serían 4 × 126 × 12 = **6 048 pesos al año**.
+- Mantenimiento mensual, si lo contratas.
+- **Primer año: de varias decenas de miles de pesos en adelante**, según cuántas páginas y qué integra.
+### Y el segundo año
+Aquí es donde muchos se llevan la sorpresa. El hosting que costaba 32.99 al mes **renueva a 149.99**: 1 799.88 pesos al año. El dominio deja de ser gratis. Por eso, antes de contratar, pregunta siempre: **“¿cuánto me va a costar el segundo año?”**.
+## ¿De qué depende el precio?
+- **Cuántas páginas.** Una landing cuesta menos que un sitio con servicios, blog y portafolio.
+- **Si vende en línea.** Una tienda lleva pagos, envíos, inventario y comisiones. Lo explico en [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+- **Plantilla o a medida.** Una plantilla adaptada es suficiente para la mayoría de los negocios de servicios.
+- **Si incluye textos, fotos y posicionamiento.** Una web sin [SEO](posicionamiento-seo.html) depende al 100 % de que le mandes tráfico.
+- **Integraciones.** Reservas, pagos, CRM, chat, portales.
+- **Idiomas.** Un sitio bilingüe para turismo en San Miguel de Allende cuesta más que uno en un solo idioma.
+- **Quién lo hace.** Tú, freelance o agencia. Cambia el precio y cambia el respaldo.
+## ¿Qué tipo de página web necesitas?
+!tabla Tipo|Para quién|Qué incluye|Cuándo te conviene||Landing page|Negocios que se anuncian con una oferta clara|Una página con un objetivo: agendar, cotizar o comprar|Cuando inviertes en Meta o Google Ads||Sitio de servicios|Clínicas, despachos, escuelas, inmobiliarias|Inicio, una página por servicio, nosotros, contacto, blog|Cuando quieres aparecer en Google y anunciarte||Portafolio|Fotógrafos, bodas y eventos, arquitectura de interiores|Galerías, paquetes, testimonios, formulario de fecha|Cuando el trabajo se vende por cómo se ve||Sitio con reservas|Restaurantes, hoteles, consultorios|Calendario, confirmación, recordatorios|Cuando el siguiente paso es apartar un lugar||Tienda online|Comercio, moda, regalos|Catálogo, carrito, pagos, envíos|Cuando el cliente compra sin hablar contigo
+Un ejemplo de portafolio para bodas y XV años es el de [David Roche Photography](portafolio-david-roche-photography.html): galerías por tipo de evento y un camino claro para pedir fecha.
+## Qué debe tener tu página web para traer clientes
+Aquí está la diferencia entre una web que cuesta y una que se paga sola.
+### Que se entienda en 5 segundos
+Arriba de todo: qué haces, para quién y dónde, y un botón con el siguiente paso. “Ortodoncia en Celaya. Agenda tu valoración.” No “Bienvenidos a nuestro sitio”.
+### Que cargue rápido en el celular
+Según la ENDUTIH 2024 del INEGI, el **97.2 % de los usuarios de internet en México se conecta con un smartphone**. Tu web se va a ver primero en un teléfono, muchas veces con datos móviles.
+Google publica umbrales concretos de experiencia en su documentación de Core Web Vitals: que el elemento principal cargue en **menos de 2.5 segundos** (LCP), que la página responda a un toque en **menos de 200 milisegundos** (INP) y que no se mueva mientras carga, con un **CLS menor a 0.1**. Puedes medir tu web gratis en PageSpeed Insights.
+!captura cap-web-4.jpg|La documentación de Google Search Central sobre Core Web Vitals con los umbrales recomendados: LCP menor a 2.5 s, INP menor a 200 ms y CLS menor a 0.1.
+!captura cap-web-5.jpg|Un resultado de PageSpeed Insights en versión móvil, donde se ven las métricas de Core Web Vitals de una página.
+### Que tenga un siguiente paso en cada pantalla
+Botón de cotizar, agendar o escribir, visible sin buscarlo. Formulario corto: nombre, contacto y qué necesita. Cada campo extra es gente que se va.
+### Que muestre pruebas reales
+Fotos de tu trabajo, no de banco de imágenes. Reseñas reales. Casos con permiso del cliente. En salud, cuida lo que prometes: lo explico en [marketing médico](marketing-medico.html).
+### Que tenga una página por servicio
+Si ofreces cinco servicios, necesitas cinco páginas. Así Google entiende qué haces y tus anuncios llevan a la persona justo a lo que buscó.
+### Que diga dónde estás
+Ciudad, zona, dirección si atiendes en persona, y mapa. “Despacho contable en León” se encuentra; “soluciones integrales” no.
+### Que esté medida y conectada
+Search Console para saber cómo te encuentra Google. Analytics para saber qué hacen las visitas. Y que cada formulario llegue a un lugar donde alguien lo atienda el mismo día.
 ## Revisa tu web hoy
 Marca lo que ya tiene tu página. Lo que falte es por donde se te van los clientes.
 !lista Lo que debe tener tu página web|Se entiende qué haces **en los primeros 5 segundos**.;Carga en menos de 3 segundos en el celular.;Se ve bien en el celular, que es donde te buscan.;Tiene un botón claro para pedir cotización o cita en cada pantalla.;El formulario es corto: nombre, contacto y qué necesita.;Muestra pruebas reales: casos, reseñas, fotos de tu trabajo.;Tiene una página por cada servicio importante.;Dice en qué ciudad o zona trabajas.;Tiene aviso de privacidad.;Está conectada a Google Search Console y a tu medición.;Cada formulario te llega al correo y lo contestas el mismo día.;La actualizas al menos una vez al mes.
+!captura cap-web-6.jpg|La lista interactiva de este artículo para revisar tu página web, con los puntos que ya cumple marcados como ejemplo.
+## Ejemplos por rubro
+### Inmobiliaria en Querétaro
+Piensa en una inmobiliaria con una web bonita de una sola página y un número de teléfono. La gente entra desde los anuncios y se va. Lo que necesita es **una página por desarrollo**, con fotos reales, mapa, precio desde, un formulario de tres campos y un botón para agendar recorrido en cada pantalla. No hace falta otro color: hace falta que la web trabaje.
+### Clínica o consultorio
+Una página por tratamiento, con qué es, para quién, cuánto dura, preguntas frecuentes y un botón de valoración. Fotos del consultorio y del equipo. Aviso de privacidad visible, porque vas a recibir datos de salud.
+### Restaurante en San Miguel de Allende
+Menú legible en celular (no un PDF de 8 MB), horario, ubicación, reservas y, si recibe turistas, versión en inglés. La web y el Perfil de Empresa en Google tienen que decir lo mismo.
+### Despacho de abogados o contadores
+Una página por área de práctica, quién atiende, cómo es la primera consulta y un formulario que pregunte lo mínimo para calificar. Nada de “somos líderes”: casos tipo, explicados en lenguaje simple.
+### Escuela
+Oferta por nivel, costos o rango de colegiaturas, calendario de admisiones, recorrido virtual y un botón grande para agendar visita. En temporada de inscripciones, la web tiene que estar lista antes que los anuncios.
+!caso Caso práctico · Kommo|Del formulario de la web directo al embudo
+Un problema que veo seguido: la web sí recibe formularios, pero llegan a un correo que nadie revisa a tiempo. Para los negocios de servicios que acompaño con Kommo lo resolvemos conectando los formularios de la web al CRM:
+- Cada formulario que se llena **crea un contacto nuevo en el embudo**, en la etapa “contacto nuevo”, con lo que la persona escribió.
+- El contacto entra con una **etiqueta de origen “web”** y, si viene de un anuncio, con el nombre de la campaña.
+- Se asigna a alguien del equipo y se crea la tarea de responder, igual que si hubiera escrito por WhatsApp.
+- En el reporte del lunes se ve cuántos contactos trajo la web y cuántos llegaron a cita, junto a los demás canales.
+La web deja de ser un buzón aparte. Se vuelve un canal más del embudo, medido como los otros.
+!fin
 ## Lo que no debe tener
 - Música o videos que arrancan solos.
 - Textos de relleno como “somos líderes en el mercado”.
 - Diez opciones en el menú.
 - Un solo número de teléfono como única forma de contacto.
+- Imágenes enormes sin comprimir que la hacen lenta.
+- Ventanas emergentes que tapan todo en el celular.
+- Formularios de diez campos.
+## Qué pedir en una cotización de página web
+Antes de contratar a alguien, pide esto **por escrito**:
+!lista Tu cotización de página web debe decir…|Cuántas páginas incluye y cuáles.;Si incluye textos, fotos o solo el diseño.;Quién registra el dominio y a nombre de quién queda.;Cuánto cuesta el hosting el primer año y cuánto al renovar.;Si incluye correo con tu dominio y cuántas cuentas.;Si la web queda en una plataforma que puedes administrar tú.;Si incluye medición: Analytics, Search Console y píxeles.;Si incluye aviso de privacidad o quién lo redacta.;Cuántas rondas de cambios incluye.;Tiempo de entrega por etapas.;Qué mantenimiento incluye y cuánto cuesta después.;Quién es dueño del diseño y del contenido al terminar.
+## ¿Me sirve una página gratis?
+Para empezar, sí. Un constructor gratis o tu Perfil de Empresa en Google te dan presencia sin gastar. Pero tiene límites:
+- No usas tu propio dominio, o aparece la marca del constructor.
+- Tienes menos control sobre velocidad y medición.
+- Si vas a invertir en anuncios, cada visita que se pierde por una web lenta o confusa la pagas igual.
+La regla que uso: **si ya pagas publicidad, ya justificaste pagar una web que convierta.** Para saber cuánto necesitas vender para que tus anuncios sean rentables, usa la guía de [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## ¿Cuánto tarda en estar lista?
+- **Landing page:** días, si los textos y las fotos están listos.
+- **Sitio de servicios:** unas semanas.
+- **Tienda online:** depende del catálogo y las integraciones.
+Lo que más tarda casi nunca es el diseño. Son los textos, las fotos y las decisiones. Llega con eso resuelto y el proyecto va el doble de rápido.
+Si quieres que tu web esté pensada para vender desde el primer día, en [páginas web](paginas-web.html) te explico cómo lo trabajo.
 > **Sin ventas no hay negocio.** Tu web es un vendedor: tiene que trabajar todos los días.
 ## Preguntas frecuentes
+### ¿Cuánto cuesta una página web en México en 2026?
+Hacerla tú cuesta unos 1 900 pesos el primer año entre hosting prorrateado y un correo, o unos 3 100 si pagas los 48 meses de hosting por adelantado. Una landing con freelance va de 3 000 a 10 000 pesos de diseño, y con agencia parte de más de 10 000, según GoDaddy. A eso súmale dominio, hosting y correo cada año.
+### ¿Cuánto cuesta mantener una página web al año?
+Dominio (unos cientos de pesos), hosting (desde 396 pesos al año en promoción de Hostinger, 1 800 al renovar el plan Premium), correo (1 512 pesos por usuario en Google Workspace Starter anual) y el mantenimiento que contrates.
+### ¿Cuánto cuesta un dominio .mx?
+GoDaddy lo publica desde 349.99 pesos el primer año. Un .com, desde 134.82. Revisa siempre el precio de renovación.
 ### ¿Me sirve una página gratis?
 Para empezar, sí. Pero si vas a invertir en anuncios, necesitas una página rápida, con tu dominio y que puedas medir.
+### ¿Wix o WordPress?
+Wix es más fácil y trae hosting incluido; sus precios cambian por país. WordPress es gratis como software, pero pagas hosting y mantenimiento, y te da más control. Para la mayoría de los negocios de servicios, cualquiera funciona si está bien hecha.
 ### ¿Cuánto tarda en estar lista?
-Una página de aterrizaje, días. Un sitio completo, unas semanas. Lo que más tarda casi siempre son los textos y las fotos.
+Una landing, días. Un sitio completo, unas semanas. Lo que más tarda son los textos y las fotos.
 ### ¿Necesito web si ya tengo Instagram?
 Sí. Instagram es prestado; tu web es tuya. Y Google te encuentra por tu web y por tu [Perfil de Empresa](como-publicar-mi-negocio-en-google.html).
+### ¿Necesito aviso de privacidad en mi web?
+Si tienes formularios o recabas datos de contacto, sí. La ley de datos personales vigente desde marzo de 2025 pide que esté disponible desde que recabas los datos.
+### ¿A nombre de quién debe estar el dominio?
+Siempre a tu nombre y en una cuenta que controles. Es el activo que no puedes perder si cambias de proveedor.

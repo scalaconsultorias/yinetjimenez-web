@@ -1,41 +1,207 @@
-TITULO: Cómo analizar tus ventas con IA sin ser experto en datos
+TITULO: Analizar ventas con IA: guía paso a paso sin ser experto
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Guía práctica para analizar tus ventas con Claude: qué datos exportar, qué preguntas hacerle y cómo convertir la respuesta en decisiones para tu negocio.
-RESP: Exporta tus ventas a una hoja con fecha, cliente, producto, monto y origen. Súbela a Claude y hazle preguntas concretas: qué creció, qué cayó, qué canal trae los mejores clientes y en qué mes se vende menos. La IA te da hipótesis; tú decides qué probar.
+DESC: Aprende a analizar tus ventas con IA: qué datos exportar, cómo limpiarlos, qué métricas calcular y qué preguntarle a Claude para decidir con números propios.
+RESP: Exporta tus ventas a una tabla con fecha, cliente, producto, monto y origen; una fila por venta. Súbela a Claude (archivos de hasta 30 MB, desde el plan gratuito) y pregunta por ticket promedio, recompra, canal, temporada y margen. Pide que muestre cada cálculo, verifica dos cifras contra tu archivo y prueba una decisión al mes.
 ALT: Computadora portátil con un tablero de ventas y gráficas en pantalla
 ---
-Tienes los datos. Están en tu sistema, en tu banco y en tu CRM. Lo que falta es **tiempo para mirarlos**. Ahí la IA hace su mejor trabajo.
-## Paso 1: exporta una tabla limpia
-Necesitas, como mínimo, estas columnas:
-!tabla Columna|Ejemplo||Fecha|14/10/2026||Cliente o número|C-0231||Producto o servicio|Limpieza dental||Monto|$850||Origen|Google, Instagram, recomendación||Vendedor|Ana
-Una fila por venta. Sin celdas combinadas ni totales en medio. **Si el origen no está, ese es tu primer problema**, y vale más resolverlo que cualquier análisis.
-## Paso 2: hazle las preguntas correctas
-!prompts Preguntas que convierten datos en decisiones|Lo que crece y lo que cae::Te paso mis ventas de los últimos 12 meses [sube el archivo]. Dime qué producto creció más, cuál cayó, y compara este trimestre contra el mismo del año pasado. Usa una tabla.;;El mejor canal::Con la columna de origen, dime qué canal trae más ventas, cuál trae el ticket promedio más alto y cuál trae clientes que vuelven a comprar.;;Los meses flojos::Dime en qué meses vendo menos y qué productos se mantienen en esos meses. Sugiere tres acciones para esos meses, sin bajar precios.;;Clientes dormidos::Haz una lista de clientes que compraron dos o más veces y no han vuelto en 6 meses. Ordénalos por lo que gastaron.
-## Paso 3: de la respuesta a la acción
-Claude te va a dar hallazgos. Tú eliges **uno** y lo pruebas un mes. Ejemplo con una **tienda online de ropa**:
-- **Hallazgo:** las clientas que llegan por Instagram compran menos la primera vez, pero vuelven más.
+Tienes los datos. Están en tu sistema de punto de venta, en el banco, en tu CRM y en un Excel que alguien actualiza cuando se acuerda. Lo que falta es **tiempo para mirarlos y saber qué preguntarles**.
+Ahí la IA hace su mejor trabajo. No porque sepa más de tu negocio que tú, sino porque en minutos hace las sumas, los cruces y las gráficas que a mano te tomarían una tarde entera.
+En esta guía te enseño a analizar tus ventas con IA de principio a fin: qué columnas necesitas, cómo limpiar el archivo, qué métricas calcular, las instrucciones exactas para Claude, cómo comprobar que no se equivocó, ejemplos completos por tipo de negocio y una rutina de una hora al mes.
+No necesitas saber estadística. Necesitas una tabla limpia y buenas preguntas.
+## ¿Qué significa analizar ventas con IA?
+Analizar ventas es **convertir una lista de operaciones en decisiones**: qué vender más, a quién, por qué canal, en qué temporada y a qué precio.
+La IA hace tres cosas en ese proceso:
+- **Calcula:** totales, promedios, porcentajes y comparaciones entre periodos.
+- **Encuentra patrones:** qué producto crece, qué clientes dejaron de comprar, qué mes siempre baja.
+- **Explica:** te dice en palabras simples qué ve y te propone hipótesis.
+Lo que no hace es decidir. **Los datos te dicen dónde mirar. La decisión sigue siendo tuya.**
+### ¿Qué herramientas de IA sirven para esto?
+Claude, el asistente de Anthropic, analiza archivos CSV y Excel escribiendo código de Python por detrás, y entrega tablas, gráficas en imagen y archivos de Excel nuevos. Según su centro de ayuda, la función está en todos los planes, incluido el gratuito, con un límite de **30 MB por archivo**. Se activa en Configuración, Capacidades, “Ejecución de código y creación de archivos”.
+!captura cap-ventas-ia-1.jpg|Centro de ayuda de Anthropic: Claude procesa archivos CSV y TSV, escribe Python para el análisis y genera gráficas
+Además, si tu información vive en una hoja de cálculo, hay dos opciones dentro de la misma hoja:
+- **Claude para Excel:** complemento para los planes Pro, Max, Team y Enterprise. Responde preguntas sobre el libro abierto con citas a la celda, arma tablas dinámicas y aplica formato condicional.
+- **Claude en Google Sheets:** barra lateral en beta desde octubre de 2026 para planes de pago. Escribe fórmulas, crea tablas dinámicas y gráficas nativas de Sheets.
+!captura cap-ventas-ia-6.jpg|Ayuda de Claude en Google Docs, Sheets y Slides: cómo instalar la barra lateral y límites de la beta
+Y si vendes por WhatsApp o Instagram con Kommo, su **modo Analista** permite preguntar en lenguaje natural sobre los datos del CRM. Según la ayuda de Kommo, requiere el plan Pro y permisos de administrador, y consume créditos de IA.
+## Paso 1: arma la tabla de ventas correcta
+Todo el análisis depende de esto. **Una fila por venta, una columna por dato.** Sin celdas combinadas, sin totales a la mitad, sin colores que signifiquen algo.
+### Columnas mínimas
+!tabla Columna|Ejemplo|Para qué sirve||Fecha|14/10/2026|tendencias, temporadas, día de la semana||Cliente o número|C-0231|recompra y clientes dormidos||Producto o servicio|Limpieza dental|qué se vende y qué no||Cantidad|1|unidades por venta||Monto cobrado|$850|ingresos y ticket promedio||Origen|Google, Instagram, recomendación|qué canal trae ventas||Vendedor o sucursal|Ana / Juriquilla|desempeño por persona o lugar
+### Columnas que hacen el análisis mucho mejor
+- **Costo directo** de cada venta: material, insumo, comisión. Sin esto no sabes qué te deja ganancia, solo qué te deja ingreso.
+- **Forma de pago:** efectivo, tarjeta, transferencia, meses sin intereses. Cambia lo que te queda.
+- **Estatus:** pagada, devuelta, cancelada. Para no contar como venta lo que regresó.
+- **Primera compra o recompra.** Si tu sistema no lo marca, Claude lo calcula con el número de cliente.
+### Si el origen no está, ese es tu primer problema
+En la mayoría de los negocios que acompaño, la columna que falta es el origen. Sin ella no puedes saber si la publicidad funciona. **Vale más arreglar eso que cualquier análisis.** Empieza hoy: una pregunta en el primer contacto (“¿cómo nos conociste?”) o etiquetas automáticas en tu CRM según el anuncio de donde llegó la persona.
+## Paso 2: limpia el archivo antes de analizar
+Los datos sucios dan conclusiones falsas con mucha seguridad. Antes de cualquier pregunta, pídele a Claude una revisión de calidad.
+- **Fechas mezcladas:** “14/10/2026”, “oct-14” y “14 de octubre” en la misma columna.
+- **Nombres duplicados:** “Instagram”, “IG” e “instagram ” con espacio al final cuentan como tres canales.
+- **Montos como texto:** “$850.00” con signo no se suma.
+- **Devoluciones** mezcladas con ventas.
+- **Filas de prueba** o ventas internas.
+!prompts Revisión de calidad antes de analizar|Diagnóstico del archivo::Te paso mi archivo de ventas [sube el archivo]. Antes de analizar nada, revisa la calidad: fechas en distintos formatos, montos guardados como texto, nombres de canal o producto escritos de varias formas, filas vacías, duplicados y devoluciones. Dame una tabla con cada problema, cuántas filas afecta y cómo propones corregirlo. No corrijas nada todavía.;;Limpieza con mi aprobación::Aplica las correcciones que aprobé [lista]. Unifica los nombres de canal en: Google, Facebook, Instagram, TikTok, Recomendación, Pasó por el local, Otro. Entrégame un Excel limpio con una pestaña de cambios que diga qué fila cambió y por qué.
+Guarda el archivo limpio. El mes que entra solo agregas las filas nuevas.
+## Paso 3: las métricas que de verdad importan
+No necesitas cuarenta indicadores. Con estos ocho entiendes casi cualquier negocio pequeño.
+!tabla Métrica|Cómo se calcula|Qué te dice||Ventas del periodo|suma del monto cobrado|si vas arriba o abajo||Número de ventas|conteo de filas pagadas|si vendes más veces o solo más caro||Ticket promedio|ventas ÷ número de ventas|cuánto gasta cada cliente por compra||Tasa de recompra|clientes con 2 o más compras ÷ clientes totales|si te vuelven a elegir||Ventas por origen|suma por canal|qué canal trae dinero, no solo mensajes||Margen por producto|(precio − costo directo) ÷ precio|qué te deja ganancia de verdad||Concentración|porcentaje de ventas del 20 % de productos o clientes que más venden|de qué dependes||Estacionalidad|ventas por mes contra el mismo mes del año anterior|qué es temporada y qué es tendencia
+### Un ejemplo con números
+Imagina una **tienda online de ropa** con estos datos de octubre:
+- Ventas: $186,000 en 310 pedidos.
+- Ticket promedio: $186,000 ÷ 310 = **$600**.
+- Clientas únicas: 240. De ellas, 52 compraron dos veces o más.
+- Tasa de recompra: 52 ÷ 240 = **21.7 %**.
+Si el ticket sube pero el número de pedidos baja, vendiste más caro a menos gente. Si la recompra baja dos meses seguidos, algo pasó con la experiencia después de la compra. **Cada número es una pregunta, no una respuesta.**
+### Compara contra el periodo correcto
+Octubre contra septiembre engaña en casi todos los rubros. Una escuela vende inscripciones en julio y agosto; un hotel en San Miguel de Allende se llena en temporadas; una tienda de ropa vende más en El Buen Fin y diciembre. **Compara cada mes contra el mismo mes del año anterior** y, si tienes poco historial, contra el promedio de los últimos tres meses.
+## Paso 4: las preguntas que convierten datos en decisiones
+“Analiza mis ventas” da respuestas generales. **Pregunta lo que vas a decidir.** Estas instrucciones están pensadas para pegarse tal cual con tu archivo.
+!prompts Preguntas que convierten datos en decisiones|Lo que crece y lo que cae::Con mis ventas de los últimos 12 meses [sube el archivo], dime qué productos o servicios crecieron más y cuáles cayeron, comparando este trimestre contra el mismo trimestre del año pasado. Usa una tabla con monto, número de ventas y variación en porcentaje. Muestra la fórmula que usaste.;;El mejor canal::Con la columna de origen, dime qué canal trae más ventas, cuál trae el ticket promedio más alto y cuál trae clientes que vuelven a comprar. Separa primera compra de recompra.;;Los meses flojos::Dime en qué meses vendo menos y qué productos se mantienen en esos meses. Propón tres acciones para esos meses sin bajar precios.;;Clientes dormidos::Haz una lista de clientes que compraron dos o más veces y no han vuelto en 6 meses. Ordénalos por lo que gastaron en total y dime qué compraban.;;De qué dependo::Calcula qué porcentaje de mis ventas viene del 20 % de clientes que más compran y del 20 % de productos que más se venden. Dime si veo riesgo de depender de pocos.;;Margen real::Con el precio y el costo directo de cada venta, calcula el margen por producto y ordénalos de mayor a menor. Marca los que se venden mucho pero dejan poco.;;Día y hora::Dime qué días de la semana y en qué horario se concentran las ventas. Si hay sucursales, compáralas.
+### Siempre pide que te muestre el cálculo
+La IA puede equivocarse al leer una columna o al filtrar. Por eso agrega al final de cada pregunta: **“Muestra la fórmula y el número de filas que usaste.”** Si dice que trabajó con 980 filas y tu archivo tiene 1,240, algo dejó fuera.
+### Pide gráficas que se entiendan en diez segundos
+Una gráfica mala confunde más que una tabla. Cuando le pidas una a Claude, dale estas reglas:
+- **Una idea por gráfica.** “Ventas por mes de este año contra el año pasado”, no “todo lo de ventas”.
+- **Barras para comparar,** líneas para ver una tendencia en el tiempo. Evita las gráficas de pastel con más de cuatro rebanadas.
+- **Título que diga la conclusión,** no el tema: “Instagram trae menos ventas, pero clientes que vuelven más”.
+- **Ejes con unidad:** pesos, número de ventas o porcentaje.
+- **Mismo orden cada mes,** para comparar sin pensar.
+Instrucción: “Haz una gráfica de barras con las ventas por canal de este trimestre contra el mismo trimestre del año pasado. Título con la conclusión principal, eje en pesos, canales ordenados de mayor a menor. Entrégala también en un Excel con los datos.”
+Si la gráfica va a un reporte para socios, pídele además un párrafo de tres líneas que explique qué se ve y qué no se puede concluir. Eso evita que alguien saque una conclusión que los datos no sostienen.
+## Paso 5: verifica antes de creer
+Este paso es el que casi nadie hace y el que más errores evita.
+1. **Revisa el total.** El total de ventas que da Claude debe coincidir con el de tu sistema o tu banco.
+1. **Revisa una cifra a mano.** Elige un producto y suma tú sus ventas con un filtro. Si coincide, confía más en el resto.
+1. **Pregunta lo contrario.** Si dice que Instagram es tu mejor canal, pregúntale qué datos lo contradicen.
+1. **Desconfía de lo espectacular.** Si marzo creció 300 %, revisa: puede ser una venta capturada con un cero de más.
+1. **Pide la fuente de cada gráfica:** qué columna es el eje y qué filtro se aplicó.
+!captura cap-ventas-ia-2.jpg|Documentación de Claude para Excel: respuestas con citas a la celda exacta, útiles para comprobar de dónde sale cada número
+## Paso 6: de la respuesta a la acción
+Claude te va a dar diez hallazgos. Tú eliges **uno** y lo pruebas un mes con una medida clara de éxito. Así se ve un ciclo completo con la tienda de ropa del ejemplo:
+- **Hallazgo:** las clientas que llegan por Instagram compran menos la primera vez, pero vuelven más que las que llegan por Google.
 - **Decisión:** no medir Instagram solo por la primera venta.
-- **Prueba:** un correo a los 30 días con una recomendación según lo que compraron.
+- **Prueba:** un correo a los 30 días de la primera compra con una recomendación según lo que compraron.
+- **Medida:** tasa de recompra a 60 días de las clientas de Instagram, antes y después.
+- **Fecha de revisión:** el primer lunes del mes siguiente.
+Si al mes la medida no se movió, no pasa nada: descartaste una idea con datos. Si se movió, la vuelves rutina y pasas al siguiente hallazgo.
+## Tres análisis que casi nadie hace (y deberían)
+Cuando ya dominas lo básico, estos tres análisis son los que más decisiones cambian en un negocio pequeño.
+### 1. ¿Tus clientes vuelven? El análisis por cohorte
+Una cohorte es el grupo de clientes que compró por primera vez en el mismo mes. En lugar de ver “cuántos clientes tuve”, ves **qué pasó con cada grupo después**.
+!tabla Clientes nuevos de…|Clientes|Volvieron al mes 1|Volvieron al mes 3|Volvieron al mes 6||Enero|80|12|18|22||Febrero|95|10|15|19||Marzo|70|14|21|26
+Ejemplo hipotético de un **centro de estética en Irapuato**. Si el grupo de marzo vuelve más que el de enero y febrero, la pregunta es qué cambió en marzo: una promoción, una nueva cosmetóloga, un mensaje de seguimiento. Eso es lo que repites.
+Instrucción: “Con mi archivo de ventas, arma una tabla de cohortes por mes de primera compra y muestra qué porcentaje de cada grupo volvió a comprar al mes 1, 3 y 6.”
+### 2. ¿Tus descuentos venden o regalan?
+Compara las ventas con descuento contra las ventas sin descuento: ticket, margen y si esos clientes volvieron a precio normal. Muchas veces el descuento atrae a quien solo compra con descuento.
+Supongamos una **tienda de regalos en Aguascalientes**: en la promoción de 20 % vendió 150 piezas más que un mes normal, pero solo 9 de esos clientes regresaron a comprar a precio completo en los tres meses siguientes. Con un margen normal de 45 %, ese 20 % se lleva casi la mitad de la ganancia de cada pieza. La pregunta no es “¿vendí más?”, es **“¿gané más y me quedé con clientes?”**.
+Instrucción: “Separa las ventas con descuento y sin descuento. Compara ticket promedio, margen después del descuento y cuántos de esos clientes volvieron a comprar sin descuento en 90 días.”
+### 3. ¿Cuánto vale un cliente en un año?
+El valor anual de un cliente es lo que te compra en promedio en 12 meses. Se calcula así: **ticket promedio × compras por año**. Si una clienta de una tienda online gasta $600 por pedido y compra 2.5 veces al año, vale $1,500 en ingresos al año. Con un margen de 40 %, deja $600.
+Ese número te dice cuánto puedes invertir para conseguir un cliente nuevo sin perder. Si un anuncio te cuesta $450 por clienta nueva y cada una deja $600 al año, la cuenta funciona; si cuesta $800, no. Para hacer esta cuenta completa, usa [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+!prompts Reporte mensual listo para el dueño|Reporte de una página::Con las ventas de [mes] y del mismo mes del año pasado [sube el archivo], escribe un reporte de una página para el dueño con: ventas, número de ventas, ticket promedio, recompra, los tres productos que más crecieron y los tres que más cayeron, ventas por canal y una sola recomendación. Al final, una tabla con cada cifra y la fórmula usada.;;Comparación de canales con publicidad::Te paso las ventas por origen [sube el archivo] y lo que invertí en anuncios por canal en [mes] [datos]. Calcula para cada canal: ventas, clientes nuevos, costo por cliente nuevo y ventas por cada peso invertido. Dime qué canal revisaría primero y por qué.
+## Ejemplos completos por tipo de negocio
+Todos son hipotéticos y con números redondos, para que veas la lógica.
+### Clínica dental en Querétaro
+**Datos:** 14 meses de citas cobradas con tratamiento, monto, origen y si el paciente es nuevo.
+**Pregunta:** ¿qué tratamientos de entrada se convierten en tratamientos mayores?
+**Lo que podría salir:** de 400 pacientes que llegaron por limpieza, 60 hicieron después un tratamiento de más de $8,000. Los que llegaron por recomendación se convierten más que los que llegaron por anuncio.
+**Decisión posible:** dar seguimiento a los pacientes de limpieza a los seis meses y pedir recomendación a quien terminó un tratamiento. Para medir si tu agenda alcanza, revisa [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html).
+### Restaurante en León
+**Datos:** tickets del punto de venta con fecha, hora, platillos, total y forma de pago.
+**Pregunta:** ¿qué días y horarios dejan más y qué platillos se piden juntos?
+**Lo que podría salir:** martes y miércoles en la noche son los días más bajos; quien pide la entrada de la casa casi siempre pide postre.
+**Decisión posible:** una promoción de martes que no baje el precio, sino que agregue algo que cuesta poco y se percibe mucho.
+### Hotel boutique en San Miguel de Allende
+**Datos:** reservaciones con fecha de llegada, noches, tarifa, canal y país del huésped.
+**Pregunta:** ¿qué canal deja más después de comisiones y con cuánta anticipación reserva cada mercado?
+**Lo que podría salir:** las reservaciones directas dejan más por noche; el huésped extranjero reserva con más anticipación que el nacional.
+**Decisión posible:** mover presupuesto de publicidad a las semanas en que cada mercado decide. Si inviertes en anuncios, cruza esto con [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+### Escuela particular en Celaya
+**Datos:** inscripciones de tres ciclos con nivel, fecha de inscripción, origen y si es hermano de alumno actual.
+**Pregunta:** ¿cuándo se inscriben las familias nuevas y por qué canal llegan?
+**Lo que podría salir:** la mayoría de las inscripciones nuevas se concentran entre febrero y abril, y las recomendaciones de familias actuales traen más que cualquier anuncio.
+**Decisión posible:** adelantar la campaña de visitas guiadas y crear un programa de recomendación para familias actuales.
+### Inmobiliaria en Juriquilla
+**Datos:** prospectos del CRM con propiedad de interés, presupuesto, origen, etapa y motivo de pérdida.
+**Pregunta:** ¿en qué etapa se pierden más prospectos y por qué?
+**Lo que podría salir:** la mayoría se pierde entre la visita y la oferta, y el motivo más repetido es “no le alcanzó el crédito”.
+**Decisión posible:** preguntar por precalificación de crédito antes de agendar la visita.
+### Despacho contable
+**Datos:** facturación por cliente y por servicio de los últimos dos años.
+**Pregunta:** ¿qué clientes me dejan más por hora trabajada?
+**Lo que podría salir:** algunos clientes con iguala baja consumen muchas horas en dudas fuera de lo pactado.
+**Decisión posible:** revisar el alcance de esas igualas en la renovación. Para recalcularlas, usa [cómo calcular el precio de un servicio](como-calcular-el-precio-de-un-servicio.html).
 !caso Caso práctico · Eventia|Un tablero que contesta antes de preguntar
-En Eventia, el sistema de David Roche Photography, el análisis no se hace a mano cada mes. Está armado:
+En [Eventia](eventia.html), el sistema de control que armamos con [David Roche Photography](portafolio-david-roche-photography.html), el análisis no se hace a mano cada mes. Está construido dentro del sistema:
 - **Registro de clientes** con el tipo de evento, el paquete y de dónde llegó cada uno.
-- **Dashboard** que cruza ventas, gastos por evento y entregas pendientes.
-- **Gastos por evento:** cada boda y cada XV años muestran lo que dejaron después de pagar todo.
-- **Claude** ayudó a diseñar los indicadores y a escribir cómo leer cada uno.
-Así David sabe qué tipo de evento le conviene promocionar, con números propios y no con intuición.
+- **Gastos por evento:** cada boda y cada XV años muestra lo que dejó después de pagar todo, no solo lo que se cobró.
+- **Inversión en marketing por canal,** para cruzar lo que se gastó en cada canal con los eventos que trajo.
+- **Esquema de precios con margen,** para ver si un paquete se está vendiendo por debajo de lo que conviene.
+- **Dashboard** que junta ventas, gastos, entregas y flujo de caja en una sola vista.
+Claude ayudó a diseñar los indicadores y a escribir cómo leer cada uno. Así David decide qué tipo de evento promocionar con números propios y no con intuición.
+!fin
+!caso Caso práctico · Kommo|Saber por qué se pierde una venta, no solo cuántas
+En un negocio de servicios que recibía prospectos por anuncios y por WhatsApp, el problema no era la cantidad de mensajes: era que nadie sabía **por qué** no compraban. En Kommo dejamos el análisis listo desde la captura:
+- **Etiqueta de origen automática** según el anuncio o el canal por donde escribió la persona.
+- **Motivo de pérdida obligatorio:** nadie cierra un prospecto como perdido sin elegir una razón de una lista corta (precio, fecha, ubicación, no respondió, compró en otro lado).
+- **Reporte semanal por etapa:** cuántos prospectos entraron, cuántos avanzaron y en qué etapa se quedan.
+- **Exportación mensual** de ese reporte para analizarlo con Claude junto con las ventas cobradas.
+La conversación del lunes dejó de ser “¿cómo vamos?” y pasó a ser “¿qué hacemos con los que se pierden por fecha?”.
 !fin
 ## Errores que te dan conclusiones falsas
-- **Pocos datos.** Con 20 ventas no hay tendencia, hay casualidad.
-- **Mezclar devoluciones** con ventas.
-- **Creerle todo.** Si Claude dice que marzo creció 300 %, revisa la tabla: puede ser un error de captura.
-- **Preguntar en general.** “Analiza mis ventas” da respuestas generales. Pregunta lo que vas a decidir.
-Si tu publicidad es parte de la pregunta, cruza los datos con [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+### Pocos datos
+Con 20 ventas no hay tendencia, hay casualidad. Como regla práctica, no saques conclusiones de un grupo con menos de 30 casos. Si eres un negocio con pocas ventas de ticket alto, analiza trimestres, no meses.
+### El promedio engañoso
+Un ticket promedio de $2,000 puede venir de muchas ventas de $500 y unas cuantas de $15,000. Pide también la **mediana** (el valor del centro) y la distribución por rangos.
+### Mezclar devoluciones y cancelaciones
+Si cuentas como venta lo que regresó, el producto con más devoluciones parece tu estrella.
+### Confundir canal con causa
+Que Google tenga más ventas no significa que Google las cause. Mucha gente ve tu anuncio en Instagram y después te busca en Google. Para entenderlo mejor, lee sobre [el embudo de ventas](embudo-de-ventas.html).
+### Comparar meses distintos
+Un mes de 31 días con cinco fines de semana contra uno de 30 con cuatro no es comparación justa. Pide ventas por día hábil o por fin de semana.
+### Creerle todo a la IA
+La IA es rápida y suena segura incluso cuando se equivoca. Verifica siempre el total y una cifra a mano.
 > Los datos no deciden. **Te dicen dónde mirar.**
+## La rutina de una hora al mes
+Esto es lo que recomiendo a los negocios que acompaño: no un análisis gigante una vez al año, sino una hora fija cada mes.
+1. **Minuto 0 a 10:** exporta las ventas del mes y pégalas en tu archivo limpio.
+1. **Minuto 10 a 20:** pide a Claude la revisión de calidad y corrige.
+1. **Minuto 20 a 40:** corre las mismas cinco preguntas de siempre (guardadas en un Proyecto).
+1. **Minuto 40 a 50:** verifica el total y una cifra.
+1. **Minuto 50 a 60:** elige una decisión, escribe cómo la vas a medir y ponle fecha de revisión.
+Guardar las preguntas en un Proyecto de Claude hace que cada mes se respondan igual y se puedan comparar. Te enseño a armarlo en [Proyectos de Claude: el manual de tu empresa](proyectos-de-claude-manual-de-empresa.html).
+!lista Antes de tu primer análisis con IA|Tengo una fila por venta y una columna por dato;La columna de origen está llena en la mayoría de las ventas;Separé devoluciones y cancelaciones;Quité nombres, teléfonos y correos que no necesito;Sé qué decisión quiero tomar con el análisis;Voy a verificar el total y una cifra a mano;Tengo fecha para revisar el resultado de la prueba
+## ¿Es seguro subir mis ventas a la IA?
+Tres reglas simples:
+- **Quita lo que no necesitas.** Para analizar ventas, el número de cliente sirve igual que su nombre. Sin teléfonos ni correos.
+- **Revisa tu configuración de privacidad.** En los planes Gratis, Pro y Max de Claude tú eliges si tus conversaciones se usan para mejorar el modelo; Anthropic informó que con esa opción activa los datos se guardan cinco años y sin ella, 30 días. Los planes Team y Enterprise se rigen por términos comerciales.
+- **Cumple tu aviso de privacidad.** En México la Ley Federal de Protección de Datos Personales en Posesión de los Particulares se renovó en 2025. Si procesas datos de clientes con herramientas externas, tu aviso debe contemplarlo.
+!captura cap-ventas-ia-3.jpg|Anuncio de Anthropic sobre la elección de uso de datos en los planes Free, Pro y Max y los periodos de conservación
+## ¿Qué plan necesito y cuánto cuesta?
+Precios oficiales de Claude al 28 de noviembre de 2026, en dólares y sin impuestos:
+!tabla Opción|Precio|Cuándo conviene||Claude Gratis|US$0|un análisis puntual con un archivo||Claude Pro|US$20 al mes o US$17 pagando el año|análisis mensual, Proyectos con más capacidad, Claude para Excel||Claude Team Estándar|US$25 por persona al mes o US$20 pagando el año|dirección y ventas comparten Proyectos||Kommo Pro|US$45 por usuario al mes, mínimo 6 meses|ya vendes por WhatsApp e Instagram y quieres el modo Analista dentro del CRM
+!captura cap-ventas-ia-4.jpg|Página de comparación de planes de Kommo con el precio por usuario y lo que incluye el plan Pro
+Si todavía no tienes CRM, revisa primero [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+!captura cap-ventas-ia-5.jpg|Ayuda de Kommo sobre el modo Analista: preguntas de ejemplo y requisitos de plan
+## Cuando el análisis se vuelve sistema
+Si cada mes haces las mismas preguntas, el siguiente paso es que el tablero ya las conteste. Eso fue Eventia: el análisis dejó de ser una tarea y se volvió parte del sistema. Lo mismo pasa en un CRM bien configurado: si el origen, la etapa y el motivo de pérdida se capturan siempre, el reporte sale solo.
+Para llegar ahí, primero ordena cómo vendes. Te lo explico en [proceso de ventas](proceso-de-ventas.html). Y si quieres que lo armemos juntos, eso hago en [consultoría de ventas](consultoria-de-ventas.html) y como [consultora de IA para empresas](consultora-ia-empresas.html).
 ## Preguntas frecuentes
 ### ¿Qué pasa si mis datos están en varios lados?
-Júntalos en una hoja antes de analizar, aunque sea a mano la primera vez. Si se repite cada mes, conviene un sistema.
+Júntalos en una sola tabla antes de analizar, aunque sea a mano la primera vez. Claude te puede ayudar a unir dos archivos si comparten una columna, como el número de pedido o de cliente.
+### ¿Cuántos datos necesito para que el análisis sirva?
+Para ver temporadas, al menos 12 meses. Para comparar canales o productos, al menos 30 ventas por grupo. Con menos, analiza trimestres y trata los resultados como pistas.
 ### ¿Claude hace gráficas?
-Sí, puede crear tablas y gráficas a partir de tus datos. Revisa que los ejes y los totales coincidan con tu archivo.
+Sí. Genera gráficas en imagen y también puede crear un Excel con tablas listas. En Google Sheets y Excel puede crear gráficas nativas desde la barra lateral o el complemento. Revisa que los ejes y los totales coincidan con tu archivo.
+### ¿Puede leer mi Excel con varias pestañas?
+Sí. Dile qué pestaña tiene las ventas y cuál los costos. Si las pestañas tienen formatos distintos, pídele primero que te explique qué encontró en cada una.
+### ¿La IA puede predecir mis ventas del próximo mes?
+Puede hacer una estimación con tu historial y explicarte de qué depende. Úsala como rango, no como promesa. Con menos de dos años de datos, una predicción es más intuición que estadística.
+### ¿Es mejor usar Claude o el reporte de mi CRM?
+Son complementarios. El CRM te dice qué pasa en el embudo; Claude te ayuda a cruzar eso con lo cobrado, los costos y la temporada, que normalmente viven en otro archivo.
 ### ¿Es seguro subir mis ventas?
-Quita nombres y teléfonos de clientes si no los necesitas. Usa un plan de empresa para información sensible.
+Quita nombres, teléfonos y correos si no los necesitas, revisa la opción de privacidad de tu cuenta y usa un plan Team o Enterprise si vas a trabajar con información sensible de forma continua.
+### ¿Cada cuánto debo analizar mis ventas?
+Una hora al mes con las mismas preguntas, y una revisión más profunda cada trimestre. Lo importante no es la frecuencia, es que cada análisis termine en una decisión con fecha.

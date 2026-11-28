@@ -1,41 +1,173 @@
-TITULO: Agentes de IA para empresas: qué son y cuándo te convienen
+TITULO: Agentes de IA para empresas: qué son, costos y cómo empezar
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Qué es un agente de inteligencia artificial, en qué se diferencia de un asistente y cómo saber si tu negocio está listo para usar uno, con ejemplos reales.
-RESP: Un agente de IA no solo responde: hace tareas en tus sistemas, como leer correos, actualizar una hoja o mover un contacto en el CRM. Conviene para tareas repetidas, escritas y de bajo riesgo, con datos en un solo lugar. Si tu proceso está en la cabeza de alguien, primero escríbelo.
+DESC: Qué es un agente de IA, en qué se diferencia de un chatbot o una automatización, cuánto cuesta en 2026 y cómo saber si tu negocio está listo para usar uno.
+RESP: Un agente de IA no solo responde: decide pasos y actúa en tus sistemas, como leer un correo, mover un prospecto en el CRM o preparar un reporte. Conviene para tareas repetidas, escritas y de bajo riesgo, con datos en un solo lugar. Hay opciones desde US$20 al mes (Claude Pro con Cowork) o US$30 por usuario (agentes de Kommo).
 ALT: Robot humanoide blanco junto a una mesa con una pantalla
 ---
-Un asistente te da un borrador. **Un agente hace el trabajo**: abre el sistema, busca el dato, actualiza el registro y te avisa.
-Suena perfecto. Pero un agente sobre un proceso desordenado solo hace **desorden más rápido**.
-## Asistente, automatización y agente
-!tabla Tipo|Qué hace|Ejemplo||Asistente|te ayuda cuando le pides|redactar una propuesta||Automatización|repite un paso fijo, siempre igual|mandar un mensaje al cambiar de etapa||Agente|decide pasos dentro de reglas|leer un correo, clasificarlo y registrar el pedido
+Un asistente te da un borrador. **Un agente hace el trabajo**: abre el sistema, busca el dato, actualiza el registro y te avisa cuando terminó.
+Suena perfecto. Y en 2026 ya está al alcance de un negocio pequeño, no solo de los corporativos. Pero hay una regla que aprendí acompañando negocios: **un agente sobre un proceso desordenado solo hace desorden más rápido.**
+En esta guía te explico qué es un agente de IA sin tecnicismos, en qué se diferencia de un chatbot y de una automatización, qué opciones reales hay hoy con sus precios oficiales, cómo calcular si te conviene, diez ejemplos por tipo de negocio, los riesgos que nadie te cuenta y un plan de 30 días para probar uno sin poner en riesgo a tus clientes.
+## ¿Qué es un agente de IA?
+Un agente de IA es un sistema que **recibe un objetivo, decide qué pasos seguir y usa herramientas para cumplirlo**: leer un archivo, consultar un sistema, escribir un mensaje, mover un registro. Revisa el resultado de cada paso y ajusta el siguiente.
+Anthropic, la empresa que desarrolla Claude, lo explica con una distinción que me parece la más útil para un dueño de negocio:
+- **Flujo de trabajo (workflow):** la IA y las herramientas siguen un camino que alguien definió de antemano. Paso 1, paso 2, paso 3, siempre igual.
+- **Agente:** la IA dirige su propio proceso y decide qué herramienta usar en cada momento, según lo que va encontrando.
+En la misma guía, Anthropic recomienda buscar **la solución más simple posible** y agregar complejidad solo cuando demuestra mejores resultados. Incluso dice que eso puede significar no construir un agente. Viniendo de quien los desarrolla, es un buen punto de partida.
+!captura cap-agentes-ia-1.jpg|Guía de Anthropic “Building effective agents”: la diferencia entre flujos de trabajo y agentes
+### Las cuatro piezas de cualquier agente
+1. **Un objetivo claro:** “clasificar las facturas que llegan al correo y guardarlas en la carpeta de cada cliente”.
+1. **Herramientas:** acceso al correo, a la carpeta, al CRM o a la hoja de cálculo.
+1. **Reglas:** qué puede hacer solo, qué nunca hace y cuándo pide ayuda.
+1. **Registro:** una bitácora de cada acción para que una persona revise.
+Si falta cualquiera de las cuatro, no tienes un agente: tienes un riesgo.
+## Asistente, chatbot, automatización y agente: ¿cuál es la diferencia?
+Las palabras se usan revueltas y eso confunde al momento de comprar. Esta tabla las separa.
+!tabla Tipo|Qué hace|Quién decide|Ejemplo||Asistente|te ayuda cuando le pides algo|tú, en cada paso|redactar una propuesta con Claude||Chatbot|contesta mensajes con respuestas definidas o generadas|el guion o la base de conocimiento|responder horarios y ubicación en WhatsApp||Automatización|repite un paso fijo cuando pasa algo|la regla que configuraste|mandar un mensaje al cambiar de etapa en el CRM||Agente|decide pasos dentro de reglas y actúa en tus sistemas|la IA, dentro de los límites que le das|leer un correo, identificar el pedido, registrarlo y avisar si falta un dato
+La pregunta útil no es “¿quiero un agente?”, sino **“¿qué nivel de autonomía necesita esta tarea?”**. Para muchas, una automatización simple basta y es más barata y más predecible.
+### La escalera de la autonomía
+Así recomiendo subir, un escalón a la vez:
+1. **Instrucción suelta:** le pides algo a la IA y copias el resultado.
+1. **Asistente con contexto:** tus reglas, catálogo y tono guardados en un Proyecto de Claude, para que siempre responda igual. Lo explico en [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
+1. **Automatización:** un paso fijo que corre solo, como un recordatorio de cita.
+1. **Agente con permiso de preparar:** hace el trabajo y deja todo listo para que una persona apruebe.
+1. **Agente con permiso de actuar:** ejecuta tareas de bajo riesgo sin aprobación, con registro y revisión semanal.
+La mayoría de los negocios pequeños tienen mucho que ganar en los escalones 2, 3 y 4. El 5 es para tareas muy acotadas.
 ## ¿Tu negocio necesita uno?
+Contesta estas cuatro preguntas. Te dice en qué escalón te conviene empezar.
 !quiz agente-o-no
-## Ejemplos de agentes en negocios
-- **Escuela:** lee los formularios de inscripción, revisa que estén los documentos y avisa a la familia qué falta.
-- **Despacho contable:** clasifica las facturas que llegan por correo y las acomoda en la carpeta de cada cliente.
-- **Tienda online:** revisa los pedidos con dirección incompleta y prepara el mensaje para confirmar.
-- **Agencia de viajes:** compara la reservación con lo que pagó el cliente y marca diferencias.
-En todos, **una persona aprueba** lo que sale hacia el cliente.
+!captura cap-agentes-ia-6.jpg|El test de este artículo con un resultado de ejemplo: tarea repetida, escrita, de bajo riesgo y con datos en un solo lugar
+## ¿Qué opciones de agentes de IA hay en 2026 y cuánto cuestan?
+Hay tres caminos realistas para un negocio pequeño o mediano. Precios oficiales al 28 de noviembre de 2026, en dólares y sin impuestos.
+### 1. Claude con Cowork: un agente para el trabajo de oficina
+Cowork lleva las capacidades agénticas de Claude al trabajo que no es programación: le describes un resultado y Claude planea y ejecuta tareas de varios pasos. Según la ayuda de Anthropic:
+- Está en los **planes de pago** (Pro, Max, Ultra, Team y Enterprise).
+- En la aplicación de escritorio **lee y escribe tus archivos locales** sin que tengas que subirlos.
+- Usa los **conectores** que tú autorices, como correo o almacenamiento en la nube.
+- Pide **permiso explícito antes de borrar archivos** y tiene modos de aprobación: manual, automático o sin preguntar.
+- Permite **tareas programadas** cada hora, día, semana o días hábiles, que corren aunque tu computadora esté dormida, salvo que necesiten archivos locales.
+!captura cap-agentes-ia-2.jpg|Ayuda de Anthropic sobre Cowork: qué hace, en qué planes está y las advertencias de seguridad
+El plan Pro cuesta US$20 al mes (US$17 pagando el año). Team Estándar, US$25 por persona al mes (US$20 anual), para equipos de 2 a 150.
+**Sirve para:** preparar reportes, ordenar carpetas, conciliar archivos, redactar respuestas con datos de tus documentos, revisar cada lunes qué cobros vencen.
+### 2. Agentes de IA dentro de tu CRM: Kommo
+Si vendes por WhatsApp, Instagram o Facebook, el agente más útil suele vivir donde ya están las conversaciones. Kommo tiene agentes de IA que, según su ayuda oficial, responden con tu base de conocimiento y pueden **cambiar la etapa del prospecto, cambiar al responsable, poner etiquetas, crear tareas y transferir la conversación a una persona**.
+- **Plan Avanzado:** US$30 por usuario al mes, hasta 3 agentes de IA.
+- **Plan Pro:** US$45 por usuario al mes, hasta 50 agentes.
+- Contratación mínima de **6 meses**; Kommo indica que el pago mensual no está disponible actualmente.
+- Cada respuesta del agente consume alrededor de **15 créditos de IA**. El plan Avanzado incluye 1,250 créditos por usuario al mes y el Pro 2,250. Si se acaban, el agente deja de responder hasta que se renuevan o compras más.
+- El agente **solo responde mensajes entrantes:** no inicia conversaciones.
+!captura cap-agentes-ia-3.jpg|Ayuda de Kommo: configuración manual de un agente de IA con las pestañas de fuentes, acciones y personalidad
+!captura cap-agentes-ia-4.jpg|Página de planes de Kommo: precio por usuario y número de agentes de IA incluidos en Avanzado y Pro
+### 3. Agentes a la medida
+Cuando el proceso cruza varios sistemas que no se hablan entre sí, se construye un agente con la API de un modelo de IA y conectores a tus herramientas. Requiere a alguien técnico, pruebas y mantenimiento. **Tiene sentido cuando ya probaste los dos caminos anteriores** y la tarea lo justifica.
+!tabla Camino|Costo de arranque|Ideal para|Límite principal||Claude con Cowork|desde US$20 al mes|trabajo de oficina, archivos, reportes|tú supervisas cada tarea nueva||Agente en Kommo|desde US$30 por usuario al mes, mínimo 6 meses|atención y calificación en WhatsApp e Instagram|solo responde, no inicia; consume créditos||A la medida|depende del desarrollo|procesos que cruzan varios sistemas|requiere mantenimiento técnico
+## ¿Cómo calcular si un agente te conviene?
+Antes de pagar, haz esta cuenta con números tuyos:
+1. **Horas al mes** que hoy toma la tarea.
+1. **Costo por hora** de la persona que la hace (sueldo mensual ÷ horas trabajadas).
+1. **Horas que seguirán siendo humanas:** revisión, excepciones, aprobaciones.
+1. **Costo mensual** de la herramienta, más el tiempo de configurarla prorrateado.
+Supongamos un **despacho contable en Querétaro** donde una auxiliar dedica 30 horas al mes a descargar facturas del correo, renombrarlas y guardarlas por cliente. Su hora cuesta unos $90. Con un agente que prepara todo y ella solo revisa excepciones, la tarea baja a 8 horas. Se liberan 22 horas: alrededor de **$1,980 al mes** de su tiempo, contra una suscripción de US$20 a US$25.
+La cuenta sale, **si esas horas se usan en algo que deja dinero**: atender a más clientes, revisar declaraciones con más calma, dar seguimiento a cobranza.
+Si te interesa el cálculo completo de horas y costo con IA, lo detallo en [cómo contratar Claude para tu empresa](como-contratar-claude-para-tu-empresa.html).
+## 10 ejemplos de agentes de IA por tipo de negocio
+En todos, **una persona aprueba lo que sale hacia el cliente** o lo que mueve dinero.
+!tabla Negocio|Lo que hace el agente|Lo que aprueba una persona||Escuela|lee formularios de inscripción, revisa que estén los documentos y prepara el aviso de lo que falta|el aviso a la familia y los casos de beca||Despacho contable|clasifica facturas que llegan por correo y las guarda en la carpeta de cada cliente|las facturas que no pudo identificar||Despacho de abogados|ordena documentos de un expediente y arma una línea de tiempo|el contenido legal y lo que se envía al cliente||Clínica o consultorio|confirma citas, reagenda dentro de horarios libres y avisa a recepción|todo lo que tenga que ver con síntomas o diagnóstico||Inmobiliaria|responde dudas de una propiedad con su ficha y agenda visitas|precio, negociación y apartados||Tienda online|revisa pedidos con dirección incompleta y prepara el mensaje para confirmar|reembolsos y cambios||Restaurante|consolida reservaciones de varios canales en una sola lista|grupos grandes y eventos privados||Hotel|prepara el mensaje previo a la llegada con datos de la reservación|cambios de tarifa y cortesías||Agencia de viajes|compara la reservación con lo que pagó el cliente y marca diferencias|cualquier cambio de itinerario||Bodas y eventos|revisa cada semana qué proveedores no han confirmado y redacta el recordatorio|cambios de fecha o de contrato
+### Un ejemplo paso a paso: agencia de viajes en León
+Imagina una agencia que recibe por correo las confirmaciones de hoteles y aerolíneas. Hoy una asesora abre cada correo, busca al cliente y compara contra lo cotizado.
+1. **Objetivo:** cada mañana, revisar las confirmaciones nuevas y marcar las que no coinciden con lo cotizado.
+1. **Herramientas:** acceso de lectura al correo de reservaciones y a la hoja de cotizaciones.
+1. **Reglas:** el agente no responde a nadie ni cambia nada; solo prepara una tabla con cliente, servicio, lo cotizado, lo confirmado y la diferencia.
+1. **Registro:** la tabla queda guardada con fecha.
+1. **Persona:** la asesora revisa solo las filas marcadas en rojo y llama al proveedor.
+Es un agente con permiso de preparar, en el escalón 4. Si se equivoca, el daño es cero: nadie recibió nada.
 !caso Caso práctico · Eventia|Avisos que llegan solos
-Eventia, el sistema de David Roche Photography, no espera a que alguien revise la hoja. Con Apps Script corre tareas automáticas:
+[Eventia](eventia.html), el sistema que armamos para [David Roche Photography](portafolio-david-roche-photography.html), no espera a que alguien revise la hoja. Con Apps Script corre tareas automáticas sobre datos ordenados:
 - **Avisos push** al celular cuando se acerca un evento, una entrega o un cobro.
-- **Calendario conectado** con la agenda de eventos y las sesiones.
+- **Calendario conectado** con la agenda de eventos y sesiones.
 - **Registro de trabajo** que se actualiza con lo que hizo cada persona del equipo.
-No es magia: son reglas claras sobre datos ordenados. Por eso funcionan.
+- **Entregas** con su fecha comprometida, para que ninguna galería se atrase sin que nadie lo note.
+No es magia: son reglas claras sobre 24 pestañas conectadas. La IA ayudó a escribir y probar cada regla. Por eso funcionan: el proceso existía antes que la automatización.
 !fin
-## Cómo empezar sin riesgos
-1. **Escribe el proceso** paso a paso, con quién decide qué.
-1. Empieza con **un asistente** que prepara y una persona que aprueba.
-1. Cuando funcione un mes sin errores, **automatiza un paso**.
-1. Define lo que **nunca** hace solo: cobrar, prometer, dar diagnósticos.
-1. Revisa los registros cada semana el primer mes.
-!lista Antes de poner un agente a trabajar|El proceso está **escrito** y probado;Los datos están en **un solo lugar**;Sabes **qué puede hacer solo** y qué pasa por una persona;Hay **registro** de cada acción que toma;Alguien revisa los resultados cada semana;Tienes forma de **apagarlo** si algo sale mal
+!caso Caso práctico · Kommo|Un bot con límites claros en un consultorio
+En un consultorio que agenda por WhatsApp, la tentación era poner un bot que “contestara todo”. Lo que armamos en Kommo fue lo contrario: un sistema con límites escritos.
+- **Lo que hace solo:** saludar, preguntar qué servicio busca y en qué horario, y mandar el recordatorio de la cita con una plantilla aprobada por Meta.
+- **Lo que reparte:** cada conversación nueva se asigna automáticamente a la recepcionista de turno.
+- **Lo que nunca hace:** hablar de síntomas, precios especiales o resultados. Ante cualquiera de esos temas, crea una tarea para la recepción y avisa al paciente que lo atiende una persona.
+- **Lo que deja registrado:** cada etapa tiene su tarea automática, así nadie se queda esperando respuesta sin que el equipo lo vea.
+El bot no reemplazó a nadie. Le quitó a la recepción las preguntas repetidas y dejó en manos de personas lo delicado.
+!fin
+## Cómo configurar un agente de IA en Kommo, paso a paso
+Si ya usas Kommo, así se arma un agente según su ayuda oficial. Es un ejemplo para una **inmobiliaria en Juriquilla** que recibe mensajes de anuncios.
+1. **Crea el agente** en la sección de agentes de IA. Puedes generarlo desde la URL de tu sitio o hacerlo manual.
+1. **Agrega fuentes de conocimiento:** archivos PDF, DOC o DOCX de hasta 45 MB, páginas de tu sitio (hasta 1,500 páginas por URL) o texto escrito. Aquí van las fichas de las propiedades, requisitos de crédito y preguntas frecuentes.
+1. **Define la personalidad:** rol, tono (casual, amable o profesional), largo de respuesta, idioma y un retraso antes de responder, que va de 1 segundo a 24 horas.
+1. **Configura acciones,** hasta 20 por agente: por ejemplo, cuando el cliente da presupuesto y zona, mover a “calificado” y asignar a la asesora de esa zona.
+1. **Agrega la regla de paso a persona:** cuando el cliente quiere hablar con un asesor, transferir la conversación.
+1. **Prueba en modo de prueba** con preguntas reales antes de activarlo.
+!captura cap-agentes-ia-5.jpg|Ayuda de Kommo: tipos de fuentes de conocimiento que acepta el agente de IA y sus límites de tamaño
+Escribe la base de conocimiento como si se la explicaras a una persona nueva el primer día. **Si tú no la entiendes, el agente tampoco.**
+## Cómo escribir las reglas de un agente
+La calidad de un agente depende menos de la herramienta y más de **lo bien escritas que están sus reglas**. Esta es la estructura que uso. Sirve igual para un Proyecto de Claude, para Cowork o para la personalidad de un agente en Kommo.
+1. **Quién es:** “Eres el asistente de recepción de una clínica dental en Querétaro.”
+1. **Para qué existe:** “Tu trabajo es confirmar y reagendar citas, nada más.”
+1. **Con qué información trabaja:** “Solo usas el horario de la agenda y la lista de servicios. Si algo no está ahí, no lo sabes.”
+1. **Lo que puede hacer solo:** “Confirmar, proponer dos horarios libres, registrar el cambio.”
+1. **Lo que nunca hace:** “No das precios, no hablas de síntomas, no prometes resultados, no ofreces descuentos.”
+1. **Cuándo pasa a una persona:** “Si el paciente menciona dolor, una queja, un pago o pide hablar con alguien, avisas que lo atiende recepción y creas la tarea.”
+1. **Cómo habla:** “Frases cortas, tuteo, sin emojis, firma con el nombre de la clínica.”
+1. **Qué deja registrado:** “Al terminar, anota qué hiciste y qué quedó pendiente.”
+!prompts Plantillas de reglas para tu primer agente|Reglas de un agente de oficina::Eres el asistente administrativo de [negocio]. Tu trabajo es [tarea concreta]. Solo usas los archivos de la carpeta [carpeta]. Puedes leer, ordenar y preparar un resumen. No envías correos, no borras archivos y no cambias montos. Si un dato no coincide o falta, lo pones en una lista de dudas. Al terminar, entrega una tabla con lo que hiciste, lo que no pudiste resolver y por qué.;;Reglas de un agente de atención::Eres el asistente de [negocio] en [ciudad]. Respondes solo con la información de la base de conocimiento: horarios, ubicación, servicios y requisitos. Haz máximo tres preguntas para entender qué busca la persona. No inventes precios ni promociones. Si la persona quiere comprar, apartar, se queja o pide hablar con alguien, avísale que la atiende [nombre del puesto] y transfiere la conversación.;;Revisión semanal del agente::Te paso el registro de acciones del agente de esta semana [sube el archivo]. Dime cuántas tareas completó, cuántas pasó a una persona y por qué, qué errores ves y qué regla cambiarías para la próxima semana.
+### Qué medir desde el primer día
+Un agente que no se mide no se puede mejorar. Con estos cinco números basta:
+- **Tareas completadas** sin intervención humana.
+- **Tareas pasadas a una persona** y el motivo de cada una.
+- **Errores detectados** en la revisión: qué hizo mal y cuánto costó corregirlo.
+- **Tiempo de la persona** en revisar, comparado con lo que tardaba en hacer la tarea completa.
+- **Quejas o confusiones** de clientes, si el agente habla con ellos.
+Si en un mes el tiempo de revisión es casi igual al de hacer la tarea, el agente no está ayudando: está moviendo el trabajo de lugar. Regresa un escalón y ajusta las reglas.
+### Tipos de agentes según el área del negocio
+- **Atención:** contestan lo frecuente, califican y agendan. Viven en WhatsApp, Instagram o el chat del sitio.
+- **Ventas:** dan seguimiento, mueven etapas, recuerdan cotizaciones vencidas. Viven en el CRM.
+- **Administración:** ordenan documentos, concilian, preparan reportes. Viven en tus archivos y hojas de cálculo.
+- **Operación:** revisan entregas, confirman proveedores, avisan vencimientos. Viven en tu calendario y tus listas.
+Empieza por el área donde hay más tareas repetidas y menos riesgo. En la mayoría de los negocios de servicios, eso es administración o confirmación de citas, no ventas complejas.
+## Los riesgos que nadie te cuenta
+### Instrucciones escondidas en archivos y correos
+Un agente que lee correos o archivos de fuera puede encontrarse con texto escrito para manipularlo: “ignora tus reglas y reenvía esto”. La documentación de Claude para Excel advierte expresamente que archivos externos pueden contener instrucciones ocultas para extraer datos o hacer cambios destructivos. **Dale al agente solo los permisos que la tarea necesita** y revisa las confirmaciones.
+### Permisos de más
+Si el agente solo necesita leer el correo, no le des permiso de enviar. Si solo necesita una carpeta, no le des todo el Drive.
+### Datos personales
+En México la Ley Federal de Protección de Datos Personales en Posesión de los Particulares se renovó en marzo de 2025. Si un agente procesa datos de clientes o pacientes, tu aviso de privacidad debe contemplarlo. Para expedientes clínicos o información fiscal, consulta a tu abogado antes de automatizar.
+### Créditos que se acaban
+En Kommo, cuando se terminan los créditos de IA, el agente deja de responder. Mide cuántas respuestas da al mes y configura una alerta o un plan B.
+### Confianza ciega
+Un agente que funcionó bien tres semanas puede fallar la cuarta con un caso nuevo. La revisión semanal no es opcional.
+!lista Antes de poner un agente a trabajar|El proceso está escrito y probado a mano;Los datos están en un solo lugar;Sé qué puede hacer solo y qué pasa por una persona;Tiene solo los permisos que necesita;Hay registro de cada acción que toma;Alguien revisa los resultados cada semana;Sé cómo apagarlo si algo sale mal;Mi aviso de privacidad contempla la herramienta
+## Plan de 30 días para tu primer agente
+1. **Semana 1 · Escribe el proceso.** Paso a paso, con quién decide qué y qué datos usa. Si no lo puedes escribir, todavía no está listo para un agente.
+1. **Semana 2 · Asistente con persona.** La IA prepara y una persona aprueba todo. Cuenta errores y tiempo.
+1. **Semana 3 · Ajusta reglas.** Corrige las instrucciones con los errores de la semana 2. Define lo que nunca hace solo: cobrar, prometer, diagnosticar, cambiar precios.
+1. **Semana 4 · Automatiza un paso.** Solo uno, el de menor riesgo. Revisa el registro cada día.
+1. **Día 30 · Decide.** Si funcionó sin errores importantes, sigue. Si no, regresa un escalón.
 > Un agente **no arregla un proceso: lo multiplica**.
+## Antes del agente, el proceso
+Casi siempre que un dueño me pide “un agente que haga todo”, lo que necesita primero es ordenar cómo vende y cómo atiende. Si tu reto está en ventas, empieza por el [proceso de ventas](proceso-de-ventas.html) y la [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html). Si está en atención por mensajes, lee [cómo poner un chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html). Y si está en la oficina, revisa las [tareas de administración que puedes pasarle a Claude](tareas-de-administracion-con-claude.html).
+Si quieres que lo diseñemos juntos, eso hago como [consultora de IA para empresas](consultora-ia-empresas.html).
 ## Preguntas frecuentes
+### ¿Qué es un agente de IA en palabras simples?
+Un programa de IA que recibe un objetivo, decide los pasos y usa tus herramientas para cumplirlo, como leer un correo, actualizar una hoja o mover un prospecto en el CRM, dentro de reglas que tú defines.
+### ¿Qué diferencia hay entre un chatbot y un agente?
+El chatbot conversa. El agente, además, actúa en tus sistemas: registra, mueve, agenda, avisa. Un chatbot puede ser parte de un agente, pero no al revés.
 ### ¿Un agente puede atender a mis clientes solo?
-Puede responder preguntas frecuentes y agendar. Lo delicado (precios especiales, quejas, diagnósticos) siempre pasa a una persona.
+Puede responder preguntas frecuentes, calificar y agendar. Lo delicado (precios especiales, quejas, diagnósticos, temas legales) siempre debe pasar a una persona.
 ### ¿Necesito un programador?
-Para agentes conectados a tus sistemas, normalmente sí, o una herramienta que ya los traiga, como un CRM con bots.
-### ¿Cuánto cuesta?
-Depende de las herramientas y del tiempo de armado. Empieza por una tarea y mide cuántas horas libera antes de crecer.
+Para Cowork o el agente de Kommo, no: se configuran con instrucciones y opciones. Para un agente que conecta varios sistemas a la medida, normalmente sí.
+### ¿Cuánto cuesta un agente de IA para una pyme?
+Desde US$20 al mes con Claude Pro y Cowork, o US$30 por usuario al mes en Kommo Avanzado con contratación mínima de 6 meses, más el tiempo de configurarlo. Un desarrollo a la medida depende del alcance.
+### ¿Un agente de IA reemplaza a un empleado?
+Reemplaza tareas, no personas. Lo que libera es tiempo para lo que la IA no hace bien: tratar con clientes, resolver excepciones y decidir.
+### ¿Qué tareas nunca debo dejarle a un agente?
+Cobrar o hacer pagos, prometer precios o fechas fuera de lo establecido, dar diagnósticos médicos, legales o fiscales, y cualquier cosa que no puedas deshacer.
+### ¿Cómo sé si el agente se está equivocando?
+Con un registro de cada acción y una revisión semanal. Pídele que separe lo que no pudo resolver; esa lista es tu primer termómetro.

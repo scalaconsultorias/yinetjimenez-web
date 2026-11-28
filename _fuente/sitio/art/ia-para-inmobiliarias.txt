@@ -1,38 +1,149 @@
-TITULO: IA para inmobiliarias: más visitas con el mismo equipo
+TITULO: IA para inmobiliarias: guía para vender y rentar más en México
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Cómo usar la inteligencia artificial en una inmobiliaria: fichas de propiedades, respuesta a interesados, calificación, seguimiento y reportes para propietarios.
-RESP: En una inmobiliaria, la IA escribe fichas de propiedades a partir de las notas del asesor, contesta rápido a los interesados, ayuda a calificar quién puede comprar, prepara el seguimiento y arma el reporte para el propietario. El asesor dedica su tiempo a las visitas, que es donde se cierra.
+DESC: IA para inmobiliarias en México: fichas, respuesta a interesados, calificación, seguimiento y reportes. Con NOM-247, reglas antilavado, costos e instrucciones.
+RESP: En una inmobiliaria, la IA escribe fichas a partir de las notas del asesor, contesta en minutos a los interesados, ayuda a calificar quién puede comprar, prepara el seguimiento y arma el reporte al propietario. No pone precios ni revisa escrituras. En México, la publicidad de vivienda debe ser veraz y comprobable (NOM-247-SE-2021) y la venta de inmuebles tiene reglas antilavado (LFPIORPI, art. 17, fr. V).
 ALT: Casa de juguete con llaves sobre una mesa de madera
 ---
-Un asesor inmobiliario gana dinero **en las visitas**. Pero pasa medio día escribiendo fichas, contestando “¿sigue disponible?” y mandando reportes.
-La IA le regresa ese medio día.
-## Cinco usos que se notan en la semana
-1. **Fichas de propiedades** a partir de las notas y las medidas.
-1. **Respuesta al interesado** en minutos, con la ficha y una pregunta para calificarlo.
-1. **Calificación:** zona, presupuesto, forma de pago y fecha para mudarse.
-1. **Seguimiento** con opciones parecidas si la primera no le gustó.
-1. **Reporte al propietario** con visitas, comentarios y siguiente paso.
-!prompts Instrucciones para tu inmobiliaria|Ficha de propiedad::Con estas notas [pega medidas, recámaras, zona, amenidades], escribe la ficha de una casa en venta en [colonia, ciudad]. Primero el beneficio para quien la va a vivir, después los datos. Máximo 120 palabras, sin “espectacular” ni “de lujo”.;;Calificar al interesado::Escribe 4 preguntas amables para entender si un interesado puede comprar: zona, presupuesto, forma de pago (contado, crédito bancario, Infonavit) y cuándo quiere mudarse.;;Reporte al propietario::Con estos datos de la semana [visitas, comentarios, ofertas], escribe un reporte breve al propietario: qué pasó, qué dicen los interesados y qué recomiendo.;;Comparar opciones::Te paso 3 propiedades [pega fichas]. Haz una tabla para una familia con dos hijos que busca cerca de escuelas: precio, metros, distancia a escuelas y lo mejor de cada una.
-!caso Ejemplo práctico|200 interesados al mes, sin perder ninguno
-Imagina una inmobiliaria de Querétaro que recibe unos 200 interesados al mes por anuncios en Meta, y cada asesor responde cuando puede. Así se ordena con un CRM e IA:
-- **Respuesta inmediata** con la ficha y la pregunta de presupuesto.
-- **Etiqueta por zona y tipo de crédito**, para mandar opciones que sí puede pagar.
-- **Resumen de cada conversación** antes de la llamada, para que el asesor no pregunte dos veces lo mismo.
-- **Reporte semanal** por propiedad para mostrarle al propietario el trabajo hecho.
-El asesor llega a la visita sabiendo qué busca la familia y cuánto puede pagar.
+Un asesor inmobiliario gana dinero **en las visitas**. Pero pasa medio día escribiendo fichas, contestando "¿sigue disponible?" y armando reportes que el propietario lee en diagonal.
+La IA le regresa ese medio día. Y bien usada, hace algo más importante: **que ningún interesado se quede sin respuesta**.
+Esta guía es para dueños de inmobiliarias, asesores independientes y desarrolladores pequeños en México. Vas a ver qué tareas pasarle a la IA, cómo se ve el proceso completo desde el anuncio hasta la firma, qué reglas mexicanas tienes que respetar en la publicidad y en la operación, cuánto cuestan las herramientas y las instrucciones exactas para copiar.
+## ¿Qué es la IA aplicada a una inmobiliaria?
+No hablo de robots que valúan casas solos. Hablo de **IA aplicada a negocios**: asistentes como Claude o ChatGPT y las funciones de IA dentro de un CRM como Kommo. Herramientas que leen, escriben, resumen, comparan y ordenan.
+En bienes raíces eso cubre cinco frentes:
+1. **Contenido:** fichas de propiedades, descripciones para portales, textos para anuncios y redes.
+1. **Atención:** respuesta inmediata al interesado con la ficha y una pregunta para calificarlo.
+1. **Calificación:** zona, presupuesto, forma de pago, fecha de mudanza.
+1. **Seguimiento:** opciones parecidas si la primera no le gustó, recordatorios, reactivación de interesados fríos.
+1. **Reportes:** al propietario, al director comercial, por propiedad y por asesor.
+Lo que **no** hace: definir el precio de una propiedad, revisar la situación legal de una escritura, ni sustituir la visita.
+## ¿Cuántas empresas en México ya usan IA?
+Más de las que crees, pero casi todas en lo básico.
+!cifras 48%|de las empresas en México ya usa IA (AWS, 2026)|13%|la usa en un nivel avanzado|28.0%|de las empresas de más de 100 trabajadores del centro del país la usa o planea usarla (Banxico)|90.6%|de quienes tienen smartphone usa mensajería instantánea (INEGI, 2025)
+El estudio de AWS sobre IA en México 2026, reportado por Expansión, encontró que 48% de las empresas ya la adoptó, pero 63% se queda en usos básicos. Banxico, en su Reporte sobre las Economías Regionales de julio a septiembre de 2025, midió que 28.0% de las empresas de más de 100 trabajadores de la región centro usa o planea usar IA.
+Y el dato que más le importa a una inmobiliaria: según la ENDUTIH 2025 del INEGI, **90.6% de las personas que usan smartphone usa mensajería instantánea**. El interesado te va a escribir por WhatsApp. La pregunta es si alguien le contesta.
+## Cinco usos que se notan en la primera semana
+### 1. Fichas de propiedades en minutos
+El asesor toma notas en la visita de captación: medidas, recámaras, baños, estacionamiento, amenidades, estado. La IA convierte esas notas en una ficha ordenada, con el beneficio primero y los datos después. Lo que antes tomaba media hora por propiedad, se revisa en cinco minutos.
+Regla de oro: **la IA solo escribe lo que tú le das**. Si no le diste los metros, no debe inventarlos. Más abajo verás por qué esto no es solo buena práctica, sino una obligación.
+### 2. Respuesta inmediata al interesado
+Llega un mensaje desde un anuncio en Meta: "Info de la casa en Juriquilla". Con un CRM, la respuesta sale en segundos: la ficha, tres fotos, el precio y una pregunta amable: "¿Buscas para comprar de contado o con crédito?".
+### 3. Calificación sin interrogatorio
+Cuatro preguntas bastan para saber si vale la pena agendar visita: zona, presupuesto, forma de pago (contado, crédito bancario, Infonavit, Fovissste, cofinanciamiento) y cuándo quiere mudarse. La IA ayuda a escribirlas en tono humano y el CRM guarda las respuestas en la ficha del interesado.
+### 4. Seguimiento que no depende de la memoria
+El interesado vio la casa y no le convenció la cocina. Con su ficha y sus respuestas, la IA ayuda a buscar entre tus propiedades dos opciones parecidas y a redactar el mensaje. El CRM programa el recordatorio para que el asesor no lo olvide.
+### 5. Reporte al propietario
+El propietario quiere saber qué pasa con su casa. Con los datos de la semana (visitas, comentarios, ofertas), la IA arma un reporte breve: qué pasó, qué dicen los interesados y qué recomiendas. Es la mejor herramienta para **conservar la exclusiva**.
+## ¿Cómo se ve el proceso completo, del anuncio a la firma?
+Este es el flujo que armo con las inmobiliarias que acompaño. Cada paso tiene una parte de IA y una parte humana.
+!tabla Etapa|Qué hace la IA|Qué hace el asesor||Captación|Ficha desde las notas; borrador de la propuesta de exclusiva|Visita, fotos, precio con el propietario||Publicación|Descripciones para portales, Instagram y anuncios|Revisa datos y aprueba||Primer contacto|Respuesta inmediata con ficha y pregunta de calificación|Toma la conversación si el interesado califica||Calificación|Etiqueta por zona, presupuesto y tipo de crédito|Confirma y agenda visita||Visita|Resumen de la conversación antes de la cita|Muestra la propiedad||Seguimiento|Opciones parecidas y mensajes de seguimiento|Llama y negocia||Oferta y cierre|Lista de documentos para el comprador|Negociación, notaría, revisión legal||Postventa|Mensaje de agradecimiento y petición de referidos|Relación con el cliente
+Para ordenar este proceso dentro de tu equipo, te sirven [proceso de ventas](proceso-de-ventas.html) y [embudo de ventas](embudo-de-ventas.html).
+!caso Caso práctico · Kommo|Etiquetas que dicen qué casa le puedes ofrecer a cada quien
+En las inmobiliarias que acompaño el problema casi nunca es la falta de interesados. Es que **todos reciben la misma respuesta**, sin importar si buscan rentar un departamento o comprar una casa de contado. En Kommo lo ordeno así:
+- **Etiqueta de origen** según el anuncio o el portal de donde llegó, para saber qué campaña trae interesados que sí visitan.
+- **Salesbot de calificación** que hace las cuatro preguntas (zona, presupuesto, forma de pago, fecha) y mueve al interesado a la etapa correcta.
+- **Embudos separados** para venta y renta, porque las preguntas y los tiempos son distintos.
+- **Reparto automático** por zona: cada asesor recibe a los interesados de las colonias que conoce.
+- **Tarea automática** si un interesado calificado pasa 48 horas sin visita agendada.
+El asesor llega a la visita sabiendo qué busca la familia, cuánto puede pagar y qué anuncio la trajo.
 !fin
-## Lo que la IA no debe hacer en bienes raíces
-- **Prometer plusvalía** o rendimientos.
-- **Dar datos legales** de la escritura sin revisión.
-- **Publicar fotos editadas** que cambien la propiedad.
-!lista Antes de usar IA en tu inmobiliaria|Tienes **plantilla de ficha** con los datos obligatorios;Las respuestas automáticas **no prometen** plusvalía ni crédito;Cada interesado queda en un **CRM con su etiqueta**;Un asesor revisa **toda ficha** antes de publicarla;El propietario recibe **reporte** cada semana
-Para no perder interesados entre visitas, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+## ¿Qué reglas mexicanas aplican cuando usas IA en bienes raíces?
+Aquí está la parte que ningún artículo de "IA inmobiliaria" que revisé explica. Usar IA para escribir anuncios o atender interesados no te exime de las reglas del sector. Revisé las fuentes oficiales; no es asesoría legal y conviene confirmarlo con tu abogado.
+### NOM-247-SE-2021: publicidad veraz de vivienda
+La Norma Oficial Mexicana NOM-247-SE-2021, publicada en el Diario Oficial de la Federación el 22 de marzo de 2022, regula la información comercial y la publicidad de inmuebles destinados a casa habitación. Lo que choca con una IA mal usada:
+- **La información debe ser veraz, comprobable y clara**, y libre de imágenes que induzcan a error (numerales 5.1, 5.2 y 5.6.5).
+- **No puedes sugerir materiales, acabados o dimensiones** que la vivienda no tiene o que no puedas comprobar (numeral 5.2, fr. IV).
+- **El precio se ofrece en moneda nacional**, aunque también puedas expresarlo en dólares (numeral 5.6).
+- **En operaciones a crédito** debes indicar que el precio total depende de conceptos variables del crédito y gastos notariales (numeral 5.1, fr. II).
+- **Lo que anuncias, lo cumples:** el proveedor debe entregar los acabados que aparecen en su publicidad (numeral 5.6.6).
+!captura cap-ia-inmobiliarias-1.jpg|La NOM-247-SE-2021 en el Diario Oficial de la Federación, publicada el 22 de marzo de 2022, sobre información comercial y publicidad de vivienda.
+Traducido a IA: **si la IA "adorna" la ficha con un acabado que no existe, el responsable eres tú**. Por eso cada ficha la revisa un asesor contra sus notas antes de publicarla. Lo mismo con las fotos: retocar la luz está bien; borrar una grieta o "agregar" un jardín con IA es inducir a error.
+### Reglas antilavado: la venta de inmuebles es actividad vulnerable
+La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), en su artículo 17, fracción V, considera actividad vulnerable la construcción o desarrollo de inmuebles y la **intermediación en la transmisión de la propiedad**. Esa fracción se reformó el 16 de julio de 2025.
+La misma fracción marca que se presenta aviso cuando la operación es igual o superior a **8,025 veces la UMA diaria**. Con la UMA de 2026 en $117.31, eso equivale a unos **$941,400 pesos**. En el Bajío, muchas casas rebasan ese monto.
+!captura cap-ia-inmobiliarias-2.jpg|Artículo 17, fracción V, de la LFPIORPI en el sitio de la Cámara de Diputados: intermediación inmobiliaria como actividad vulnerable y umbral de 8,025 UMA para el aviso.
+!captura cap-ia-inmobiliarias-3.jpg|Portal oficial de Actividades Vulnerables del SAT, con la sección de información general, normatividad y preguntas frecuentes.
+¿Qué tiene que ver con la IA? Dos cosas:
+- **La IA te ayuda a armar la lista de documentos** de identificación que pides al comprador y al vendedor, y a recordar a quién le falta qué.
+- **La IA no decide si una operación se avisa o no.** Eso lo define tu responsable de cumplimiento o tu contador con la ley, el reglamento y las reglas generales en la mano.
+### Datos personales de interesados y clientes
+Cada interesado que te deja su nombre, teléfono, ingresos o tipo de crédito te está dando datos personales. La Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el DOF el 20 de marzo de 2025, te pide un **aviso de privacidad** que diga qué datos tratas y para qué (arts. 14 y 15) y **medidas de seguridad** (art. 18). Las multas van de 100 a 320,000 UMA según la falta (art. 59).
+En la práctica:
+- **Ten tu aviso de privacidad** en tu sitio y envía el enlace en el primer mensaje automático.
+- **No pegues expedientes de crédito**, recibos de nómina o identificaciones completas en una IA de uso personal. Si necesitas analizar algo, quita nombres y números de cuenta.
+- **Usa un plan de empresa.** En Claude, los planes comerciales no usan tus conversaciones para entrenar modelos por defecto.
+!captura cap-ia-inmobiliarias-7.jpg|Artículo 15 de la LFPDPPP en el sitio de la Cámara de Diputados: lo mínimo que debe decir tu aviso de privacidad.
+### Si anuncias para compradores de Estados Unidos o Canadá
+En San Miguel de Allende y Querétaro muchas inmobiliarias venden a extranjeros. Ojo: Meta exige declarar la **categoría especial de vivienda** cuando tus anuncios se dirigen a personas en Estados Unidos, Canadá o Europa. Eso limita la segmentación: no puedes elegir sexo, la edad queda fija de 18 a 65+ y no puedes usar públicos similares.
+!captura cap-ia-inmobiliarias-4.jpg|Documentación oficial de Meta sobre categorías especiales de anuncios: fechas y regiones donde es obligatorio declarar vivienda, y las restricciones de segmentación.
+La IA te ayuda a escribir los anuncios en inglés, pero la segmentación la defines tú dentro de esas reglas. Si quieres aprender a estructurar esas campañas, revisa [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html) y mi página de [experta en Meta Ads](experta-meta-ads.html).
+## Lo que la IA no debe hacer en una inmobiliaria
+- **Prometer plusvalía** o rendimientos de inversión.
+- **Inventar datos** de metros, antigüedad, acabados o amenidades.
+- **Dar información legal** de la escritura, gravámenes o régimen de propiedad sin revisión.
+- **Asegurar crédito**: "con tu sueldo sí te lo aprueban" no lo dice ni la IA ni el asesor.
+- **Editar fotos** de forma que cambien la propiedad.
+- **Decidir el precio.** Puede ordenar los comparables que tú le das. El valor lo define un avalúo o tu análisis de mercado.
+## ¿Qué herramientas necesita una inmobiliaria y cuánto cuestan?
+!tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Claude Pro|Fichas, reportes y análisis de un asesor|20 USD al mes||Claude Team Standard|Equipo con instrucciones compartidas y sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Kommo Básico|Bandeja de WhatsApp, Instagram y Facebook con IA básica|20 USD por usuario al mes, mínimo 6 meses||Kommo Avanzado|Salesbots ilimitados y hasta 3 agentes de IA|30 USD por usuario al mes, mínimo 6 meses||Kommo Pro|Suite de IA y agenda de citas con IA|45 USD por usuario al mes, mínimo 6 meses||WhatsApp Business Platform|Plantillas para seguimiento y avisos|Por mensaje; las respuestas dentro de 24 horas son gratis
+!captura cap-ia-inmobiliarias-5.jpg|Planes de Kommo en dólares con precio por usuario, pago mínimo de seis meses y funciones de IA por plan.
+Supongamos una inmobiliaria con cuatro asesores en León. Kommo Avanzado para los cuatro son 120 USD al mes. Claude Team para el director y la coordinadora, 50 USD. Unos 170 USD al mes. Una sola comisión de venta paga años de herramientas. La pregunta real es **cuántos interesados se te escapan hoy por no contestar a tiempo**.
+Para comparar CRMs antes de elegir, lee [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+## Instrucciones listas para tu inmobiliaria
+Guárdalas en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) con tu plantilla de ficha y tu tono, para que todos los asesores escriban igual.
+!prompts Instrucciones para tu inmobiliaria|Ficha de propiedad::Con estas notas [pega medidas, recámaras, baños, estacionamiento, zona, amenidades, estado], escribe la ficha de una casa en venta en [colonia, ciudad]. Primero el beneficio para quien la va a vivir, después los datos en viñetas. Máximo 140 palabras. Usa solo los datos que te doy: si falta alguno, escribe [FALTA DATO]. Sin "espectacular", "de lujo" ni promesas de plusvalía.;;Calificar al interesado::Escribe 4 preguntas amables, para WhatsApp, para entender si un interesado puede comprar: zona, presupuesto, forma de pago (contado, crédito bancario, Infonavit, Fovissste) y cuándo quiere mudarse. Una pregunta por mensaje, máximo 20 palabras cada una.;;Calificar para renta::Escribe 5 preguntas para un interesado en rentar un departamento: fecha de entrada, número de personas, mascotas, ingresos aproximados y si cuenta con aval o póliza jurídica. Tono cordial, sin sonar a interrogatorio.;;Reporte al propietario::Con estos datos de la semana [visitas, comentarios de interesados, ofertas, mensajes recibidos], escribe un reporte breve al propietario: qué pasó, qué dicen los interesados, qué recomiendo y el siguiente paso. Máximo 150 palabras, tono profesional.;;Comparar opciones::Te paso 3 propiedades [pega fichas]. Haz una tabla para una familia con dos hijos que busca cerca de escuelas: precio, metros de construcción, recámaras, distancia a escuelas y lo mejor de cada una. Al final, una recomendación de 2 líneas.;;Anuncio en inglés::Translate and adapt this listing [pega ficha] for a retiree couple from the US looking in San Miguel de Allende. Keep all facts exactly as given, price in Mexican pesos and US dollars, no claims about appreciation.;;Reactivar interesados::Escribe un mensaje para interesados que preguntaron por una casa en [zona] hace 60 días y no agendaron visita. Menciona que entraron dos opciones nuevas en su rango y pregunta si sigue buscando. Máximo 50 palabras.;;Lista de documentos::Haz una lista clara de documentos que debe reunir un comprador de vivienda con crédito [tipo de crédito] en México, separada por: identificación, ingresos y crédito. Marca con [VERIFICAR] lo que dependa del banco o de la notaría.
+## ¿Cómo se ve una buena ficha escrita con IA?
+La mayoría de las fichas que veo en portales empiezan igual: "Hermosa casa en venta, excelente ubicación". No dicen nada. Una ficha que vende responde, en este orden, las preguntas que se hace quien la va a vivir.
+1. **Para quién es:** "Casa para familia que busca estar a 5 minutos de escuelas".
+1. **El beneficio principal:** luz, jardín, seguridad, cercanía. Uno, no cinco.
+1. **Los datos duros:** precio en pesos, metros de terreno y de construcción, recámaras, baños, estacionamiento, antigüedad.
+1. **La zona:** qué hay cerca y a cuántos minutos, solo si lo comprobaste.
+1. **La forma de pago:** si acepta crédito bancario o Infonavit.
+1. **La siguiente acción:** "Escríbenos para agendar visita este sábado".
+Supongamos estas notas de un asesor en Irapuato: "3 rec, 2.5 baños, 160 m² const., 120 m² terreno, cochera 2 autos, coto con vigilancia, cerca de escuela primaria (4 min en auto), cocina remodelada 2024, acepta crédito". Con la instrucción de ficha de esta guía, la IA entrega un texto que abre con "Casa para familia en coto con vigilancia, a 4 minutos de primaria", sigue con los datos en viñetas y cierra con la invitación a visita. Si la nota no dice si hay jardín, la ficha **no** dice que hay jardín: escribe [FALTA DATO] y el asesor completa.
+Ese marcador de [FALTA DATO] es el truco más útil que conozco para que la IA no rellene huecos con lo que "suena bien".
+## ¿Cómo saber si la IA está funcionando en tu inmobiliaria?
+El estudio de AWS sobre IA en México encontró que 46% de las empresas no tiene una forma confiable de medir si la IA les está dando resultados. No seas parte de ese grupo. Mide estos cinco números cada mes, antes y después de implementar:
+!tabla Indicador|Cómo se calcula|Qué te dice||Tiempo de primera respuesta|Minutos entre el primer mensaje y la respuesta|Si estás perdiendo interesados por lentitud||Tasa de calificación|Interesados calificados ÷ interesados totales|Si tus anuncios atraen a quien puede comprar||Tasa de visita|Visitas agendadas ÷ calificados|Si tu seguimiento funciona||Tasa de oferta|Ofertas ÷ visitas|Si la propiedad y el precio están bien||Horas en fichas y reportes|Horas por semana del equipo|Cuánto tiempo regresó la IA
+Puedes pasarle estos números, sin nombres, a la IA y pedirle que te diga en qué paso se pierden más interesados. Te explico cómo en [analizar ventas con IA](analizar-ventas-con-ia.html).
+!captura cap-ia-inmobiliarias-6.jpg|Página de planes de Claude con la sección Team: precio por usuario y la nota de que no entrena con el contenido del equipo por defecto.
+## Ejemplos por tipo de inmobiliaria
+### Inmobiliaria de venta en Querétaro
+Imagina una inmobiliaria que recibe unos 200 interesados al mes por anuncios en Meta y portales, y cada asesor responde cuando puede. Con CRM e IA: respuesta inmediata con ficha y pregunta de presupuesto, etiqueta por zona y tipo de crédito, resumen de la conversación antes de cada llamada y reporte semanal por propiedad. El asesor deja de preguntar dos veces lo mismo.
+### Administración de rentas en Celaya
+Supongamos una oficina que administra 60 departamentos en renta. Aquí la IA sirve para tres cosas: calificar interesados con preguntas de renta, redactar recordatorios de pago y renovación de contrato, y convertir los reportes de mantenimiento en un resumen mensual para cada propietario.
+### Asesor independiente en Aguascalientes
+Un asesor solo, con 15 propiedades en exclusiva. Su cuello de botella es el tiempo. Con una plantilla de ficha, respuestas guardadas y un reporte semanal automático al propietario, gana horas para visitas y captación.
+### Venta a extranjeros en San Miguel de Allende
+Una inmobiliaria que vende a compradores de Estados Unidos y Canadá. La IA traduce y adapta fichas al inglés sin cambiar los datos, prepara respuestas sobre el proceso de compra para extranjeros (que siempre revisa un notario o abogado) y ayuda a escribir anuncios que respeten la categoría especial de vivienda de Meta.
+## Un plan de 30 días para empezar
+1. **Semana 1 · Orden.** Todos los interesados entran a un solo CRM. Separa embudos de venta y de renta. Publica tu aviso de privacidad.
+1. **Semana 2 · Plantillas.** Con IA, crea tu plantilla de ficha, las preguntas de calificación y los mensajes de seguimiento. El director los aprueba.
+1. **Semana 3 · Automatización.** Respuesta inmediata, reparto por zona, tareas de seguimiento a las 48 horas.
+1. **Semana 4 · Números.** Mide interesados, calificados, visitas, ofertas y cierres por anuncio. Pide a la IA que te diga qué campaña trae interesados que sí visitan.
+!lista Antes de usar IA en tu inmobiliaria|Tienes **plantilla de ficha** con los datos obligatorios;Cada ficha la **revisa un asesor** contra sus notas;Las respuestas automáticas **no prometen** plusvalía ni crédito;Las fotos **no cambian** la propiedad;Cada interesado queda en un **CRM con su etiqueta** de origen;Tu **aviso de privacidad** está publicado y se envía en el primer mensaje;Sabes qué operaciones rebasan el **umbral antilavado**;El propietario recibe **reporte** cada semana
+## Errores comunes que veo en inmobiliarias
+- **Publicar fichas sin revisar.** Una IA que inventa un metro de más te puede costar una queja y la venta.
+- **Responder con un PDF y nada más.** El interesado no lee el PDF. Responde con una pregunta.
+- **No separar venta y renta.** Son clientes distintos con preguntas distintas.
+- **Dejar al interesado frío en el olvido.** El que hoy no compra puede comprar en tres meses. Un mensaje de reactivación cuesta casi nada.
+- **No medir por anuncio.** Si no sabes qué campaña trae visitas, pagas por interesados que nunca califican. Te ayuda [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
 > En bienes raíces **no gana quien tiene más propiedades: gana quien responde primero**.
+Para no perder interesados entre visitas, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html). Si quieres que revisemos tu proceso, en [consultoría de ventas](consultoria-de-ventas.html) te cuento cómo trabajo.
 ## Preguntas frecuentes
 ### ¿La IA puede calcular el precio de una propiedad?
-Puede ayudarte a ordenar comparables que tú le das. El valor lo define un avalúo o tu análisis de mercado.
+Puede ordenar y comparar los comparables que tú le das. El valor lo define un avalúo o tu análisis de mercado, no un chat.
 ### ¿Sirve para rentas también?
-Sí. Las preguntas de calificación cambian: ingresos, aval o póliza jurídica, fecha de entrada y mascotas.
+Sí. Cambian las preguntas de calificación: fecha de entrada, ingresos, aval o póliza jurídica y mascotas. Conviene un embudo separado.
 ### ¿Puedo usarla para anuncios en portales?
-Sí, para escribir las descripciones. Revisa las reglas de cada portal sobre textos y fotos.
+Sí, para escribir las descripciones. Revisa las reglas de cada portal y recuerda que la NOM-247-SE-2021 pide información veraz y comprobable.
+### ¿La IA puede mejorar las fotos de la propiedad?
+Puede ajustar luz y encuadre. No debe borrar defectos ni agregar elementos que no existen: eso induce a error al comprador.
+### ¿Qué pasa con los datos de los interesados?
+Son datos personales. Necesitas aviso de privacidad, medidas de seguridad y no pegar documentos completos en herramientas de uso personal.
+### ¿Un chatbot puede agendar visitas?
+Sí, si está conectado a la agenda del asesor o al CRM. Lo ideal es que el bot califique y agende, y el asesor confirme.
+### ¿Cuánto cuesta empezar?
+Con Claude Pro (20 USD al mes) un asesor ya puede escribir fichas y reportes. Para un equipo con CRM, calcula entre 20 y 45 USD por usuario al mes en Kommo, según el plan.
+### ¿La IA reemplaza al asesor?
+No. El asesor visita, negocia y acompaña al cliente hasta la notaría. La IA le quita lo repetitivo para que haga más de eso.

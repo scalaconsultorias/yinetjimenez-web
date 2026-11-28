@@ -1,37 +1,144 @@
-TITULO: Cómo conseguir clientes sin pagar anuncios
+TITULO: Cómo conseguir clientes sin pagar anuncios: plan de 30 días
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Un plan de 30 días para conseguir clientes sin pagar publicidad: tu perfil en Google, tus clientes actuales, alianzas, contenido y prospección directa.
-RESP: Para conseguir clientes sin pagar anuncios usa cinco caminos: tu Perfil de Empresa de Google, tus clientes actuales, alianzas con negocios que tienen a tus clientes, contenido que responde preguntas y prospección directa a una lista de 50 posibles clientes.
+DESC: Cómo conseguir clientes sin pagar publicidad: 7 caminos con guiones listos, un plan de 30 días, cómo medir cada uno y las reglas de Profeco para prospectar.
+RESP: Usa siete caminos gratis: tu Perfil de Empresa de Google, tus clientes actuales, referidos, alianzas con negocios que tienen a tus clientes, contenido que responde preguntas, comunidades locales y prospección directa a una lista de 50. Conseguir un cliente nuevo cuesta de 5 a 25 veces más que retener uno, así que empieza por los que ya tienes.
 ALT: Dueños de un pequeño negocio sonriendo frente a su local
 ---
 No tener presupuesto para anuncios no es excusa para no vender. **Es la razón para salir a buscar clientes con método.**
-La publicidad acelera. Pero antes de pagarla, hay clientes que puedes conseguir con tiempo, orden y constancia. Este es el plan que le doy a quien empieza.
-## Los 5 caminos sin pagar anuncios
-### 1. Que Google te encuentre
-Tu [Perfil de Empresa de Google](como-publicar-mi-negocio-en-google.html) es gratis y es lo primero que ve quien te busca en tu ciudad. Con fotos, horario y reseñas.
-### 2. Tus clientes actuales
-Son los que más rápido compran otra vez y los que mejor recomiendan. Escríbeles. Pide reseñas y referidos.
-### 3. Alianzas
-Busca negocios que tienen a tus clientes pero no venden lo que tú vendes. Una clínica dental con un ortodoncista. Una escuela con una papelería. Un salón de eventos con un fotógrafo.
-### 4. Contenido que resuelve
-Publica respuestas a las preguntas que te hacen todos los días. Una por semana. Eso te trae búsquedas y confianza.
-### 5. Prospección directa
-Haz una lista de 50 negocios o personas que podrían ser tus clientes y escríbeles uno por uno, con un mensaje pensado para cada uno. Sin copiar y pegar.
-## Tu plan de 30 días
-!lista Plan de 30 días para conseguir clientes|**Semana 1.** Crea o completa tu Perfil de Empresa de Google con 10 fotos reales.;**Semana 1.** Escribe a tus últimos 20 clientes y pide una reseña.;**Semana 1.** Arma tu lista de 50 posibles clientes con nombre y forma de contacto.;**Semana 2.** Escribe a 10 de la lista con un mensaje personalizado.;**Semana 2.** Propón una alianza a dos negocios que tengan a tus clientes.;**Semana 2.** Publica tu primera respuesta a una pregunta frecuente.;**Semana 3.** Escribe a 20 más de la lista y da seguimiento a los primeros 10.;**Semana 3.** Ofrece algo a tus clientes actuales: revisión, mantenimiento o recompra.;**Semana 3.** Publica tu segunda respuesta y compártela con tu lista.;**Semana 4.** Escribe a los últimos 20 y da seguimiento a todos.;**Semana 4.** Cuenta cuántas conversaciones, citas y ventas salieron de cada camino.;**Semana 4.** Quédate con los dos caminos que más funcionaron y repite.
-## El mensaje de prospección que sí se contesta
-- **Habla de ellos**, no de ti: “Vi que su escuela abrió inscripciones…”.
-- **Ofrece algo concreto**: un diagnóstico, una idea, un ejemplo.
+La publicidad acelera lo que ya funciona. Pero antes de pagarla, hay clientes que puedes conseguir con tiempo, orden y constancia. Y muchas veces son los mejores: llegan recomendados, confían más y regatean menos.
+En esta guía te doy los siete caminos que uso con quien empieza o con quien quiere dejar de depender de los anuncios, con guiones que puedes copiar, un plan de 30 días, cómo medir qué funciona y las reglas mexicanas que tienes que respetar para no meterte en problemas al prospectar.
+## ¿Se pueden conseguir clientes sin pagar publicidad?
+Sí. Pero que no cueste dinero no significa que no cueste. **Cuesta tiempo, constancia y la incomodidad de pedir.** Por eso la mayoría no lo hace.
+Dos datos que conviene tener presentes:
+!cifras 5–25x|más caro conseguir un cliente nuevo que retener uno (HBR, 2014)|25–95 %|más utilidades al subir 5 % la retención (Reichheld, Bain)|83 %|confía en recomendaciones de amigos y familia (Nielsen, 2015)|70 %|más probable que te visiten con un perfil completo en Google
+Traducido: **tus clientes actuales y las personas que los conocen son tu canal más barato.** Antes de buscar extraños, trabaja con quien ya confía en ti.
+!captura cap-clientes-gratis-1.jpg|Artículo de Harvard Business Review: conseguir un cliente nuevo cuesta de 5 a 25 veces más que retener uno, y subir la retención 5 % aumenta las utilidades de 25 % a 95 %.
+## Los 7 caminos para conseguir clientes sin pagar anuncios
+!tabla Camino|Qué tan rápido da resultados|Tiempo por semana|Funciona mejor para||1. Perfil de Empresa de Google|Días a semanas|1 hora|Negocios con clientes en su ciudad||2. Clientes actuales|Días|2 horas|Todos, sobre todo servicios recurrentes||3. Referidos|Semanas|1 hora|Servicios de confianza: clínicas, despachos, bodas||4. Alianzas|Semanas|2 horas|Negocios con clientes en común||5. Contenido que responde|Meses|3 horas|Todos los que reciben muchas preguntas||6. Comunidades y eventos locales|Semanas|2 horas|Escuelas, restaurantes, comercios||7. Prospección directa|Semanas|4 horas|Venta a empresas y servicios de ticket alto
+No tienes que hacer los siete. **Elige tres, hazlos cuatro semanas y quédate con los dos que mejor te funcionen.**
+## 1. Que Google te encuentre
+Cuando alguien en tu ciudad busca lo que vendes, lo primero que ve es el mapa. Tu [Perfil de Empresa de Google](como-publicar-mi-negocio-en-google.html) es gratis y Google dice que con un perfil completo es **70 % más probable que la gente te visite**.
+Lo mínimo para que trabaje por ti:
+- Categoría principal correcta y nombre real, sin palabras clave agregadas.
+- Horario completo, servicios escritos uno por uno y 10 fotos reales.
+- Un enlace de reseñas que mandas a cada cliente.
+- Una publicación por semana, como recomienda Google en su guía oficial.
+!captura cap-clientes-gratis-2.jpg|Ayuda de Google para crear el enlace o código QR que lleva directo a dejar una reseña de tu negocio.
+Importante: **Google prohíbe ofrecer descuentos o regalos a cambio de reseñas.** Pídelas a todos, sin dar nada a cambio. Te explico cómo en la guía completa del perfil.
+## 2. Tus clientes actuales: el canal que casi todos olvidan
+Es el camino más rápido, y el que más dinero deja. Tus clientes ya te conocen, ya confían y ya saben cómo pagarte. Lo que falta es **darles una razón y un momento para volver.**
+### Haz la lista
+Saca de tu libreta, tu sistema o tu WhatsApp a todos los clientes del último año. Anota nombre, qué compraron, cuándo y cómo contactarlos. Luego divídelos:
+- **Activos:** compraron en los últimos 3 meses.
+- **Dormidos:** compraron hace 3 a 12 meses y no han vuelto.
+- **Perdidos:** más de un año sin comprar.
+### Dales una razón para volver
+!tabla Rubro|Razón para volver||Clínica o consultorio|Revisión de control, limpieza semestral, seguimiento del tratamiento||Despacho contable|Declaración anual, cierre de año, cambio de régimen||Escuela|Reinscripción anticipada, cursos de verano, hermanos||Restaurante|Menú de temporada, cena de aniversario, evento privado||Hotel|Fin de semana largo, tarifa de huésped frecuente||Tienda de ropa|Colección nueva, apartado de talla, cambio de temporada||Agencia de viajes|Puentes del año, viaje de graduación, aniversario
+### Guion para reactivar a un cliente dormido
+“Hola, Mariana. Soy Laura, de la Clínica [nombre]. Hace seis meses hiciste tu limpieza con nosotros y ya toca la revisión. Esta semana tengo espacio el jueves a las 5 o el sábado a las 10. ¿Te aparto alguno?”
+Fíjate en tres cosas: dice quién es, **da la razón concreta** y **ofrece dos opciones de horario**. No pregunta “¿te interesaría…?”. Propone.
+!caso Caso práctico · Kommo|Reactivar clientes sin depender de la memoria
+En los embudos de Kommo que implemento para clínicas y negocios de servicios, cada cliente atendido queda con **etiquetas**: qué servicio tomó, de dónde llegó y cuándo vino por última vez.
+Con eso se arma una lista de “dormidos” en minutos, y el sistema crea una **tarea automática** para el responsable cuando un cliente cumple el tiempo de su siguiente servicio. Si no contesta, a los tres días aparece otra tarea de seguimiento.
+No es magia: es que nadie tiene que acordarse de a quién escribirle. La lista y el recordatorio están ahí cada lunes.
+!fin
+Lo explico más a fondo en [cómo retener clientes](como-retener-clientes.html).
+## 3. Referidos: que tus clientes vendan por ti
+Nielsen encontró que **83 % de las personas confía en las recomendaciones de amigos y familia** (estudio global de 2015), más que en cualquier anuncio. La recomendación ya pasa sola. Lo que falta es pedirla.
+!captura cap-clientes-gratis-3.jpg|Estudio global de confianza en la publicidad de Nielsen: las recomendaciones de personas conocidas son la forma de publicidad en la que más confía la gente.
+### Cuándo pedirla
+En el momento de mayor satisfacción: al entregar las fotos de la boda, al terminar el tratamiento, al presentar la declaración sin multas, al entregar las llaves de la casa.
+### Guion para pedir un referido
+“Qué gusto que hayas quedado contento, Jorge. Te pido un favor: ¿conoces a alguien que esté pensando en comprar casa en Querétaro este año? Si me compartes su nombre o le pasas mi contacto, le doy la misma atención que a ti.”
+### ¿Y si doy algo a cambio?
+En referidos (no en reseñas de Google) sí puedes dar un agradecimiento: una consulta de seguimiento sin costo, un postre en su siguiente visita, un descuento en su próxima compra. Que sea **igual para todos y lo digas claro**. Y entrégalo cuando el referido ya compró, no antes.
+## 4. Alianzas: negocios que ya tienen a tus clientes
+Busca negocios que tienen a tus clientes pero **no venden lo que tú vendes**. Ellos quedan bien recomendando algo útil, y tú llegas con la confianza que ya ganaron.
+!tabla Si tú eres…|Alíate con…|Qué pueden hacer juntos||Ortodoncista|Dentistas generales y pediatras|Canalización de pacientes con nota de referencia||Escuela|Papelerías, academias de inglés, pediatras|Cupón de inscripción en sus tickets||Fotógrafo de bodas|Salones, wedding planners, floristas|Paquete conjunto o recomendación cruzada||Despacho de abogados|Contadores e inmobiliarias|Plática gratis para sus clientes||Hotel boutique|Restaurantes, tours, agencias de viajes|Paquete de fin de semana||Inmobiliaria|Notarías, mudanzas, brokers de crédito|Guía de mudanza con los contactos de todos
+### Guion para proponer una alianza
+“Hola, Ana. Soy Laura, tengo un estudio de fotografía de bodas en Irapuato. Varias de mis novias celebran en tu salón y siempre hablan bien de ustedes. Se me ocurre que podríamos recomendarnos: yo te mando a mis parejas que todavía buscan lugar, y tú me recomiendas cuando te pidan fotógrafo. ¿Te late un café de 20 minutos la próxima semana?”
+Una alianza funciona si **los dos ganan y alguien da seguimiento**. Anota cuántos clientes te llegan de cada aliado y cuántos le mandas tú.
+## 5. Contenido que responde lo que te preguntan
+Cada pregunta que te hacen en WhatsApp, en mostrador o en la consulta es una búsqueda que alguien más está haciendo en Google, en YouTube o en TikTok. Si la respondes en público, **te encuentra gente que todavía no te conoce.**
+### Cómo hacerlo sin volverte influencer
+1. Durante una semana, anota **todas las preguntas** que te hacen tus clientes.
+1. Elige las 10 que más se repiten.
+1. Respóndelas una por semana: un video de 60 segundos, un carrusel o un artículo en tu web.
+1. Compártelas con tu lista de clientes y en tu Perfil de Empresa.
+1. Cuando alguien te pregunte lo mismo por mensaje, mándale el enlace.
+Ejemplos: una clínica dental explica “¿cuánto dura una limpieza?”; un despacho contable, “¿qué pasa si no presento la declaración anual?”; un restaurante muestra cómo se hace su platillo estrella; un hotel, “qué hacer en San Miguel de Allende en un fin de semana”.
+El contenido tarda más que los otros caminos. **Es el que más tarda en arrancar y el que más tiempo sigue trabajando.** Si además quieres que tu web salga en Google, eso es [posicionamiento SEO](posicionamiento-seo.html).
+## 6. Comunidades y eventos de tu ciudad
+En el Bajío las ventas todavía se mueven mucho por relaciones. Úsalo:
+- **Grupos locales de Facebook** de tu colonia o tu ciudad. Participa respondiendo, no solo anunciando. Lee las reglas del grupo antes de publicar.
+- **Cámaras y asociaciones**: Canaco, Coparmex, colegios de profesionistas, asociaciones de padres de familia.
+- **Ferias, kermeses y expos** de bodas, inmobiliarias o escolares.
+- **Pláticas gratuitas**: un despacho que da una plática de obligaciones fiscales para emprendedores, una nutrióloga en una escuela, un hotel que organiza una cata con un restaurante aliado.
+La regla: **siempre sal con una forma de contactar a quien conociste.** Un nombre y un teléfono anotados valen más que cien tarjetas repartidas.
+## 7. Prospección directa: una lista de 50
+Es el camino más incómodo y uno de los más efectivos para servicios de ticket alto y venta a empresas. Consiste en hacer una lista de 50 posibles clientes y escribirles uno por uno, con un mensaje pensado para cada uno.
+### Cómo armar la lista
+- **Quién:** describe a tu cliente ideal en una frase. “Escuelas privadas de Celaya con más de 200 alumnos.” “Restaurantes de León que abrieron en el último año.”
+- **Dónde encontrarlos:** Google Maps, LinkedIn, directorios de cámaras, redes de los negocios, tus propios contactos.
+- **Qué anotar:** nombre del negocio, nombre de quien decide, medio de contacto y un dato que demuestre que lo investigaste.
+### El mensaje que sí se contesta
+- **Habla de ellos**, no de ti: “Vi que su escuela abrió inscripciones para el ciclo 2027…”.
+- **Ofrece algo concreto**: un diagnóstico, una idea, un ejemplo de algo que hiciste para alguien parecido.
 - **Pide algo pequeño**: una llamada de 15 minutos, no una reunión de una hora.
-- **Haz seguimiento**: la mayoría contesta al segundo o tercer mensaje.
+- **Haz seguimiento**: muchas respuestas llegan al segundo o tercer mensaje, no al primero.
+### Guion de primer mensaje
+“Hola, Roberto. Soy Laura, de [despacho]. Vi que su restaurante abrió la segunda sucursal en Querétaro, felicidades. Cuando se abre otra sucursal suele complicarse la nómina y la facturación de dos razones sociales. Tengo una lista de los 5 errores que más vemos en ese momento. ¿Se la mando por correo?”
+### Guion de seguimiento (4 días después)
+“Roberto, te escribo de nuevo por si se perdió mi mensaje. ¿Te comparto la lista de los 5 errores? Son dos minutos de lectura.”
+### Las reglas en México
+- **REPEP de Profeco:** si vas a **llamar para promocionar**, revisa antes que el número no esté inscrito en el Registro Público para Evitar Publicidad. Es gratuito para los consumidores y el bloqueo surte efecto 30 días después de que se inscriben. Si te registran y sigues llamando, te pueden denunciar.
+- **Datos personales:** si guardas datos de personas para mandarles promociones, necesitas un **aviso de privacidad** y darles una forma fácil de pedir que ya no les escribas.
+- **Sin listas compradas ni mensajes masivos.** Además de ser mala idea, en WhatsApp te pueden bloquear el número por reportes.
+!captura cap-clientes-gratis-4.jpg|Sitio oficial del REPEP de Profeco, donde los consumidores inscriben su número para no recibir llamadas publicitarias.
+Si vendes a otras empresas, este camino es todavía más fuerte. Lo explico en [marketing de atracción B2B](marketing-de-atraccion-b2b.html).
+## Tu plan de 30 días
+!lista Plan de 30 días para conseguir clientes sin anuncios|**Semana 1.** Crea o completa tu Perfil de Empresa de Google con 10 fotos reales y tu enlace de reseñas.;**Semana 1.** Haz la lista de clientes del último año y sepárala en activos, dormidos y perdidos.;**Semana 1.** Escribe a tus últimos 20 clientes para pedir una reseña.;**Semana 1.** Arma tu lista de 50 posibles clientes con nombre, contacto y un dato de cada uno.;**Semana 2.** Escribe a 15 clientes dormidos con una razón concreta para volver.;**Semana 2.** Escribe a 10 de tu lista de prospección con un mensaje personalizado.;**Semana 2.** Propón una alianza a dos negocios que tienen a tus clientes.;**Semana 2.** Anota las preguntas que te hacen y publica la primera respuesta.;**Semana 3.** Pide un referido a cada cliente que quedó contento esta semana.;**Semana 3.** Escribe a 20 más de la lista y da seguimiento a los primeros 10.;**Semana 3.** Asiste a un evento o grupo local y sal con al menos cinco contactos.;**Semana 3.** Publica tu segunda respuesta y compártela con tu lista.;**Semana 4.** Escribe a los últimos 20 de la lista y da seguimiento a todos.;**Semana 4.** Da seguimiento a los clientes dormidos que no contestaron.;**Semana 4.** Cuenta conversaciones, citas y ventas de cada camino.;**Semana 4.** Quédate con los dos caminos que más funcionaron y repite el mes siguiente.
+## ¿Cómo saber qué camino te está funcionando?
+Si no lo cuentas, en un mes no vas a saber qué repetir. Basta una hoja con esta tabla, actualizada cada viernes:
+!tabla Camino|Contactos hechos|Respuestas|Citas o cotizaciones|Ventas||Google|—|llamadas y mensajes del perfil|—|—||Clientes actuales|mensajes enviados|—|—|—||Referidos|referidos pedidos|nombres recibidos|—|—||Alianzas|propuestas|cafés|clientes recibidos|—||Contenido|publicaciones|mensajes que llegaron por ahí|—|—||Comunidades|eventos|contactos anotados|—|—||Prospección|mensajes enviados|respuestas|llamadas|—
+Lo que buscas son dos números por camino: **cuántas ventas salieron y cuántas horas te costó.** El que te dé más ventas por hora es el que repites.
+Y pregunta siempre a cada cliente nuevo: “¿Cómo supiste de nosotros?”. Anótalo. Es el dato más barato y más útil de tu negocio.
+## Ejemplo práctico: despacho contable en Celaya
+Supongamos un despacho contable de dos personas en Celaya, sin presupuesto para anuncios, que quiere cinco clientes nuevos de contabilidad mensual en el primer trimestre.
+1. **Semana 1:** completa su Perfil de Empresa como negocio de área de servicio (Celaya, Apaseo, Villagrán), con cada servicio escrito, y pide reseña a sus 25 clientes.
+1. **Semana 2:** escribe a 12 clientes que solo le hicieron la declaración anual y les propone llevarles la contabilidad mensual. Propone alianza a dos inmobiliarias y a una notaría.
+1. **Semana 3:** publica tres videos cortos respondiendo lo que más le preguntan en enero: “¿qué pasa si no presento la anual?”, “¿me conviene RESICO?”, “¿qué gastos puedo deducir?”.
+1. **Semana 4:** escribe a 20 restaurantes y comercios que abrieron este año en Celaya, con un mensaje personalizado y la oferta de una revisión gratis de su situación fiscal.
+Al final del mes cuenta: cuántas reseñas, cuántas respuestas de clientes actuales, cuántos cafés con aliados, cuántos mensajes llegaron por los videos y cuántas reuniones salieron de la prospección. Con esos números decide qué repetir en febrero.
+## Errores que hacen que nada funcione
+- **Hacer de todo un poco y nada a fondo.** Tres caminos bien hechos le ganan a siete a medias.
+- **Mandar el mismo mensaje copiado a todos.** Se nota y no se contesta.
+- **No dar seguimiento.** Muchas respuestas llegan en el segundo o tercer mensaje.
+- **Hablar de ti y no de ellos.** “Somos líderes con 20 años” no interesa. “Vi que abrieron sucursal” sí.
+- **Pedir reseñas a cambio de algo.** Google lo prohíbe y puede bloquearte.
+- **No anotar nada.** Sin números, no sabes qué repetir.
+- **Rendirse a la segunda semana.** Las reseñas y los clientes actuales responden en días; el contenido y la prospección, en semanas.
 ## Cuándo pasar a los anuncios
-Cuando ya sabes qué mensaje funciona, a quién le vendes y cómo cierras. Ahí la publicidad multiplica lo que ya funciona. Antes, solo multiplica el desorden. Para saber cuánto invertir, usa la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+Cuando ya sabes **qué mensaje funciona, a quién le vendes y cómo cierras**. Ahí la publicidad multiplica lo que ya funciona. Antes, solo multiplica el desorden.
+Una buena señal: si de cada 10 conversaciones cierras dos o tres, ya tienes un proceso que vale la pena alimentar con más conversaciones. Para saber cuánto invertir sin perder dinero, usa la [calculadora de punto de equilibrio](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+!captura cap-clientes-gratis-5.jpg|Calculadora de punto de equilibrio del blog con sus valores de ejemplo: 8,000 pesos de publicidad, venta promedio de 2,000 y 40 % de margen
+Y cuando llegue el momento, te explico [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html) y [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).
 > **Sin ventas no hay negocio.** Y las primeras ventas casi siempre se consiguen a mano.
 ## Preguntas frecuentes
+### ¿Cómo consigo mis primeros clientes si no tengo dinero?
+Empieza por tu círculo: familiares, amigos, excompañeros y exclientes de tu trabajo anterior. Diles qué haces y pídeles que te recomienden. Al mismo tiempo, da de alta tu Perfil de Empresa de Google y arma tu lista de 50 posibles clientes.
 ### ¿Prospectar no es molestar?
-Molesta el mensaje genérico. Un mensaje que muestra que conoces su negocio se agradece.
+Molesta el mensaje genérico. Un mensaje corto, que muestra que conoces su negocio y ofrece algo útil, se agradece. Y si te dicen que no, no insistas más.
 ### ¿Cuánto tarda en dar resultados?
-Las reseñas y los clientes actuales, días. La prospección y el contenido, semanas.
+Las reseñas y los clientes actuales, días. Las alianzas y los referidos, semanas. El contenido y la prospección, de semanas a meses.
+### ¿Puedo dar un regalo por recomendarme?
+Por un referido, sí: un agradecimiento igual para todos, entregado cuando el referido compra. Por una reseña en Google, no: Google lo prohíbe.
+### ¿Sirven los grupos de Facebook para vender?
+Sí, si participas ayudando y respetas las reglas del grupo. Si solo entras a pegar tu anuncio, te van a ignorar o sacar.
+### ¿Puedo mandar mensajes masivos por WhatsApp a una lista?
+No te lo recomiendo. Si la gente no te dio permiso, te reporta y te pueden bloquear el número. Escribe uno por uno a quien tiene relación contigo, y para envíos a muchos usa plantillas aprobadas por Meta con personas que aceptaron recibirlos.
 ### ¿Funciona para negocios entre empresas?
-Sí, y ahí la prospección directa es todavía más fuerte. Lo explico en [marketing de atracción B2B](marketing-de-atraccion-b2b.html).
+Sí, y ahí la prospección directa y las alianzas son todavía más fuertes. Lo explico en [marketing de atracción B2B](marketing-de-atraccion-b2b.html).
+### ¿Qué hago si no tengo tiempo para todo esto?
+Elige dos caminos y bloquea una hora diaria en tu agenda solo para eso. Una hora diaria durante 30 días son 30 horas de venta que hoy no estás haciendo.

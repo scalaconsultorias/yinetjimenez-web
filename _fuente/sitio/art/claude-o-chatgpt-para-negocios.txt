@@ -1,34 +1,132 @@
-TITULO: Claude o ChatGPT: cuál conviene para tu negocio
+TITULO: Claude o ChatGPT para negocios: comparativa y precios 2026
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Comparación práctica de Claude y ChatGPT para negocios: en qué es mejor cada uno, cómo probarlos con una tarea real y cuál elegir según lo que hace tu equipo.
-RESP: Los dos sirven para un negocio. Claude destaca al escribir con buen tono, leer documentos largos y trabajar con el conocimiento de tu empresa en Proyectos. ChatGPT destaca en imágenes y voz. La forma correcta de elegir es darles la misma tarea real y quedarte con el que te pida menos correcciones.
+DESC: Claude o ChatGPT para tu negocio: precios oficiales, funciones, privacidad y una prueba de 5 días con tu propia tarea para elegir sin creerle a nadie.
+RESP: Los dos sirven para un negocio y cuestan lo mismo en su plan de entrada: 20 dólares al mes. Claude destaca en textos largos, documentos y trabajo con el conocimiento de tu empresa; ChatGPT destaca en imágenes, voz y su catálogo de GPTs. En planes de equipo ninguno entrena con tus datos por defecto. Elige con una prueba real.
 ALT: Equipo reunido alrededor de una computadora portátil revisando un trabajo
 ---
 La pregunta no es cuál es la mejor inteligencia artificial del mundo. **Es cuál le ahorra más correcciones a tu equipo** en las tareas que hace todos los días.
-Uso las dos. Para el trabajo de consultoría, la que abro primero es Claude. Aquí te explico por qué, y cómo decidir tú sin creerle a nadie.
-## La diferencia, en una tabla
-!tabla Si necesitas…|Te conviene||Propuestas, contratos y correos con buen tono|Claude||Leer PDF largos y comparar documentos|Claude||Trabajar con manuales y políticas de tu empresa|Claude (Proyectos)||Crear imágenes para redes|ChatGPT||Hablarle por voz mientras manejas|ChatGPT||Analizar una hoja de cálculo|los dos, prueba con la tuya
-Las dos herramientas cambian cada pocos meses. Lo que hoy hace una, mañana lo hace la otra. Por eso **la prueba con tu caso** vale más que cualquier comparación.
-## Haz tu diagnóstico
+Uso las dos. Para el trabajo de consultoría con los negocios que acompaño, la que abro primero es Claude. Pero no te voy a pedir que me creas: en esta guía tienes los precios oficiales de cada una, lo que incluye cada plan, cómo trata tus datos y un método de cinco días para que decidas con tu propia tarea.
+Todos los precios y funciones los revisé en las páginas oficiales de Anthropic y de OpenAI el 28 de noviembre de 2026. Las dos herramientas cambian cada pocas semanas. Confirma antes de pagar.
+## La respuesta corta
+- **Si tu trabajo es escribir, leer documentos y analizar información de tu empresa:** empieza por Claude.
+- **Si tu trabajo es crear imágenes para redes o hablarle por voz:** empieza por ChatGPT.
+- **Si haces un poco de todo:** prueba las dos con la misma tarea durante una semana y quédate con la que te pida menos correcciones.
+- **Si ya pagas una y te funciona:** no cambies por moda. Cambia solo si una prueba real te demuestra que la otra te ahorra tiempo.
+## Claude vs ChatGPT en una tabla
+!tabla Si necesitas…|Te conviene|Por qué||Propuestas, contratos y correos con buen tono|Claude|mantiene el tono en textos largos y sigue instrucciones detalladas||Leer PDF largos y comparar documentos|Claude|trabaja bien con documentos extensos y cita la página||Trabajar con manuales y políticas de tu empresa|Claude (Proyectos)|instrucciones y archivos que todo el equipo comparte||Trabajar dentro de Excel|Claude para Excel|complemento oficial que cita celdas||Crear imágenes para redes|ChatGPT|generación de imágenes incluida desde el plan gratis||Hablarle por voz o con video|ChatGPT|voz y voz con video en sus planes||Usar asistentes que hizo alguien más|ChatGPT (GPTs)|catálogo de GPTs personalizados||Programar|las dos|Claude Code y Codex; decide tu desarrollador||Analizar una hoja de cálculo|las dos|prueba con la tuya
+La tercera columna es mi experiencia y lo que dicen sus páginas de producto. Lo que hoy hace mejor una, en tres meses puede hacerlo la otra. Por eso **la prueba con tu caso** vale más que cualquier comparación, incluida esta.
+## ¿Cuánto cuestan Claude y ChatGPT?
+Estos son los precios oficiales en dólares, sin impuestos. En los dos casos, el precio final depende de tu país y de la tienda donde pagues.
+### Planes individuales
+!tabla Nivel|Claude|ChatGPT||Gratis|Free: 0 dólares|Free: 0 dólares||Entrada económica|no tiene|Go: 8 dólares al mes||Plan estándar|Pro: 20 dólares al mes, o 17 al mes con pago anual|Plus: 20 dólares al mes||Uso intensivo|Max: 100 dólares al mes|Pro: desde 100 dólares al mes||Uso muy intensivo|Ultra: 200 dólares al mes|Pro: niveles de 200 y 500 dólares al mes
+Fuentes: página oficial de planes de Claude; artículo de ayuda de OpenAI sobre ChatGPT Plus y página oficial de precios de OpenAI para Codex, que lista Go, Plus y Pro.
+!captura cap-claude-chatgpt-1.jpg|Página oficial de planes de Claude con Free, Pro, Max y Ultra
+!captura cap-claude-chatgpt-2.jpg|Página oficial de precios de OpenAI con los planes Free, Go, Plus, Pro, Business y Enterprise
+### Planes para equipos
+Aquí está la sorpresa: en precio, **los planes de equipo son prácticamente idénticos**.
+!tabla Concepto|Claude Team|ChatGPT Business||Asiento estándar, pago mensual|25 dólares por persona|25 dólares por persona||Asiento estándar, pago anual|20 dólares por persona al mes|20 dólares por persona al mes||Asiento premium, pago mensual|125 dólares por persona|125 dólares por persona||Asiento premium, pago anual|100 dólares por persona al mes|100 dólares por persona al mes||Tamaño|de 2 a 150 personas|desde pequeños equipos; Enterprise para más control||¿Entrena con tus datos?|no, por defecto|no, según su ayuda oficial
+Fuentes: ayuda oficial de Claude sobre el plan Team y ayuda oficial de OpenAI sobre ChatGPT Business, consultadas el 28 de noviembre de 2026.
+!captura cap-claude-chatgpt-3.jpg|Artículo oficial de ayuda de OpenAI sobre ChatGPT Business con precios de asientos estándar y premium
+Ejemplo con números: un despacho contable de 5 personas que paga anual. En Claude Team serían 5 × 20 = **100 dólares al mes**. En ChatGPT Business, 5 × 20 = **100 dólares al mes**. El precio no decide. Decide cuál le ahorra más horas a tu equipo.
+Si una de esas cinco personas usa la IA todo el día, puedes mezclar: 4 asientos estándar y 1 premium en Claude Team serían 4 × 20 + 1 × 100 = 180 dólares al mes con pago anual. La ayuda de Claude confirma que se pueden combinar tipos de asiento en el mismo equipo.
+### Planes Enterprise
+Claude Enterprise publica su precio: 20 dólares por persona al mes con pago anual, más el uso a tarifas de API, con mínimo de 20 personas. ChatGPT Enterprise no publica precio: hay que hablar con ventas. Para la mayoría de las pymes del Bajío, el plan de equipo alcanza.
+## Funciones comparadas: lo que sí importa en un negocio
+!tabla Función|Claude|ChatGPT||Espacios con archivos e instrucciones|Proyectos (gratis hasta 5)|Projects (en todos los planes)||Asistentes reutilizables|Skills y Proyectos|GPTs personalizados||Conocimiento de la empresa en planes de equipo|búsqueda empresarial con conectores|Company Knowledge||Documentos, presentaciones y tableros|Artifacts con plantillas de Docs, Slides y Design|en el chat y en sus herramientas de trabajo||Conectores con Drive, Gmail, Calendar|sí|sí, con sus apps||Búsqueda web con fuentes|sí, incluso en gratis|sí||Investigación profunda|Research (planes pagados)|Deep Research||Imágenes tipo foto|no es su enfoque|sí||Voz|consulta disponibilidad|sí, también voz con video||Agente que ejecuta tareas|Cowork y Claude en Chrome|ChatGPT Agent y ChatGPT Work||Dentro de Excel|Claude para Excel (Pro en adelante)|consulta disponibilidad||Programación|Claude Code|Codex
+Tres comentarios prácticos sobre la tabla.
+**Uno: Proyectos contra GPTs.** Los dos te dejan guardar instrucciones y archivos. La diferencia está en el uso. Un Proyecto de Claude es un espacio de trabajo para tu equipo, con permisos de "puede ver" y "puede editar" en Team. Un GPT es un asistente empaquetado que también puedes publicar. Si lo que buscas es que tu equipo trabaje con tus reglas, los dos sirven; yo prefiero Proyectos porque obliga a ordenar el conocimiento por tarea. Te lo explico en [Proyectos de Claude](proyectos-de-claude-manual-de-empresa.html).
+**Dos: imágenes.** Si tu negocio vive de Instagram con fotos de producto, ChatGPT tiene la ventaja: incluye generación de imágenes, limitada en el plan gratis y completa en los pagados. Claude crea diagramas, diseños y presentaciones, pero no está pensado para fotos realistas.
+**Tres: agentes.** Los dos ya ejecutan tareas de varios pasos. En Claude, Cowork trabaja con tus archivos en la app de escritorio y Claude en Chrome navega contigo. Anthropic advierte en su ayuda que Claude en Chrome "sigue siendo riesgoso" porque actúa en sitios web por ti. Esa advertencia aplica a cualquier agente, de cualquier marca: revisa cada paso cuando hay dinero o datos de clientes de por medio. Más en [agentes de IA para empresas](agentes-de-ia-para-empresas.html).
+!captura cap-claude-chatgpt-4.jpg|Ayuda oficial del plan Team de Claude con conectores, controles de administración y tipos de asiento
+## ¿Cuál cuida mejor la información de tu negocio?
+En privacidad, la regla es la misma en las dos: **los planes de equipo no entrenan con tus datos por defecto; en los personales, tú decides**.
+!tabla Situación|Claude|ChatGPT||Plan personal: ¿entrenan con tus chats?|solo si dejas activada la opción en Configuración, Privacidad|sí, salvo que desactives "Mejorar el modelo para todos" en Configuración, Controles de datos||Plan de equipo|no entrena por defecto (Team y Enterprise)|no entrena con los datos del espacio de trabajo (Business)||Chats que no se guardan|chats incógnito|chats temporales, que se borran en 30 días||Retención en plan personal|5 años si permites entrenamiento; 30 días si no|según su política de datos
+Fuentes: anuncio de Anthropic sobre sus términos para consumidores (agosto de 2025), centro de privacidad de Claude, ayuda de OpenAI sobre ChatGPT Business y preguntas frecuentes de controles de datos de OpenAI.
+!captura cap-claude-chatgpt-5.jpg|Preguntas frecuentes oficiales de OpenAI sobre controles de datos y la opción Mejorar el modelo para todos
+Si en tu equipo hay datos de pacientes, expedientes legales o información fiscal de clientes, no uses planes personales para eso. Usa un plan de equipo, define reglas de qué se sube y quita nombres cuando no hagan falta. Te explico cómo armar esas reglas en [cómo contratar Claude para tu empresa](como-contratar-claude-para-tu-empresa.html).
+## Haz tu diagnóstico en un minuto
+Cuatro preguntas sobre cómo trabaja tu equipo. Te dice por cuál empezar.
 !quiz claude-o-chatgpt
-## Cómo probarlas con una tarea real
-Ejemplo: una **escuela de inglés** quiere responder a los papás que preguntan por precios y horarios.
+!captura cap-claude-chatgpt-6.jpg|Diagnóstico interactivo del sitio con las cuatro preguntas y el resultado recomendado
+## Cómo probarlas con una tarea real: el método de 5 días
+Las comparaciones de internet usan tareas que no son las tuyas. Esta prueba usa las tuyas. Se hace con los planes gratis o con un mes de plan pagado.
+1. **Día 1. Elige tres tareas reales** que tu equipo hace cada semana. Ejemplo: responder a quien pregunta por precios, armar una propuesta, resumir un reporte.
+1. **Día 1. Junta el material:** 5 mensajes reales de clientes sin nombres, las notas de una junta, el reporte de ventas del mes.
+1. **Día 2. Escribe una sola instrucción por tarea** y pégala igual en las dos herramientas, con el mismo material.
+1. **Día 3. Cuenta las correcciones.** Cada cambio que tuviste que hacer antes de poder enviar el texto es una corrección.
+1. **Día 4. Repite con otra persona del equipo**, para no depender de tu gusto.
+1. **Día 5. Decide con la tabla.** Gana la que tuvo menos correcciones en las tareas que más horas te quitan.
+!tabla Tarea|Correcciones en Claude|Correcciones en ChatGPT|Minutos totales||Responder 5 mensajes de precios|_|_|_||Propuesta de una página|_|_|_||Resumen del reporte mensual|_|_|_||Total|_|_|_
+Copia esta tabla en una hoja y llénala. No cuentes "me gustó más". Cuenta correcciones y minutos. **Gana la que te dejó el texto más cerca de poder enviarse. No la que suena más bonita.**
+### Ejemplo: una escuela de inglés en Querétaro
+Supongamos que la coordinadora quiere responder a los papás que preguntan por precios y horarios.
 1. Junta 5 mensajes reales de papás, sin nombres.
-1. Escribe la misma instrucción en las dos: “Responde estos mensajes con el tono de nuestra escuela, usa esta lista de precios y termina invitando a una clase muestra”.
+1. Escribe la misma instrucción en las dos: "Responde estos mensajes con el tono de nuestra escuela, usa esta lista de precios y termina invitando a una clase muestra".
 1. Pega la lista de precios y el reglamento.
-1. Cuenta **cuántas correcciones** tuviste que hacer en cada respuesta.
-Gana la que te dejó el texto más cerca de poder enviarse. No la que suena más bonita.
-!prompts Tres pruebas que puedes hacer hoy|Propuesta comercial::Actúa como mi asesor comercial. Con estas notas de la reunión [pega notas], escribe una propuesta de una página para [tipo de cliente] con el problema, la solución, los pasos y el siguiente paso. Tono cercano y profesional, sin exagerar.;;Análisis de documento::Lee este contrato [pega o sube el archivo] y dime en una lista: qué me obliga a pagar, cuándo, qué pasa si cancelo y qué cláusulas debería revisar con mi abogado.;;Hoja de cálculo::Te paso las ventas de los últimos 6 meses [sube el archivo]. Dime qué producto creció, cuál cayó, en qué mes se vendió menos y tres hipótesis de por qué.
+1. Cuenta cuántas correcciones hizo en cada respuesta.
+Si en una herramienta corrigió 2 cosas y en la otra 7, ya tiene respuesta. Y si salen parecidas, que elija la que su equipo ya sabe usar.
+!prompts Tres pruebas que puedes hacer hoy en las dos|Propuesta comercial::Actúa como mi asesor comercial. Con estas notas de la reunión [pega notas], escribe una propuesta de una página para [tipo de cliente] con el problema, la solución, los pasos y el siguiente paso. Tono cercano y profesional, sin exagerar. Si falta un dato, márcalo como [confirmar].;;Análisis de documento::Lee este contrato [pega o sube el archivo] y dime en una lista: qué me obliga a pagar, cuándo, qué pasa si cancelo y qué cláusulas debería revisar con mi abogado. Cita la cláusula de cada punto.;;Hoja de cálculo::Te paso las ventas de los últimos 6 meses [sube el archivo]. Dime qué producto creció, cuál cayó, en qué mes se vendió menos y tres hipótesis de por qué. No inventes datos que no estén en el archivo.
+## ¿Cuál conviene según tu rubro?
+Esta es la recomendación que doy, rubro por rubro, para la primera prueba. No es una regla: es por dónde empezar.
+!tabla Rubro|Tarea que más tiempo quita|Empieza probando||Escuelas|respuestas a papás, circulares, reglamentos|Claude||Inmobiliarias|fichas de propiedades y fotos para redes|Claude para fichas; ChatGPT para imágenes||Despachos de abogados|lectura y resumen de contratos|Claude||Despachos contables|hojas de cálculo y listas de faltantes|Claude (con Excel)||Clínicas y consultorios|indicaciones a pacientes y respuestas frecuentes|Claude, con plan de equipo||Tiendas online y moda|descripciones de producto e imágenes|las dos||Restaurantes|carta, publicaciones, fotos de platillos|ChatGPT para imágenes; Claude para textos||Hoteles|respuestas a huéspedes en inglés y español|las dos||Agencias de viajes|itinerarios con datos de proveedores|Claude||Bodas y eventos|propuestas, contratos y listas de pendientes|Claude
+Para casos detallados por rubro, revisa [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html), [IA para inmobiliarias](ia-para-inmobiliarias.html), [IA para hoteles y agencias de viajes](ia-para-hoteles-y-agencias-de-viajes.html) e [IA para tiendas online](ia-para-tiendas-online.html).
+## ¿Y si uso las dos?
+Se puede, y muchos negocios lo hacen: una para textos y análisis, otra para imágenes. El problema no es el costo, es el orden. Si cada quien usa la que quiere, las instrucciones buenas quedan regadas y nadie sabe dónde está la versión que funcionó.
+Mi regla: **una herramienta principal para el equipo** (donde viven los Proyectos, las instrucciones y los archivos) y, si hace falta, una segunda solo para la tarea que la principal no resuelve bien.
+Ejemplo de costo: una tienda de ropa en León con 3 personas. Dos usan Claude Pro para descripciones, correos y reportes (2 × 20 = 40 dólares al mes) y la persona de redes usa ChatGPT Plus para imágenes (20 dólares al mes). Total: **60 dólares al mes más impuestos**, sin pagar planes de equipo antes de tiempo.
+!caso Caso práctico · Kommo|La IA redacta; el CRM vende
+Cuando un negocio me pide "un ChatGPT para WhatsApp", casi siempre lo que necesita es otra cosa: **un lugar donde no se pierda ningún mensaje**. Por eso, en las clínicas y negocios de servicios que acompaño, implemento embudos en Kommo, el CRM que junta WhatsApp, Instagram y Facebook en una sola bandeja.
+- **Kommo hace el trabajo de orden:** reparte cada conversación al asesor que toca, etiqueta de qué anuncio llegó el cliente y crea tareas automáticas en cada etapa del embudo.
+- **La IA hace el trabajo de redacción:** con Claude escribimos los mensajes de los salesbots que califican, los recordatorios de cita y las plantillas que después se mandan a aprobar a Meta.
+- **El reporte cierra el círculo:** el CRM dice qué anuncio trae conversaciones que sí se convierten en citas.
+Ni Claude ni ChatGPT sustituyen un CRM. Uno escribe; el otro registra, asigna y mide. Lo explico completo en [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html) y en [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+!fin
+## Límites de uso: lo que casi nadie explica
+Pagar un plan no significa uso ilimitado. Esto es lo que dicen las ayudas oficiales, y conviene saberlo antes de elegir asientos.
+- **Claude Pro** tiene un límite cada cinco horas y otro semanal, compartido entre todos los modelos. Cuánto alcanza depende del largo de los mensajes, los archivos que subes y el modelo que usas. En Configuración, Uso, ves cuándo se reinicia tu límite semanal.
+- **Claude Max** da 5 veces el uso de Pro, y **Ultra** 10 veces Pro por semana, según la página de planes.
+- **Claude Team estándar** da 1.25 veces el uso por sesión de Pro, y el **asiento premium** 6.25 veces. Los límites son por persona: no se comparten ni se pasan de un asiento a otro.
+- **ChatGPT Business premium**, según su ayuda oficial, tiene límites más altos que el estándar y no tiene el límite de cinco horas.
+- En los dos casos puedes **comprar uso adicional** con créditos cuando alguien llega al tope, en lugar de subir a todos de plan.
+Regla práctica: empieza con asientos estándar. Si una persona choca con el límite dos semanas seguidas, súbela a premium o a Max. A las demás, déjalas como están.
+## Cómo cambiarte de una a otra sin perder lo que funciona
+Si después de tu prueba decides cambiar, el trabajo valioso no está en la herramienta. Está en tus instrucciones y tus archivos. Así lo muevo con los negocios que acompaño:
+1. **Haz inventario.** Lista los GPTs, Proyectos o instrucciones que el equipo usa de verdad. Casi siempre son menos de diez.
+1. **Copia las instrucciones a un documento.** Cada una con su nombre, para qué sirve y quién la usa.
+1. **Junta los archivos base:** lista de precios, políticas, preguntas frecuentes, ejemplos buenos. Ponles fecha.
+1. **Recrea un espacio por tarea** en la nueva herramienta: un Proyecto en Claude o un Project en ChatGPT por cada proceso, no uno para todo.
+1. **Prueba cada espacio con tres casos reales** antes de avisar al equipo.
+1. **Mantén las dos un mes** solo para quien la necesite, y luego cancela.
+Este inventario es útil aunque no cambies de herramienta. Te obliga a escribir cómo trabaja tu negocio, y eso ya vale.
+## Errores comunes al elegir entre Claude y ChatGPT
+1. **Elegir por un video de redes.** Las comparaciones virales usan tareas de programación o trucos que no son tu día a día.
+1. **Comparar con instrucciones flojas.** Si le pides "un correo de ventas" a las dos, las dos te darán algo genérico. Compara con instrucciones completas.
+1. **Usar el plan personal con datos de clientes.** Si vas a subir información sensible, usa un plan de equipo o desactiva el entrenamiento y define reglas.
+1. **Pagar las dos para todo el equipo.** Paga una principal y suma la segunda solo para quien la necesita.
+1. **No revisar.** Las dos pueden inventar un dato con mucha seguridad. Revisa siempre lo que llega a un cliente.
+1. **Cambiar cada mes.** Cada cambio te cuesta las instrucciones, los Proyectos y la costumbre del equipo.
 ## Lo que importa más que la herramienta
-- **El contexto que le das.** Una buena instrucción con una herramienta normal gana a una mala con la mejor.
+- **El contexto que le das.** Una buena instrucción con una herramienta normal le gana a una mala con la mejor. Aprende la fórmula en [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html); sirve igual en ChatGPT.
 - **Que el equipo la use igual.** Instrucciones guardadas y compartidas, no cada quien a su manera.
-- **La privacidad.** Usa planes de empresa para información de clientes. Te explico cómo en [cómo contratar Claude](como-contratar-claude-para-tu-empresa.html).
+- **La privacidad.** Planes de equipo para información de clientes, y reglas claras de qué no se sube.
+- **El proceso de ventas.** La IA te devuelve horas. Si esas horas no se van a dar seguimiento y cerrar, no se notan en la caja. Revisa tu [proceso de ventas](proceso-de-ventas.html) antes de comprar más herramientas.
+Si quieres que te ayude a elegir e implementar con tu equipo, en [consultoría de IA para empresas](consultora-ia-empresas.html) te explico cómo trabajo.
 > No compres la herramienta de moda. **Compra horas libres para vender.**
 ## Preguntas frecuentes
+### ¿Cuál es mejor, Claude o ChatGPT?
+Depende de la tarea. Para escribir, leer documentos largos y trabajar con los archivos de tu empresa, mi primera opción es Claude. Para imágenes y voz, ChatGPT. La forma correcta de decidir es probar las dos con la misma tarea real y contar correcciones.
+### ¿Cuál es más barato?
+En el plan estándar cuestan lo mismo: Claude Pro y ChatGPT Plus, 20 dólares al mes. ChatGPT tiene además Go, de 8 dólares. En equipos, Claude Team y ChatGPT Business cuestan igual: 25 dólares por persona al mes, o 20 con pago anual. Todo más impuestos.
 ### ¿Puedo usar las dos?
-Sí. Muchas empresas usan una para textos y análisis y otra para imágenes. Lo importante es que el equipo sepa cuál usar para qué.
+Sí. Lo que recomiendo es una herramienta principal para el equipo, donde vivan las instrucciones y los archivos, y la segunda solo para la tarea que la principal no resuelve bien, como imágenes.
 ### ¿Cuál escribe mejor en español?
-Las dos escriben bien. En mi experiencia, Claude mantiene mejor el tono de la marca en textos largos. Pruébalo con los tuyos.
-### ¿Cuál es más barata?
-Los planes pagados para una persona cuestan parecido. Revisa la página oficial de cada una, porque los precios cambian.
+Las dos escriben bien en español. En mi experiencia, Claude mantiene mejor el tono de la marca en textos largos. Pruébalo con tus propios textos y cuenta las correcciones.
+### ¿Alguna de las dos entrena con mis datos?
+En sus planes de equipo, ninguna entrena con tus datos por defecto, según sus centros de ayuda oficiales. En planes personales, Claude lo hace solo si lo permites en Configuración, Privacidad, y en ChatGPT puedes desactivar "Mejorar el modelo para todos" en Controles de datos.
+### ¿Cuál es mejor para analizar hojas de cálculo?
+Las dos analizan archivos. Claude tiene un complemento oficial para trabajar dentro de Excel, disponible desde el plan Pro, que cita las celdas de donde saca cada dato. Prueba con tu propio archivo.
+### ¿Cuál conviene para atender clientes por WhatsApp?
+Ninguna de las dos, sola. Para WhatsApp necesitas un CRM o una plataforma conectada a la API oficial de WhatsApp. La IA sirve para redactar los mensajes y las respuestas del bot. Te lo explico en [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html).
+### ¿Si ya pago ChatGPT, me conviene cambiarme a Claude?
+Solo si una prueba real te demuestra que te ahorra tiempo en tus tareas principales. Cambiar tiene un costo: rehacer instrucciones, archivos y costumbres. Haz la prueba de 5 días antes de decidir.

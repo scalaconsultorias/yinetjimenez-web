@@ -50,6 +50,10 @@ ED_CSS = '''
 .ed-w .a-tab th{background:none;border-bottom:1px solid var(--ink);font:600 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px 12px 0}
 .ed-w .a-tab td{padding:14px 14px 14px 0;border-top:0;border-bottom:1px solid var(--rule)}
 .ed-w .a-tab td:last-child{white-space:normal}
+.ed-w figure.cap{margin:30px 0 36px}
+.ed-w figure.cap a{display:block;border:1px solid #E8DED7;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(60,30,15,.35);background:#fff;border-bottom:1px solid #E8DED7}
+.ed-w figure.cap img{display:block;width:100%;height:auto}
+.ed-w figure.cap figcaption{font-size:13.5px;line-height:1.5;color:#6b625d;margin-top:10px;padding-left:12px;border-left:2px solid #B5532B}
 .ed-w .a-tab tr{transition:background .2s}
 .ed-w .a-tab tbody tr:hover{background:#FBF2EC}
 .ed-w .a-num{gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:30px 0 34px}

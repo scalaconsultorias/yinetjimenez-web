@@ -1,39 +1,147 @@
-TITULO: IA para hoteles y agencias de viajes: responder, cotizar y vender más
+TITULO: IA para hoteles y agencias de viajes: guía práctica en México
 CATEGORIA: IA aplicada
 FECHA: 28 de noviembre de 2026
-DESC: Usos prácticos de la inteligencia artificial en hoteles, hostales y agencias de viajes: cotizaciones, itinerarios, respuestas en varios idiomas y reseñas.
-RESP: En turismo, la IA ayuda a cotizar más rápido, armar itinerarios día por día, responder en varios idiomas, escribir las descripciones de habitaciones y paquetes, y contestar reseñas. El equipo gana tiempo para lo que más vende: atender bien y dar seguimiento a quien está por reservar.
+DESC: IA para hoteles y agencias de viajes en México: cotizaciones, itinerarios, respuestas en inglés, reseñas y seguimiento, con la Ley de Turismo y costos.
+RESP: En turismo, la IA ayuda a cotizar en horas y no en días, armar itinerarios día por día, responder en inglés, escribir descripciones y contestar reseñas. Los precios, la disponibilidad y las políticas los pones tú. En México, la Ley General de Turismo obliga a informar el costo total y cumplir lo anunciado (art. 58). En 2025 llegaron 47.8 millones de turistas internacionales (INEGI).
 ALT: Recepción de hotel moderna con sillones y paredes de madera
 ---
 En turismo, **gana quien responde primero con una propuesta clara**. El viajero cotiza con tres opciones a la vez y se queda con la que le hizo fácil decidir.
+La inteligencia artificial no te va a dar más habitaciones ni más proveedores. Te va a dar algo que vale más: **tiempo para responder rápido y bien a cada persona que pregunta**.
+Esta guía es para hoteles boutique, hostales, casas de huéspedes y agencias de viajes en México. Vas a ver qué tareas pasarle a la IA, cómo cambia la forma en que el viajero busca, qué reglas mexicanas aplican, cuánto cuestan las herramientas, ejemplos por ciudad y las instrucciones exactas para copiar.
+## ¿Qué es la IA aplicada a un hotel o una agencia?
+Hablo de **IA aplicada a negocios**: asistentes como Claude o ChatGPT que leen, escriben, traducen y ordenan, y las funciones de IA dentro de un CRM como Kommo. No hablo de un sistema de precios dinámicos que cuesta miles de dólares, aunque existen.
+En un hotel o una agencia, la IA trabaja en cinco frentes:
+1. **Propuestas:** cotizaciones claras de una página, itinerarios día por día.
+1. **Atención:** respuestas rápidas en español, inglés y otros idiomas, con el tono de tu marca.
+1. **Contenido:** descripciones de habitaciones, paquetes, tours y anuncios.
+1. **Reputación:** respuestas a reseñas en Google, Booking o Tripadvisor.
+1. **Seguimiento:** mensajes a quien cotizó y no reservó, y a quien ya viajó para pedir reseña o recomendar.
+Lo que **no** hace: saber tu disponibilidad o tus precios de hoy, ni confirmar requisitos migratorios. Eso lo pones tú y lo verificas en la fuente.
+## ¿Por qué importa ahora? Los números del turismo y la IA
+!cifras 47.8 M|de turistas internacionales llegaron a México en 2025 (INEGI)|31,715 MDD|gastaron esos turistas en 2025|74%|de los viajeros de EE. UU. ya usó IA para planear un viaje (Amadeus, 2026)|51%|prefiere una mezcla de IA y atención humana
+Según las Encuestas de Viajeros Internacionales del INEGI, publicadas en febrero de 2026, en 2025 llegaron a México 47,786,706 turistas internacionales, con un gasto de 31,715.4 millones de dólares (cifras preliminares).
+!captura cap-ia-turismo-1.jpg|Boletín de las Encuestas de Viajeros Internacionales del INEGI con el total anual preliminar de turistas internacionales y su gasto en 2025.
+Y la forma de buscar está cambiando. El estudio *Tailored Horizons* de Amadeus, publicado en agosto de 2026, encontró que **74% de los viajeros de Estados Unidos ya usó IA** para planear un viaje. Pero solo 17% confiaría en que la IA planee sola su viaje: **51% prefiere una mezcla de IA y experiencia humana**. Y cuando algo sale mal, apenas 7% prefiere que lo atienda un bot.
+!captura cap-ia-turismo-2.jpg|Comunicado de Amadeus sobre el estudio Tailored Horizons: porcentaje de viajeros de Estados Unidos que usa IA para planear y su preferencia por la atención humana.
+Para un hotel en San Miguel de Allende o una agencia en León eso dice dos cosas:
+- **El viajero llega más informado** y con preguntas más concretas. Necesitas respuestas claras y rápidas.
+- **La atención humana sigue siendo tu ventaja.** La IA prepara, tu equipo atiende.
+A nivel empresas, el estudio de AWS sobre IA en México 2026 reporta que 48% de las empresas ya la usa, aunque 63% en un nivel básico. La diferencia no está en tenerla, sino en usarla con método.
 ## Usos que se notan desde el primer día
-- **Cotizaciones** con todo incluido, en una sola página.
-- **Itinerarios día por día** con horarios, traslados y recomendaciones.
-- **Respuestas en inglés** y otros idiomas, con el tono de tu marca.
-- **Descripciones** de habitaciones, tours y paquetes.
-- **Respuestas a reseñas** en Google, Booking o Tripadvisor.
-- **Seguimiento** a quien cotizó y no reservó.
-!prompts Instrucciones para hoteles y agencias|Itinerario::Arma un itinerario de [días] días en [destino] para [tipo de viajero]. Por día: mañana, tarde y noche, con traslados y tiempos. Usa solo estos servicios incluidos [pega lista]. Al final, lo que no incluye.;;Cotización clara::Con estos datos [vuelo, hotel, traslados, tours y precios], escribe una cotización de una página: resumen, qué incluye, qué no, formas de pago y fecha límite para reservar.;;Respuesta en inglés::Translate and adapt this reply for an American guest asking about [tema]. Keep it warm, short and clear, with our check-in policy: [pega].;;Reseña negativa::Un huésped dejó esta reseña [pega]. Escribe una respuesta pública que agradezca, reconozca lo que falló sin culpar a nadie y diga qué cambiamos. Máximo 80 palabras.
-!caso Ejemplo práctico|De cotizar en dos días a hacerlo en horas
-Piensa en una agencia de viajes de León que arma cada cotización a mano, copiando de varios proveedores, y tarda hasta dos días en responder. Con una instrucción guardada:
-- **La asesora pega** los datos de vuelo, hotel y traslados.
-- **La IA arma** la cotización con el formato de la agencia y el itinerario día por día.
-- **La asesora revisa** precios y condiciones antes de enviarla.
-- **El CRM agenda** el seguimiento a los 2 días si el cliente no responde.
-La respuesta pasa de días a horas, con la misma revisión de siempre.
+!tabla Tarea|Hotel|Agencia de viajes||Cotización|Tarifa por noche, impuestos, qué incluye y política de cancelación|Vuelo, hotel, traslados, tours, total y fecha límite||Itinerario|Recomendaciones de la ciudad por día|Itinerario día por día con horarios y traslados||Idiomas|Respuestas en inglés a huéspedes extranjeros|Propuestas en inglés para clientes extranjeros||Contenido|Descripción de habitaciones y amenidades|Descripción de paquetes y tours||Reseñas|Respuestas en Google, Booking y Tripadvisor|Respuestas en Google y Facebook||Seguimiento|Mensaje antes de la llegada y después de la salida|Seguimiento a quien cotizó y no reservó
+## ¿Qué reglas mexicanas aplican?
+Usar IA para escribir y responder no cambia tus obligaciones. Revisé los textos oficiales; no es asesoría legal.
+### Ley General de Turismo: costo total y cumplir lo anunciado
+El artículo 58 de la Ley General de Turismo obliga a los prestadores de servicios turísticos a, entre otras cosas:
+- **Informar al turista los precios, tarifas, condiciones, características y costo total** de los servicios (fracción II).
+- **Cumplir con los servicios, precios, tarifas y promociones en los términos anunciados** (fracción VI).
+!captura cap-ia-turismo-3.jpg|Ley General de Turismo en la Cámara de Diputados: el artículo 58 con la obligación de informar el costo total y cumplir lo anunciado, y el artículo 48 sobre el Registro Nacional de Turismo.
+Traducido a IA: **una cotización que la IA "resumió" y dejó fuera el impuesto o el cargo por persona extra es un problema tuyo**. Por eso los precios y las políticas se pegan desde la fuente, nunca se dejan a la memoria de la IA.
+### Registro Nacional de Turismo
+El artículo 48 de la misma ley dice que la inscripción al Registro Nacional de Turismo es obligatoria para los prestadores de servicios turísticos. Desde el 30 de marzo de 2026, la Secretaría de Turismo tramita el RNT en línea en su Ventanilla de Trámites de Turismo.
+### Ley Federal de Protección al Consumidor
+La LFPC pide que el proveedor informe de forma notoria y visible el **monto total a pagar**, con impuestos y cargos (art. 7 Bis), y que la información y publicidad sean **veraces, comprobables y claras** (art. 32). Si la IA escribe "el mejor hotel de la ciudad" o "vista al mar" en una habitación que no la tiene, es publicidad engañosa.
+!captura cap-ia-turismo-4.jpg|Ley Federal de Protección al Consumidor en la Cámara de Diputados: artículo 7 Bis sobre el monto total a pagar y artículo 32 sobre información veraz, comprobable y clara.
+### Datos personales de huéspedes y viajeros
+Nombres, pasaportes, teléfonos, fechas de viaje y formas de pago son datos personales. La nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF, 20 de marzo de 2025) pide aviso de privacidad (arts. 14 y 15) y medidas de seguridad (art. 18). Si un huésped te cuenta una condición de salud, por ejemplo una alergia o una discapacidad, eso es un **dato sensible** (art. 2, fr. VI).
+Reglas prácticas:
+- **No pegues pasaportes ni tarjetas** en una IA. Para armar un itinerario no hacen falta.
+- **Contrata un plan de equipo.** En los planes comerciales de Claude, tus conversaciones no se usan para entrenar modelos por defecto: los datos de tus huéspedes quedan fuera.
+- **Ten tu aviso de privacidad** en la web y en la confirmación de reserva.
+### Requisitos de viaje: siempre en la fuente oficial
+Pasaportes, visas, permisos para menores, requisitos de entrada: **la IA no está actualizada y puede equivocarse**. En una propuesta, la IA puede escribir "Verifica los requisitos de entrada en el sitio oficial de [país]" y tu asesora pone el enlace correcto.
+## ¿Cuánto cuesta y qué herramientas necesitas?
+!tabla Herramienta|Para qué|Precio publicado (nov. 2026)||Claude Pro|Cotizaciones, itinerarios y textos de una persona|20 USD al mes (17 USD en pago anual)||Claude Team Standard|Equipo con formatos compartidos, sin entrenamiento con tus datos por defecto|25 USD por usuario al mes (20 USD anual)||Kommo Básico|Bandeja de WhatsApp, Instagram y Facebook con IA básica|20 USD por usuario al mes, mínimo 6 meses||Kommo Avanzado|Salesbots ilimitados y hasta 3 agentes de IA|30 USD por usuario al mes, mínimo 6 meses||WhatsApp Business Platform|Plantillas para confirmaciones y seguimiento|Por mensaje; las respuestas dentro de 24 horas son gratis
+Sobre WhatsApp: desde el 1 de julio de 2025 Meta cobra por mensaje de plantilla. Responder dentro de las 24 horas desde el último mensaje del viajero es gratis, y las plantillas de utilidad (confirmación de reserva) también son gratis dentro de esa ventana. Si el viajero llegó desde un anuncio que abre WhatsApp, tienes 72 horas gratis.
+!captura cap-ia-turismo-5.jpg|Documentación oficial de precios de WhatsApp Business Platform: cobro por mensaje desde julio de 2025 y mensajes de servicio gratis dentro de la ventana de atención.
+Supongamos una agencia de León con tres asesoras. Claude Team para las tres en pago anual son 60 USD al mes, y Kommo Avanzado otros 90 USD. Unos 150 USD mensuales. Con que una sola cotización más se convierta en reserva al mes, normalmente se paga.
+## ¿Cómo se ve una cotización armada con IA?
+Así es el flujo que propongo a las agencias que acompaño:
+1. **La asesora pega los datos** del proveedor: vuelo, hotel, traslados, tours, precios y condiciones. Todo copiado de la fuente.
+1. **La IA arma la cotización** con el formato de la agencia: resumen, qué incluye, qué no, total por persona y total del grupo, formas de pago, fecha límite y políticas.
+1. **La IA arma el itinerario** día por día con horarios, traslados y tiempos, usando solo los servicios incluidos.
+1. **La asesora revisa** cada precio, fecha y condición contra la fuente.
+1. **Se envía** y el CRM agenda el seguimiento a los dos días si no hay respuesta.
+La respuesta pasa de días a horas, con la misma revisión de siempre. Y el cliente recibe algo claro, que se lee en el celular.
+### Plantilla de cotización de una página
+Esta es la estructura que le pido a la IA. Funciona igual para un hotel que para una agencia:
+!tabla Bloque|Qué lleva|Error que evita||Encabezado|Nombre del cliente, destino, fechas, número de personas|Cotizar fechas equivocadas||Resumen|Tres líneas: qué es el viaje y por qué le conviene|Que el cliente no entienda la propuesta||Incluye|Vuelo, hospedaje, alimentos, traslados, tours, seguros|"Creí que el traslado venía incluido"||No incluye|Propinas, impuestos locales, actividades opcionales|Reclamos al llegar||Total|Por persona y por grupo, con impuestos y cargos|Incumplir el costo total que pide la ley||Pago|Anticipo, fechas de pago, formas de pago|Pagos tarde que pierden la tarifa||Políticas|Cancelación y cambios, copiadas del proveedor|Promesas que el proveedor no respeta||Fecha límite|Hasta cuándo se respeta la tarifa|Que el cliente decida cuando ya subió el precio||Siguiente paso|"Responde Sí para apartar" o enlace de pago|Que la propuesta se quede en el aire
+Piensa en una agencia de León que hoy arma cada cotización a mano, copiando de varios proveedores. Con esta plantilla guardada, la asesora pega los datos, la IA arma la página y el itinerario, la asesora revisa, y el CRM agenda el seguimiento. **El viajero que cotiza con tres agencias recibe primero la tuya, completa y fácil de leer.**
+## Instrucciones listas para hoteles y agencias
+Guárdalas en un [Proyecto de Claude](proyectos-de-claude-manual-de-empresa.html) junto con tu formato de cotización, tus políticas y tu tono.
+!prompts Instrucciones para hoteles y agencias|Itinerario::Arma un itinerario de [días] días en [destino] para [tipo de viajero: pareja, familia con niños, grupo de amigos]. Por día: mañana, tarde y noche, con traslados y tiempos aproximados. Usa solo estos servicios incluidos [pega lista]. Al final, lo que no incluye. Si sugieres algo fuera de la lista, márcalo como "opcional, no incluido".;;Cotización clara::Con estos datos [vuelo, hotel, traslados, tours, precios, impuestos y condiciones, copiados del proveedor], escribe una cotización de una página: resumen, qué incluye, qué no, total por persona y total del grupo con impuestos, formas de pago, fecha límite para reservar y política de cancelación tal como te la doy. No cambies ningún precio.;;Respuesta en inglés::Translate and adapt this reply for an American guest asking about [tema]. Keep it warm, short and clear. Use our policies exactly as written: [pega check-in, check-out, mascotas, estacionamiento].;;Descripción de habitación::Con estos datos [metros, cama, vista, amenidades], escribe la descripción de la habitación [nombre] en español y en inglés, máximo 80 palabras cada una. Usa solo los datos que te doy: si falta algo, escribe [FALTA DATO]. Sin "lujo" ni "el mejor".;;Reseña positiva::Un huésped dejó esta reseña [pega]. Escribe una respuesta pública breve y cálida, que mencione un detalle concreto de su comentario y lo invite a volver. Máximo 50 palabras, en el idioma de la reseña.;;Reseña negativa::Un huésped dejó esta reseña [pega]. Escribe una respuesta pública que agradezca, reconozca lo que falló sin culpar a nadie, diga qué cambiamos [pega el cambio real] y lo invite a escribir por privado. Máximo 80 palabras. No incluyas datos de su reserva.;;Seguimiento a cotización::Escribe un mensaje de WhatsApp para alguien que recibió una cotización a [destino] hace 2 días y no ha respondido. Pregunta si tiene dudas, recuerda la fecha límite [fecha] y ofrece una llamada de 10 minutos. Máximo 50 palabras.;;Antes de la llegada::Escribe un mensaje para huéspedes que llegan en 3 días: cómo llegar desde [aeropuerto o central], hora de check-in, estacionamiento y una recomendación para su primera noche. En español y en inglés, máximo 80 palabras cada uno.
+Si quieres mejorar tus propias instrucciones, lee [cómo pedirle las cosas a Claude](como-pedirle-las-cosas-a-claude.html).
+## ¿Cómo responder reseñas con IA sin romper las reglas?
+Las reseñas venden habitaciones. La IA ayuda a responder todas, rápido, en el idioma del huésped. Pero hay reglas.
+### Lo que dice Google
+Para responder reseñas en tu Perfil de Empresa necesitas tener el perfil verificado, y Google revisa cada respuesta antes de publicarla: suele tardar unos 10 minutos, aunque puede llevar hasta 30 días.
+!captura cap-ia-turismo-6.jpg|Ayuda oficial de Google Perfil de Empresa con los pasos para responder reseñas y la nota sobre la revisión de cada respuesta.
+La política de contribuciones de Google considera participación falsa:
+- **Ofrecer incentivos** (pagos, descuentos, noches o servicios gratis) a cambio de reseñas.
+- **Exigir al personal** que consiga cierto número de reseñas.
+- **Pedir reseñas positivas de forma selectiva**, o desalentar las negativas.
+!captura cap-ia-turismo-7.jpg|Política de contribuciones de Google: la sección de participación falsa que prohíbe incentivos por reseñas y la solicitud selectiva de opiniones positivas.
+Es decir: "10% de descuento en tu próxima estancia si nos dejas 5 estrellas" está prohibido. Pedir la reseña a todos los huéspedes, con un enlace directo, está bien.
+### Lo que debe tener una buena respuesta
+- **Responde en el idioma** de la reseña.
+- **Menciona un detalle concreto** del comentario: se nota que lo leíste.
+- **En las negativas,** reconoce sin pelear, di qué cambiaste (solo si es verdad) y ofrece hablar por privado.
+- **Nunca publiques datos** de la reserva, fechas ni nombres completos.
+- **Una persona aprueba** antes de publicar, sobre todo las negativas.
+## Ejemplos por tipo de negocio
+### Hotel boutique en San Miguel de Allende
+Imagina un hotel de 15 habitaciones que recibe muchas preguntas en inglés de noche. Con respuestas preparadas y aprobadas por la gerencia, el equipo nocturno contesta **en minutos y en el idioma del huésped**: horarios, estacionamiento, mascotas, cómo llegar desde el aeropuerto. La IA también escribe el mensaje previo a la llegada y responde reseñas en inglés y español.
+### Agencia de viajes en León
+Una agencia que vende paquetes a playa y viajes de graduación. La IA arma cotizaciones y itinerarios en horas, prepara el seguimiento a quien no responde y redacta los anuncios de temporada. Para la publicidad, revisa [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html) y [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+### Hostal en Querétaro
+Un hostal con mochileros de muchos países. La IA ayuda con respuestas en varios idiomas, un mensaje de bienvenida con reglas de la casa y recomendaciones de la ciudad, y respuestas a reseñas. Con eso, un equipo de dos atiende como uno de cinco.
+### Agencia de bodas en destino en Guanajuato
+Supongamos una agencia que organiza bodas para parejas extranjeras. La IA ayuda a convertir la lista de proveedores en una propuesta bilingüe, a armar el cronograma del fin de semana y a responder dudas frecuentes. Precios y contratos los revisa siempre la coordinadora.
+!caso Caso práctico · Kommo|Cada cotización con dueño y fecha de seguimiento
+En las agencias, la venta se pierde entre la cotización y la reserva. El cliente dice "lo platico con mi esposa" y nadie vuelve a escribir. Así lo armo en Kommo para negocios de viajes:
+- **Embudo de viaje:** consulta, cotización enviada, en decisión, anticipo pagado, viaje confirmado, viajó.
+- **Etiqueta por destino y fecha de viaje**, para saber qué temporadas se venden más.
+- **Tarea automática** a los dos días de "cotización enviada" sin respuesta.
+- **Recordatorio de pago** antes de la fecha límite del proveedor.
+- **Mensaje después del viaje** para pedir reseña a todos y preguntar por el próximo destino.
+Nada de esto lo decide la IA sola. Lo que hace es que **ninguna cotización se quede sin seguimiento**.
 !fin
-## Ejemplo: un hotel boutique en San Miguel de Allende
-Recibe preguntas en inglés de noche. Con respuestas preparadas y aprobadas por la gerencia, el equipo nocturno contesta **en minutos y en el idioma del huésped**: horarios, estacionamiento, mascotas y cómo llegar.
-## Lo que siempre se revisa
-- **Precios, fechas y disponibilidad:** la IA no los conoce; los pones tú.
-- **Políticas de cancelación** copiadas de la fuente, no resumidas de memoria.
-- **Requisitos de viaje** (pasaportes, visas): verificar siempre en el sitio oficial.
-Para el anuncio de tus paquetes, revisa [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html).
+Para entender cómo se construye un embudo así, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+## ¿Cómo aparecer cuando el viajero le pregunta a una IA?
+Si 74% de los viajeros de Estados Unidos ya usa IA para planear, conviene preguntarse qué responde la IA cuando alguien busca "hotel boutique en San Miguel de Allende". No hay una fórmula garantizada, pero sí bases:
+- **Perfil de Empresa de Google completo** con fotos, horarios, servicios y reseñas respondidas. Te explico cómo en [cómo publicar mi negocio en Google](como-publicar-mi-negocio-en-google.html).
+- **Página web clara** con lo que la gente pregunta: ubicación, habitaciones, precios desde, políticas, en español y en inglés. Si necesitas una, revisa [páginas web](paginas-web.html) y [cuánto cuesta una página web](cuanto-cuesta-una-pagina-web.html).
+- **Contenido útil** sobre tu destino, no solo sobre tu hotel. Te ayuda [posicionamiento SEO](posicionamiento-seo.html).
+- **Reseñas reales y recientes**, respondidas una por una.
+## Un plan de 30 días para empezar
+1. **Semana 1 · Orden.** Todas las conversaciones en un solo lugar. Aviso de privacidad publicado. Políticas escritas en un documento único.
+1. **Semana 2 · Formatos.** Con IA, crea tu formato de cotización, tu plantilla de itinerario y 15 respuestas frecuentes en español e inglés. La gerencia las aprueba.
+1. **Semana 3 · Seguimiento.** Configura la tarea a los dos días de cada cotización y el mensaje antes de la llegada.
+1. **Semana 4 · Números.** Mide consultas, cotizaciones enviadas, tiempo de respuesta y reservas. Pide a la IA que te diga dónde se pierden más ventas. Te explico cómo en [analizar ventas con IA](analizar-ventas-con-ia.html).
+!lista Lo que siempre se revisa|**Precios, fechas y disponibilidad**: los pone una persona desde la fuente;**Costo total** con impuestos y cargos, como pide la ley;**Políticas de cancelación** copiadas tal cual, no resumidas;**Requisitos de viaje** verificados en el sitio oficial;Ninguna respuesta incluye **datos de la reserva** en público;Las reseñas se piden **a todos**, sin incentivos;Tu negocio está inscrito en el **Registro Nacional de Turismo**
+## Errores comunes que veo en turismo
+- **Dejar que la IA invente precios o disponibilidad.** No los conoce. Los pones tú.
+- **Resumir la política de cancelación.** Un resumen mal hecho es una queja segura.
+- **Traducir sin revisar.** La IA traduce bien, pero un "free cancellation" que no es gratis es un problema.
+- **Responder reseñas con plantilla genérica.** Se nota y no convence a nadie.
+- **Cotizar y no dar seguimiento.** La mitad de la venta está en el segundo mensaje.
+- **Comprar reseñas o dar descuentos por ellas.** Google lo prohíbe.
 > En turismo, **la propuesta que llega primero es la que se lee completa**.
+Si quieres ordenar la atención y el seguimiento de tu hotel o agencia, en [consultoría de IA para empresas](consultora-ia-empresas.html) te cuento cómo trabajo.
 ## Preguntas frecuentes
 ### ¿La IA puede buscar vuelos y hoteles?
-Algunas herramientas navegan la web, pero los precios cambian cada hora. Usa tus sistemas de reservación y deja a la IA el armado de la propuesta.
+Algunas herramientas navegan la web, pero los precios cambian cada hora. Usa tus sistemas de reservación y deja a la IA el armado de la propuesta con los datos que tú le das.
 ### ¿Sirve para un hostal pequeño?
-Sí. Con respuestas en varios idiomas y respuestas a reseñas, un hostal pequeño atiende como uno grande.
+Sí. Con respuestas en varios idiomas, un mensaje de bienvenida y respuestas a reseñas, un hostal pequeño atiende como uno grande.
 ### ¿Puede responder reseñas sola?
 Mejor que prepare la respuesta y alguien la apruebe, sobre todo las negativas.
+### ¿Un chatbot puede tomar reservaciones?
+Puede responder dudas y llevar al viajero a tu motor de reservas o a una asesora. Recuerda que, según Amadeus, solo 7% de los viajeros de EE. UU. prefiere un bot cuando algo sale mal: deja siempre una salida a una persona.
+### ¿Puedo usar IA para traducir mi página web?
+Sí, como primer borrador. Pide que una persona que domine el idioma la revise, sobre todo políticas y precios.
+### ¿Qué datos de mis huéspedes no debo subir a una IA?
+Pasaportes, tarjetas, datos de salud y cualquier dato que no haga falta para la tarea. Para un itinerario solo necesitas fechas, destino y tipo de viajero.
+### ¿Tengo que estar en el Registro Nacional de Turismo?
+Según el artículo 48 de la Ley General de Turismo, la inscripción es obligatoria para los prestadores de servicios turísticos. Desde marzo de 2026 el trámite se hace en línea.
+### ¿Cuánto cuesta empezar?
+Con Claude Pro, 20 USD al mes, una persona ya puede armar cotizaciones e itinerarios. Para un equipo con CRM, calcula entre 20 y 45 USD por usuario al mes en Kommo, más los mensajes de plantilla de WhatsApp.

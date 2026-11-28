@@ -1,38 +1,154 @@
-TITULO: Cuánto cuesta anunciarse en Facebook e Instagram
+TITULO: Cuánto cuesta la publicidad en Facebook e Instagram en 2026
 CATEGORIA: Meta Ads
 FECHA: 28 de noviembre de 2026
-DESC: Cuánto cuesta la publicidad en Facebook e Instagram, cómo cobra Meta y cómo calcular tu presupuesto según los clientes que quieres conseguir.
-RESP: La publicidad en Facebook e Instagram no tiene precio fijo: funciona por subasta y tú eliges el presupuesto. Para calcularlo, divide los clientes que quieres entre el porcentaje de mensajes que compran y multiplícalo por lo que te cuesta cada mensaje.
+DESC: Cuánto cuesta anunciarse en Facebook e Instagram en México: costo por mil, mínimo de Meta, IVA, ejemplos por rubro y calculadora de presupuesto.
+RESP: No hay precio fijo: Meta cobra por subasta y tú pones el presupuesto. Meta recomienda empezar con al menos 5 dólares al día (unos 98 pesos) por más de seis días. En México, mil impresiones cuestan entre 16 y 77 pesos según la fuente. Tu presupuesto real sale de tu meta de clientes.
 ALT: Logotipo de Instagram en 3D sobre fondo azul oscuro
 ---
-“¿Cuánto cuesta anunciarse en Facebook?” La respuesta honesta es: **lo que tú decidas. El problema es que casi todos deciden al revés.**
-Ponen 500 pesos, esperan a ver qué pasa y, cuando no pasa nada, dicen que Facebook no funciona. Aquí te explico cómo cobra Meta y cómo sacar un presupuesto que sí tenga sentido.
-## Cómo cobra Meta
-Meta (Facebook e Instagram) **no tiene precio fijo**. Funciona por subasta: tú pones un presupuesto diario o total y Meta lo gasta mostrando tu anuncio.
-Lo que pagas depende de:
-- **A quién le hablas**: una audiencia pequeña y muy buscada cuesta más.
-- **Qué le pides**: un mensaje cuesta más que una vista; una compra, más que un mensaje.
-- **La temporada**: en noviembre y diciembre todos anuncian y el costo sube.
-- **Tu anuncio**: uno que la gente mira y responde te sale más barato.
-## Los tres números que importan
-!cifras 1|Costo por mensaje o contacto|2|Cuántos de esos mensajes compran|3|Lo que te deja cada cliente
-Con esos tres números sabes cuánto invertir. No con lo que gastó tu vecino.
-## Un ejemplo con números
-Una clínica de estética quiere 15 pacientes nuevos al mes. Cada mensaje le cuesta 45 pesos y de cada 100 mensajes, 8 terminan en tratamiento:
-!tabla Cálculo|Resultado||Mensajes que necesita (15 ÷ 8 %)|188||Presupuesto al mes (188 × $45)|$8 460||Presupuesto por día|$278||Costo por paciente nuevo|$563
-Si cada paciente le deja más de 563 pesos, la campaña es rentable. Si le deja menos, tiene que subir su tasa de cierre antes de subir el presupuesto.
+“¿Cuánto cuesta anunciarse en Facebook?” Me lo preguntan casi todas las semanas. La respuesta honesta es: **lo que tú decidas. El problema es que casi todos deciden al revés.**
+Ponen 500 pesos, esperan a ver qué pasa y, cuando no pasa nada, dicen que Facebook no funciona. No es que no funcione. Es que 500 pesos sin meta, sin cálculo y sin nadie contestando los mensajes no le alcanza a nadie.
+En esta guía te explico cómo cobra Meta de verdad, cuánto cuestan mil impresiones en México con fuentes y fechas, cuál es el mínimo que pide Meta, cuánto te pueden cobrar en un día, qué pasa con el IVA y cómo sacar un presupuesto desde los clientes que quieres. Con ejemplos por rubro y una calculadora al final.
+## ¿Cuánto cuesta anunciarse en Facebook e Instagram en 2026?
+La respuesta corta, con datos de noviembre de 2026:
+!cifras US$5|al día es lo mínimo que Meta recomienda para empezar (unos $98 pesos)|6+|días de duración mínima que recomienda Meta para que el sistema aprenda|$16–$77|pesos cuestan mil impresiones en México, según la fuente|50|resultados por semana necesita un conjunto de anuncios para salir de aprendizaje
+Los pesos están calculados con el tipo de cambio FIX de Banxico del 27 de noviembre de 2026: **19.66 pesos por dólar**. Meta publica sus recomendaciones en dólares, pero tu cuenta puede cobrarte en pesos.
+Con esos números ya ves algo importante: **anunciarse es barato; conseguir clientes no siempre lo es.** Mil personas pueden ver tu anuncio por el precio de un café. Que una de esas mil te compre depende de tu oferta, de tu anuncio y de quién contesta.
+## ¿Cómo cobra Meta la publicidad?
+Meta (Facebook, Instagram, Messenger y WhatsApp) **no tiene tarifas**. No hay un “paquete de 7 días por tanto”. Cada vez que alguien abre la app y hay un espacio para un anuncio, se hace una subasta en milisegundos entre todos los anunciantes que quieren llegarle a esa persona.
+Según el Centro de ayuda de Meta, gana el anuncio con el **mayor valor total**, que combina tres cosas:
+1. **La puja:** lo que el anunciante está dispuesto a pagar por el resultado. Casi siempre la pone Meta de forma automática para gastar tu presupuesto de la mejor manera.
+1. **La tasa de acción estimada:** qué tan probable es que esa persona haga lo que pides (mandar mensaje, comprar, llenar un formulario).
+1. **La calidad del anuncio:** se mide con lo que la gente hace al verlo, si lo oculta o lo reporta, y con señales de baja calidad como el lenguaje exagerado o el “comenta SÍ para recibir info”.
+!captura cap-costo-meta-1.jpg|Centro de ayuda de Meta: el ganador de la subasta se decide por la puja, la tasa de acción estimada y la calidad del anuncio, no solo por quien paga más.
+Esto tiene una consecuencia que casi nadie aprovecha: **un anuncio más relevante puede ganarle a uno que puja más.** Meta lo dice tal cual. Por eso dos negocios del mismo giro, en la misma ciudad y con el mismo presupuesto, pagan precios muy distintos por cada cliente.
+### ¿Me cobran por clic o por vista?
+Normalmente, **por impresiones** (cada vez que tu anuncio aparece en pantalla), salvo que elijas otra forma de cobro al crear el anuncio. Pero Meta optimiza para el resultado que le pidas. Si le pides mensajes, buscará a la gente con más probabilidad de escribirte, aunque te cobre por impresión.
+Lo que te importa no es el costo por impresión, sino el **costo por resultado**: cuánto pagaste por cada mensaje, cada formulario o cada compra. Ese número lo ves en la columna “Costo por resultado” del Administrador de anuncios.
+## ¿Cuánto cuestan mil impresiones en México?
+Aquí casi todas las guías en español fallan: te dan cifras de Estados Unidos o de España. México es mucho más barato, pero las fuentes no coinciden entre sí, y te explico por qué.
+!tabla Fuente|Qué mide|CPM México (USD)|En pesos||Tracker de Gupta Media (citado por Novoads, oct. 2026)|Mezcla de campañas de todo tipo, 2026|US$0.82|≈ $16||Gupta Media (mismo tracker)|Promedio 2025|US$0.85|≈ $17||Lebesgue, “Facebook CPM by country” (jul. 2026)|Tiendas en línea|US$3.92|≈ $77||Lebesgue, mismo estudio|Estados Unidos, tiendas en línea|US$16.08|≈ $316
+!captura cap-costo-meta-2.jpg|Tabla de Lebesgue con el costo por mil impresiones de Facebook por país: México aparece en US$3.92, frente a US$16.08 de Estados Unidos.
+¿Por qué uno dice 16 pesos y el otro 77? Porque **miden cosas distintas**. El tracker de Gupta mezcla campañas de alcance, de video y de tráfico, que son baratas por impresión. Lebesgue mide tiendas en línea que optimizan para ventas, y Meta les muestra el anuncio a la gente con más intención de compra, que es la más disputada.
+Traducido a tu negocio: **si buscas mensajes o ventas, espera estar más cerca de la cifra alta que de la baja.** Y si tu competencia en la ciudad anuncia fuerte, más.
+Para que lo veas en pesos: con un costo por mil de 16 pesos, 1,000 pesos compran unas 62,500 impresiones. Con 77 pesos, unas 13,000. Es la misma inversión, cinco veces menos alcance. Por eso no tiene sentido comparar tu campaña con “lo que dicen en internet”: compárala con tu propio histórico.
+### ¿Y cuánto cuesta un mensaje, un contacto o un cliente?
+No existe un estudio público confiable de costo por contacto en México por rubro. Lo más completo que hay es el de LocaliQ para Estados Unidos (octubre de 2025, 21 industrias). Te lo pongo como **techo de referencia**, no como precio esperado en México:
+!tabla Rubro (datos de EE. UU.)|Costo por contacto (USD)|En pesos||Restaurantes y comida|US$3.16|≈ $62||Inmobiliario|US$16.61|≈ $327||Abogados y servicios legales|US$18.17|≈ $357||Educación y capacitación|US$28.22|≈ $555||Médicos y cirujanos|US$47.47|≈ $933||Belleza y cuidado personal|US$51.42|≈ $1,011||Dentistas|US$76.71|≈ $1,508
+Fíjate en el orden más que en las cifras: **un restaurante consigue contactos mucho más baratos que un dentista**, porque la decisión es más rápida y más gente la toma. En México los montos suelen ser menores porque la impresión cuesta menos, pero el orden entre rubros se parece.
+La cifra que de verdad vale es la tuya. Si ya anunciaste, entra al Administrador de anuncios, filtra los últimos 90 días y mira el costo por resultado de tus campañas de mensajes o formularios. Ese es tu punto de partida.
+## ¿Cuál es el presupuesto mínimo para anunciarse en Facebook?
+Meta lo dice en su página de precios: **la práctica recomendada es empezar con al menos 5 dólares y una duración de más de seis días**, para que el sistema encuentre a las personas correctas. En pesos, unos 98 al día. Una semana, unos 690 pesos.
+!captura cap-costo-meta-3.jpg|Página oficial de precios de Meta: recomienda empezar con al menos 5 dólares de presupuesto y una duración de más de seis días.
+Pero ojo con esto: **ese es el mínimo para que el anuncio salga, no para que te traiga clientes.** Meta también aclara en su ayuda que el mínimo cambia por país, por objetivo y por estrategia de puja, y que el Administrador te avisa si tu presupuesto es muy bajo.
+Hay una regla oficial que casi nadie conoce: **si usas un objetivo de costo por resultado, tu presupuesto diario debe ser al menos cinco veces ese objetivo.** Si quieres pagar 45 pesos por mensaje, tu presupuesto diario debería ser de al menos 225 pesos.
+### La regla de los 50 resultados
+Cada conjunto de anuncios nuevo pasa por una **fase de aprendizaje**. Según Meta, sale de ella cuando logra **unos 50 resultados en la semana** posterior a la última edición importante. Mientras aprende, el costo por resultado es más alto y menos estable.
+!captura cap-costo-meta-4.jpg|Centro de ayuda de Meta: un conjunto de anuncios sale de la fase de aprendizaje después de unos 50 resultados en la semana siguiente a su última edición importante.
+Hazle la cuenta a tu negocio: si cada mensaje te cuesta 45 pesos, 50 mensajes a la semana son **2,250 pesos semanales**, unos 320 pesos al día. Con 100 pesos al día vas a juntar 15 mensajes por semana y tu campaña se va a quedar en “Aprendizaje limitado”.
+¿Eso significa que con poco presupuesto no se puede? No. Significa que tienes que jugar distinto:
+- **Un solo conjunto de anuncios**, no cinco. Si divides 150 pesos diarios en cinco, ninguno aprende.
+- **Optimiza para un resultado más frecuente.** Si las compras son pocas, empieza por mensajes o por clics a tu catálogo.
+- **No edites cada dos días.** Cada cambio importante reinicia el aprendizaje.
+- **Junta resultados por más tiempo.** Una campaña de 30 días con poco dinero aprende más que tres campañas de 10 días.
+## ¿Cuánto me puede cobrar Meta en un día?
+Esta es la queja número uno: “puse 200 pesos al día y me cobraron 340”. No es un error. **El presupuesto diario es un promedio semanal, no un tope.**
+Según la ayuda de Meta:
+- En un día con buenas oportunidades, Meta puede gastar **hasta 75 % más** de tu presupuesto diario.
+- Nunca pasa del **175 %** de tu presupuesto en un día.
+- En la semana (de domingo a sábado) nunca pasa de **7 veces** tu presupuesto diario.
+- Si activas compartir presupuesto entre conjuntos, puede mover hasta un 20 % más entre ellos.
+!captura cap-costo-meta-5.jpg|Ejemplo oficial de Meta con un presupuesto diario de 100: hasta 175 en un día y nunca más de 700 en la semana.
+!tabla Si pones al día…|Máximo en un solo día|Máximo en la semana||$100|$175|$700||$200|$350|$1,400||$300|$525|$2,100||$500|$875|$3,500
+Si necesitas un tope que no se mueva, usa **presupuesto total** (de por vida) en lugar de diario, o pon un **límite de gasto de la cuenta** en la configuración de pagos. Ese límite lo pones tú y, cuando se alcanza, los anuncios se detienen.
+### ¿Cuándo me cobran?
+Hay dos formas, según tu método de pago:
+- **Facturación automática:** Meta te cobra cuando llegas a un monto (el umbral de pago) y otra vez en tu fecha de facturación mensual. Es lo normal con tarjeta o PayPal.
+- **Fondos disponibles (prepago):** recargas saldo antes y Meta lo descuenta hasta una vez al día.
+Te explico cómo elegir y configurar cada uno, paso a paso, en [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html).
+## ¿Qué hace que tu publicidad salga cara o barata?
+Ya viste que el precio lo pone la subasta. Pero tú controlas casi todo lo que la mueve:
+### 1. Lo que le pides a Meta
+Un “me gusta” cuesta menos que un mensaje. Un mensaje, menos que un formulario completo. Una compra es lo más caro. **El objetivo correcto no es el más barato, es el que más se parece a una venta.** Pagar poco por algo que no vende es tirar dinero barato.
+### 2. A quién le hablas
+Una audiencia muy pequeña y muy buscada se encarece. Meta recomienda en su página de precios audiencias de **al menos 2 millones de personas** para dar margen al sistema. Para un negocio local eso no siempre se puede, y está bien: una clínica en Irapuato no necesita a todo el país. Pero no la achiques con diez intereses encimados.
+### 3. Tu anuncio
+Es la palanca que más controlas. Un video donde se ve tu trabajo real, tu equipo o tu cliente contento rinde mejor que una imagen de banco con mucho texto. Si la gente se detiene, ve y responde, Meta te cobra menos por resultado.
+### 4. Dónde aparece
+Activar las **ubicaciones Advantage+** (Facebook, Instagram, Stories, Reels, Messenger) le da al sistema más espacios donde encontrar barato a tu cliente. Limitarlo a “solo el feed de Instagram” suele encarecer.
+### 5. La temporada
+En México hay fechas en que todos anuncian: Hot Sale, Día de las Madres, regreso a clases, Buen Fin y diciembre. A nivel global, el costo por mil de noviembre de 2025 fue el más alto del año según el panel de Superads. **Si tu venta fuerte es en diciembre, presupuéstala con precios de diciembre**, no de agosto.
+### 6. La velocidad con la que contestas
+Esto no sale en ninguna guía, y es donde más dinero veo perderse. Meta te cobra el mensaje aunque lo contestes al día siguiente. Si pagas 45 pesos por mensaje y la mitad se enfría porque nadie respondió, **tu costo real por mensaje útil es de 90 pesos.**
+!caso Caso práctico · Kommo|Saber qué anuncio trae clientes, no solo mensajes
+En los embudos de Kommo que implemento para clínicas y negocios de servicios, cada conversación entra con una **etiqueta del anuncio que la originó**. Así no solo sabes cuántos mensajes trajo una campaña, sino cuántos llegaron a cita y cuántos pagaron.
+Con esa etiqueta, el reporte por etapa te deja comparar dos anuncios con el mismo costo por mensaje y descubrir que uno trae pacientes y el otro solo curiosos que preguntan precio.
+Esa es la diferencia entre bajar el costo por mensaje y bajar el **costo por cliente**, que es el que paga la renta.
+!fin
+## ¿Cómo calcular tu presupuesto de Facebook e Instagram?
+Olvídate de “cuánto me sobra este mes”. El presupuesto sale de tres números:
+!cifras 1|Clientes nuevos que quieres al mes|2|Cuántos de cada 100 mensajes compran|3|Cuánto te cuesta cada mensaje o contacto|4|Lo que te deja cada cliente (ganancia, no precio)
+La fórmula es simple:
+1. **Mensajes que necesitas** = clientes que quieres ÷ porcentaje de cierre.
+1. **Presupuesto mensual** = mensajes que necesitas × costo por mensaje.
+1. **Costo por cliente** = presupuesto mensual ÷ clientes.
+1. **¿Es rentable?** Si lo que te deja cada cliente es mayor que el costo por cliente, sí.
+### Ejemplo con números: clínica de estética
+Supongamos una clínica de estética que quiere 15 pacientes nuevos al mes. Cada mensaje le cuesta 45 pesos y, de cada 100 mensajes, 8 terminan en tratamiento:
+!tabla Cálculo|Resultado||Mensajes que necesita (15 ÷ 8 %)|188||Presupuesto al mes (188 × $45)|$8,460||Presupuesto por día|$278||Mensajes por semana|≈ 44, cerca de los 50 que pide Meta para aprender||Costo por paciente nuevo|$563
+Si cada paciente le deja más de 563 pesos de ganancia, la campaña es rentable. Si le deja menos, **lo primero no es subir el presupuesto, es subir la tasa de cierre**: contestar más rápido, dar precio claro y agendar en el mismo chat.
+Mira lo que pasa si solo mejora el cierre de 8 a 12 de cada 100: necesita 125 mensajes, invierte 5,625 pesos y cada paciente le cuesta 375. Mismo anuncio, mismo costo por mensaje, **un tercio menos de inversión**.
 ## Calcula tu presupuesto
+Cambia los números de ejemplo por los tuyos. Si todavía no sabes tu costo por mensaje, empieza con 40 o 50 pesos para servicios y ajústalo con tu primera semana de datos.
 !widget presupuesto-meta
-## Errores que encarecen tu publicidad
-- **Boostear publicaciones** sin objetivo. Promocionar no es lo mismo que una campaña.
-- **Cambiar todo cada dos días.** Meta necesita unos días para aprender.
+!captura cap-costo-meta-6.jpg|La calculadora de esta guía con su ejemplo: 15 clientes al mes, 45 pesos por mensaje y 8 de cada 100 que compran
+## Ejemplos de presupuesto por rubro
+Estos son **supuestos para que veas cómo cambia la cuenta según el giro**, no promedios del mercado. Úsalos como ejercicio y luego pon tus números en la calculadora.
+!tabla Rubro|Qué buscas|Costo supuesto por contacto|Cierre supuesto|Costo por cliente||Escuela en Celaya|Inscripciones|$60 por mensaje|5 de 100|$1,200 por alumno||Inmobiliaria en Querétaro|Visitas a casa|$120 por formulario|1 venta de 100|$12,000 por venta||Restaurante en León|Reservaciones|$15 por mensaje|30 de 100 llegan|$50 por mesa||Despacho contable en Irapuato|Contratos de contabilidad|$90 por contacto|10 de 100|$900 por cliente||Tienda online de moda|Compras|$180 por compra|directo|$180 por pedido||Fotógrafo de bodas en San Miguel de Allende|Bodas contratadas|$70 por mensaje|3 de 100|$2,333 por boda
+Lo que enseña la tabla: **el costo por cliente alto no es malo si el cliente vale mucho.** Pagar 12,000 pesos por vender una casa con una comisión de 80,000 es un gran negocio. Pagar 180 pesos por un pedido de 350 pesos con poco margen, no tanto.
+Y la escuela tiene una ventaja que el restaurante no: un alumno paga colegiaturas todo el año. Calcula la ganancia de todo el ciclo, no solo de la inscripción. Lo explico a fondo en [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+## ¿Es más barato anunciarse en Instagram o en Facebook?
+Las dos se compran en el mismo lugar y entran a la misma subasta. No hay un precio “de Instagram” y otro “de Facebook”: hay un precio por llegarle a tu cliente donde está.
+Lo que sí cambia es el tamaño del público. Según el reporte Digital 2026 de DataReportal, a fines de 2025 los anuncios de **Facebook podían llegar a 93.5 millones de personas en México e Instagram a 53.6 millones.** Facebook sigue llegando a más gente. Instagram suele lucir mejor a los rubros visuales: moda, belleza, bodas, restaurantes.
+Mi recomendación para casi todos: **deja que la campaña use las dos** con ubicaciones Advantage+, espera dos semanas y mira en el desglose por plataforma dónde salen los resultados más baratos. Decidir antes, por intuición, suele costar más.
+## ¿Meta cobra IVA en México?
+Sí. Meta está inscrita en el padrón del SAT como prestadora extranjera de servicios digitales, y por eso a los anunciantes en México les agrega el **16 % de IVA** sobre lo que gastan. Si tu presupuesto es de 8,460 pesos, el cargo total será de unos 9,814.
+Dos cosas que conviene hacer desde el primer día:
+- **Pon el RFC de tu negocio** en la configuración de pagos de tu cuenta publicitaria, antes del siguiente cobro. Sin él, tu comprobante sale a nombre de un consumidor final.
+- **Paga con una tarjeta a nombre del negocio** o de la persona que factura. La publicidad es un gasto deducible, pero tu contador te va a pedir que el pago salga de tu cuenta.
+La forma exacta de acreditar el IVA y deducir el gasto depende de tu régimen. Confírmalo con tu contador. Y si vendes a públicos de Europa o Reino Unido, Meta anunció en 2026 tarifas de ubicación adicionales del 2 % al 5 % en seis países; México no está en esa lista.
+## Lo que no es pauta pero también cuesta
+El presupuesto de Meta es solo una parte. Para que la campaña venda necesitas:
+- **Contenido:** fotos y videos reales de tu negocio. Puede ser con el celular, pero tiene que verse cuidado. Un anuncio nuevo cada dos o tres semanas para que no se canse.
+- **Quién contesta:** una persona con horario o un sistema que responda en minutos. Si no lo tienes, cualquier presupuesto se desperdicia.
+- **Dónde aterriza:** WhatsApp con mensajes listos, un formulario corto o una [página web](paginas-web.html) que cargue rápido en el celular.
+- **Medición:** saber qué anuncio trajo a qué cliente. Sin eso no sabes qué apagar.
+Si prefieres que alguien lo arme contigo, te cuento cómo trabajo en [experta en Meta Ads](experta-meta-ads.html).
+## Errores que encarecen tu publicidad en Facebook e Instagram
+- **Promocionar publicaciones sin objetivo.** El botón Promocionar sirve, pero si eliges “más visitas al perfil” vas a pagar por visitas, no por clientes.
+- **Cambiar todo cada dos días.** Cada edición importante reinicia el aprendizaje y vuelves a pagar caro.
+- **Dividir poco dinero en muchos conjuntos.** Cinco conjuntos de 50 pesos no aprenden nada. Uno de 250, sí.
 - **No contestar rápido.** Pagas por el mensaje y lo dejas enfriar.
 - **Anunciar a todo México** cuando tus clientes están en una ciudad.
-> **Sin ventas no hay negocio.** La publicidad se mide en clientes, no en likes.
+- **Medir “me gusta” en lugar de clientes.** Un “me gusta” no paga la nómina.
+- **Usar el mismo anuncio tres meses.** La gente se cansa, la calidad baja y el costo sube.
+- **Pagar con la tarjeta personal sin RFC.** Pierdes la deducción y complicas tu contabilidad.
+> **Sin ventas no hay negocio.** La publicidad se mide en clientes, no en “me gusta”.
+## Revisa antes de invertir
+!lista Antes de poner tu presupuesto en Meta|Tengo una meta de clientes nuevos por mes, con número.;Sé cuánto me deja cada cliente (ganancia, no precio).;Calculé el presupuesto con la fórmula o la calculadora.;El objetivo de la campaña es mensajes, formularios o ventas, no visitas al perfil.;Tengo un solo conjunto de anuncios mientras el presupuesto sea chico.;La ubicación está en mi ciudad o zona de servicio.;Tengo al menos dos anuncios con fotos o video reales.;Alguien va a contestar los mensajes en minutos, con precio y siguiente paso.;Puse el RFC del negocio en la configuración de pagos.;Puse un límite de gasto de la cuenta si necesito un tope fijo.;Voy a esperar al menos 7 días antes de hacer cambios grandes.;Sé cómo voy a contar cuántos mensajes terminaron en venta.
 ## Preguntas frecuentes
-### ¿Cuánto es lo mínimo para empezar?
-Meta te deja empezar con muy poco, pero con muy poco no aprendes nada. Calcula el presupuesto desde tu meta de clientes.
+### ¿Cuánto cuesta un anuncio en Facebook por día?
+Lo que tú definas. Meta recomienda empezar con al menos 5 dólares al día (unos 98 pesos) por más de seis días. Para un negocio de servicios que busca mensajes, lo razonable suele estar entre 200 y 400 pesos diarios para juntar datos suficientes, pero calcúlalo desde tu meta.
+### ¿Cuánto cuesta promocionar una publicación 7 días?
+Con el mínimo recomendado, unos 690 pesos más IVA. Pero promocionar una publicación no es lo mismo que una campaña con objetivo de ventas: con el botón tienes menos control y menos medición.
+### ¿Por qué Meta me cobró más que mi presupuesto diario?
+Porque el presupuesto diario es un promedio semanal. Meta puede gastar hasta 75 % más en un día, pero nunca más de 7 veces tu presupuesto diario en la semana. Además, al cargo se le suma el IVA.
+### ¿Cuánto cuestan mil impresiones en México?
+Entre unos 16 pesos (tracker de Gupta Media, mezcla de campañas, 2026) y unos 77 pesos (Lebesgue, tiendas en línea, 2026). Si buscas ventas o mensajes, espera la cifra más alta.
 ### ¿Es más barato Instagram que Facebook?
-Depende de tu público. Lo mejor es dejar que la campaña use las dos y mirar dónde salen los clientes.
-### ¿Cómo pago la publicidad desde el celular?
-Te lo explico paso a paso en [cómo pagar publicidad en Instagram](como-pagar-publicidad-en-instagram.html).
+No hay un precio distinto: es la misma subasta. Lo mejor es dejar que la campaña use las dos plataformas y revisar en el desglose dónde salen los resultados más baratos.
+### ¿Cuánto debe invertir un negocio pequeño en publicidad en Facebook?
+El que te deje cumplir tu meta de clientes con ganancia. Haz la cuenta: clientes que quieres ÷ cierre × costo por mensaje. Si el resultado no te alcanza, baja la meta o mejora el cierre antes de subir el presupuesto.
+### ¿La publicidad en Facebook es deducible?
+En general, sí, como gasto de tu negocio, si tienes el comprobante con tu RFC y pagas con un medio bancario a tu nombre. Confirma el tratamiento con tu contador según tu régimen.
+### ¿Cuándo conviene pasar de Facebook a Google Ads?
+Cuando tu cliente ya te está buscando (“dentista en Celaya”, “abogado laboral en León”). Meta crea la demanda; Google la captura. Lo comparo en [cuánto cuesta Google Ads](cuanto-cuesta-google-ads.html).

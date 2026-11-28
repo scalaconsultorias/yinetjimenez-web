@@ -1,49 +1,217 @@
-TITULO: Embudo de ventas: cómo armar el tuyo paso a paso
+TITULO: Embudo de ventas: qué es, etapas y cómo calcular el tuyo
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Qué es un embudo de ventas, sus etapas y cómo calcular cuántos contactos necesitas para llegar a tu meta, con un simulador gratis.
-RESP: Un embudo de ventas es el camino de una persona desde que te conoce hasta que te paga: atraer, conversar, agendar, cerrar y volver. Para saber cuántos contactos necesitas, divide tu meta de ventas entre el porcentaje que pasa de una etapa a la siguiente.
+DESC: Embudo de ventas explicado con números: qué es, sus 5 etapas, la fórmula para saber cuántos contactos necesitas, ejemplos por rubro y un simulador gratis.
+RESP: Un embudo de ventas es el camino de una persona desde que te conoce hasta que te paga: atraer, conversar, agendar, cerrar y volver. Para saber cuántos contactos necesitas, divide tu meta entre la tasa de cada etapa. Ejemplo: 20 ventas con 60 %, 40 % y 35 % de avance piden 238 contactos al mes.
 ALT: Dos personas planeando un proceso de ventas en un pizarrón blanco
 ---
 Si no sabes cuántos contactos necesitas para cerrar una venta, **no tienes un problema de publicidad. Tienes un problema de embudo.**
-Un embudo de ventas es el camino que recorre una persona desde que te conoce hasta que te paga. Cada etapa deja gente afuera. Y cuando sabes cuánta, sabes exactamente qué arreglar.
+Lo veo cada semana en los negocios que acompaño. La dueña dice “no está entrando nada”. Revisamos y sí entra gente. Lo que pasa es que se queda en el camino: nadie contestó a tiempo, nadie propuso una cita, nadie volvió a escribir.
+Esta guía es para que dejes de adivinar. Vas a ver qué es un embudo de ventas, sus etapas, la fórmula exacta para calcular el tuyo, ejemplos con números de escuelas, clínicas, inmobiliarias, despachos y eventos, cómo encontrar dónde se rompe y cómo medirlo cada lunes sin complicarte.
+## ¿Qué es un embudo de ventas?
+Un embudo de ventas es **el camino que recorre una persona desde que sabe que existes hasta que te paga**, dividido en etapas que puedes contar.
+Se llama embudo porque arriba entra mucha gente y abajo sale poca. En cada etapa se queda alguien afuera. Eso es normal. Lo que no es normal es no saber cuántos se quedan ni por qué.
+Piénsalo así: si de cada 100 personas que te escriben solo 3 te compran, tienes dos caminos para vender el doble. Conseguir 200 contactos o lograr que compren 6 de cada 100. El embudo te dice cuál de los dos es más barato.
+> Un embudo no es un dibujo. Es una cuenta que te dice dónde se te va el dinero.
+### ¿Embudo, funnel o pipeline?
+- **Embudo de ventas y funnel de ventas** son lo mismo. Funnel es la palabra en inglés.
+- **Pipeline** es la vista de trabajo del embudo: la lista de oportunidades abiertas, cada una en su etapa, con nombre, monto y próximo paso. El embudo es el mapa; el pipeline son las personas reales que hoy están en ese mapa.
+- **Embudo de marketing** cubre lo que pasa antes de que alguien te escriba: que te vea, que te recuerde, que te busque. El **embudo de ventas** empieza cuando hay una persona con nombre y forma de contacto.
+En un negocio pequeño o mediano, marketing y ventas suelen ser la misma persona. Por eso aquí los trabajamos juntos, desde el primer anuncio hasta la segunda compra.
+## ¿Por qué tu negocio necesita uno?
+- **Para saber cuánta publicidad necesitas.** Sin embudo, el presupuesto se decide por miedo o por intuición.
+- **Para encontrar la fuga.** Un negocio con muchos mensajes y pocas ventas no necesita más anuncios. Necesita arreglar una etapa.
+- **Para medir a tu equipo con justicia.** Si sabes cuántas citas convierte cada persona, dejas de juzgar por la sensación del día.
+- **Para planear.** Si sabes que necesitas 238 contactos para 20 inscripciones, sabes cuánto invertir, cuántas personas atender y cuántas horas de recepción cubrir.
+Y hay un dato de México que lo vuelve urgente. Según la ENDUTIH 2024 del INEGI, en el país hay **100.2 millones de usuarios de internet**, el 83.1 % de la población de 6 años o más. El **97.2 % se conecta desde un celular** y el **93 % usa internet para comunicarse**. Traducido: tus clientes te escriben por chat, desde el teléfono, y esperan respuesta rápido.
+!cifras 100.2 M|usuarios de internet en México (INEGI, ENDUTIH 2024)|97.2 %|se conecta desde un smartphone|93 %|usa internet para comunicarse|35.8 %|compró algo en línea
+!captura cap-embudo-1.jpg|El comunicado oficial del INEGI con los resultados de la ENDUTIH 2024: 100.2 millones de usuarios de internet y 97.2 % conectados por smartphone.
 ## Las 5 etapas de un embudo que vende
-1. **Atraer**: la persona te descubre. Un anuncio, una búsqueda en Google, una recomendación.
-1. **Conversar**: te escribe, te llama o llena un formulario.
-1. **Agendar**: pide cotización, cita, visita o clase muestra.
-1. **Cerrar**: paga.
-1. **Volver**: compra otra vez o te recomienda.
-Así trabajo con mis clientes: **atraer, nutrir, cerrar, remarketing y medir**. La última palabra es la que casi nadie hace.
-## Un ejemplo con números
-Una escuela privada quiere 20 inscripciones nuevas para el próximo ciclo:
-!tabla Etapa|De cada 100|Personas que necesita||Contactos nuevos|100|238||Conversan|60 %|143||Agendan visita|40 %|57||Se inscriben|35 %|20
-**Para 20 inscripciones necesita 238 contactos.** Si solo le llegan 100, no hay vendedor que lo arregle: le falta tráfico. Si le llegan 300 y cierra 10, el problema está adentro.
+Hay modelos de tres etapas (arriba, en medio y abajo del embudo), de cuatro (AIDA: atención, interés, deseo y acción) y de siete. Todos dicen lo mismo con otras palabras. Yo uso cinco porque cada una se puede contar con un número y tiene un responsable claro.
+### 1. Atraer
+La persona te descubre: un anuncio en Instagram, una búsqueda en Google, tu ficha en Maps, una recomendación. **Lo que mides:** cuántos contactos nuevos llegan y de dónde.
+Un contacto es alguien con nombre y forma de contactarlo. Una vista o un “me gusta” no es un contacto.
+### 2. Conversar
+Te escribe, te llama o llena un formulario, y **alguien de tu equipo le responde y la persona contesta de vuelta**. **Lo que mides:** de cada 100 contactos, cuántos tienen una conversación real.
+Aquí está la fuga más grande de casi todos los negocios. Y casi siempre es por tiempo de respuesta.
+### 3. Agendar
+La persona da el siguiente paso concreto: cita, valoración, visita guiada, recorrido, llamada de diagnóstico, cotización formal o clase muestra. **Lo que mides:** de cada 100 que conversan, cuántos agendan.
+Si tu negocio vende en línea, esta etapa puede ser “agregó al carrito” o “pidió link de pago”.
+### 4. Cerrar
+Paga. Firma. Deja el anticipo. **Lo que mides:** de cada 100 que agendaron, cuántos compran. Si hay citas, mide también cuántos asistieron, porque agendar no es llegar.
+### 5. Volver
+Compra otra vez, renueva o te recomienda. **Lo que mides:** cuántos clientes regresan y cuántos contactos nuevos llegan por recomendación.
+Esta es la etapa que casi nadie trabaja, y es la más barata: una clienta que vuelve no te cuesta publicidad.
+!tabla Etapa|Qué pasa|Cómo se cuenta|Quién responde||Atraer|Te descubren|Contactos nuevos por origen|Marketing o dueña||Conversar|Hay ida y vuelta|% de contactos con respuesta|Quien atiende chats||Agendar|Siguiente paso con fecha|% que agenda o pide cotización|Ventas o recepción||Cerrar|Paga|% de citas que compran|Ventas o especialista||Volver|Repite o recomienda|% de recompra y referidos|Dueña y equipo
+## Cómo calcular tu embudo: la fórmula
+Aquí está lo que ningún artículo te da completo. El embudo se calcula **de abajo hacia arriba**: empiezas por la meta y subes dividiendo.
+La fórmula es simple:
+**Contactos necesarios = Meta de ventas ÷ (tasa de conversación × tasa de agenda × tasa de cierre)**
+Las tasas van en decimal: 60 % es 0.60, 35 % es 0.35.
+### Paso a paso con una escuela
+Imagina una escuela privada en Querétaro que quiere **20 inscripciones nuevas** para el próximo ciclo. Supongamos que sus números del ciclo pasado fueron estos: de cada 100 papás que escriben, 60 conversan; de cada 100 que conversan, 40 agendan visita; de cada 100 que visitan, 35 inscriben.
+1. **Cierre:** 20 inscripciones ÷ 0.35 = **57 visitas** necesarias.
+1. **Agenda:** 57 visitas ÷ 0.40 = **143 conversaciones** necesarias.
+1. **Conversación:** 143 ÷ 0.60 = **238 contactos** necesarios.
+1. **Conversión total:** 20 ÷ 238 = **8.4 %**. De cada 100 papás que escriben, poco más de 8 inscriben.
+!tabla Etapa|Tasa de avance|Personas que necesita||Contactos nuevos|—|238||Conversan|60 %|143||Agendan visita|40 %|57||Se inscriben|35 %|20
+**Para 20 inscripciones necesita 238 contactos.** Si en el ciclo le llegan 100, no hay vendedor que lo arregle: le falta tráfico. Si le llegan 300 y cierra 10, el problema está adentro.
+### Cuánto vale cada contacto
+El embudo también te dice **cuánto puedes pagar por un contacto**. Supongamos que la inscripción más la colegiatura del primer año suman 60 000 pesos.
+- 20 inscripciones × 60 000 = 1 200 000 pesos de ingreso.
+- 1 200 000 ÷ 238 contactos = **5 042 pesos de ingreso por contacto**.
+Eso no significa que puedas gastar 5 000 pesos por contacto. Significa que, si un anuncio trae contactos a 150 pesos, cada uno puede regresar muchas veces lo que costó. Para saber el límite exacto según tu margen, usa la guía de [cuánto vender para que la publicidad sea rentable](cuanto-vender-para-que-la-publicidad-sea-rentable.html).
+### Cuánto te ahorra mejorar una etapa
+Ahora la parte que cambia decisiones. Supongamos que la escuela contesta más rápido y la tasa de conversación sube de 60 % a 75 %, sin tocar nada más.
+- 20 ÷ 0.35 ÷ 0.40 ÷ 0.75 = **191 contactos**.
+- Antes necesitaba 238. Ahora 191. **Son 47 contactos menos para la misma meta.**
+- Si cada contacto le cuesta 150 pesos en anuncios, son **7 050 pesos al mes** que ya no necesita gastar.
+Mejorar una etapa casi siempre es más barato que comprar más tráfico. Esa es la lección más importante de esta guía.
 ## Calcula tu embudo
+Cambia los números por los de tu negocio. Si no conoces tus tasas, usa las del ejemplo y corrígelas con lo que midas en las próximas cuatro semanas.
 !widget embudo
-## Dónde se rompe casi siempre
-### Entre el contacto y la conversación
-Tardas horas en contestar. La persona ya le escribió a tres más. **Responder en minutos es la mejora más barata que existe.**
-### Entre la conversación y la cita
-Explicas todo por chat y nunca pides la cita. Cada conversación debe terminar con una pregunta: “¿Te agendo el martes o el jueves?”.
-### Entre la cita y el cierre
-No hay seguimiento. La mitad de las ventas se cierran después del segundo contacto, y casi nadie hace el segundo.
-!caso Caso práctico · Kommo|El embudo de una clínica, visto en una pantalla
-En una clínica dental que acompaño armamos el embudo dentro de Kommo con las mismas etapas de este artículo: **mensaje nuevo, en conversación, valoración agendada, asistió y tratamiento iniciado**.
-- Cada tarjeta es un paciente. Se mueve de columna cuando avanza, y la dueña ve en segundos dónde se atoran.
-- Cada etapa tiene su tiempo máximo: si un mensaje pasa 15 minutos sin respuesta, se marca en rojo.
-- El lunes revisamos un solo número por etapa. Si cae “valoración agendada”, el problema es el guion; si cae “asistió”, faltan recordatorios.
-Lo que antes era una sensación (“no está entrando nada”) ahora es un dato con nombre y apellido.
+!captura cap-embudo-2.jpg|El simulador de embudo de este artículo con el ejemplo de la escuela cargado: 20 ventas, 60 % conversan, 40 % agendan, 35 % compran.
+## Ejemplos de embudo de ventas por rubro
+Los porcentajes de abajo son **hipotéticos**, para que veas la mecánica. Cada negocio tiene los suyos y cambian con el precio, la temporada y la calidad del anuncio. Lo importante es la estructura de etapas y la cuenta.
+### Clínica o consultorio
+En salud la etapa “agendar” se parte en dos: agendar y asistir. Un paciente que no llega es una silla vacía que ya pagaste.
+Imagina una clínica que quiere **30 pacientes nuevos** que inicien tratamiento al mes. Supongamos: 70 % de los contactos conversa, 50 % agenda valoración, 75 % asiste y 60 % de los que asisten inicia tratamiento.
+!tabla Etapa|Tasa|Personas||Contactos|—|191||Conversan|70 %|133||Agendan valoración|50 %|67||Asisten|75 %|50||Inician tratamiento|60 %|30
+Necesita **191 contactos**. Y mira dónde está la palanca barata: si los recordatorios suben la asistencia de 75 % a 90 %, la clínica necesita **159 contactos**, 32 menos, sin gastar un peso más en anuncios. Lo detallo en [cuántos pacientes necesita una clínica dental](cuantos-pacientes-necesita-una-clinica-dental.html).
+### Inmobiliaria
+El ciclo es largo y el ticket es alto. Pocas ventas, muchos contactos.
+Supongamos que una inmobiliaria de Querétaro quiere **4 ventas al mes** de un desarrollo. De cada 100 contactos, 50 responden; de cada 100 que responden, 30 agendan recorrido; 70 % llega al recorrido; y de los que recorren, 10 % compra.
+- 4 ÷ 0.10 = 40 recorridos realizados.
+- 40 ÷ 0.70 = 57 recorridos agendados.
+- 57 ÷ 0.30 = 190 conversaciones.
+- 190 ÷ 0.50 = **381 contactos al mes**.
+En inmobiliaria el embudo te obliga a algo que pocos hacen: **dar seguimiento durante semanas**. Mucha gente que hoy no compra vuelve a escribir en dos o tres meses. Si no está en tu sistema con fecha de próximo paso, se va con otra agencia.
+### Despacho de contadores o abogados
+Aquí la etapa de agendar es una llamada de diagnóstico y el cierre es una propuesta aceptada.
+Imagina un despacho contable en León que quiere **6 clientes nuevos de iguala mensual**. Supongamos: 80 % conversa, 50 % acepta la llamada de diagnóstico y 40 % acepta la propuesta.
+- 6 ÷ 0.40 = 15 llamadas de diagnóstico.
+- 15 ÷ 0.50 = 30 conversaciones.
+- 30 ÷ 0.80 = **38 contactos**.
+Con 38 contactos al mes el despacho no necesita un CRM caro. Necesita una hoja bien hecha y una regla: ninguna propuesta sin fecha de seguimiento.
+### Bodas, XV años y eventos
+En eventos hay una etapa extra que vale oro: **la cotización con fecha apartada**. La pareja compara tres o cuatro proveedores. Gana quien responde primero con fecha disponible y paquete claro.
+Supongamos un salón de eventos en Celaya que quiere **8 eventos confirmados al mes**. 65 % conversa, 45 % pide cotización formal, 50 % visita el salón y 40 % de los que visitan deja anticipo.
+- 8 ÷ 0.40 = 20 visitas.
+- 20 ÷ 0.50 = 40 cotizaciones.
+- 40 ÷ 0.45 = 89 conversaciones.
+- 89 ÷ 0.65 = **137 contactos**.
+### Restaurante u hotel
+En restaurantes el embudo es corto: ver, reservar, llegar, volver. La etapa que más pesa es **volver**. Un restaurante que logra que sus comensales regresen dos veces al mes necesita muchos menos clientes nuevos.
+En hoteles y agencias de viajes la etapa crítica es la cotización: quien manda la propuesta con fechas, precio total y forma de pago en la misma conversación cierra antes.
+### Tienda online
+En una tienda las etapas cambian de nombre, pero la cuenta es igual: visitas, producto visto, carrito, pago. La fuga típica está entre carrito y pago. Lo explico con números en [cuánto cuesta una tienda online](cuanto-cuesta-una-tienda-online.html).
+## ¿Dónde se rompe tu embudo casi siempre?
+Cuando reviso embudos, la fuga aparece en los mismos cuatro lugares.
+### Entre el contacto y la conversación: tardas en contestar
+Hay un estudio clásico publicado en Harvard Business Review en 2011, “The Short Life of Online Sales Leads”, de Oldroyd, McElheran y Elkington. Auditaron a **2 241 empresas de Estados Unidos** mandándoles un contacto de prueba por su web. Solo **37 % respondió en la primera hora** y el promedio de respuesta fue de **42 horas**.
+En otra parte del estudio, con 1.25 millones de contactos, las empresas que llamaban **dentro de la primera hora** tenían casi **7 veces más probabilidad** de lograr una conversación real con quien decide que las que esperaban una hora más, y **más de 60 veces** más que las que tardaban 24 horas o más.
+El estudio es de Estados Unidos y de formularios web, no de WhatsApp. Pero la lógica aplica igual o peor en chat: la persona le escribió a tres negocios al mismo tiempo. **Responder en minutos es la mejora más barata que existe.**
+!captura cap-embudo-3.jpg|La ficha del artículo “The Short Life of Online Sales Leads” (Harvard Business Review, 2011), el estudio sobre velocidad de respuesta citado en esta guía.
+### Entre la conversación y la cita: nunca pides el siguiente paso
+Explicas todo por chat, mandas precios, fotos y ubicación, y la conversación termina en “gracias, lo pienso”. Cada conversación debe cerrar con una pregunta de dos opciones: **“¿Te agendo el martes a las 5 o el jueves a las 11?”**.
+### Entre la cita y la asistencia: no hay recordatorios
+Agendar no es llegar. Un recordatorio el día anterior y otro dos horas antes, con la dirección y la opción de reagendar, es la diferencia entre una agenda llena y una agenda con huecos.
+### Entre la propuesta y el cierre: nadie da el segundo seguimiento
+La persona dijo “déjame verlo con mi esposo” y nadie volvió a escribir. La mayoría de los negocios hace un solo intento. Define tres: a las 24 horas, a los 3 días y a la semana. En la guía de [proceso de ventas](proceso-de-ventas.html) te dejo los mensajes listos.
+!tabla Síntoma|Etapa rota|Primera acción||Muchos mensajes, pocas respuestas|Conversar|Bajar el tiempo de respuesta a minutos y tener respuestas preparadas||Mucha plática, pocas citas|Agendar|Terminar cada conversación con dos opciones de fecha||Muchas citas, poca asistencia|Asistir|Recordatorio un día antes y dos horas antes||Muchas cotizaciones, pocos cierres|Cerrar|Tres seguimientos con fecha y una razón para decidir||Clientes que no vuelven|Volver|Mensaje de seguimiento a los 30 días y petición de reseña||Pocos contactos|Atraer|Más presupuesto o mejor anuncio, después de arreglar lo anterior
+## Qué decir y qué publicar en cada etapa
+Un embudo no es solo una cuenta. En cada etapa la persona tiene una duda distinta, y tu mensaje tiene que contestar esa duda, no otra.
+### Atraer: “¿esto es para mí?”
+La persona todavía no te conoce. Necesita reconocer su problema en tu mensaje. Funciona mostrar el resultado y el contexto: el antes y después de un tratamiento, el salón montado para 200 invitados, el recorrido en video de un departamento, la clase muestra de la escuela.
+Lo que no funciona aquí: tu historia de fundación, tu misión y tu visión. Eso va después, si va.
+Canales típicos: anuncios en Meta y Google, tu [Perfil de Empresa en Google](como-publicar-mi-negocio-en-google.html), recomendaciones, alianzas. Si quieres crecer sin depender de pauta, revisa [cómo conseguir clientes sin pagar anuncios](como-conseguir-clientes-sin-pagar-anuncios.html).
+### Conversar: “¿me van a atender bien?”
+La primera respuesta es tu escaparate. Saluda por su nombre, responde lo que preguntó y haz una pregunta para entender qué necesita. Ejemplo para una agencia de viajes: “¡Hola, Mariana! Sí, tenemos paquetes a Cancún en marzo. ¿Para cuántas personas y en qué fechas estás pensando?”.
+Una regla que pongo en todos los negocios que acompaño: **nunca mandes solo el precio**. El precio sin contexto se compara con el más barato. El precio con una pregunta abre conversación.
+### Agendar: “¿vale la pena dar el siguiente paso?”
+Aquí la persona necesita una razón para comprometer su tiempo. Dile qué va a pasar en la cita, cuánto dura y qué se lleva. “En la valoración de 30 minutos revisamos tu caso, te damos un plan y el costo exacto. Tengo martes a las 5 o jueves a las 11.”
+### Cerrar: “¿y si me equivoco?”
+Las objeciones de esta etapa son casi siempre miedo: al precio, al resultado, a la otra persona que decide. Responde con pruebas reales (reseñas, casos, fotos de tu trabajo), formas de pago claras y una fecha límite honesta, como el cupo del ciclo escolar o la fecha disponible del salón.
+### Volver: “¿se acuerdan de mí?”
+Un mensaje a los 30 días preguntando cómo le fue, la petición de reseña y un aviso cuando haya algo que le sirva. Sin bombardear. Una clienta que se siente recordada recomienda.
+## Cómo armar tu embudo de ventas paso a paso
+### 1. Define qué es una venta
+Parece obvio y no lo es. ¿Es la inscripción o el primer pago? ¿La valoración o el tratamiento? ¿El anticipo o el evento liquidado? Elige una definición y no la cambies.
+### 2. Escribe tus etapas con criterio de entrada
+Cada etapa necesita una regla clara para saber cuándo alguien entra. Si dos personas del equipo no ponen al mismo cliente en la misma etapa, la etapa está mal definida.
+!tabla Etapa|Entra cuando…|Sale cuando…||Contacto nuevo|Escribe, llama o llena formulario|Le respondemos||En conversación|Contestó al menos una vez|Agenda, pide cotización o se pierde||Agendado|Tiene fecha y hora confirmadas|Asiste o no asiste||Asistió o cotizado|Llegó a la cita o recibió propuesta|Paga o se pierde||Ganado|Pagó|Pasa a seguimiento de recompra||Perdido|Dijo que no o no responde tras 3 seguimientos|Se reactiva en 60 o 90 días
+### 3. Anota el origen de cada contacto
+Instagram, Facebook, Google, recomendación, letrero, cliente que regresa. **Sin origen, no sabes qué anuncio trae ventas**, solo cuál trae mensajes. Son cosas distintas.
+### 4. Mide cuatro semanas antes de cambiar nada
+Necesitas tus tasas reales, no las de un blog. Cuatro semanas de registro honesto valen más que cualquier promedio de internet.
+### 5. Calcula de abajo hacia arriba
+Con tus tasas reales, usa la fórmula o el simulador. Ahora sabes cuántos contactos necesitas y cuánto puedes invertir para conseguirlos. Si vas a anunciarte, revisa [cuánto cuesta la publicidad en Facebook e Instagram](cuanto-cuesta-la-publicidad-en-facebook-e-instagram.html).
+### 6. Arregla la etapa más débil primero
+Compara tus tasas y ataca la más baja. Una sola. Cambia una cosa a la vez y mide la semana siguiente.
+### 7. Revisa cada lunes
+Quince minutos con cinco números. Abajo te dejo el tablero.
+!lista Tu embudo está listo cuando…|Tienes una definición escrita de qué es una venta.;Tus etapas tienen criterio de entrada y salida.;Cada contacto tiene origen anotado.;Cada contacto tiene una etapa y una fecha de próximo paso.;Conoces tu tasa de conversación, de agenda y de cierre.;Sabes cuántos contactos necesitas al mes para tu meta.;Sabes cuánto ingreso te deja cada contacto.;Hay recordatorios automáticos o manuales para las citas.;Hay tres seguimientos definidos para cotizaciones sin respuesta.;Revisas los números con tu equipo cada lunes.
+## Cómo medirlo sin complicarte: el tablero del lunes
+No necesitas un reporte de 20 gráficas. Necesitas cinco números de la semana pasada y compararlos con la anterior.
+!tabla Número|Semana pasada|Semana anterior|Qué te dice||Contactos nuevos|_|_|Si la publicidad y la recomendación están trabajando||Tiempo promedio de primera respuesta|_|_|Si el equipo está contestando a tiempo||% que agenda|_|_|Si el guion de conversación funciona||% que asiste o recibe propuesta|_|_|Si los recordatorios funcionan||Ventas y monto|_|_|El resultado de todo lo anterior
+Copia esta tabla en una hoja de cálculo. Cuando un número cae, ya sabes qué etapa revisar. Cuando sube, sabes qué funcionó.
+## ¿Hoja de cálculo o CRM?
+Para empezar, **una hoja de cálculo alcanza**. Columnas: fecha, nombre, teléfono, origen, etapa, monto estimado, fecha de próximo paso y responsable.
+La hoja deja de alcanzar cuando pasa alguna de estas cosas:
+- Te llegan más de 50 contactos al mes.
+- Atienden dos o más personas.
+- Te escriben por WhatsApp, Instagram y Facebook al mismo tiempo.
+- Haces anuncios y necesitas saber cuál trae ventas.
+Ahí entra un CRM. Por ejemplo, Kommo, que uso con negocios que venden por chat, cobra en su página oficial desde **20 dólares por usuario al mes en el plan Básico**, con pago mínimo de seis meses. Te explico todas las opciones y precios en [cuánto cuesta un CRM](cuanto-cuesta-un-crm.html).
+!captura cap-embudo-4.jpg|La vista de embudo por etapas en la página oficial de Kommo: cada columna es una etapa y cada tarjeta es un contacto.
+!caso Caso práctico · Kommo|Un embudo que separa “mensajes” de “ventas” por anuncio
+En una clínica que acompaño en el Bajío la pregunta de cada mes era la misma: “¿qué anuncio está funcionando?”. El administrador de anuncios decía cuál traía más mensajes. Nadie sabía cuál traía pacientes que pagaban.
+Armamos el embudo en Kommo con las etapas de esta guía y le agregamos una pieza que casi nadie configura: **la etiqueta de origen de cada anuncio**.
+- Cada conversación que entra desde un anuncio queda marcada con el nombre de la campaña. Las que llegan por recomendación o por Google llevan su propia etiqueta.
+- La tarjeta del paciente avanza por las etapas: mensaje nuevo, en conversación, valoración agendada, asistió, tratamiento iniciado.
+- Con un filtro por etiqueta, la dueña ve el embudo completo de cada anuncio: cuántos mensajes trajo, cuántos agendaron y cuántos llegaron a tratamiento.
+- Así la decisión de presupuesto deja de basarse en el anuncio “más barato por mensaje” y pasa a basarse en el que trae pacientes que se quedan.
+El cambio no fue más publicidad. Fue poder ver, en una pantalla, en qué etapa se cae cada fuente de contactos.
 !fin
-## Cómo medirlo sin complicarte
-- Anota cada contacto con su **origen** y su **etapa**.
-- Revisa los números **cada lunes**.
-- Cambia **una cosa a la vez** y mide la semana siguiente.
-Cuando el volumen crece, una hoja ya no alcanza. Ahí entra un [CRM](cuanto-cuesta-un-crm.html).
+!captura cap-embudo-5.jpg|Los disparadores del pipeline digital en la ayuda de Kommo: agregar tarea, salesbot, cambiar etapa y editar etiquetas al entrar a cada etapa.
+## Automatizar el embudo sin perder el trato humano
+Una vez que el embudo funciona en papel, puedes automatizar las partes repetitivas. En Kommo, por ejemplo, cada etapa puede tener **disparadores**: crear una tarea, lanzar un salesbot, cambiar de etapa, editar etiquetas o cambiar al responsable cuando el contacto cumple una condición.
+- **Al entrar un contacto:** asignarlo a alguien y crear la tarea “responder ya”.
+- **Al agendar:** mandar confirmación y recordatorios.
+- **Al cotizar:** programar los tres seguimientos.
+- **Al ganar:** pedir la reseña y agendar el mensaje de recompra.
+Lo que no automatizo nunca: la conversación de diagnóstico y el cierre. Ahí gana la persona que escucha. Si quieres ir más lejos con bots que califican y responden preguntas de siempre, lee [chatbot con IA en WhatsApp](chatbot-con-ia-en-whatsapp.html) y [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+Y un dato para ponerlo en perspectiva: en el informe State of Sales de Salesforce (sexta edición, 2024, 5 500 profesionales de ventas), los vendedores reportaron pasar **70 % de su tiempo en tareas que no son vender**. Automatizar lo repetitivo es devolverle horas a la venta.
+## Errores comunes al armar un embudo
+1. **Copiar porcentajes de internet.** Los promedios de otros países y otros rubros no te sirven para planear. Mide los tuyos.
+1. **Contar seguidores como contactos.** Un “me gusta” no es una persona en tu embudo.
+1. **Tener demasiadas etapas.** Con cinco o seis basta. Diez etapas significan que nadie actualiza ninguna.
+1. **No tener etapa de “perdido”.** Si no registras por qué se pierde una venta, nunca vas a aprender.
+1. **Medir solo el final.** Si solo miras las ventas, te enteras tarde. Las tasas de cada etapa te avisan antes.
+1. **Meter más publicidad a un embudo roto.** Si se cae en la conversación, más contactos solo es más gente mal atendida.
+1. **Olvidar la etapa de volver.** El cliente que ya confió en ti es el más fácil de venderle otra vez.
+1. **Cambiar cinco cosas al mismo tiempo.** Después no sabes cuál funcionó.
+## Tu plan de 30 días
+!tabla Semana|Qué haces|Resultado||1|Defines qué es una venta, escribes tus etapas y empiezas a anotar cada contacto con origen y etapa|Una hoja o CRM con datos limpios||2|Sigues anotando y mides tu tiempo de primera respuesta|Sabes cuánto tardas en contestar||3|Calculas tus tasas reales y la meta en contactos|Sabes cuántos contactos necesitas||4|Atacas la etapa más débil con un solo cambio y comparas contra la semana anterior|Tu primera mejora medida
+Al terminar el mes tienes algo que la mayoría de los negocios no tiene: **la cuenta exacta de lo que necesitas para vender lo que quieres vender.** Y si quieres integrarlo a tu planeación del año, sigue con el [plan de marketing](plan-de-marketing.html).
+Si quieres que revisemos tu embudo juntas, con tus números, en la [consultoría de ventas](consultoria-de-ventas.html) empezamos justo por aquí.
 > **Sin ventas no hay negocio.** Y sin embudo, no sabes por qué no vendes.
 ## Preguntas frecuentes
+### ¿Qué es un embudo de ventas en palabras simples?
+Es el camino que recorre una persona desde que te conoce hasta que te paga, dividido en etapas que puedes contar: atraer, conversar, agendar, cerrar y volver.
 ### ¿Embudo de ventas y funnel de ventas son lo mismo?
-Sí. Funnel es la palabra en inglés.
-### ¿Qué porcentajes son normales?
-Depende del rubro y del precio. Un servicio caro cierra menos y más lento. Lo importante es medir los tuyos y mejorarlos mes a mes.
-### ¿Qué arreglo primero?
-La etapa con el porcentaje más bajo. Casi siempre es la velocidad de respuesta.
+Sí. Funnel es la palabra en inglés. Pipeline, en cambio, es la lista de oportunidades abiertas en cada etapa del embudo.
+### ¿Cuáles son las etapas de un embudo de ventas?
+Hay modelos de 3, 4 o 7 etapas. Para un negocio de servicios funcionan cinco: atraer, conversar, agendar, cerrar y volver. En salud conviene separar agendar y asistir.
+### ¿Cómo se calcula un embudo de ventas?
+De abajo hacia arriba. Divide tu meta de ventas entre la tasa de cierre, el resultado entre la tasa de agenda y ese entre la tasa de conversación. Así obtienes cuántos contactos necesitas.
+### ¿Qué porcentajes de conversión son normales?
+Depende del rubro, del precio y del canal. Un servicio caro cierra menos y más lento. No copies promedios: mide cuatro semanas y usa tus tasas reales.
+### ¿Qué etapa arreglo primero?
+La que tenga el porcentaje más bajo comparado con lo que esperas. En la mayoría de los negocios que venden por chat es la conversación, por tiempo de respuesta.
+### ¿Necesito un CRM para tener un embudo?
+No para empezar. Una hoja de cálculo funciona con pocos contactos y una sola persona. Cuando pasas de 50 contactos al mes o atienden varias personas, un CRM te ahorra ventas perdidas.
+### ¿Cada cuánto debo revisar mi embudo?
+Cada semana, con cinco números: contactos, tiempo de respuesta, porcentaje que agenda, porcentaje que asiste o recibe propuesta, y ventas.
+### ¿Un embudo sirve si vendo solo por WhatsApp?
+Sí, y es donde más falta hace. Cada chat es una persona en una etapa. Si no lo registras, se pierde entre cientos de conversaciones.

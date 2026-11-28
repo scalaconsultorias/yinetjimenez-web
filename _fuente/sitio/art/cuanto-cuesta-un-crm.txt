@@ -1,45 +1,149 @@
-TITULO: Cuánto cuesta un CRM y cómo elegir el tuyo
+TITULO: Cuánto cuesta un CRM en México: precios reales 2026
 CATEGORIA: Estrategias
 FECHA: 28 de noviembre de 2026
-DESC: Qué es un CRM, cuánto cuesta y cómo elegir el adecuado para tu negocio según tu equipo, tus canales y tu volumen de clientes.
-RESP: Un CRM cuesta desde cero (plan gratis u hoja de cálculo) hasta unos 60 dólares por usuario al mes en los que conectan WhatsApp y automatizaciones; los de empresas grandes pasan de 100. A eso se suma la implementación. Lo que más cuesta es no tenerlo y perder contactos que ya pagaste.
+DESC: Cuánto cuesta un CRM en 2026: precios oficiales de Kommo, HubSpot, Pipedrive, Salesforce y Zoho, costos ocultos, WhatsApp e implementación, con ejemplos.
+RESP: Un CRM cuesta desde 0 (HubSpot gratis hasta 2 usuarios, Zoho hasta 3) hasta 150 dólares por usuario al mes en planes empresariales. Los de entrada van de 14 a 25 dólares; Kommo, con WhatsApp, de 20 a 45. Súmale implementación, mensajes de WhatsApp y, en algunos, un onboarding obligatorio de 1 500 dólares o más.
 ALT: Equipo de trabajo frente a sus computadoras en una oficina
 ---
 Tus ventas viven en tu cabeza, en tu WhatsApp y en tres libretas. **Cada contacto que se pierde ahí es una venta que pagaste y no cobraste.**
-Un CRM es el lugar donde guardas a cada cliente con su historia: de dónde llegó, qué pidió, en qué etapa va y cuándo le toca el próximo paso. Aquí te explico cuánto cuesta y cuál te conviene.
-## Cuánto cuesta un CRM
-Casi todos cobran **por usuario al mes**. Los rangos del mercado:
-!tabla Tipo|Rango aproximado||Hoja de cálculo|gratis||CRM con plan gratis|gratis, con límites||CRM de entrada|de 10 a 30 dólares por usuario al mes||CRM con WhatsApp y automatizaciones|de 15 a 60 dólares por usuario al mes||CRM grande para empresas|100 dólares o más por usuario al mes
-Los precios cambian seguido: revisa siempre la página de cada uno. Y suma la **implementación**: configurar el embudo, conectar los canales y entrenar al equipo.
+Un CRM es el lugar donde guardas a cada cliente con su historia: de dónde llegó, qué pidió, en qué etapa va y cuándo le toca el próximo paso. Y la pregunta que más me hacen antes de implementarlo es la misma: **¿cuánto cuesta?**
+Aquí está la respuesta completa. Revisé hoy las páginas oficiales de precios de los CRM más usados en México, sumé los costos que no aparecen en esas páginas y armé ejemplos con equipos de una, tres y seis personas. Al final vas a saber cuánto pagarías en un año y cuál te conviene.
+## ¿Qué es un CRM y qué estás pagando?
+CRM viene del inglés *Customer Relationship Management*: gestión de la relación con clientes. En la práctica es un sistema donde cada contacto tiene una ficha, cada oportunidad tiene una etapa y cada etapa tiene un próximo paso con fecha.
+Cuando pagas un CRM, en realidad pagas cuatro cosas:
+- **El orden:** todos los contactos en un solo lugar, con su historial.
+- **La memoria:** tareas y recordatorios para que nadie se quede sin seguimiento.
+- **La visibilidad:** un embudo que se ve de un vistazo y reportes de cuántos entran, cuántos avanzan y cuántos compran.
+- **La conexión:** WhatsApp, Instagram, Facebook, correo, formularios y anuncios en el mismo lugar.
+Si todavía no tienes claras tus etapas, empieza por la guía del [embudo de ventas](embudo-de-ventas.html). Un CRM sin embudo definido es una libreta cara.
+## ¿Cuánto cuesta un CRM? Precios oficiales 2026
+Casi todos cobran **por usuario al mes, en dólares**, y casi todos dan descuento si pagas el año por adelantado. Estos son los precios publicados hoy en sus páginas oficiales, antes de impuestos.
+!tabla CRM|Plan gratis|Plan de entrada|Plan intermedio|Notas||Kommo|No (prueba)|Básico: 20 USD|Avanzado: 30 USD · Pro: 45 USD|Solo USD, pago mínimo de 6 meses; WhatsApp e Instagram incluidos desde el Básico||HubSpot Sales Hub|Sí, hasta 2 usuarios|Starter: desde 7 USD (20 tachado)|Professional: desde 90 USD|Professional pide onboarding obligatorio de 1 500 USD; Enterprise desde 150 USD + 3 500 USD||Pipedrive|No (prueba 14 días)|Lite: 14 USD|Growth: 39 USD · Premium: 59 USD|Precios con facturación anual; Ultimate 79 USD||Salesforce|No (prueba 30 días)|Suite Starter: 25 USD|Suite Pro: 100 USD|Pro se factura anual con contrato||Zoho CRM|Sí, hasta 3 usuarios|Estándar|Profesional|Precio según moneda en su calculadora; acepta pesos; hasta 34 % menos pagando anual
+Precios por usuario al mes, consultados el 28 de noviembre de 2026 en las páginas de cada marca. Cambian seguido: revísalos antes de contratar.
+!captura cap-crm-1.jpg|La página oficial de planes de Kommo: Básico, Avanzado y Pro por usuario al mes, en dólares y con suscripción mínima de seis meses.
+### Lo que dicen las letras chiquitas
+- **Kommo** subió sus planes Básico y Avanzado 5 dólares por usuario para clientes nuevos desde el 1 de septiembre de 2026. Factura solo en dólares y hoy no ofrece pago mensual: el mínimo es de seis meses.
+- **HubSpot** muestra precios “desde” y, en el plan Professional, aclara que el costo no incluye el **onboarding obligatorio de 1 500 dólares**. En Enterprise, 3 500 dólares.
+- **Pipedrive** muestra sus precios con facturación anual. Si pagas mes a mes, sale más caro.
+- **Salesforce** pide contrato anual en su Suite Pro.
+- **Zoho** no publica una cifra única: la calcula según moneda y forma de pago.
+!captura cap-crm-2.jpg|La página de precios de HubSpot Sales Hub, con la nota del onboarding obligatorio de 1 500 dólares en el plan Professional.
+## ¿Cuánto pagarías en un año? Tres escenarios
+El precio por usuario engaña. Lo que importa es **el total del año**, con todo. Hice la cuenta con los precios oficiales de arriba. Para pasarlo a pesos uso un tipo de cambio de referencia de 18 pesos por dólar; ajústalo al del día.
+### Escenario 1: trabajas sola o solo
+Una nutrióloga en Irapuato que atiende sus propios mensajes.
+- **HubSpot gratis o Zoho gratis:** 0 pesos de licencia. Suficiente para empezar si vendes por correo, teléfono o formulario.
+- **Kommo Básico, 1 usuario:** 20 × 12 = 240 dólares al año, unos **4 320 pesos**, si necesita juntar WhatsApp e Instagram en una bandeja.
+- **Hoja de cálculo:** 0 pesos. Si recibe menos de 50 contactos al mes, es una opción honesta.
+### Escenario 2: equipo de 3 personas
+Una escuela con una persona de admisiones, una coordinadora y la directora.
+!tabla Opción|Licencias al año|Pagos únicos|Total año 1|En pesos (ref. 18)||Kommo Avanzado|30 × 3 × 12 = 1 080 USD|—|1 080 USD|19 440||Pipedrive Growth|39 × 3 × 12 = 1 404 USD|—|1 404 USD|25 272||Salesforce Suite Starter|25 × 3 × 12 = 900 USD|—|900 USD|16 200||HubSpot Professional|90 × 3 × 12 = 3 240 USD|1 500 USD de onboarding|4 740 USD|85 320
+Sin contar implementación externa ni mensajes de WhatsApp. Ojo: el CRM más barato en licencia no siempre es el más barato en total. Depende de qué tienes que conectar.
+### Escenario 3: equipo de 6 personas con anuncios
+Una inmobiliaria con cinco asesores y una coordinadora, que recibe contactos por anuncios de Meta y por portales.
+- **Kommo Pro:** 45 × 6 × 12 = 3 240 dólares al año, unos **58 320 pesos**. Incluye números de WhatsApp ilimitados.
+- **Pipedrive Premium:** 59 × 6 × 12 = 4 248 dólares, unos **76 464 pesos**.
+- **Salesforce Suite Pro:** 100 × 6 × 12 = 7 200 dólares, unos **129 600 pesos**.
+Divide el total entre 12 y entre las ventas que cierra en un mes. Ese es el costo real del CRM por venta. En inmobiliaria suele ser una fracción pequeña de una sola comisión.
+## Los costos que no salen en la página de precios
+Aquí es donde casi todos los artículos se quedan cortos. El precio de la licencia es solo una parte.
+### 1. Implementación
+Configurar etapas, campos, usuarios, permisos, plantillas, automatizaciones e integraciones. Puedes hacerlo tú, con tu equipo, o contratar a alguien. Algunos CRM lo cobran aparte de forma obligatoria, como el onboarding de HubSpot Professional y Enterprise.
+Lo que más tiempo toma no es la herramienta. Es **decidir tu proceso**: qué etapas hay, qué pasa en cada una y quién es responsable. Si llegas con eso escrito, la implementación es más rápida y más barata.
+### 2. Mensajes de WhatsApp
+Si conectas WhatsApp a un CRM a través de la plataforma oficial de WhatsApp Business, **Meta cobra por mensaje** desde el 1 de julio de 2025. Hay cuatro categorías principales: marketing, utilidad, autenticación y servicio. Cada una tiene su tarifa por país.
+Lo que cambió el 1 de octubre de 2026, según la documentación oficial de Meta:
+- Cada número tiene **1 000 mensajes de servicio gratis al mes**. Pasando eso, se cobran.
+- Los mensajes de utilidad dentro de la ventana de 24 horas **empezaron a cobrarse**.
+- La tarifa de marketing para México **subió**.
+Las tarifas vigentes están en la tabla oficial de Meta. Si mandas campañas a tu base de clientes, este costo puede ser mayor que la licencia del CRM. Calcúlalo antes.
+!captura cap-crm-3.jpg|La documentación oficial de precios de WhatsApp Business Platform: cobro por mensaje, categorías y la tabla de cambios del 1 de octubre de 2026 con México.
+### 3. Tiempo del equipo
+Las primeras dos semanas tu equipo va a ir más lento mientras aprende. Es normal. Planea la arrancada en una temporada tranquila, no en inscripciones ni en temporada de bodas.
+### 4. Integraciones y complementos
+Conectar formularios web, calendarios, facturación o portales inmobiliarios a veces requiere apps adicionales o planes más altos. Pregunta antes de pagar: “¿esta integración está incluida en mi plan?”.
+### 5. Aviso de privacidad
+Un CRM guarda datos personales. En México, la nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares se publicó en el Diario Oficial el 20 de marzo de 2025 y entró en vigor al día siguiente. Pide que pongas tu aviso de privacidad a disposición **desde el momento en que recabas los datos**. Si captas contactos por formularios o chats, revisa tu aviso con quien te asesore en lo legal.
+!tabla Costo|¿Aparece en la página de precios?|Cómo estimarlo||Licencias por usuario|Sí|Precio × usuarios × meses||Pago mínimo o contrato|A veces, en letra chica|Revisa si es mensual, semestral o anual||Onboarding obligatorio|A veces|HubSpot Professional: 1 500 USD; Enterprise: 3 500 USD||Mensajes de WhatsApp|No|Tabla oficial de Meta por categoría y país||Implementación externa|No|Cotiza con alcance escrito||Tiempo de aprendizaje|No|Dos semanas a menor ritmo||Integraciones|A veces|Pregunta qué está incluido en tu plan
 ## Lo que de verdad cuesta: no tenerlo
-Una inmobiliaria recibe 200 contactos al mes por anuncios. Si pierde el 10 % por no darles seguimiento, son 20 personas que pagó y que se fueron con otra agencia. **Eso cuesta más que cualquier CRM.**
+Hagamos la cuenta al revés. Imagina una inmobiliaria que recibe **200 contactos al mes** por anuncios, a un costo de 150 pesos cada uno.
+- Si pierde el 10 % por no darles seguimiento, son **20 personas al mes** que pagó y que se fueron con otra agencia.
+- Solo en publicidad, eso son 20 × 150 = **3 000 pesos tirados cada mes**.
+- Supongamos que de cada 100 contactos compra 1.5 y que cada venta le deja 80 000 pesos de comisión. Esos 20 contactos perdidos valen, en promedio, 0.3 ventas al mes: **24 000 pesos al mes** de ingreso que no llega.
+Compáralo con Kommo Avanzado para tres asesores: unos 1 620 pesos al mes con el tipo de cambio de referencia. **El CRM no es el gasto. El gasto es el contacto que se enfría.**
+Y hay un dato que lo explica. En el estudio “The Short Life of Online Sales Leads”, publicado en Harvard Business Review en 2011, las empresas que contactaban a un prospecto **dentro de la primera hora** tenían casi **7 veces más probabilidad** de tener una conversación real con quien decide que las que esperaban una hora más. Un CRM que asigna el contacto y te avisa al instante ataca justo eso.
 ## ¿Qué tipo de CRM necesitas?
+Contesta las cuatro preguntas. El resultado te dice por dónde empezar.
 !widget crm
-!caso Caso práctico · Kommo|Del celular de la recepcionista a un sistema
-Una clínica recibía mensajes por Facebook, Instagram y WhatsApp, y cada recepcionista los contestaba desde su celular. Nadie sabía cuántos llegaban ni cuántos agendaban. Lo pasamos a Kommo:
-- **Todos los canales en una bandeja**, con el historial de cada paciente.
-- **Reparto automático** de los mensajes entre el equipo, para que ninguno se quede sin dueño.
-- **Plantillas y bots** para las preguntas de siempre: precios de valoración, ubicación, horarios.
-- **Reportes de origen**: qué anuncio trajo cada paciente que pagó.
-La pregunta de la dueña dejó de ser “¿quién contestó a esta persona?”. Ahora lo ve en una pantalla.
+!captura cap-crm-4.jpg|El selector de CRM de este artículo: cuatro preguntas sobre tu equipo, tus canales, tus contactos y tus anuncios, con su recomendación
+### Hoja de cálculo
+Para una sola persona con menos de 50 contactos al mes. Columnas: fecha, nombre, teléfono, origen, etapa, monto, próximo paso, responsable. Cuesta cero y te enseña disciplina.
+### CRM gratis o de entrada
+Para equipos pequeños que venden por correo, teléfono o formularios. HubSpot gratis, Zoho gratis, Pipedrive Lite o Salesforce Starter cubren embudo, tareas y reportes básicos.
+### CRM conectado a WhatsApp y redes
+Para negocios que venden por chat, con varias personas atendiendo y anuncios activos. Aquí el retorno es más alto porque cada mensaje perdido es dinero. Kommo nació para esto: bandeja única de canales, embudo, salesbots y reportes de origen.
+### CRM grande
+Para equipos con muchos vendedores, varias sucursales o procesos complejos de aprobación. Salesforce Pro, HubSpot Enterprise y similares. Si no tienes un administrador interno, casi siempre es más de lo que necesitas.
+## Comparativa: ¿cuál elegir según tu negocio?
+!tabla Si tu negocio…|Empieza por…|Por qué||Vende sobre todo por WhatsApp e Instagram|Kommo|Junta chats en un embudo, reparte y automatiza seguimientos||Vende por correo y llamadas con ciclo largo|Pipedrive o HubSpot|Embudo visual y seguimiento de oportunidades||Ya usa herramientas de Zoho|Zoho CRM|Se integra con su ecosistema y tiene plan gratis para 3||Necesita marketing por correo y CRM juntos|HubSpot|Mismo sistema para correos, formularios y ventas||Tiene un equipo grande y procesos formales|Salesforce|Personalización y reportes a escala||Es una sola persona con pocos contactos|Hoja de cálculo o plan gratis|Aprende el hábito antes de pagar
+!captura cap-crm-5.jpg|La página oficial de precios de Pipedrive con sus cuatro planes por puesto y la prueba gratis de 14 días.
+## Ejemplos por rubro
+### Clínicas y consultorios
+Etapas: mensaje nuevo, en conversación, valoración agendada, asistió, tratamiento iniciado. Lo indispensable: recordatorios de cita, plantillas aprobadas por Meta para confirmar y saber qué anuncio trajo a cada paciente. Lo cuento a fondo en [IA para clínicas y consultorios](ia-para-clinicas-y-consultorios.html).
+### Escuelas
+Etapas: interesado, visita agendada, visita realizada, documentos en revisión, inscrito. La temporada pesa: el CRM debe estar listo antes de que arranque el periodo de inscripciones, no a la mitad.
+### Inmobiliarias
+Etapas: contacto, perfilado (presupuesto, zona, crédito), recorrido agendado, recorrido realizado, apartado, escriturado. Lo indispensable: reparto automático entre asesores y seguimiento de largo plazo. Más ideas en [IA para inmobiliarias](ia-para-inmobiliarias.html).
+### Despachos de abogados y contadores
+Etapas: consulta, diagnóstico, propuesta enviada, propuesta aceptada, cliente activo. Con pocos contactos y ticket alto, un CRM de entrada basta. Lo que no puede faltar: fecha de seguimiento en cada propuesta.
+### Agencias de viajes y hoteles
+Etapas: solicitud, cotización enviada, cotización ajustada, anticipo, viaje confirmado. Lo indispensable: plantillas de cotización y recordatorio antes de que venza la tarifa.
+### Bodas y eventos
+Etapas: solicitud de fecha, cotización, visita o reunión, anticipo, evento confirmado, evento realizado. Un detalle que cambia todo: **marcar la fecha del evento** en la ficha, para saber cuándo cobrar el saldo y cuándo pedir la reseña.
+!caso Caso práctico · Kommo|Cómo se ve una implementación, semana por semana
+Cuando implemento Kommo en un negocio de servicios, lo que más le preocupa a la dueña es “¿cuánto tiempo va a estar el equipo sin vender por aprender esto?”. Por eso lo hacemos por fases, sin apagar nada de lo que ya funciona.
+- **Primera fase: el mapa.** Antes de tocar la herramienta, escribimos las etapas con su criterio de entrada, quién atiende cada canal y qué preguntas hacen siempre los clientes.
+- **Segunda fase: la bandeja.** Conectamos WhatsApp, Instagram y Facebook a una sola bandeja y activamos el reparto automático para que cada conversación tenga dueño desde el primer minuto.
+- **Tercera fase: las tareas.** Cada etapa crea su tarea sola: responder, confirmar la cita, dar seguimiento a la cotización. Ya nadie depende de acordarse.
+- **Cuarta fase: el bot y las plantillas.** Un salesbot hace las preguntas de calificación y las plantillas aprobadas por Meta se usan para confirmaciones y recordatorios fuera de la ventana de 24 horas.
+- **Quinta fase: el reporte.** Con las etiquetas de origen ya puestas, armamos el reporte que la dueña revisa cada lunes.
+El orden importa: si se conectan los anuncios antes de que el equipo use el embudo, entran más contactos a un sistema que nadie mira.
 !fin
-## Lo que tiene que tener tu CRM
-- **Embudo por etapas** que se vea de un vistazo.
-- **Todos tus canales en un lugar**: WhatsApp, Instagram, Facebook, correo y formularios.
-- **Origen de cada contacto**, para saber qué anuncio trae ventas.
-- **Tareas y recordatorios**, para que nadie se quede sin seguimiento.
-- **Reportes simples**: cuántos entraron, cuántos cerraron, cuánto tardas en responder.
 ## Cómo implementarlo sin que el equipo lo abandone
-1. Empieza con **pocas etapas**: nuevo, en conversación, cotizado, ganado, perdido.
-1. Define **una regla**: ningún contacto sin próximo paso.
-1. Revisa el embudo **con el equipo cada lunes**.
-1. Conecta los anuncios **cuando el equipo ya lo use**, no antes.
-Yo trabajo con Kommo para negocios que venden por WhatsApp, porque junta los chats en un embudo y deja ver qué anuncio trajo cada venta.
+1. **Empieza con pocas etapas.** Nuevo, en conversación, cotizado o agendado, ganado y perdido. Puedes agregar después.
+1. **Define una regla de oro:** ningún contacto sin próximo paso y sin fecha.
+1. **Nombra un responsable** de que el CRM esté limpio. Sin dueño, se llena de basura.
+1. **Migra solo lo que sirve.** No subas 5 000 contactos viejos sin etapa. Sube los activos y empieza limpio.
+1. **Revisa el embudo con el equipo cada lunes**, siempre con la pantalla del CRM, nunca con la memoria.
+1. **Conecta los anuncios cuando el equipo ya lo use**, no antes.
+1. **Automatiza lo repetitivo después del primer mes**, cuando ya sabes qué se repite.
+Si quieres que el proceso que vive en el CRM esté bien escrito, sigue con la guía de [proceso de ventas](proceso-de-ventas.html). Y si te interesa la parte de bots e inteligencia artificial, lee [automatización de ventas con IA y CRM](automatizacion-de-ventas-con-ia-y-crm.html).
+## Errores que encarecen un CRM
+- **Comprar el plan más alto “por si acaso”.** Pagas funciones que nadie usa. Empieza abajo y sube cuando lo necesites.
+- **Pagar usuarios que no entran.** Revisa cada trimestre quién usa la herramienta.
+- **No leer el mínimo de contrato.** Seis meses o un año por adelantado cambia tu flujo de caja.
+- **Olvidar los mensajes de WhatsApp en el presupuesto.** Las campañas masivas se cobran por mensaje.
+- **Implementar sin proceso.** El CRM no inventa tu método de ventas: lo hace visible.
+- **Dejar que cada vendedor lo use a su manera.** Un CRM con datos incompletos da reportes inútiles.
+!lista Antes de contratar un CRM, confirma…|Cuántos usuarios necesitas hoy y en seis meses.;Si el precio es mensual, semestral o anual, y si hay contrato.;Si hay onboarding obligatorio y cuánto cuesta.;Qué canales conecta tu plan: WhatsApp, Instagram, Facebook, correo, formularios.;Cuánto te costarán los mensajes de WhatsApp según tu volumen.;Si puedes exportar tus datos si te cambias.;Si tiene reporte de origen por anuncio.;Si tiene tareas automáticas por etapa.;Si tu aviso de privacidad cubre los datos que vas a guardar.;Quién del equipo será responsable de mantenerlo limpio.
+Si quieres ayuda para elegir y dejarlo funcionando con tu equipo, en la [consultoría de ventas](consultoria-de-ventas.html) lo trabajamos con tus números.
 > **Sin ventas no hay negocio.** Y sin seguimiento, las ventas se enfrían.
 ## Preguntas frecuentes
+### ¿Cuánto cuesta un CRM al mes?
+Desde 0 en planes gratis (HubSpot hasta 2 usuarios, Zoho hasta 3) hasta 150 dólares por usuario en planes empresariales como HubSpot Enterprise. Los de entrada van de 14 a 25 dólares por usuario y Kommo, con WhatsApp incluido, de 20 a 45.
+### ¿Hay CRM gratis que sirva de verdad?
+Sí. HubSpot y Zoho tienen planes gratis con embudo y contactos. Sirven para empezar y aprender el hábito. Se quedan cortos cuando necesitas automatizaciones o varios canales de chat.
+### ¿Cuál es el mejor CRM para WhatsApp?
+Para negocios que venden sobre todo por chat, Kommo es de los más completos porque junta WhatsApp, Instagram y Facebook en un embudo. Lo importante es que use la plataforma oficial de WhatsApp Business.
+### ¿WhatsApp cobra por usar un CRM?
+WhatsApp no cobra por el CRM, pero Meta cobra por mensaje cuando usas la plataforma oficial de WhatsApp Business. Desde octubre de 2026 cada número tiene 1 000 mensajes de servicio gratis al mes; el resto, según su tabla.
+### ¿Cuánto cuesta implementar un CRM?
+Depende del alcance. Algunos lo cobran obligatoriamente, como HubSpot Professional con 1 500 dólares. Si lo haces con alguien externo, pide una cotización con alcance escrito: etapas, canales, automatizaciones y capacitación.
+### ¿El precio de los CRM es en dólares o en pesos?
+La mayoría cobra en dólares. Kommo factura solo en dólares. Zoho muestra precios en varias monedas, incluido el peso mexicano. Revisa el tipo de cambio y si te emiten factura.
 ### ¿Un CRM sirve si trabajo solo?
-Sí, si te llegan más de 50 contactos al mes o vendes por WhatsApp. Si no, empieza con una hoja de cálculo.
+Sí, si te llegan más de 50 contactos al mes o vendes por varios canales de chat. Si no, empieza con una hoja de cálculo bien hecha o un plan gratis.
 ### ¿CRM para escuelas, clínicas o inmobiliarias es distinto?
-La herramienta es la misma. Cambian las etapas del embudo: visita guiada, valoración, recorrido.
-### ¿Cuánto tarda en notarse?
-El orden se nota en la primera semana. Las ventas, cuando el equipo hace seguimiento todos los días.
+La herramienta puede ser la misma. Cambian las etapas, los campos y las automatizaciones: visita guiada, valoración, recorrido.
+### ¿Cuánto tarda en notarse un CRM?
+El orden se nota en la primera semana. Las ventas, cuando el equipo hace seguimiento todos los días con el CRM abierto.
