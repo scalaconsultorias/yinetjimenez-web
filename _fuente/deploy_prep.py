@@ -56,7 +56,7 @@ open(DST+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<url
 open(DST+'/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 # .htaccess
 red=json.load(open(SRC+'/_redir.json'))
-L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','DirectoryIndex index.html','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
+L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','DirectoryIndex index.html','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git|\.github)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
    '# https, sin www y cualquier otro dominio (yinetjimenez.mx) -> yinetjimenez.com','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} !^yinetjimenez\\.com$ [NC]','RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]','',
    '# URLs viejas de WordPress -> paginas nuevas (301)']
 for vieja,dest in red:

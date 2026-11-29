@@ -4,7 +4,7 @@ DirectoryIndex index.html
 RewriteEngine On
 
 # Carpetas internas que no deben verse
-RewriteRule ^(_fuente|\.git)(/|$) - [F,L]
+RewriteRule ^(_fuente|\.git|\.github)(/|$) - [F,L]
 RewriteRule ^README\.md$ - [F,L]
 
 # https, sin www y cualquier otro dominio (yinetjimenez.mx) -> yinetjimenez.com

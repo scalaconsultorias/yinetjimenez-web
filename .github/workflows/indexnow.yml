@@ -1,0 +1,56 @@
+# Avisa a Bing, Yandex, Seznam, Naver y Yep (IndexNow) cuando cambian páginas de yinetjimenez.com.
+# - En cada push a main: manda solo las páginas que cambiaron (espera a que Hostinger publique).
+# - A mano (Actions > IndexNow > Run workflow): manda todas las URLs del sitemap.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Esperar a que Hostinger publique
+        run: |
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          echo "KEY=$KEY" >> $GITHUB_ENV
+          for i in $(seq 1 20); do
+            if curl -fsS "https://yinetjimenez.com/$KEY.txt" | grep -q "$KEY"; then echo "clave en línea"; break; fi
+            sleep 30
+          done
+          sleep 60
+      - name: Elegir URLs
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, os, json
+          todas = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml').read())
+          if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
+              urls = todas
+          else:
+              antes = os.environ.get('ANTES', '')
+              try: cambios = subprocess.check_output(['git', 'diff', '--name-only', antes, 'HEAD'], text=True).split()
+              except Exception: cambios = []
+              rutas = {('/' if f == 'index.html' else '/' + f[:-5]) for f in cambios if f.endswith('.html') and '/' not in f}
+              urls = [u for u in todas if u.replace('https://yinetjimenez.com', '') in rutas]
+          print(len(urls), 'URLs'); json.dump(urls, open('urls.json', 'w'))
+          PY
+        env:
+          ANTES: ${{ github.event.before }}
+      - name: Enviar a IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          urls = json.load(open('urls.json'))
+          if not urls: print('nada que avisar'); raise SystemExit
+          key = os.environ['KEY']
+          body = json.dumps({'host': 'yinetjimenez.com', 'key': key, 'keyLocation': f'https://yinetjimenez.com/{key}.txt', 'urlList': urls}).encode()
+          for ep in ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow', 'https://yandex.com/indexnow']:
+              req = urllib.request.Request(ep, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  r = urllib.request.urlopen(req, timeout=30); print(ep, r.status, len(urls), 'URLs')
+              except urllib.error.HTTPError as e:
+                  print(ep, e.code, e.read()[:300])
+          PY
