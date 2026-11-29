@@ -17,6 +17,7 @@ shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 shutil.copy('sitio/envio/enviar-scala.php', DST+'/enviar-scala.php')  # formularios de scalaconsultorias.com (Cloudflare)
 shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
 shutil.copy('sitio/google03cc6525c56789e5.html', DST+'/google03cc6525c56789e5.html')  # verificación de Search Console: no borrar
+shutil.copy('sitio/4b90c54b0956465dc7defdb93d3169b0.txt', DST+'/4b90c54b0956465dc7defdb93d3169b0.txt')  # clave IndexNow (Bing, Yandex...): no borrar
 for _n in ('32','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
 # Avisos push (OneSignal, app "Yinet Jiménez"). El SDK se carga después de "load" para no frenar la página.
 open(DST+'/OneSignalSDKWorker.js','w').write('importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");\n')
