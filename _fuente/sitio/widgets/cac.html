@@ -1,0 +1,19 @@
+<div class="wg" data-calc><p class="wg-t">Calculadora de costo de adquisición</p><h3>¿Cuánto te cuesta de verdad cada cliente nuevo?</h3><p>Pon lo que gastaste el mes pasado para conseguir clientes y cuántos clientes nuevos entraron. Te digo tu CAC completo, cuánto se te escapa si solo miras los anuncios y en cuántas ventas lo recuperas.</p>
+<div class="wg-in">
+<label>Publicidad del mes<small>Google Ads, Meta Ads y cualquier otra plataforma</small><input type="number" data-k="med" value="40000" min="0"></label>
+<label>Equipo comercial<small>la parte del sueldo de quien contesta, agenda y cierra, más comisiones</small><input type="number" data-k="eq" value="12000" min="0"></label>
+<label>Herramientas<small>CRM, agenda, automatizaciones</small><input type="number" data-k="her" value="1500" min="0"></label>
+<label>Gestión de campañas<small>agencia, freelance o consultora; si no hay, pon 0</small><input type="number" data-k="ges" value="6500" min="0"></label>
+<label>Clientes nuevos del mes<small>solo los que pagaron por primera vez</small><input type="number" data-k="cli" value="40" min="1"></label>
+<label>Lo que te deja la primera venta<small>precio menos material, laboratorio o costo del producto</small><input type="number" data-k="deja" value="2000" min="1"></label>
+<label>Compras de un cliente en dos años<small>cuántas veces vuelve, contando la primera</small><input type="number" data-k="vec" value="3" min="1"></label>
+</div>
+<div class="wg-out">
+<div class="hi"><b data-f="(med+eq+her+ges)/cli" data-fmt="din"></b><span>tu CAC completo: lo que cuesta cada cliente nuevo</span></div>
+<div><b data-f="med/cli" data-fmt="din"></b><span>CAC si solo cuentas la publicidad</span></div>
+<div><b data-f="((med+eq+her+ges)/Math.max(med,1)-1)*100" data-fmt="pct"></b><span>lo que no ves si solo miras los anuncios</span></div>
+<div><b data-f="(med+eq+her+ges)/cli/deja" data-fmt="dec"></b><span>ventas para recuperar lo que costó el cliente</span></div>
+<div><b data-f="deja*vec/((med+eq+her+ges)/cli)" data-fmt="x"></b><span>lo que te deja un cliente en dos años ÷ su CAC</span></div>
+</div>
+<p class="wg-msg">Si las <b>ventas para recuperar</b> salen en 1 o menos, cada cliente se paga solo en su primera compra y tienes espacio para invertir más. Si salen arriba de 1, necesitas que el cliente vuelva, y tu seguimiento vale tanto como tus anuncios.</p>
+<div class="wg-bt"><button type="button" class="pr" data-imprimir>Guardar mi resultado en PDF</button></div></div>
