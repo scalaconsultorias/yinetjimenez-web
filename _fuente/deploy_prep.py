@@ -15,14 +15,15 @@ import sys; sys.path.insert(0,'sitio/seo_final'); import seo_pass
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 shutil.copy('sitio/envio/enviar-scala.php', DST+'/enviar-scala.php')  # formularios de scalaconsultorias.com (Cloudflare)
-shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico')
+shutil.copy('sitio/favicon/favicon.ico', DST+'/favicon.ico'); shutil.copy('sitio/favicon/favicon.svg', DST+'/favicon.svg')
 shutil.copy('sitio/google03cc6525c56789e5.html', DST+'/google03cc6525c56789e5.html')  # verificación de Search Console: no borrar
 shutil.copy('sitio/4b90c54b0956465dc7defdb93d3169b0.txt', DST+'/4b90c54b0956465dc7defdb93d3169b0.txt')  # clave IndexNow (Bing, Yandex...): no borrar
-for _n in ('32','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
+for _n in ('32','48','180','192','512'): shutil.copy(f'sitio/favicon/fav{_n}.png', DST+f'/img/favicon-{_n}.png')
+shutil.copy('sitio/favicon/logo-yinet-jimenez.png', DST+'/img/logo-yinet-jimenez.png')  # logo de los datos estructurados (512x512, fondo sólido)
 # Avisos push (OneSignal, app "Yinet Jiménez"). El SDK se carga después de "load" para no frenar la página.
 open(DST+'/OneSignalSDKWorker.js','w').write('importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");\n')
 PUSH='<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"9c6f9a02-9481-4119-ba5f-86aea4116b60"});try{OneSignal.User.addTag("origen",location.pathname)}catch(e){}});addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=1;document.head.appendChild(s)},1500)});</script>'
-FAV='<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/img/favicon-180.png"><meta name="theme-color" content="#14110F">'
+FAV='<link rel="icon" href="/favicon.ico?v=3" sizes="48x48"><link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml"><link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png?v=3"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png?v=3"><link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png?v=3"><meta name="theme-color" content="#14110F">'
 def clean(slug): return '/' if slug=='index' else '/'+slug
 for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
