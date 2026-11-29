@@ -19,6 +19,8 @@ RAIZ = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__)
 
 CSS = """<style id="menu-fijo-pie">
 html{scroll-padding-top:84px}
+@keyframes sube{from{transform:translateY(18px)}to{transform:none}}
+.rv,.cd,.kp>div,.srcs>div{animation-name:sube !important;animation-range:entry 0% cover 18% !important}
 .nav.sn{position:fixed;top:0;left:0;right:0;z-index:50;max-width:none;margin:0;padding-left:max(32px,calc((100% - 1200px)/2 + 32px));padding-right:max(32px,calc((100% - 1200px)/2 + 32px));transition:color .3s}
 .nav.sn::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.84);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(0,0,0,.07);opacity:0;transition:opacity .3s;pointer-events:none}
 .nav.sn.fx::before{opacity:1}
