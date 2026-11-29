@@ -12,3 +12,5 @@ Web de Yinet Jiménez (Scala Consultorías). Sitio estático en HTML, listo para
 No editar a mano los `.html` de la raíz: se sobrescriben al regenerar.
 
 Después de regenerar, correr `python3 _fuente/sitio/menu_fijo_pie.py` (menú siempre fijo y pie sencillo en todas las páginas).
+
+Después, correr `python3 _fuente/sitio/favicon_logo.py` (favicon «y.» en todas las páginas y logo en los datos estructurados).

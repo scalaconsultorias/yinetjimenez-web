@@ -2,6 +2,7 @@
 import re, json, html as H
 BASE = 'https://yinetjimenez.com'
 PERSONA = BASE + '/#yinet'; WEB = BASE + '/#web'; SCALA = 'https://scalaconsultorias.com/#organizacion'
+LOGO = {'@type': 'ImageObject', 'url': BASE + '/img/logo-yinet-jimenez.png', 'width': 512, 'height': 512}
 SAMEAS = ['https://www.instagram.com/yinetjimenezh/', 'https://www.linkedin.com/in/yinetjimenezconsultora/', 'https://www.youtube.com/@yinet.jimenez']
 PAISES = ['México', 'Estados Unidos', 'Canadá', 'España', 'Uruguay', 'Cuba']
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
@@ -102,7 +103,7 @@ def aplicar(h, slug, canon, noindex):
            'description': 'Consultora integral en ventas y CEO de Scala Consultorías: publicidad en Google y Meta, CRM, equipos de venta, IA aplicada a negocios y administración de empresas.',
            'knowsAbout': ['Ventas', 'Google Ads', 'Meta Ads', 'Growth marketing', 'CRM', 'IA aplicada a negocios', 'Administración de empresas', 'Posicionamiento SEO', 'Páginas web y Shopify'],
            'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidad Central «Marta Abreu» de Las Villas'}},
-          {'@type': 'Organization', '@id': SCALA, 'name': 'Scala Consultorías', 'url': 'https://scalaconsultorias.com/', 'founder': {'@id': PERSONA}, 'areaServed': PAISES},
+          {'@type': 'Organization', '@id': SCALA, 'name': 'Scala Consultorías', 'url': 'https://scalaconsultorias.com/', 'logo': LOGO, 'founder': {'@id': PERSONA}, 'areaServed': PAISES},
         ]
     if es_srv:
         grafo.append({'@type': 'Service', 'name': crumbs[2][1], 'description': d, 'url': canon, 'serviceType': crumbs[2][1],
@@ -111,7 +112,7 @@ def aplicar(h, slug, canon, noindex):
     if slug.startswith('marketing-digital-') and crumbs:
         ciudad = crumbs[-1][1].replace('Marketing digital en ', '')
         grafo.append({'@type': 'ProfessionalService', 'name': 'Yinet Jiménez · Consultora en ventas y marketing', 'description': d, 'url': canon,
-                      'image': BASE + '/img/yinet-retrato.jpg', 'founder': {'@id': PERSONA}, 'parentOrganization': {'@id': SCALA},
+                      'image': BASE + '/img/yinet-retrato.jpg', 'founder': {'@id': PERSONA}, 'parentOrganization': {'@id': SCALA}, 'logo': LOGO,
                       'areaServed': {'@type': 'Place', 'name': ciudad + (', México' if 'Bajío' not in ciudad else '')},
                       'serviceType': ['Marketing digital', 'Google Ads', 'Meta Ads', 'Consultoría de ventas', 'Páginas web', 'IA aplicada a negocios']})
     if es_art:
