@@ -75,20 +75,20 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
         <label>Nombre y apellido<input name="Responsable" required></label>
         <label>Cargo<input name="Cargo"></label>
         <label>WhatsApp<input name="WhatsApp del responsable" type="tel" required></label>
-        <label>Correo Gmail para administrar las cuentas<input name="Gmail administrador" type="email" required placeholder="nombre@gmail.com"><small>Google Ads se crea con una cuenta de Google. Si no tienes una, escribe "crear".</small></label>
+        <label>Correo Gmail para administrar las cuentas<input name="Gmail administrador" type="text" required placeholder="nombre@gmail.com o «no tengo»"><small>Google Ads se crea con una cuenta de Google. Si no tienes una, escribe «no tengo» y te ayudamos a crearla.</small></label>
       </fieldset>
       <fieldset><legend>3 · Meta (Instagram y Facebook)</legend>
-        <label>Usuario de Instagram<input name="Instagram" placeholder="@tulaboratorio"></label>
-        <label>Página de Facebook (enlace)<input name="Página de Facebook" placeholder="facebook.com/..."></label>
+        <label>Usuario de Instagram<input name="Instagram" placeholder="@tulaboratorio o «no tengo»"></label>
+        <label>Página de Facebook (enlace)<input name="Página de Facebook" placeholder="facebook.com/... o «no tengo»"></label>
         <label>¿Tienen portfolio comercial (Business Manager)?<select name="Business Manager"><option>No sé</option><option>Sí</option><option>No</option></select></label>
         <label>¿La cuenta de Instagram es profesional (empresa)?<select name="Instagram profesional"><option>No sé</option><option>Sí</option><option>No</option></select></label>
-        <label>¿Quién será el administrador en Facebook?<select name="Administrador en Facebook"><option>No sé</option><option>Yo (la persona responsable)</option><option>Otra persona</option></select><small>Meta pide que una persona con perfil personal de Facebook administre el negocio.</small></label>
-        <label>Perfil de Facebook del administrador (enlace o nombre)<input name="Perfil del administrador" placeholder="Si no sabes, déjalo vacío"></label>
+        <label>¿Quién será el administrador en Facebook?<select name="Administrador en Facebook"><option>No sé</option><option>Yo (la persona responsable)</option><option>Otra persona</option><option>Nadie tiene perfil de Facebook</option></select><small>Meta pide que una persona con perfil personal de Facebook administre el negocio.</small></label>
+        <label>Perfil de Facebook del administrador (enlace o nombre)<input name="Perfil del administrador" placeholder="Si no sabes o no tienes, déjalo vacío"></label>
       </fieldset>
       <fieldset><legend>4 · Google</legend>
         <label>¿Tienen perfil de empresa en Google Maps?<select name="Perfil de Google"><option>No sé</option><option>Sí</option><option>No</option></select></label>
-        <label>Enlace del perfil en Maps (si lo tienen)<input name="Enlace Maps"></label>
-        <label>Página web actual (si tienen)<input name="Web actual"></label>
+        <label>Enlace del perfil en Maps (si lo tienen)<input name="Enlace Maps" placeholder="Si no tienes, déjalo vacío"></label>
+        <label>Página web actual (si tienen)<input name="Web actual" placeholder="Si no tienes, déjalo vacío"></label>
       </fieldset>
       <fieldset><legend>5 · Configuración de las cuentas</legend>
         <p class="note" style="grid-column:1/-1;margin:0;font-size:.9rem;color:#5b5446">La moneda y la zona horaria no se pueden cambiar una vez creadas las cuentas. Si no lo tienes claro, elige "No sé" y lo definimos juntos.</p>
