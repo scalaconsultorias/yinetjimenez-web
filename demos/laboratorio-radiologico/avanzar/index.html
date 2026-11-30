@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Datos para avanzar · Scala Consultorías</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formulario claro y seguro para un cliente que ya decidió
+   IDEA: la hoja de inicio de un servicio contratado
+   PICTURE: el recuadro de pago fijo junto al formulario
+   COLOUR and TYPE: marca Scala, papel #FAF7EF, tinta #1B1710, amarillo #F5C230, Poppins
+   LAYOUT: una columna de pasos y el pago al costado; en celular, el pago primero */
+:root{color-scheme:light dark;--bg:light-dark(#FAF7EF,#15120c);--ink:light-dark(#1B1710,#F3EEE2);--sub:light-dark(#5E574A,#B9B09C);--card:light-dark(#ffffff,#211d15);--line:light-dark(#E4DCC8,#3a3426);--y:#F5C230;--dark:#1B1710}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px max(5vw,16px);border-bottom:2px solid var(--ink)}
+.logo{height:44px;display:block}
+:root[data-theme=dark] .logo{filter:invert(1) hue-rotate(180deg)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{filter:invert(1) hue-rotate(180deg)}}
+.back{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:balance}
+.kick{margin:0;font-weight:700;font-size:14px;color:var(--sub)}
+.sub{color:var(--sub);margin:0}
+.price{font-size:clamp(34px,4vw,44px);font-weight:700;line-height:1.1;white-space:nowrap}.price small{font-size:14px;font-weight:500}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}.pill.dk{background:var(--y);color:var(--dark)}
+.vw{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:12px;background:var(--dark);color:var(--y);font-weight:700;text-decoration:none}
+.foot{text-align:center;font-size:14px;color:var(--sub);padding:24px 16px 40px}
+.pill.ok2{background:#1B1710;color:#F5C230}
+.vw.go{background:#F5C230;color:#1B1710}.vw.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.av{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:22px;align-items:start}
+.avf fieldset{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px 18px;margin:0 0 14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.avf legend{font-weight:700;padding:0 6px}
+.avf label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.avf input,.avf select,.avf textarea{font:16px Poppins,system-ui,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+.avf input:focus,.avf select:focus,.avf textarea:focus,.mini-b:focus-visible,.vw:focus-visible{outline:3px solid #F5C230;outline-offset:1px}
+.avf small{font-weight:400;color:var(--sub);font-size:13px}
+.avf .note,.pay .note{grid-column:1/-1;font-size:13px;color:var(--sub);margin:0}
+.avf label:has(textarea){grid-column:1/-1}
+.avf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.avf .drop{display:flex;align-items:center;justify-content:center;min-height:70px;border:2px dashed var(--line);border-radius:12px;background:var(--bg);cursor:pointer;font-weight:700;position:relative}
+.avf .drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.avf .drop:focus-within{outline:3px solid #F5C230}
+.flist{grid-column:1/-1;margin:0;padding:0;list-style:none;font-size:14px}.flist li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:6px 0}.flist li.err{color:#B85C38}
+.avf .bad{border-color:#B85C38}
+.avf .sec{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;background:light-dark(#EEF6EE,#1f2a1f);border:1px solid light-dark(#cfe3cf,#344634);border-radius:12px;padding:12px 14px}.avf .sec svg{flex:none;color:#2e7d32}.avf .sec p{margin:0;font-size:14px}
+.avb{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.avb .vw{width:auto;flex:0 0 auto}.avb button{border:0;cursor:pointer;font:700 15px Poppins,system-ui,sans-serif}
+.avmsg{font-weight:600;margin-top:10px;min-height:1.4em}
+.pay{position:sticky;top:50px;background:#1B1710;color:#F3EEE2;border-radius:20px;padding:22px}
+.pay .price{color:#F5C230;white-space:normal}.pay .price small{color:#CFC6B2;display:block;margin-top:4px}
+.pay dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:14px 0;background:#2a251b;border-radius:12px;padding:14px}
+.pay dt{color:#CFC6B2;font-size:14px}.pay dd{margin:0;font-size:15px}.pay dd b{font-size:20px;color:#F5C230;letter-spacing:1px}
+.mini-b{margin-left:8px;border:0;border-radius:8px;background:#F5C230;color:#1B1710;font:600 13px Poppins,sans-serif;padding:6px 10px;cursor:pointer;min-height:32px}
+.pasos2{margin:14px 0 0;padding-left:20px;font-size:14px}.pasos2 li{margin:6px 0}
+@media(max-width:900px){.av{grid-template-columns:minmax(0,1fr)}.pay{position:static}}
+@media(max-width:600px){.avf fieldset{grid-template-columns:1fr}}
+
+@media(max-width:900px){.av{display:flex;flex-direction:column-reverse}}
+</style></head><body>
+<div class="top"><img class="logo" src="../img/logo.svg" alt="Scala Consultorías"><a class="back" href="../?demo=1">← Volver a la propuesta</a></div>
+<main class="wrap">
+  <p class="kick">Paquete 1 · Creación de cuentas publicitarias · ✓ Elegido</p>
+  <h1>Datos para crear tus cuentas publicitarias</h1>
+  <p class="sub" style="max-width:48em">Elegiste el Paquete 1. Con este formulario tenemos todo lo necesario para crear tus cuentas de Meta Ads y Google Ads. Te lleva unos 5 minutos. Al enviarlo, los datos y los archivos le llegan directo a Yinet.</p>
+  <div class="av">
+    <form id="fav" class="avf" novalidate>
+      <fieldset><legend>1 · Datos del laboratorio</legend>
+        <label>Nombre comercial<input name="Nombre comercial" required></label>
+        <label>Razón social<input name="Razón social"></label>
+        <label>RUT<input name="RUT" inputmode="numeric"></label>
+        <label>Dirección<input name="Dirección" required></label>
+        <label>Teléfono del laboratorio<input name="Teléfono" type="tel" required></label>
+        <label>Correo del laboratorio<input name="Correo del laboratorio" type="email" required></label>
+      </fieldset>
+      <fieldset><legend>2 · Persona responsable de las cuentas</legend>
+        <label>Nombre y apellido<input name="Responsable" required></label>
+        <label>Cargo<input name="Cargo"></label>
+        <label>WhatsApp<input name="WhatsApp del responsable" type="tel" required></label>
+        <label>Correo Gmail para administrar las cuentas<input name="Gmail administrador" type="email" required placeholder="nombre@gmail.com"><small>Google Ads se crea con una cuenta de Google. Si no tienes una, escribe "crear".</small></label>
+      </fieldset>
+      <fieldset><legend>3 · Meta (Instagram y Facebook)</legend>
+        <label>Usuario de Instagram<input name="Instagram" placeholder="@tulaboratorio"></label>
+        <label>Página de Facebook (enlace)<input name="Página de Facebook" placeholder="facebook.com/..."></label>
+        <label>¿Tienen portfolio comercial (Business Manager)?<select name="Business Manager"><option>No sé</option><option>Sí</option><option>No</option></select></label>
+        <label>¿La cuenta de Instagram es profesional (empresa)?<select name="Instagram profesional"><option>No sé</option><option>Sí</option><option>No</option></select></label>
+      </fieldset>
+      <fieldset><legend>4 · Google</legend>
+        <label>¿Tienen perfil de empresa en Google Maps?<select name="Perfil de Google"><option>No sé</option><option>Sí</option><option>No</option></select></label>
+        <label>Enlace del perfil en Maps (si lo tienen)<input name="Enlace Maps"></label>
+        <label>Página web actual (si tienen)<input name="Web actual"></label>
+      </fieldset>
+      <fieldset><legend>5 · Tarjeta para pagar la publicidad</legend>
+        <div class="sec"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><b>Tus datos están protegidos.</b> Solo pedimos los últimos 4 dígitos para identificar la tarjeta. Nunca te vamos a pedir el número completo, el código de seguridad ni la fecha de vencimiento: la tarjeta la cargas tú directamente en Meta y en Google, y la publicidad la pagas a ellos.</p></div>
+        <label>Últimos 4 dígitos de la tarjeta<input name="Tarjeta (últimos 4)" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="••••" autocomplete="off" required></label>
+      </fieldset>
+      <fieldset><legend>6 · Accesos</legend>
+        <label>¿Cómo prefieres darnos acceso?<select name="Accesos"><option>Me guían y lo hago yo</option><option>Prefiero coordinarlo por WhatsApp</option></select></label>
+        <p class="note">Por seguridad, nunca escribas contraseñas en este formulario.</p>
+      </fieldset>
+      <fieldset><legend>7 · Archivos del laboratorio</legend>
+        <p class="note">Adjunta lo que tengas a mano: logo, fotos del local y de los equipos, lista de estudios o precios, constancia de RUT. Hasta 8 archivos (PDF, fotos, Word o Excel), 8 MB cada uno.</p>
+        <label class="drop" style="grid-column:1/-1">Elegir archivos<input type="file" name="archivos[]" id="archivos" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.gif,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip"></label>
+        <ul class="flist" id="flist"></ul>
+      </fieldset>
+      <fieldset><legend>8 · Pago</legend>
+        <label>¿Ya hiciste la transferencia?<select name="Transferencia"><option>Todavía no</option><option>Sí, ya transferí</option></select></label>
+        <label>Fecha de la transferencia<input name="Fecha de transferencia" type="date"></label>
+        <label>Comentarios<textarea name="Comentarios" rows="3"></textarea></label>
+      </fieldset>
+      <input type="text" name="sitio_web_confirmar" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp"><input type="hidden" name="_demo" value="laboratorio-radiologico"><input type="hidden" name="_titulo" value="Datos para crear las cuentas publicitarias (laboratorio)">
+      <div class="avb"><button type="submit" class="vw go" id="send">Enviar mis datos</button><button type="button" class="vw ghost" id="wa2">Avisar por WhatsApp</button><button type="button" class="vw ghost" id="cpy">Copiar mis datos</button></div>
+      <p class="avmsg" id="avmsg" role="status"></p>
+    </form>
+    <aside class="pay">
+      <span class="pill dk">Pago del Paquete 1</span>
+      <div class="price" style="margin:10px 0 2px">$4.000 <small>pesos uruguayos · pago único</small></div>
+      <p>Se paga por adelantado, por transferencia a:</p>
+      <dl><dt>Cuenta Prex</dt><dd><b id="prex">21162441</b> <button type="button" class="mini-b" id="cpx">Copiar</button></dd><dt>Titular</dt><dd>Yinet Jiménez</dd><dt>Importe</dt><dd>$4.000 (UYU)</dd></dl>
+      <p class="note" style="color:inherit">Envía el comprobante por WhatsApp privado a Yinet. Con el pago y este formulario, arrancamos.</p>
+      <ol class="pasos2"><li>Transfiere los $4.000 a la cuenta Prex.</li><li>Completa y envía el formulario.</li><li>Te escribimos para coordinar los accesos.</li><li>Te entregamos tus cuentas creadas y listas.</li></ol>
+    </aside>
+  </div>
+</main>
+<p class="foot">Scala Consultorías · Sin ventas no hay negocio · scalaconsultorias.com</p>
+<script>
+{const f=document.getElementById('fav'),msg=document.getElementById('avmsg'),K='lab-avanzar';
+try{const d=JSON.parse(localStorage.getItem(K)||'{}');for(const[k,v] of Object.entries(d)){const el=f.elements.namedItem(k);if(el&&el.type!=='file'&&el.type!=='hidden')el.value=v}}catch(e){}
+f.addEventListener('input',ev=>{if(ev.target.name==='Tarjeta (últimos 4)')ev.target.value=ev.target.value.replace(/\D/g,'').slice(0,4);try{const d={};for(const el of f.elements)if(el.name&&el.type!=='file'&&el.type!=='hidden'&&el.name!=='sitio_web_confirmar')d[el.name]=el.value;localStorage.setItem(K,JSON.stringify(d))}catch(e){}});
+const texto=()=>{let t='Hola Yinet, te envío los datos para crear las cuentas publicitarias (Paquete 1):\n';let leg='';for(const fs of f.querySelectorAll('fieldset')){t+='\n*'+fs.querySelector('legend').textContent+'*\n';for(const el of fs.querySelectorAll('input,select,textarea'))if(el.type!=='file'&&el.value.trim())t+='• '+el.name+': '+el.value.trim()+'\n'}return t};
+const ok=()=>{let bad=null;for(const el of f.querySelectorAll('[required]')){const v=el.value.trim();const fail=!v||(el.pattern&&!new RegExp('^'+el.pattern+'$').test(v));el.classList.toggle('bad',fail);if(fail&&!bad)bad=el}if(bad){msg.textContent='Falta completar: '+bad.name+'.';bad.focus();return false}return true};
+const fi=document.getElementById('archivos'),fl=document.getElementById('flist'),OKX=/\.(pdf|jpe?g|png|webp|heic|gif|docx?|xlsx?|csv|txt|zip)$/i;
+const valid=()=>{let tot=0;return [...fi.files].slice(0,8).filter(x=>{const g=OKX.test(x.name)&&x.size<=8*1048576&&tot+x.size<=20*1048576;if(g)tot+=x.size;return g})};
+fi.addEventListener('change',()=>{const v=valid();fl.innerHTML='';[...fi.files].forEach(x=>{const li=document.createElement('li');const ok1=v.includes(x);li.className=ok1?'':'err';const a=document.createElement('span');a.textContent=x.name;const b=document.createElement('span');b.textContent=ok1?(x.size/1048576).toFixed(1)+' MB':'No se puede adjuntar';li.append(a,b);fl.append(li)})});
+const wa=()=>{const a=document.createElement('a');a.href='https://wa.me/525654721277?text='+encodeURIComponent(texto());a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()};
+document.getElementById('wa2').addEventListener('click',wa);
+f.addEventListener('submit',async e=>{e.preventDefault();if(!ok())return;const btn=document.getElementById('send');btn.disabled=true;btn.textContent='Enviando…';msg.textContent='';
+const fd=new FormData();for(const el of f.elements){if(!el.name||el.type==='file')continue;fd.append(el.name,el.value)}for(const x of valid())fd.append('archivos[]',x,x.name);
+try{const r=await fetch('/demos/enviar-demo.php',{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw 0;msg.textContent='¡Listo! Tus datos'+(j.adjuntos?' y '+j.adjuntos+' archivo(s)':'')+' le llegaron a Yinet. Si ya transferiste, mándale el comprobante por WhatsApp.';btn.textContent='Enviado ✓';try{localStorage.removeItem(K)}catch(x){}}
+catch(x){btn.disabled=false;btn.textContent='Enviar mis datos';msg.textContent='No se pudo enviar en este momento. Toca "Avisar por WhatsApp" y se abre con tus datos (los archivos los puedes mandar por ahí).'}});
+document.getElementById('cpy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto());msg.textContent='Datos copiados. Pégalos en el WhatsApp de Yinet: +52 565 472 1277.'}catch(e){msg.textContent='No se pudo copiar automáticamente.'}});
+document.getElementById('cpx').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('21162441');e.target.textContent='Copiado'}catch(x){}});}
+
+</script>
+</body></html>

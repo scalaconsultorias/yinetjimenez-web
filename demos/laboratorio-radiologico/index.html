@@ -251,6 +251,11 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
 .avf small{font-weight:400;color:var(--sub);font-size:13px}
 .avf .note,.pay .note{grid-column:1/-1;font-size:13px;color:var(--sub);margin:0}
 .avf label:has(textarea){grid-column:1/-1}
+.avf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.avf .drop{display:flex;align-items:center;justify-content:center;min-height:70px;border:2px dashed var(--line);border-radius:12px;background:var(--bg);cursor:pointer;font-weight:700;position:relative}
+.avf .drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.avf .drop:focus-within{outline:3px solid #F5C230}
+.flist{grid-column:1/-1;margin:0;padding:0;list-style:none;font-size:14px}.flist li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:6px 0}.flist li.err{color:#B85C38}
 .avf .bad{border-color:#B85C38}
 .avf .sec{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;background:light-dark(#EEF6EE,#1f2a1f);border:1px solid light-dark(#cfe3cf,#344634);border-radius:12px;padding:12px 14px}.avf .sec svg{flex:none;color:#2e7d32}.avf .sec p{margin:0;font-size:14px}
 .avb{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.avb .vw{width:auto;flex:0 0 auto}.avb button{border:0;cursor:pointer;font:700 15px Poppins,system-ui,sans-serif}
@@ -263,6 +268,7 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
 .pasos2{margin:14px 0 0;padding-left:20px;font-size:14px}.pasos2 li{margin:6px 0}
 @media(max-width:900px){.av{grid-template-columns:minmax(0,1fr)}.pay{position:static}}
 @media(max-width:600px){.avf fieldset{grid-template-columns:1fr}}
+.nextcta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--dark);color:#F3EEE2;border-radius:20px;padding:24px 26px;text-decoration:none}.nextcta h2{color:#F3EEE2;margin:10px 0 6px}.nextcta p{margin:0;color:#CFC6B2}
 .sbar{position:sticky;top:0;z-index:20;background:#1B1710;color:#F3EEE2;text-align:center;font-size:14px;padding:8px 14px;height:34px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sbar b{color:#F5C230}
 .site [data-exp]{cursor:help;outline:2px dashed transparent;outline-offset:4px;transition:outline-color .2s;border-radius:6px}
 .site [data-exp]:hover{outline-color:#F5C230}
@@ -284,7 +290,7 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
 <section class="band"><div class="wrap">
   <p class="sub" style="font-weight:600">Propuesta para laboratorio de servicios radiográficos · Montevideo · 30 de noviembre de 2026</p>
   <h1 style="max-width:18em">Propuesta de creación de cuentas publicitarias</h1>
-  <p style="margin:10px 0 0;display:flex;gap:10px;flex-wrap:wrap"><a class="vw go" href="#avanzar">Completar mis datos para avanzar ↓</a><a class="vw" href="#tuweb">Ver cómo se vería tu web ↓</a></p>
+  <p style="margin:10px 0 0;display:flex;gap:10px;flex-wrap:wrap"><a class="vw go" href="avanzar/">Completar mis datos para avanzar →</a><a class="vw" href="#tuweb">Ver cómo se vería tu web ↓</a></p>
   <div class="duo">
     <div class="pk">
       <span class="pill ok2">✓ Paquete elegido</span>
@@ -314,62 +320,8 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
   </div>
 </div></section>
 
-<section class="band" id="avanzar" style="background:light-dark(#F1EBDD,#1c1810)"><div class="wrap">
-  <h2>Siguiente paso: datos para crear tus cuentas publicitarias</h2>
-  <p class="sub" style="max-width:48em">Elegiste el Paquete 1. Con este formulario tenemos todo lo necesario para crear tus cuentas de Meta Ads y Google Ads. Te lleva unos 5 minutos; al final se envía por WhatsApp.</p>
-  <div class="av">
-    <form id="fav" class="avf" novalidate>
-      <fieldset><legend>1 · Datos del laboratorio</legend>
-        <label>Nombre comercial<input name="Nombre comercial" required></label>
-        <label>Razón social<input name="Razón social"></label>
-        <label>RUT<input name="RUT" inputmode="numeric"></label>
-        <label>Dirección<input name="Dirección" required></label>
-        <label>Teléfono del laboratorio<input name="Teléfono" type="tel" required></label>
-        <label>Correo del laboratorio<input name="Correo del laboratorio" type="email" required></label>
-      </fieldset>
-      <fieldset><legend>2 · Persona responsable de las cuentas</legend>
-        <label>Nombre y apellido<input name="Responsable" required></label>
-        <label>Cargo<input name="Cargo"></label>
-        <label>WhatsApp<input name="WhatsApp del responsable" type="tel" required></label>
-        <label>Correo Gmail para administrar las cuentas<input name="Gmail administrador" type="email" required placeholder="nombre@gmail.com"><small>Google Ads se crea con una cuenta de Google. Si no tienes una, escribe "crear".</small></label>
-      </fieldset>
-      <fieldset><legend>3 · Meta (Instagram y Facebook)</legend>
-        <label>Usuario de Instagram<input name="Instagram" placeholder="@tulaboratorio"></label>
-        <label>Página de Facebook (enlace)<input name="Página de Facebook" placeholder="facebook.com/..."></label>
-        <label>¿Tienen portfolio comercial (Business Manager)?<select name="Business Manager"><option>No sé</option><option>Sí</option><option>No</option></select></label>
-        <label>¿La cuenta de Instagram es profesional (empresa)?<select name="Instagram profesional"><option>No sé</option><option>Sí</option><option>No</option></select></label>
-      </fieldset>
-      <fieldset><legend>4 · Google</legend>
-        <label>¿Tienen perfil de empresa en Google Maps?<select name="Perfil de Google"><option>No sé</option><option>Sí</option><option>No</option></select></label>
-        <label>Enlace del perfil en Maps (si lo tienen)<input name="Enlace Maps"></label>
-        <label>Página web actual (si tienen)<input name="Web actual"></label>
-      </fieldset>
-      <fieldset><legend>5 · Tarjeta para pagar la publicidad</legend>
-        <div class="sec"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><b>Tus datos están protegidos.</b> Solo pedimos los últimos 4 dígitos para identificar la tarjeta. Nunca te vamos a pedir el número completo, el código de seguridad ni la fecha de vencimiento: la tarjeta la cargas tú directamente en Meta y en Google, y la publicidad la pagas a ellos.</p></div>
-        <label>Últimos 4 dígitos de la tarjeta<input name="Tarjeta (últimos 4)" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="••••" autocomplete="off" required></label>
-      </fieldset>
-      <fieldset><legend>6 · Accesos</legend>
-        <label>¿Cómo prefieres darnos acceso?<select name="Accesos"><option>Me guían y lo hago yo</option><option>Prefiero coordinarlo por WhatsApp</option></select></label>
-        <p class="note">Por seguridad, nunca escribas contraseñas en este formulario.</p>
-      </fieldset>
-      <fieldset><legend>7 · Pago</legend>
-        <label>¿Ya hiciste la transferencia?<select name="Transferencia"><option>Todavía no</option><option>Sí, ya transferí</option></select></label>
-        <label>Fecha de la transferencia<input name="Fecha de transferencia" type="date"></label>
-        <label>Comentarios<textarea name="Comentarios" rows="3"></textarea></label>
-      </fieldset>
-      <div class="avb"><button type="submit" class="vw go">Enviar mis datos por WhatsApp</button><button type="button" class="vw ghost" id="cpy">Copiar mis datos</button></div>
-      <p class="avmsg" id="avmsg" role="status"></p>
-    </form>
-    <aside class="pay">
-      <span class="pill dk">Pago del Paquete 1</span>
-      <div class="price" style="margin:10px 0 2px">$4.000 <small>pesos uruguayos · pago único</small></div>
-      <p>Se paga por adelantado, por transferencia a:</p>
-      <dl><dt>Cuenta Prex</dt><dd><b id="prex">21162441</b> <button type="button" class="mini-b" id="cpx">Copiar</button></dd><dt>Titular</dt><dd>Yinet Jiménez</dd><dt>Importe</dt><dd>$4.000 (UYU)</dd></dl>
-      <p class="note" style="color:inherit">Envía el comprobante por WhatsApp privado a Yinet. Con el pago y este formulario, arrancamos.</p>
-      <ol class="pasos2"><li>Transfiere los $4.000 a la cuenta Prex.</li><li>Completa y envía el formulario.</li><li>Te escribimos para coordinar los accesos.</li><li>Te entregamos tus cuentas creadas y listas.</li></ol>
-    </aside>
-  </div>
-</div></section>
+<section class="band" id="avanzar" style="padding-block:28px"><div class="wrap"><a class="nextcta" href="avanzar/">
+  <div><span class="pill ok2">✓ Elegiste el Paquete 1</span><h2>Siguiente paso: completa tus datos y adjunta tus archivos</h2><p>Formulario de 5 minutos y datos para el pago por Prex. Al enviarlo, todo le llega a Yinet.</p></div><span class="vw go">Completar mis datos →</span></a></div></section>
 
 <section class="band dark" id="estudio"><div class="wrap">
   <h2>Lo que encontramos en Google para tu laboratorio</h2>
@@ -549,14 +501,7 @@ document.querySelector('.site').addEventListener('click',e=>{const el=e.target.c
 document.getElementById('expx').addEventListener('click',()=>box.classList.remove('on'));
 document.querySelectorAll('.site .demoform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.ok-msg').style.display='block'}));}
 
-{const f=document.getElementById('fav'),msg=document.getElementById('avmsg'),K='lab-avanzar';
-try{const d=JSON.parse(localStorage.getItem(K)||'{}');for(const[k,v] of Object.entries(d)){const el=f.elements.namedItem(k);if(el)el.value=v}}catch(e){}
-f.addEventListener('input',ev=>{if(ev.target.name==='Tarjeta (últimos 4)')ev.target.value=ev.target.value.replace(/\D/g,'').slice(0,4);try{const d={};for(const el of f.elements)if(el.name)d[el.name]=el.value;localStorage.setItem(K,JSON.stringify(d))}catch(e){}});
-const texto=()=>{let t='Hola Yinet, te envío los datos para crear las cuentas publicitarias (Paquete 1):\n';let leg='';for(const fs of f.querySelectorAll('fieldset')){t+='\n*'+fs.querySelector('legend').textContent+'*\n';for(const el of fs.querySelectorAll('input,select,textarea'))if(el.value.trim())t+='• '+el.name+': '+el.value.trim()+'\n'}return t};
-const ok=()=>{let bad=null;for(const el of f.querySelectorAll('[required]')){const v=el.value.trim();const fail=!v||(el.pattern&&!new RegExp('^'+el.pattern+'$').test(v));el.classList.toggle('bad',fail);if(fail&&!bad)bad=el}if(bad){msg.textContent='Falta completar: '+bad.name+'.';bad.focus();return false}return true};
-f.addEventListener('submit',e=>{e.preventDefault();if(!ok())return;const u='https://wa.me/525654721277?text='+encodeURIComponent(texto());const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();msg.textContent='Se abrió WhatsApp con tus datos. Solo toca Enviar. Si no se abrió, usa "Copiar mis datos" y pégalo en el chat.'});
-document.getElementById('cpy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto());msg.textContent='Datos copiados. Pégalos en el WhatsApp de Yinet: +52 565 472 1277.'}catch(e){msg.textContent='No se pudo copiar automáticamente.'}});
-document.getElementById('cpx').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('21162441');e.target.textContent='Copiado'}catch(x){}});}
+
 </script>
 </body>
 </html>
