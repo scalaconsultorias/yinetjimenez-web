@@ -11,7 +11,7 @@
 /* Propuesta arriba (marca Scala) + tienda de Xival debajo, estilo catálogo nórdico: blanco, fotos grandes, píldoras */
 :root{--n:#111;--g:#484848;--g2:#767676;--fondo:#f5f5f5;--linea:#dfdfdf;--oro:#C9A14A;--papel:#FAF7EF;--am:#F5C230;--tinta:#1B1710;--verde:#0a8a00}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:#fff;color:var(--n);font:15px/1.5 'Noto Sans',system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}img{display:block;max-width:100%}
 .w{max-width:1320px;margin:auto;padding:0 max(3.5vw,16px)}
@@ -204,6 +204,55 @@ header{position:sticky;top:29px;z-index:30;background:#fff;border-bottom:1px sol
 footer{background:#111;color:#bbb;font-size:13px}
 footer .w{padding-top:22px;padding-bottom:22px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 
+
+.topbar{background:var(--n);color:#fff;font-size:13.5px}
+.topbar .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+.topbar span,.topbar a{display:flex;align-items:center;gap:8px;text-decoration:none}
+.topbar svg{color:var(--oro)}
+.tnav{display:flex;gap:4px}
+.tnav a{text-decoration:none;font-size:14.5px;color:var(--g);padding:8px 10px;border-radius:30px}
+.tnav a:hover{background:var(--fondo);color:var(--n)}
+.pills{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:16px}
+.pills button{flex:none;display:flex;align-items:center;gap:10px;border:0;background:var(--fondo);border-radius:40px;padding:5px 18px 5px 5px;font-weight:700;font-size:14px}
+.pills button img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#e9e9e9}
+.pills button .ti{width:38px;height:38px;border-radius:50%;background:var(--n);color:var(--oro);display:grid;place-items:center;font:700 16px 'Bodoni Moda',serif}
+.pills button:hover{background:#ebebeb}.pills button.on{background:var(--n);color:#fff}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+.h-big{background:var(--oro);color:var(--n);padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:420px}
+.h-big h2{font-size:clamp(44px,6vw,82px);line-height:.98;margin:0;font-weight:800;letter-spacing:-.02em}
+.h-big p{font-size:clamp(18px,1.8vw,24px);line-height:1.3;margin:0;max-width:22ch}
+.h-arr{width:52px;height:52px;border-radius:50%;border:2px solid currentColor;background:none;font-size:22px;display:grid;place-items:center;color:inherit}
+.h-r{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.4fr 1fr;gap:12px}
+.h-img{position:relative;border:0;padding:0;overflow:hidden;background:#222;text-align:left;color:#fff;min-height:170px}
+.h-main{grid-column:1/-1}
+.h-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.h-img:hover img{transform:scale(1.04)}
+.h-img::after{content:'';position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+.h-img b{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;font-size:clamp(15px,1.5vw,21px);line-height:1.2;display:flex;justify-content:space-between;gap:10px;align-items:end}
+.h-img b i{font-style:normal;font-size:22px}
+.badge{position:absolute;left:16px;top:16px;z-index:1;background:var(--oro);color:var(--n);font-size:12px;font-weight:800;padding:3px 8px}
+.legal{font-size:13px;color:var(--g);margin:12px 0 0}
+.ideas{display:grid;grid-template-columns:240px 1fr;gap:16px;margin-top:44px}
+.id-t{background:var(--n);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;min-height:270px}
+.id-t b{font-size:21px;line-height:1.2}
+.id-t .cl{color:var(--oro)}
+.id-row{display:grid;grid-auto-flow:column;grid-auto-columns:240px;gap:16px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+.idea{border:0;background:none;padding:0;text-align:left;scroll-snap-align:start}
+.idea .im{aspect-ratio:240/270;overflow:hidden;background:var(--fondo);position:relative}
+.idea .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.idea:hover img{transform:scale(1.04)}
+.idea span{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:14px;line-height:1.3;margin-top:10px}
+.id-bar{height:2px;background:var(--linea);margin-top:18px;position:relative}
+.id-bar span{position:absolute;left:0;top:-1px;height:4px;background:var(--n);width:30%;transition:left .15s}
+.bloques{margin:10px 0 60px}
+.bl-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bl{min-height:300px;padding:30px 26px;text-decoration:none;display:flex;flex-direction:column;gap:12px;position:relative}
+.bl b{font-size:clamp(22px,2.2vw,30px);line-height:1.12;font-weight:800}
+.bl span{font-size:15px;line-height:1.4}
+.bl i{position:absolute;left:26px;bottom:26px;width:48px;height:48px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:20px}
+.b1{background:var(--n);color:#fff}.b2{background:var(--oro);color:var(--n)}.b3{background:#EFE7D6;color:var(--n)}.b4{background:#5C4527;color:#fff}
+@media(max-width:960px){.hero,.ideas{grid-template-columns:1fr}.h-big{min-height:300px}.bl-row{grid-template-columns:repeat(2,minmax(0,1fr))}.tnav,.tb-c{display:none}}
+@media(max-width:640px){.bl-row{grid-template-columns:1fr}.bl{min-height:220px}.h-r{grid-template-columns:1fr}.h-main{grid-column:auto}.id-t{min-height:160px}}
 /* ficha y carrito */
 .capa{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:none}.capa.on{display:block}
 .ficha{position:fixed;top:0;right:0;bottom:0;width:min(1100px,100vw);background:#fff;z-index:60;overflow:auto;transform:translateX(102%);transition:transform .28s}
@@ -349,39 +398,54 @@ details.ac table{width:100%;border-collapse:collapse}details.ac td{padding:6px 0
 <!-- TIENDA -->
 <div id="tienda-xival">
 <div class="cinta"><b>Propuesta de Scala Consultorías</b> · Así se vería tu web · toca cualquier parte y te explicamos qué es</div>
+<div class="topbar"><div class="w"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>Entrega a domicilio en Querétaro y Guanajuato</span><span class="tb-c">Precio publicado · Paga con SPEI, depósito o tarjeta</span><a href="#sucursal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10l8-6 8 6v10H4z"/><path d="M9 20v-6h6v6"/></svg>Querétaro, Qro.</a></div></div>
 <header>
  <div class="w hd">
   <a class="logo" href="#tienda-xival" aria-label="Xival Muebles"><span class="s">X</span><span><b>XIVAL</b><small>MUEBLES</small></span></a>
+  <nav class="tnav"><a href="#tienda" data-c="Todo">Productos</a><a href="#ideas">Espacios</a><a href="#tienda" data-ir="Salas esquineras">Ofertas</a><a href="#sucursal">Tienda</a></nav>
   <form class="buscar" id="fBuscar" role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="¿Qué estás buscando?" aria-label="Buscar productos"></form>
   <div class="ic">
    <a href="#sucursal" aria-label="Tienda física"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
    <button id="abrirCarrito" aria-label="Carrito"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.4 11h11l2-8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg><em id="nCarrito">0</em></button>
   </div>
  </div>
- <nav class="w nav" id="nav"></nav>
+ <div class="w pills" id="nav"></div>
 </header>
 
 <main class="w">
- <section class="hero" id="hero"></section>
- <section class="cats"><h2 class="sec-t">Compra por categoría</h2><div class="cat-row" id="catRow"></div></section>
- <section class="sellos">
-  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><span><b>Entrega a domicilio</b>Querétaro y Guanajuato</span></div>
-  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18v12H3z"/><path d="M3 10h18"/></svg><span><b>Paga como prefieras</b>SPEI, depósito o tarjeta</span></div>
-  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 0 1 14-5l2-2v6h-6l2-2a5 5 0 1 0 1 6"/></svg><span><b>Precio publicado</b>Sin sorpresas</span></div>
-  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg><span><b>Asesoría por WhatsApp</b>Antes y después de comprar</span></div>
+ <section class="hero" id="hero">
+  <div class="h-big"><h2>Salas desde $6,500</h2><p>Salas esquineras y 3-2-1 en telas modernas, con entrega a domicilio en Querétaro y Guanajuato.</p><button class="h-arr" data-ir="Salas esquineras" aria-label="Ver salas">→</button></div>
+  <div class="h-r">
+   <button class="h-img h-main" data-ir="Salas esquineras"><img src="https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/lExsj2pDVQMMsXR3Nhp9NF2XigG2%2F14a2f408-8a8c-4fc6-88b1-8968fc85af54.jpg?alt=media" alt="Sala Xival Muebles"><span class="badge">Precio Xival</span><b>Compra tu sala con entrega a domicilio <i>→</i></b></button>
+   <button class="h-img" data-ir="Recámaras"><img src="https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/lExsj2pDVQMMsXR3Nhp9NF2XigG2%2F2fb2a4f7-7833-460b-b121-b1d3933b1290.jpg?alt=media" alt="Recámara Xival Muebles" loading="lazy"><span class="badge">Precio Xival</span><b>Recámaras completas desde $12,400 <i>→</i></b></button>
+   <button class="h-img" data-ir="Comedores 6 personas"><img src="https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/lExsj2pDVQMMsXR3Nhp9NF2XigG2%2Fd1ead7e6-e78e-4ee7-91db-61fe093b64e6.jpg?alt=media" alt="Comedor Xival Muebles" loading="lazy"><span class="badge">Precio Xival</span><b>Comedores desde $3,350 <i>→</i></b></button>
+  </div>
  </section>
+ <p class="legal">Precios publicados en pesos mexicanos. Envío no incluido; se cotiza según tu código postal.</p>
+
+ <section class="ideas" id="ideas">
+  <div class="id-t"><b>Ideas para cada espacio de tu casa</b><button class="h-arr cl" data-c="Todo" aria-label="Ver todo">→</button></div>
+  <div class="id-row" id="ideaRow"></div>
+ </section>
+ <div class="id-bar"><span id="idBar"></span></div>
+
  <section class="lista" id="tienda">
   <div class="barra"><div><h2 class="sec-t" id="tituloLista" style="margin:0">Todos los muebles</h2><span class="c" id="cnt"></span></div>
    <div class="orden" id="orden"><button data-o="rel" class="on">Destacados</button><button data-o="asc">Menor precio</button><button data-o="desc">Mayor precio</button></div></div>
   <div class="grid" id="grid"></div>
   <button class="pill ng mas" id="mas">Ver más muebles</button>
  </section>
-</main>
 
-<section class="sucursal" id="sucursal"><div class="w">
- <div><h2>Ven a ver y probar tu mueble</h2><p>Compra en línea o visítanos. Te asesoramos por WhatsApp antes y después de tu compra, con entrega directa a tu domicilio.</p><a class="pill ng" href="https://wa.me/524423193151" data-wa>Escribir por WhatsApp</a></div>
- <div class="datos"><div><b>Dirección</b>Av. de los Industriales S/N, Col. Valle Dorado, C.P. 76908, Querétaro</div><div><b>Teléfono y WhatsApp</b>442 319 3151 · @xival_muebles</div><div><b>Entregas</b>Querétaro y Guanajuato · costo según código postal</div></div>
-</div></section>
+ <section class="bloques" id="sucursal">
+  <h2 class="sec-t">¡Disfruta más en Xival!</h2>
+  <div class="bl-row">
+   <a class="bl b1" href="#sucursal" data-blk="ubic"><b>Visítanos en tienda</b><span>Av. de los Industriales S/N, Col. Valle Dorado, Querétaro</span><i>→</i></a>
+   <a class="bl b2" href="#tienda" data-blk="env"><b>Entrega a domicilio</b><span>Querétaro y Guanajuato. Costo según tu código postal.</span><i>→</i></a>
+   <a class="bl b3" href="#tienda" data-blk="pago"><b>Paga como prefieras</b><span>Transferencia SPEI, depósito o tarjeta con liga de pago.</span><i>→</i></a>
+   <a class="bl b4" href="https://wa.me/524423193151" data-wa><b>Asesoría por WhatsApp</b><span>442 319 3151 · antes y después de tu compra.</span><i>→</i></a>
+  </div>
+ </section>
+</main>
 <footer><div class="w"><span>© 2026 Xival Muebles · Querétaro, México</span><span>Tienda diseñada por Scala Consultorías</span></div></footer>
 </div>
 
@@ -415,21 +479,10 @@ const ORD=['Salas esquineras','Recámaras','Comedores 6 personas','Salas 3-2-1 y
 const CATF={'Recámaras':'2fb2a4f7-7833-460b-b121-b1d3933b1290','Comedores 6 personas':'99591686-1240-411c-8292-66d4afba2f79','Comedores 4 personas':'fdab5ac8-10c4-45be-b46b-4c23b5d146f6','Sillas':'1ec28e1e-afef-4570-ad4a-1156b6ea1643','Comedores 8 personas':'f114a753-caa6-4f7e-a23d-1a7387e95d0a','Salas esquineras':'c0e20cf9-2dfe-42fd-a8f1-20c53ba89115','Mesas de centro':'f3b61145-0a3b-46e2-9882-4cb771eabdd5','Salas 3-2-1 y reposets':'8edf4d22-d710-43ca-97f0-61b03275499c','Libreros y muebles de TV':'55901408-9815-46fb-a7d2-3b883ba0adb1','Sofá camas':'26f4c654-4c02-48e5-9602-ed833d93fd7b','Roperos':'22744360-966d-48e2-968d-912b26df8d8c','Tocadores y cómodas':'f34dd251-612d-4e04-a386-d430f2372e60'};
 let cat='Todo',q='',orden='rel',lim=20,carrito=store.get('xv_carrito',[]),cupon=null;
 
-// hero
-const BAN=[
- {f:'14a2f408-8a8c-4fc6-88b1-8968fc85af54',e:'Salas',t:'La sala donde se reúne tu familia',p:'Salas esquineras y 3-2-1 en telas modernas, con entrega a tu casa.',c:'Salas esquineras'},
- {f:'2fb2a4f7-7833-460b-b121-b1d3933b1290',e:'Recámaras',t:'Recámaras completas para descansar con estilo',p:'Cabeceras, bases, burós y recámaras completas con precio publicado.',c:'Recámaras'},
- {f:'d1ead7e6-e78e-4ee7-91db-61fe093b64e6',e:'Comedores',t:'Comedores para 4, 6 y 8 personas',p:'Mesas en parota, cristal y piedra con sillas a juego.',c:'Comedores 6 personas'}];
-let bi=0;
-function hero(i){bi=(i+BAN.length)%BAN.length;const b=BAN[bi];$('#hero').innerHTML=`<div class="f"><img src="${img(b.f)}" alt="${b.e} Xival Muebles"></div><div class="t"><small>${b.e}</small><h2>${b.t}</h2><p>${b.p}</p><button class="pill or" data-ir="${b.c}">Ver ${b.e.toLowerCase()}</button><div class="hero-dots">${BAN.map((x,j)=>`<button aria-label="Banner ${j+1}" data-h="${j}" class="${j===bi?'on':''}"></button>`).join('')}</div></div>`}
-hero(0);BAN.forEach(b=>{const i=new Image();i.src=img(b.f)});
-let auto=setInterval(()=>hero(bi+1),6500);
-$('#hero').onclick=e=>{const h=e.target.dataset.h;if(h!==undefined){clearInterval(auto);hero(+h)}};
-
 // navegación y categorías
 const CATS=['Todo',...ORD];
-$('#nav').innerHTML=CATS.map(c=>`<button data-c="${esc(c)}">${esc(c==='Todo'?'Todos los muebles':c)}</button>`).join('');
-$('#catRow').innerHTML=ORD.map(c=>`<button class="cat" data-c="${esc(c)}"><div class="im"><img src="${img(CATF[c])}" alt="" loading="lazy"></div><span>${esc(c)}</span></button>`).join('');
+$('#nav').innerHTML=CATS.map(c=>`<button data-c="${esc(c)}">${c==='Todo'?'<span class="ti">X</span>':`<img src="${img(CATF[c])}" alt="" loading="lazy">`}${esc(c==='Todo'?'Todos los muebles':c)}</button>`).join('');
+const IDEAS=[['Salas esquineras','Una sala para que quepa toda la familia'],['Recámaras','Recámaras completas para descansar mejor'],['Comedores 8 personas','Más mesa para las reuniones de fin de año'],['Roperos','Orden total con roperos y chifoniers'],['Libreros y muebles de TV','Muebles de TV para tu sala'],['Tocadores y cómodas','Tocadores con espejo y cajones'],['Salas 3-2-1 y reposets','Reposets para descansar frente a la tele'],['Sillas','Sillas para renovar tu comedor']];$('#ideaRow').innerHTML=IDEAS.map(([c,t])=>`<button class="idea cat" data-c="${esc(c)}"><div class="im"><img src="${img(CATF[c])}" alt="" loading="lazy"></div><span>${esc(t)}<i>→</i></span></button>`).join('');const ir=$('#ideaRow');ir.addEventListener('scroll',()=>{const m=ir.scrollWidth-ir.clientWidth;$('#idBar').style.left=(m?ir.scrollLeft/m*70:0)+'%'});
 const setCat=c=>{cat=c;lim=20;document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===c));pintar()};
 document.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){q='';$('#q').value='';setCat(c.dataset.c);$('#tienda').scrollIntoView()}const ir=e.target.closest('[data-ir]');if(ir){setCat(ir.dataset.ir);$('#tienda').scrollIntoView()}});
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -518,9 +571,9 @@ document.addEventListener('click',e=>{const w=e.target.closest('[data-wa]');if(w
 // ===== notas de propuesta =====
 const NOTAS={
  buscar:['Buscador inteligente','Tu cliente escribe «sala gris» o «recámara» y encuentra el mueble al instante, aunque no ponga acentos. Así se vería en tu tienda.'],
- cat:['Categorías con foto','Así se ordenaría tu catálogo: cada categoría con su foto para que el cliente llegue directo a lo que busca.'],
+ cat:['Ideas por espacio','Ejemplo: inspiración por espacio de la casa (sala, recámara, comedor) que lleva directo a los muebles de esa categoría.'],
  nav:['Menú de categorías','Ejemplo del menú fijo: el cliente cambia de categoría sin perderse, en celular y computadora.'],
- hero:['Banner de temporada','Aquí irían tus promociones: Buen Fin, rebajas de enero o Día de las Madres. Cambia solo y lleva a la categoría.'],
+ hero:['Portada de temporada','Ejemplo: aquí van tus promociones del momento (Buen Fin, rebajas de enero, Día de las Madres) con precio «desde» y acceso directo a la categoría.'],
  orden:['Ordenar por precio','Ejemplo: el cliente ordena por menor o mayor precio, como en las tiendas grandes.'],
  ficha:['Ficha de producto','Así se vería cada mueble: fotos grandes, precio, envío, formas de pago y especificaciones. Es la página que Google muestra en Shopping.'],
  add:['Agregado al carrito','Ejemplo de compra: el cliente junta varios muebles en su carrito antes de pedirlos, como en Amazon o IKEA.'],
@@ -530,6 +583,8 @@ const NOTAS={
  ubic:['Tienda física','Ejemplo: tu dirección y datos de contacto, para quien prefiere ver el mueble antes de comprar.'],
  wa:['Botón de WhatsApp','Ejemplo: el cliente te escribe directo y el mensaje dice de dónde vino (Google, Instagram o Facebook), para saber qué publicidad vende.'],
  mas:['Catálogo completo','Ejemplo: tus 172 productos cargan poco a poco para que la tienda sea rápida en celular.'],
+ envio:['Entrega a domicilio','Ejemplo: el cliente ve desde el inicio que entregas en Querétaro y Guanajuato, y el envío se cotiza con su código postal.'],
+ pago:['Formas de pago','Ejemplo: SPEI, depósito o tarjeta con liga de pago. Mostrarlo claro da confianza para comprar en línea.'],
  foto:['Galería de fotos','Ejemplo: varias fotos por mueble. Con nuestra fotografía de producto, cada mueble tendría fotos de detalle y ambiente.']
 };
 let notaT;
@@ -539,6 +594,10 @@ document.addEventListener('click',e=>{const t=e.target;
  if(t.closest('#nota,#waM,.prop'))return;
  if(t.closest('[data-wa]')){e.preventDefault();e.stopImmediatePropagation();waEjemplo('Hola Xival Muebles, quiero información sobre una sala esquinera.\n\nOrigen: Instagram / anuncio de salas');return}
  if(t.closest('.cat'))return nota('cat');
+ if(t.closest('[data-blk=env]'))return nota('envio');
+ if(t.closest('[data-blk=pago]'))return nota('pago');
+ if(t.closest('[data-blk=ubic]'))return nota('ubic');
+ if(t.closest('.tnav'))return nota('nav');
  if(t.closest('#nav'))return nota('nav');
  if(t.closest('#hero'))return nota('hero');
  if(t.closest('#orden'))return nota('orden');
