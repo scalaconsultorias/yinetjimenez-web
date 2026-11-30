@@ -135,6 +135,7 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
 @media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.charts{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hb div.r{grid-template-columns:110px 1fr;font-size:13px}.tg{grid-template-columns:1fr}}
 .plans .plan:not(.rec){background:var(--card);border-color:var(--line)}.plans .no{color:var(--sub)}.cmp{background:var(--card)}.cmp th{background:light-dark(#EEE8DA,#2a251b)}.cmp td{border-top:1px solid var(--line)}.nn{color:var(--sub)}
+.esc{margin-top:14px;display:grid;gap:8px}.esc div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}.esc div.on{background:var(--y);color:var(--dark);border:0;font-weight:600}
 .comp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
 .comp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.comp b{display:block}.comp span{font-size:14px;color:var(--sub)}
 @media(max-width:900px){.comp{grid-template-columns:1fr 1fr}}@media(max-width:600px){.comp{grid-template-columns:1fr}}
@@ -196,9 +197,9 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
   <h2>Tu laboratorio en Google: datos reales</h2>
   <p class="sub">Búsquedas en Montevideo medidas en el Planificador de palabras clave de Google Ads · promedio mensual nov 2025 – oct 2026.</p>
   <div class="kpis">
-    <div><b>≈ 1.660</b><span>búsquedas al mes de estudios radiográficos dentales</span></div>
-    <div><b>≈ 55</b><span>personas por día buscan en Google lo que tu laboratorio ofrece</span></div>
-    <div><b>≈ 20.000</b><span>búsquedas al año en Montevideo</span></div>
+    <div><b>≈ 1.100</b><span>búsquedas al mes de estudios radiográficos dentales</span></div>
+    <div><b>≈ 36</b><span>personas por día buscan en Google lo que tu laboratorio ofrece</span></div>
+    <div><b>≈ 13.000</b><span>búsquedas al año en Montevideo</span></div>
     <div><b>84 %</b><span>de esas búsquedas tiene competencia baja o ninguna</span></div>
   </div>
   <p class="sub" style="margin-top:14px;font-size:15px">Cada búsqueda es una persona que ya necesita el estudio y está eligiendo dónde hacérselo. Hoy esa demanda está activa todos los días; la pregunta es quién aparece primero cuando la buscan.</p>
@@ -221,10 +222,10 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
     <p style="font-size:17px">El mismo concepto que hizo crecer a las cadenas de farmacias de genéricos, llevado a la radiología dental: la misma calidad de estudio, con un precio más accesible. Cada anuncio, cada página de la web y cada búsqueda que compramos refuerza esa idea.</p>
   </div>
   <div class="pricecard">
-    <b>440</b>
+    <b>290</b>
     <span>búsquedas al mes en Montevideo preguntan por el precio: "precio", "cuánto cuesta", "valor"…</span>
     <div class="pbar"><div style="width:27%"></div></div>
-    <span style="font-size:14px">27 % de toda la demanda busca precio. Ahí es donde tu laboratorio gana.</span>
+    <span style="font-size:14px">Una de cada cuatro búsquedas pregunta por el precio. Ahí es donde tu laboratorio gana.</span>
   </div>
 </div></section>
 
@@ -299,8 +300,14 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
   <div class="cond">
     <div class="box">
       <p class="sub">Inversión publicitaria recomendada</p>
-      <div class="big">$20.000 <small style="font-size:15px;font-weight:500">por mes</small></div>
+      <div class="big">$2.500 <small style="font-size:15px;font-weight:500">por mes</small></div>
       <p style="margin-top:8px">Se paga aparte, directo a Google, con tu tarjeta. Es una recomendación: podemos conversarla y ajustarla a tu presupuesto.</p>
+      <div class="esc">
+        <div><span>Inicial · $1.500/mes</span><b>≈ 50 clics · 60 % de las búsquedas</b></div>
+        <div class="on"><span>Recomendada · $2.500/mes</span><b>≈ 80 clics · 85 % de las búsquedas</b></div>
+        <div><span>Techo · $4.000/mes</span><b>≈ 95 clics · casi todas</b></div>
+      </div>
+      <p class="mini">Costo por clic estimado por Google: $15 – $45 (pesos uruguayos aprox.). Por encima de $4.000 al mes no hay más búsquedas que comprar en Montevideo.</p>
     </div>
     <div class="box">
       <p class="sub">Condiciones</p>
@@ -350,8 +357,8 @@ const rows=[
  ['Dominio integrado y web publicada en línea',0],
  ['Acompañamiento de un equipo especializado',0]];
 
-const est=[['Radiología dental general',770],['Tomografía dental',360],['Panorámica',310],['Intraorales y ATM',130],['Ortodoncia',70],['Escaneo intraoral',20]];
-const intn=[['Nombre del estudio',640],['Precio',440],['Ubicación o cerca de mí',340],['Centro o laboratorio',240]];
+const est=[['Radiología dental general',510],['Tomografía dental',240],['Panorámica',210],['Intraorales y ATM',90],['Ortodoncia',50],['Escaneo intraoral',10]];
+const intn=[['Nombre del estudio',420],['Precio',290],['Ubicación o cerca de mí',230],['Centro o laboratorio',160]];
 const hb=(id,d)=>{const m=Math.max(...d.map(x=>x[1]));document.getElementById(id).innerHTML=d.map(([n,v])=>`<div class="r"><span>${n}</span><div class="t"><div class="f" style="width:${v/m*100}%"></div><span class="v" style="color:${v/m>.85?'#1B1710':'#F3EEE2'}">${v.toLocaleString('es-UY')}</span></div></div>`).join('')};
 hb('hb1',est);hb('hb2',intn);
 const top=[['ortopantomografía',110],['tomografía dental',70],['placa dental',50],['radiografía dental',30],['radiografía periapical',30],['radiología dental',20],['radiología odontológica',20],['rx dental',20],['radiografía dental cerca de mí',20],['tomografía precio',20],['radiografía dental montevideo',10],['centro radiológico dental',10]];
