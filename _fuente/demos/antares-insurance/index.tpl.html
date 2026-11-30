@@ -229,6 +229,7 @@ header{position:sticky;top:29px;z-index:30;background:#fff;border-bottom:1px sol
 .eq-t{background:var(--cl);padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center;gap:14px}
 .eq-t h2{font:800 clamp(26px,3vw,38px)/1.1 Poppins,sans-serif;margin:0}
 .eq-t p{margin:0;color:var(--g);max-width:52ch}
+.cal{display:flex;gap:10px;align-items:baseline;background:#fff;padding:8px 14px;width:max-content;cursor:pointer}.cal b{color:#E3A008;font:800 18px Poppins,sans-serif}.cal span{font-size:13.5px;font-weight:700}
 .ag{display:flex;gap:14px;align-items:center;background:#fff;padding:12px;border:0;text-align:left;width:max-content;max-width:100%}
 .ag img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#ddd}
 .ag b{display:block;font-size:16px}.ag span{font-size:13px;color:var(--g2)}
@@ -363,7 +364,7 @@ footer small{font-size:12px;color:#8fa1b2;max-width:110ch}
 <!-- WEB DE ANTARES -->
 <div id="web-antares">
 <div class="cinta"><b>Propuesta de Scala Consultorías</b> · Así se vería tu web · toca cualquier parte y te explicamos qué es</div>
-<div class="topbar"><div class="w"><span data-nt="fechas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Inscripción abierta 2027: del 1 de noviembre al 15 de diciembre</span><span class="tb-c">Asesoría gratis y en español</span><a class="tb-r" href="tel:+13057961261" data-tel><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(305) 796-1261</a></div></div>
+<div class="topbar"><div class="w"><span data-nt="fechas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Inscripción abierta 2027: del 1 de noviembre al 15 de diciembre</span><span class="tb-c" data-nt="resenas">★ 5,0 en Google · 192 reseñas</span><a class="tb-r" href="tel:+13057961261" data-tel><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(305) 796-1261</a></div></div>
 <header>
  <div class="w hd">
   <a class="logo" href="#web-antares" aria-label="Antares Insurance"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 1 39 12 29 17 20 12z" fill="#03C9F3"/><path d="M39 12v22l-10-6V17z" fill="#0B7FA6"/><path d="M39 34 20 45V34l9-6z" fill="#05A3C9"/><path d="M20 45 1 34l10-6 9 6z" fill="#0B7FA6"/><path d="M1 34V12l10 5v11z" fill="#03C9F3"/><path d="M1 12 20 1v11l-9 5z" fill="#0B7FA6"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg><span><b>ANTARES</b><small>INSURANCE</small></span></a>
@@ -416,8 +417,9 @@ footer small{font-size:12px;color:#8fa1b2;max-width:110ch}
   <button class="eq-f" data-nt="equipo"><img src="" data-w="fe8bc1_35ef10765dbd443a8aebd0f269a27909~mv2.jpg" alt="Oficina de Antares Insurance" loading="lazy"></button>
   <div class="eq-t">
    <h2>Agentes que te explican todo, en tu idioma</h2>
+   <div class="cal" data-nt="resenas"><b>★★★★★ 5,0</b><span>192 reseñas en Google</span></div>
    <p>Comparamos planes de las principales aseguradoras para encontrar el que cuida tu salud y tu bolsillo. Te acompañamos al inscribirte, cuando necesitas usar tu seguro y cuando llega la renovación.</p>
-   <button class="ag" data-nt="agente"><img src="" data-w="fe8bc1_e37f473570b241ffafd8a42c000c475d~mv2.jpg" alt="Jorge Luis, Antares Insurance" loading="lazy"><span><b>Jorge Luis</b><span>Antares Insurance · Miami, Florida</span></span></button>
+   <button class="ag" data-nt="agente"><img src="" data-w="fe8bc1_e37f473570b241ffafd8a42c000c475d~mv2.jpg" alt="Jorge Luis, Antares Insurance" loading="lazy"><span><b>Jorge Luis</b><span>Agente de Antares Insurance</span></span></button>
    <button class="pill ci" data-cot="obamacare">Cotizar con un agente</button>
   </div>
  </section>
@@ -434,7 +436,7 @@ footer small{font-size:12px;color:#8fa1b2;max-width:110ch}
  <section class="bloques" id="contacto">
   <h2 class="sec-t">Estamos para ayudarte</h2>
   <div class="bl-row">
-   <a class="bl b1" href="#preguntas" data-blk="gratis"><b>Asesoría sin costo</b><span>Comparamos planes y te ayudamos a inscribirte sin cobrarte nada.</span><i>→</i></a>
+   <a class="bl b1" href="#contacto" data-nt="oficina"><b>Visítanos en Tampa</b><span>2616 W Hillsborough Ave, Hillsboro Plaza, Tampa, FL 33614</span><i>→</i></a>
    <a class="bl b2" href="#estados" data-blk="estados"><b>En 6 estados</b><span>Florida, Texas, Georgia, Kentucky, Carolina del Norte y Carolina del Sur.</span><i>→</i></a>
    <a class="bl b3" href="tel:+13057961261" data-tel><b>Llámanos</b><span>(305) 796-1261 · antaresinsuranceusa@gmail.com</span><i>→</i></a>
    <a class="bl b4" href="https://wa.me/13057961261" data-wa><b>Escríbenos por WhatsApp</b><span>Te respondemos en español y te enviamos tu cotización.</span><i>→</i></a>
@@ -586,6 +588,8 @@ const NOTAS={
  estados:['Estados donde atiendes','Cada estado puede tener su página y su campaña: «seguro médico en Texas», «Obamacare Georgia», en español.'],
  equipo:['Tu oficina y tu equipo','Fotos reales de tu equipo generan confianza. Con nuestra sesión de fotos y video tendrías este material para la web y los anuncios.'],
  agente:['Agentes con nombre y rostro','Cada agente con su foto y su WhatsApp. La gente compra seguros a personas en las que confía.'],
+ resenas:['Tus reseñas de Google','Tienes 5,0 con 192 reseñas en Google Maps, y hoy no se ven en tu web. Mostrarlas junto al cotizador es de lo que más confianza da antes de dejar los datos.'],
+ oficina:['Tu oficina en Tampa','Tu dirección, tu horario y un botón de «Cómo llegar». Quien busca un agente quiere saber que hay una oficina real detrás.'],
  gratis:['Asesoría sin costo','Uno de tus mejores argumentos, siempre visible: la persona sabe que no paga por la asesoría.'],
  tel:['Botón para llamar','En el celular, un toque y te llama. Cada llamada se puede medir para saber qué anuncio la trajo.'],
  foto:['Galería','Varias fotos por seguro. Con la sesión de fotos, aquí irían fotos de tu equipo atendiendo familias reales.']
@@ -635,10 +639,10 @@ meta:{k:'Publicidad en Meta',t:'Tus mensajes en Instagram y Facebook, en los est
  a:['Campañas por estado y por ciudad: Miami, Tampa, Orlando, Jacksonville y los otros estados donde atiendes.','Anuncios en carrusel y reels con tus agentes explicando, en español.','Campañas de mensajes a WhatsApp con preguntas que precalifican.','Reimpacto: quien visitó tu web o vio tus videos vuelve a ver tu anuncio antes del 15 de diciembre.'],
  e:['Un mensaje por temporada: «¿Calificas para subsidio?», «¿Te llegó la renovación?», «¿Cumples 65?».','Pruebas A/B de piezas y textos para quedarnos con lo que trae más cotizaciones.','Informe mensual corto: inversión, conversaciones y pólizas.'],
  m:()=>`<div class="mock-l">Así se vería en Instagram</div><div class="ig-h"><i><svg width="18" height="20" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg></i><div><b>antaresinsurance</b><small>Publicidad</small></div></div><div class="ig-car">${[['fe8bc1_220f0ccc2d1b42ed8b085d7a341fc527~mv2.jpg','Subsidio 2027'],['fe8bc1_50f8f52b87bf46789e686000adcd5b1c~mv2.jpg','Renovación'],['517796_df1119931a4b428aa33bcb58cebb6767~mv2.jpg','Para tu familia']].map(x=>`<div><img src="${W(x[0])}" alt=""><span>${x[1]}</span></div>`).join('')}</div><div class="ig-btn">Enviar mensaje</div><div class="ig-t"><b>antaresinsurance</b> ¿Sabes si calificas para el subsidio 2027? Te lo calculamos gratis y en español. Tienes hasta el 15 de diciembre.</div>`},
-seo:{k:'Análisis SEO',t:'Aparecer sin pagar cuando buscan tu servicio',p:'Hoy tu marca aparece cuando te buscan por nombre. El análisis SEO marca el camino para aparecer también cuando buscan el servicio, en Google y en Google Maps.',
- a:['Revisión técnica de la web: rastreo, indexación, velocidad en celular y enlaces que hoy llevan a otra página.','Palabras clave con volumen de búsqueda por seguro, por estado y por ciudad, en español.','Comparación con las agencias que hoy aparecen primero en tus búsquedas principales.','Recomendaciones para tu ficha de Google Maps (Perfil de Empresa).','Plan de prioridades que se aplica en el rediseño y en los artículos del blog.'],
+seo:{k:'Análisis SEO',t:'Aparecer sin pagar cuando buscan tu servicio',p:'Tienes una muy buena base: tu ficha de Google Maps en Tampa tiene 5,0 con 192 reseñas y aparece entre las primeras de la zona. El análisis SEO marca el camino para que tu web también aparezca cuando buscan el servicio en Google.',
+ a:['Revisión técnica de la web: rastreo, indexación, velocidad en celular y enlaces que hoy llevan a otra página.','Palabras clave con volumen de búsqueda por seguro, por estado y por ciudad, en español.','Comparación con las agencias que hoy aparecen primero en tus búsquedas principales.','Conexión de tu ficha de Google Maps con la web: dirección, reseñas y categorías.','Plan de prioridades que se aplica en el rediseño y en los artículos del blog.'],
  e:['Cada página nueva de la web nace con su palabra clave, su título y su descripción.','Alta y seguimiento en Google Search Console para medir cómo crecen las visitas.','El posicionamiento suma clientes que no pagas por clic y crece mes a mes.'],
- m:()=>`<div class="mock-l">Así se vería en los resultados</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">seguro médico en español cerca de mí</div></div><div class="g-map"><i></i><div><b>Antares Insurance</b>Agencia de seguros · Miami, FL<br>Asesoría en español · Llamar · Cómo llegar</div></div><div class="g-org"><cite>antaresinsuranceus.com › obamacare-florida</cite><a>Obamacare en Florida 2027 | Antares Insurance</a><p>Aplica al subsidio con agentes que hablan español. Cotiza sin costo antes del 15 de diciembre.</p></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
+ m:()=>`<div class="mock-l">Así se vería en los resultados</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">seguro médico en español cerca de mí</div></div><div class="g-map"><i></i><div><b>Antares Insurance LLC</b>5,0 ★★★★★ (192) · Agencia de seguros<br>Tampa, FL · Llamar · Cómo llegar</div></div><div class="g-org"><cite>antaresinsuranceus.com › obamacare-florida</cite><a>Obamacare en Florida 2027 | Antares Insurance</a><p>Aplica al subsidio con agentes que hablan español. Cotiza sin costo antes del 15 de diciembre.</p></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
 blog:{k:'10 artículos de blog al mes',t:'Responder en Google las preguntas de tus clientes',p:'Cada mes escribimos 10 artículos para tu blog sobre las dudas que la gente busca en Google: fechas, subsidio, renovación, Medicare, dental, visión y vida. Cada artículo lleva a tu cotizador.',
  a:['Calendario mensual de temas según las palabras clave del análisis SEO y la temporada.','Redacción en español, clara y verificada con fuentes oficiales (HealthCare.gov, Medicare.gov).','Título, descripción, enlaces internos e imágenes listos para Google.','Publicación en tu web y versión corta para compartir en tus redes.'],
  e:['30 artículos en 3 meses: cada uno es una puerta más para que te encuentren.','Temas por estado y ciudad donde atiendes: Florida, Texas, Georgia y las Carolinas.','Aprovechamos tus videos de YouTube dentro de los artículos.'],
