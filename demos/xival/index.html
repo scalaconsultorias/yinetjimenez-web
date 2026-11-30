@@ -52,6 +52,76 @@ a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}img{display:blo
 .p-serv i{position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--tinta);color:var(--am);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
 .p-serv b{display:block;font-size:14px;line-height:1.25}.p-serv small{display:block;color:#6B6458;font-size:12.5px;line-height:1.35;margin-top:2px}
 @media(max-width:640px){.p-serv{grid-template-columns:1fr}}
+.p-serv button{text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:12px 14px 12px 46px;position:relative;cursor:pointer;transition:border-color .15s,transform .15s}
+.p-serv button:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.p-serv em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--tinta);margin-top:6px;text-decoration:underline;text-decoration-color:var(--am);text-decoration-thickness:2px;text-underline-offset:3px}
+/* modal de servicio */
+.sm{position:fixed;inset:0;z-index:97;background:rgba(27,23,16,.55);display:none;align-items:center;justify-content:center;padding:16px}
+.sm.on{display:flex}
+.sm-c{width:min(980px,100%);max-height:92vh;overflow:auto;background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border-radius:20px;position:relative}
+.sm-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:40px;height:40px;border-radius:50%;border:0;background:var(--tinta);color:var(--papel);font-size:20px;cursor:pointer;z-index:2}
+.sm-in{padding:26px 28px 28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px}
+.sm-k{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458}
+.sm h2{font-size:clamp(22px,3vw,30px);line-height:1.12;margin:4px 0 10px;font-weight:800}
+.sm p{margin:0 0 12px;font-size:14.5px;color:#3d372c}
+.sm h3{font-size:14px;margin:16px 0 6px;font-weight:700}
+.sm ol,.sm ul{margin:0;padding-left:20px;font-size:14px}.sm li{margin-bottom:6px}
+.sm-cta{display:inline-block;margin-top:16px;background:var(--am);color:var(--tinta);border-radius:40px;padding:11px 20px;font-weight:700;text-decoration:none}
+.mock{background:#fff;border:1px solid #e4ddcb;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#202124;align-self:start}
+.mock-l{font:600 11px Poppins,sans-serif;color:#6B6458;padding:8px 12px;background:#f3efe6;border-bottom:1px solid #e4ddcb}
+/* google */
+.g-bar{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #eee}
+.g-logo{font:700 20px Arial;letter-spacing:-1px}.g-logo span:nth-child(1){color:#4285f4}.g-logo span:nth-child(2){color:#ea4335}.g-logo span:nth-child(3){color:#fbbc05}.g-logo span:nth-child(4){color:#4285f4}.g-logo span:nth-child(5){color:#34a853}.g-logo span:nth-child(6){color:#ea4335}
+.g-q{flex:1;border:1px solid #dfe1e5;border-radius:24px;padding:7px 14px;font-size:13px}
+.g-sp{padding:10px 14px 4px;font-size:12px;font-weight:700}
+.g-shop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 14px 12px}
+.g-shop div{border:1px solid #eee;border-radius:8px;overflow:hidden;font-size:11px}
+.g-shop img{width:100%;aspect-ratio:1;object-fit:cover;background:#f5f5f5}
+.g-shop b{display:block;padding:4px 6px 0;font-size:11.5px}.g-shop span{display:block;padding:0 6px 6px;color:#5f6368}
+.g-ad{padding:10px 14px 14px;border-top:1px solid #eee;font-size:12.5px}
+.g-ad small{color:#202124;font-weight:700}.g-ad a{display:block;color:#1a0dab;font-size:16px;text-decoration:none;margin:2px 0}
+.g-ad p{margin:0;color:#4d5156;font-size:12.5px}
+.g-org{padding:10px 14px 14px;border-top:1px solid #eee;font-size:12.5px}
+.g-org cite{font-style:normal;color:#202124}.g-org a{display:block;color:#1a0dab;font-size:16px;text-decoration:none;margin:2px 0}.g-org p{margin:0;color:#4d5156}
+.g-map{margin:0 14px 14px;border:1px solid #eee;border-radius:8px;padding:10px;font-size:12.5px;display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center}
+.g-map i{height:60px;border-radius:6px;background:repeating-linear-gradient(45deg,#e8f0e3,#e8f0e3 8px,#dfe9d8 8px,#dfe9d8 16px);position:relative}
+.g-map i::after{content:'';position:absolute;left:28px;top:18px;width:14px;height:14px;border-radius:50% 50% 50% 0;background:#ea4335;transform:rotate(-45deg)}
+.g-map b{display:block;font-size:13.5px}
+/* instagram */
+.ig-h{display:flex;align-items:center;gap:8px;padding:10px 12px;font-size:13px}
+.ig-h i{width:30px;height:30px;border-radius:50%;background:#111;color:var(--oro);display:grid;place-items:center;font:700 14px 'Bodoni Moda',serif;font-style:normal;outline:2px solid #e1306c;outline-offset:1px}
+.ig-h small{display:block;color:#737373;font-size:11px}
+.ig-car{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px}
+.ig-car div{scroll-snap-align:start;position:relative}
+.ig-car img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.ig-car span{position:absolute;left:8px;bottom:8px;background:#fff;border-radius:4px;padding:3px 8px;font-size:12px;font-weight:700}
+.ig-btn{margin:8px 12px;background:#0095f6;color:#fff;border-radius:8px;padding:8px;text-align:center;font-weight:700;font-size:13px}
+.ig-t{padding:0 12px 12px;font-size:12.5px}
+/* fotos */
+.ft{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+.ft div{position:relative}
+.ft img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.ft span{position:absolute;left:6px;bottom:6px;background:rgba(27,23,16,.85);color:#fff;font:600 11px Poppins,sans-serif;padding:3px 8px;border-radius:20px}
+/* tienda */
+.br{display:flex;gap:6px;align-items:center;padding:8px 12px;background:#f1f3f4;font-size:12px}
+.br i{width:9px;height:9px;border-radius:50%;background:#ddd}.br span{flex:1;background:#fff;border-radius:20px;padding:4px 12px;margin-left:6px}
+.tw{padding:10px 12px;display:grid;gap:8px}
+.tw .h{display:flex;gap:8px;align-items:center;font:700 13px 'Bodoni Moda',serif;letter-spacing:.1em}
+.tw .h em{flex:1;height:22px;border-radius:20px;background:#f5f5f5}
+.tw .g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tw .g img{width:100%;aspect-ratio:1;object-fit:cover}
+.tw .g b{display:block;font-size:11px;margin-top:3px}
+/* crm */
+.crm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px;font-size:11.5px}
+.crm>div{background:#f5f2ea;border-radius:8px;padding:6px}
+.crm h4{margin:0 0 6px;font:700 11px Poppins,sans-serif;color:#6B6458;text-transform:uppercase}
+.crm p{background:#fff;border-radius:6px;padding:6px;margin:0 0 6px;font-size:11.5px;border-left:3px solid var(--am);color:#202124}
+.crm p small{display:block;color:#777}
+.crm-k{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 12px}
+.crm-k div{background:var(--tinta);color:var(--papel);border-radius:8px;padding:8px;font:600 11px Poppins,sans-serif}
+.crm-k b{display:block;color:var(--am);font-size:16px}
+.mock-n{font:500 11px Poppins,sans-serif;color:#8a8270;padding:0 12px 10px}
+@media(max-width:780px){.sm-in{grid-template-columns:1fr;padding:18px}.g-shop{grid-template-columns:repeat(2,1fr)}.crm{grid-template-columns:repeat(2,1fr)}}
 .flecha{display:flex;align-items:center;gap:10px;justify-content:center;margin-top:20px;font-weight:600;font-size:14px;color:#6B6458;text-decoration:none}
 .flecha span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:var(--am);animation:baja 1.6s infinite}
 @keyframes baja{50%{transform:translateY(4px)}}
@@ -261,14 +331,14 @@ details.ac table{width:100%;border-collapse:collapse}details.ac td{padding:6px 0
     <div class="p-btns"><a class="p-b2" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a><a class="p-b1" href="#tienda-xival">Ver tu web ↓</a></div>
    </div>
    <div>
-    <div class="p-sub">Elige lo que necesites</div>
+    <div class="p-sub">Elige lo que necesites · toca cada uno para ver cómo funcionaría</div>
     <div class="p-serv">
-     <div><i>✓</i><b>Diseño de tu tienda en línea</b><small>En tu propio dominio, pensada para celular.</small></div>
-     <div><i>✓</i><b>Fotografía profesional de producto</b><small>Fotos de tus muebles y ambientes para la web y los anuncios.</small></div>
-     <div><i>✓</i><b>Publicidad en Google</b><small>Shopping y Búsqueda para quien ya busca un mueble.</small></div>
-     <div><i>✓</i><b>Publicidad en Meta</b><small>Instagram y Facebook con tu catálogo, por ciudad.</small></div>
-     <div><i>✓</i><b>Posicionamiento en Google</b><small>Para aparecer sin pagar en las búsquedas de muebles.</small></div>
-     <div><i>✓</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada conversación de WhatsApp termine en venta.</small></div>
+     <button data-srv="tienda"><i>✓</i><b>Diseño de tu tienda en línea</b><small>En tu propio dominio, pensada para celular.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="fotos"><i>✓</i><b>Fotografía profesional de producto</b><small>Fotos de tus muebles y ambientes para la web y los anuncios.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="google"><i>✓</i><b>Publicidad en Google</b><small>Shopping y Búsqueda para quien ya busca un mueble.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="meta"><i>✓</i><b>Publicidad en Meta</b><small>Instagram y Facebook con tu catálogo, por ciudad.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="seo"><i>✓</i><b>Posicionamiento en Google</b><small>Para aparecer sin pagar en las búsquedas de muebles.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="ventas"><i>✓</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada conversación de WhatsApp termine en venta.</small><em>Ver cómo funcionaría →</em></button>
     </div>
    </div>
   </div>
@@ -319,6 +389,7 @@ details.ac table{width:100%;border-collapse:collapse}details.ac td{padding:6px 0
 <div class="capa" id="capa"></div>
 <div class="ficha" id="ficha" role="dialog" aria-modal="true"></div>
 <aside class="cajon" id="cajon" aria-label="Carrito"><div class="cj-h"><h3>Tu carrito</h3><button id="cerrarCarrito" aria-label="Cerrar">×</button></div><div class="cj-b" id="cjB"></div><div class="cj-f" id="cjF"></div></aside>
+<div class="sm" id="sm" role="dialog" aria-modal="true"><div class="sm-c"><button class="sm-x" id="smX" aria-label="Cerrar">×</button><div class="sm-in" id="smIn"></div></div></div>
 <div class="nota" id="nota" role="status"><div class="k">Propuesta · ejemplo</div><b id="notaT"></b><p id="notaP"></p><button id="notaX">Entendido</button></div>
 <div class="wa-m" id="waM"><div class="wa-c"><div class="wa-h"><i>X</i><div>Xival Muebles<small>WhatsApp Business</small></div></div><div class="wa-b"><div class="wa-msg" id="waTxt"></div></div><div class="wa-f"><b>Así te llegaría el mensaje a tu WhatsApp.</b> Ya viene con los productos, el total, los datos de entrega y de dónde vino el cliente (Google, Instagram o Facebook), para que tu equipo cierre la venta rápido.<button id="waX">Seguir viendo la tienda</button></div></div></div>
 <div class="toast" id="toast"><span id="toastT"></span><button id="toastVer">Ver carrito</button></div>
@@ -484,6 +555,43 @@ $('#q').addEventListener('focus',()=>nota('buscar'));
 function waEjemplo(txt){$('#waTxt').textContent=txt;$('#waM').classList.add('on');$('#nota').classList.remove('on')}
 $('#waX').onclick=()=>$('#waM').classList.remove('on');
 $('#waM').onclick=e=>{if(e.target.id==='waM')$('#waM').classList.remove('on')};
+
+// ===== fichas de servicio con ejemplo =====
+const I=k=>img(k);
+const GS=[['2fb2a4f7-7833-460b-b121-b1d3933b1290','Recámara Luxor','$25,750'],['89e9c8d9-8868-4e7c-87d1-3812c8660799','Recámara Aitana','$18,000'],['40cd3705-b01b-4b7d-8b62-765e91463220','Recámara Alaia King','$17,950'],['8408659b-6f0d-46d6-aced-908a2990af61','Recámara París','$12,400']];
+const SRV={
+tienda:{k:'Diseño de tu tienda en línea',t:'Una tienda propia que vende las 24 horas',p:'Tu catálogo completo en tu propio dominio, con fotos grandes, precios, carrito y pedido directo a tu WhatsApp. Es la misma tienda que ves debajo de esta propuesta.',
+ a:['Montamos tus 172 productos por categoría, con precio y ficha completa.','Dominio propio (por ejemplo, xivalmuebles.com) y diseño con tu identidad negro y dorado.','Carrito con cupones y pedido que llega a WhatsApp con todos los datos.','Medición de cada visita: de qué anuncio o búsqueda vino y qué compró.'],
+ e:['La tienda es el destino de toda la publicidad: cada clic llega a tu marca, no a un marketplace.','Fichas listas para Google Shopping y para el catálogo de Instagram y Facebook.','Rápida en celular, donde se hace la mayoría de las compras de muebles.'],
+ m:()=>`<div class="mock-l">Así se vería · xivalmuebles.com</div><div class="br"><i></i><i></i><i></i><span>xivalmuebles.com/recamaras</span></div><div class="tw"><div class="h">XIVAL<em></em></div><div class="g">${GS.slice(0,3).map(x=>`<div><img src="${I(x[0])}" alt=""><b>${x[1]}</b>${x[2]}</div>`).join('')}</div></div><div class="mock-n">Puedes recorrerla completa más abajo.</div>`},
+fotos:{k:'Fotografía profesional de producto',t:'Fotos que venden el mueble antes de que lo vean',p:'Hacemos una sesión en tu tienda para que cada mueble tenga fotos limpias, de ambiente y de detalle. Las mismas fotos se usan en la web, el catálogo y los anuncios.',
+ a:['Sesión fotográfica en tu sucursal, por categorías.','Por mueble: foto principal, foto de ambiente, detalle de tela o acabado y foto con medidas.','Retoque de luz y encuadre sin alterar nunca el color real del mueble.','Entrega en los formatos de la tienda, Google Shopping, Instagram y Facebook.'],
+ e:['Empezamos por las líneas de mayor valor: salas, recámaras y comedores.','Fotos de ambiente para los anuncios y fotos de detalle para resolver dudas antes de comprar.','Videos cortos de los muebles para reels e historias.'],
+ m:()=>`<div class="mock-l">Así se verían las fotos de un mueble</div><div class="ft"><div><img src="${I('c0e20cf9-2dfe-42fd-a8f1-20c53ba89115')}" alt=""><span>Principal</span></div><div><img src="${I('14a2f408-8a8c-4fc6-88b1-8968fc85af54')}" alt=""><span>Ambiente</span></div><div><img src="${I('071fe9e4-947c-4c6b-883d-eb4bdbc66a72')}" alt=""><span>Detalle de tela</span></div><div><img src="${I('1e4d33ae-86ae-44ee-83db-cca126fb6954')}" alt=""><span>Con medidas</span></div></div><div class="mock-n">Ejemplo con tus fotos actuales. En la sesión se hace este set para cada mueble.</div>`},
+google:{k:'Publicidad en Google',t:'Aparecer cuando alguien busca «recámaras en Querétaro»',p:'Quien busca un mueble en Google ya quiere comprar. Con Google Ads, tus muebles aparecen arriba con foto y precio, y el clic llega directo a tu tienda.',
+ a:['Estudio de palabras clave con el Método Mil Puertas (MMP) de Scala Consultorías: miles de búsquedas de compra local con menos competencia.','Campaña de Shopping por categoría: tus muebles con foto y precio en los resultados.','Campaña de Búsqueda por ciudad: Querétaro, San Juan del Río, Celaya y alrededores.','Palabras negativas para no pagar por búsquedas que no compran (gratis, usados, DIY).'],
+ e:['Prioridad a las líneas de mayor valor: una recámara vendida paga varios días de publicidad.','Medimos ventas y conversaciones de WhatsApp, no solo clics.','Más inversión en temporadas: Buen Fin, rebajas de enero y Día de las Madres.'],
+ m:()=>`<div class="mock-l">Así se vería en Google</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">recámaras en querétaro</div></div><div class="g-sp">Patrocinado · Compra recámaras</div><div class="g-shop">${GS.map(x=>`<div><img src="${I(x[0])}" alt=""><b>${x[1]}</b><span>${x[2]} · Xival Muebles</span></div>`).join('')}</div><div class="g-ad"><small>Patrocinado · xivalmuebles.com</small><a>Recámaras en Querétaro | Entrega a domicilio</a><p>Recámaras completas, cabeceras y bases con precio publicado. Paga con SPEI o tarjeta. Asesoría por WhatsApp.</p></div><div class="mock-n">Ejemplo ilustrativo con tus productos y precios.</div>`},
+meta:{k:'Publicidad en Meta',t:'Tu catálogo en Instagram y Facebook',p:'En Meta mostramos tus muebles a personas de tu zona que están amueblando su casa, y volvemos a mostrarles el mueble exacto que vieron en tu tienda.',
+ a:['Conectamos tu catálogo a Meta para anunciar cada mueble con foto y precio.','Campañas por ciudad alrededor de tu tienda: Querétaro, San Juan del Río y Guanajuato.','Reimpacto: quien vio una sala en la web la vuelve a ver en Instagram.','Campañas de mensajes para quien prefiere preguntar por WhatsApp.'],
+ e:['Carruseles por línea (salas, recámaras, comedores) con pruebas A/B de piezas y textos.','Públicos de mudanza, recién casados y casa nueva.','Informe mensual corto: inversión, conversaciones y ventas.'],
+ m:()=>`<div class="mock-l">Así se vería en Instagram</div><div class="ig-h"><i>X</i><div><b>xival_muebles</b><small>Publicidad</small></div></div><div class="ig-car">${[['c0e20cf9-2dfe-42fd-a8f1-20c53ba89115','$27,800'],['14a2f408-8a8c-4fc6-88b1-8968fc85af54','$26,850'],['071fe9e4-947c-4c6b-883d-eb4bdbc66a72','$18,500']].map(x=>`<div><img src="${I(x[0])}" alt=""><span>${x[1]}</span></div>`).join('')}</div><div class="ig-btn">Comprar ahora</div><div class="ig-t"><b>xival_muebles</b> Salas esquineras con entrega a domicilio en Querétaro. Desliza y elige la tuya.</div>`},
+seo:{k:'Posicionamiento en Google',t:'Aparecer sin pagar en las búsquedas de muebles',p:'Además de los anuncios, trabajamos para que tu tienda y tu ficha de Google Maps aparezcan de forma orgánica cuando buscan muebles en tu zona.',
+ a:['Páginas por categoría y ciudad («salas en Querétaro», «comedores en San Juan del Río»).','Títulos, descripciones y datos de producto que Google entiende.','Ficha de Google Maps optimizada con fotos, horarios y reseñas.','Alta en Google Search Console y seguimiento mensual de posiciones.'],
+ e:['El SEO suma visitas que no pagas por clic y crece mes a mes.','Se complementa con Google Ads: anuncios hoy, posicionamiento a mediano plazo.'],
+ m:()=>`<div class="mock-l">Así se vería en los resultados</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">mueblería en querétaro</div></div><div class="g-map"><i></i><div><b>Xival Muebles</b>Mueblería · Querétaro<br>Abierto · Entrega a domicilio</div></div><div class="g-org"><cite>xivalmuebles.com › salas</cite><a>Salas en Querétaro | Xival Muebles</a><p>Salas esquineras y 3-2-1 con precio publicado. Entrega en Querétaro y Guanajuato.</p></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
+ventas:{k:'Trabajo con tu equipo de ventas',t:'Que cada conversación termine en venta',p:'La publicidad trae conversaciones; las ventas se cierran en WhatsApp. Trabajamos con tu equipo para ordenar cada contacto, darle seguimiento y medir cuántos se convierten en venta.',
+ a:['Embudo de ventas en un CRM: cada cliente con su etapa y su vendedor.','Respuesta automática al instante y aviso al vendedor que le toca.','Seguimiento a quien cotizó y no compró.','Indicadores mensuales: conversaciones, cotizaciones, ventas y costo por venta.'],
+ e:['Conectamos la publicidad con las ventas reales: sabemos qué anuncio vendió cada mueble.','Revisiones con tu equipo para mejorar los tiempos de respuesta y el cierre.'],
+ m:()=>`<div class="mock-l">Así se vería tu embudo de ventas</div><div class="crm"><div><h4>Nuevo</h4><p>Sala esquinera<small>Instagram · hace 5 min</small></p><p>Comedor 6 p.<small>Google</small></p></div><div><h4>Cotizado</h4><p>Recámara Luxor<small>Envío a Corregidora</small></p></div><div><h4>Apartado</h4><p>Ropero Julieta<small>Anticipo SPEI</small></p></div><div><h4>Vendido</h4><p>Sala Paris<small>Entrega jueves</small></p></div></div><div class="crm-k"><div><b>48</b>conversaciones</div><div><b>15</b>cotizaciones</div><div><b>6</b>ventas</div></div><div class="mock-n">Cifras de ejemplo, solo para ilustrar.</div>`}
+};
+function srv(k){const d=SRV[k];if(!d)return;
+ $('#smIn').innerHTML=`<div><div class="sm-k">Propuesta · ${d.k}</div><h2>${d.t}</h2><p>${d.p}</p><h3>Acciones</h3><ol>${d.a.map(x=>`<li>${x}</li>`).join('')}</ol><h3>Estrategia para Xival</h3><ul>${d.e.map(x=>`<li>${x}</li>`).join('')}</ul><a class="sm-cta" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a></div><div class="mock">${d.m()}</div>`;
+ $('#sm').classList.add('on');$('#sm .sm-c').scrollTop=0;ev('ver_servicio',{servicio:k})}
+document.querySelectorAll('[data-srv]').forEach(b=>b.onclick=()=>srv(b.dataset.srv));
+$('#smX').onclick=()=>$('#sm').classList.remove('on');
+$('#sm').addEventListener('click',e=>{if(e.target.id==='sm')$('#sm').classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#sm').classList.remove('on')});
 setCat('Todo');guardar();
 }
 </script>
