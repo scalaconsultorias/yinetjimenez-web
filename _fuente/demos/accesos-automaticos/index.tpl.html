@@ -127,6 +127,7 @@ a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}img{display:blo
 
 
 .tw .h{font-family:Archivo,sans-serif!important;letter-spacing:.04em!important;font-size:12px!important}
+.p-serv .et{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6B6458;background:#f3efe6;border-radius:20px;padding:2px 8px;margin-bottom:5px}.p-serv .inc{border:2px solid var(--tinta)}.p-serv .inc .et{background:var(--am);color:var(--tinta)}.p-serv .et+i{top:34px}
 .ig-h i,.wa-h i{font:800 13px Archivo,sans-serif!important;background:var(--n)!important;color:var(--ac)!important}
 .g-ad+.g-ad{border-top:1px solid #eee}
 .g-sl{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px}.g-sl a{font-size:13px!important;display:inline!important}
@@ -343,18 +344,18 @@ details.ac table{width:100%;border-collapse:collapse}details.ac td{padding:7px 0
    <div>
     <h1>Así se vería tu web, <em>Accesos Automáticos</em></h1>
     <p>Armamos esta web con tus equipos, tus fotos y lo que ya fabricas en Celaya. Recórrela como lo haría el dueño de un balneario o de un baño público que busca automatizar su cobro: cada vez que toques algo, te explicamos qué es y cómo funcionaría para ti.</p>
-    <div class="p-precio"><span>Trabajamos desde</span><b>$4,500 <small>MXN</small></b><span>Tú defines qué servicios necesitas y armamos el plan a tu medida.</span></div>
+    <div class="p-precio"><span>Diseño de tu página web desde</span><b>$4,500 <small>MXN</small></b><span>Los demás servicios son agregados: tú eliges cuáles sumar y armamos el plan a tu medida.</span></div>
     <div class="p-btns"><a class="p-b2" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a><a class="p-b1" href="#web-accesos">Ver tu web ↓</a></div>
    </div>
    <div>
-    <div class="p-sub">Elige lo que necesites · toca cada uno para ver cómo funcionaría</div>
+    <div class="p-sub">Tu web y los agregados · toca cada uno para ver cómo funcionaría</div>
     <div class="p-serv">
-     <button data-srv="web"><i>✓</i><b>Diseño de tu página web</b><small>Catálogo de equipos con cotizador, en tu dominio.</small><em>Ver cómo funcionaría →</em></button>
-     <button data-srv="contenido"><i>✓</i><b>Fotografía y video de tus equipos</b><small>Tu planta y tus instalaciones funcionando.</small><em>Ver cómo funcionaría →</em></button>
-     <button data-srv="google"><i>✓</i><b>Publicidad en Google</b><small>Para quien ya busca torniquetes o control de acceso.</small><em>Ver cómo funcionaría →</em></button>
-     <button data-srv="meta"><i>✓</i><b>Publicidad en Meta</b><small>Para dueños de negocios que cobran la entrada.</small><em>Ver cómo funcionaría →</em></button>
-     <button data-srv="seo"><i>✓</i><b>Posicionamiento en Google</b><small>Para aparecer sin pagar cuando te buscan.</small><em>Ver cómo funcionaría →</em></button>
-     <button data-srv="ventas"><i>✓</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada solicitud termine en instalación.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="web" class="inc"><span class="et">Incluido · desde $4,500</span><i>✓</i><b>Diseño de tu página web</b><small>Catálogo de equipos con cotizador, en tu dominio.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="contenido"><span class="et">Agregado</span><i>+</i><b>Fotografía y video de tus equipos</b><small>Tu planta y tus instalaciones funcionando.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="google"><span class="et">Agregado</span><i>+</i><b>Publicidad en Google</b><small>Para quien ya busca torniquetes o control de acceso.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="meta"><span class="et">Agregado</span><i>+</i><b>Publicidad en Meta</b><small>Para dueños de negocios que cobran la entrada.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="seo"><span class="et">Agregado</span><i>+</i><b>Posicionamiento en Google</b><small>Para aparecer sin pagar cuando te buscan.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="ventas"><span class="et">Agregado</span><i>+</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada solicitud termine en instalación.</small><em>Ver cómo funcionaría →</em></button>
     </div>
    </div>
   </div>
@@ -644,7 +645,7 @@ $('#waM').onclick=e=>{if(e.target.id==='waM')$('#waM').classList.remove('on')};
 
 // ===== ventanas de servicio con ejemplo =====
 const SRV={
-web:{k:'Diseño de tu página web',t:'Una web que trabaje como tu mejor vendedor',p:'Tu catálogo de equipos en tu propio dominio, con fichas técnicas, soluciones por giro, calculadora de retorno y solicitud de cotización que llega a tu WhatsApp. Es la misma web que ves debajo de esta propuesta.',
+web:{k:'Diseño de tu página web · desde $4,500 MXN',t:'Una web que trabaje como tu mejor vendedor',p:'Tu catálogo de equipos en tu propio dominio, con fichas técnicas, soluciones por giro, calculadora de retorno y solicitud de cotización que llega a tu WhatsApp. Es la misma web que ves debajo de esta propuesta.',
  a:['Recuperar y asegurar tu dominio accesosautomaticosdelatinoamerica.com: hoy redirige a un sitio ajeno, y es lo primero que conviene resolver.','Catálogo de tus líneas de equipo con ficha técnica, fotos y formas de cobro.','Páginas por giro: baños públicos, parques, balnearios, deportivos, ferias, escuelas y estacionamientos.','Cotizador que entrega a tu WhatsApp los equipos, el giro, la ciudad, la afluencia y de dónde vino el cliente.','Medición de cada visita: qué anuncio o búsqueda trajo cada solicitud.'],
  e:['La web habla al dueño del negocio que cobra la entrada, no solo al responsable de seguridad.','La calculadora de retorno convierte el precio en inversión: ninguna empresa del sector la publica en México.','Rápida en celular y lista para Google y para los anuncios.'],
  m:()=>`<div class="mock-l">Así se vería · accesosautomaticosdelatinoamerica.com</div><div class="br"><i></i><i></i><i></i><span>accesosautomaticosdelatinoamerica.com/banos-publicos</span></div><div class="tw"><div class="h">ACCESOS AUTOMÁTICOS<em></em></div><div class="g">${[['fdf2','Torniquete con kiosco'],['450e','Contrachapa'],['e330','Regaderas']].map(x=>`<div><img src="${F(x[0],240,240)}" alt=""><b>${x[1]}</b>Bajo cotización</div>`).join('')}</div></div><div class="mock-n">Puedes recorrerla completa más abajo.</div>`},
