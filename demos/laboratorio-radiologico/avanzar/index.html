@@ -88,8 +88,9 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
       <fieldset><legend>4 · Google</legend>
         <label>¿Tienen perfil de empresa en Google Maps?<select name="Perfil de Google"><option>No sé</option><option>Sí</option><option>No</option></select></label>
         <label>Enlace del perfil en Maps (si lo tienen)<input name="Enlace Maps" placeholder="Si no tienes, déjalo vacío"></label>
-        <label>¿Ya tienen dominio comprado?<select name="Dominio comprado"><option>No sé</option><option>Sí</option><option>No, todavía no</option></select></label>
-        <label>Nombre de dominio<input name="Dominio" placeholder="tulaboratorio.com.uy"><small>Si ya lo tienen, escríbelo. Si no, escribe el nombre que te gustaría y revisamos si está libre.</small></label>
+        <label>Dominio de la web<select name="Dominio comprado"><option>Ya lo compramos</option><option>Lo vamos a comprar</option><option>No sé</option></select><small>El dominio lo compran ustedes, a nombre del laboratorio.</small></label>
+        <label>Nombre exacto del dominio<input name="Dominio" required placeholder="tulaboratorio.com.uy"><small>Si todavía no lo compraron, escribe el que van a comprar.</small></label>
+        <label style="grid-column:1/-1">Correo que van a usar en las cuentas publicitarias<input name="Correo para las cuentas" type="email" required placeholder="contacto@tulaboratorio.com.uy"><small>Con este correo se crean Google Ads y Meta. Puede ser del dominio o un Gmail del laboratorio.</small></label>
         <label>Página web actual (si tienen)<input name="Web actual" placeholder="Si no tienes, déjalo vacío"></label>
       </fieldset>
       <fieldset><legend>5 · Tarjeta para pagar la publicidad</legend>
