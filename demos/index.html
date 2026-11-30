@@ -60,7 +60,7 @@ button{width:100%;border:0;border-radius:40px;padding:14px;font:inherit;font-wei
 </main>
 <script>
 {
-const D={"9fcf1affc60fd29416151e05f70058610c669cb96dfb466a7a8efb156ecdc687": "xival/?demo=1", "b434555e5e55e3aa4ae5fdc2f16f091156d989846a03d5f032c23289cc20714c": "laboratorio-radiologico/?demo=1"};
+const D={"9fcf1affc60fd29416151e05f70058610c669cb96dfb466a7a8efb156ecdc687": "xival/?demo=1", "b434555e5e55e3aa4ae5fdc2f16f091156d989846a03d5f032c23289cc20714c": "laboratorio-radiologico/?demo=1", "c742d89b8a7467c0d3844a07c1cccfa68e9a9d76f8c0f94bfedf570eb91d3980": "smart-sound/?demo=1"};
 const h=async t=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))).map(b=>b.toString(16).padStart(2,'0')).join('');
 document.getElementById('f').onsubmit=async e=>{e.preventDefault();const c=document.getElementById('cod').value.trim().toUpperCase().replace(/\s+/g,'');const r=D[await h(c)];if(r){location.href=r}else{document.getElementById('m').textContent='Ese código no es válido. Revísalo o escríbenos por WhatsApp.'}};
 }
