@@ -32,6 +32,17 @@ a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}img{display:blo
 .p-precio{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:#fff;border:1px solid #e4ddcb;border-left:6px solid var(--am);border-radius:14px;padding:12px 16px;margin:4px 0 16px;max-width:520px}
 .p-precio span{font-size:13px;color:#6B6458}.p-precio span:last-child{flex-basis:100%}
 .p-precio b{font-size:30px;font-weight:800;line-height:1}.p-precio small{font-size:14px}
+.plan{background:#fff;border:1px solid #e4ddcb;border-top:6px solid var(--am);border-radius:16px;padding:16px 18px;margin:4px 0 16px;max-width:560px}
+.pl-h span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458}
+.pl-h b{display:block;font-size:34px;font-weight:800;line-height:1.1;margin-top:2px}.pl-h b small{font-size:15px}
+.pl-h em{display:block;font-style:normal;font-size:13.5px;font-weight:600;color:var(--tinta);margin-top:2px}
+.pl-l{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.pl-l li>*{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#FAF7EF;border:1px solid #efe8d8;border-radius:10px;padding:9px 12px 9px 40px;position:relative}
+.pl-l button{cursor:pointer}.pl-l button:hover{border-color:var(--tinta)}
+.pl-l li>*::before{content:'✓';position:absolute;left:11px;top:10px;width:20px;height:20px;border-radius:50%;background:var(--tinta);color:var(--am);display:grid;place-items:center;font-size:11px;font-weight:700}
+.pl-l b{display:block;font-size:14px;line-height:1.25}.pl-l small{display:block;color:#6B6458;font-size:12.5px;line-height:1.35}
+.pl-l em{display:inline-block;white-space:nowrap;font-style:normal;font-size:11.5px;font-weight:700;text-decoration:underline;text-decoration-color:var(--am);text-decoration-thickness:2px;text-underline-offset:3px}
+.pl-p{font-size:12.5px;color:#6B6458;margin-top:10px}
 .p-sub{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458;margin-bottom:8px}
 .p-serv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .p-serv button{text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:12px 14px 12px 46px;position:relative;cursor:pointer;transition:border-color .15s,transform .15s}
@@ -324,18 +335,23 @@ footer small{font-size:12px;color:#8fa1b2;max-width:110ch}
   <div class="p-main">
    <div>
     <h1>Así se vería tu web, <em>Antares Insurance</em></h1>
-    <p>Diseñamos esta web con tus seguros, tus fotos, tus aseguradoras y tus datos de contacto. Recórrela como lo haría una familia que busca seguro médico: cada vez que toques algo, te explicamos qué es y cómo funcionaría para ti.</p>
-    <div class="p-precio"><span>Trabajamos desde</span><b>USD 200 <small>al mes</small></b><span>Tú defines qué servicios necesitas y armamos el plan a tu medida.</span></div>
+    <p>Rediseñamos tu web con tus seguros, tus fotos, tus aseguradoras y tus datos de contacto. Recórrela como lo haría una familia que busca seguro médico: cada vez que toques algo, te explicamos qué es y cómo funcionaría para ti.</p>
+    <div class="plan"><div class="pl-h"><span>Plan Web y Posicionamiento</span><b>USD 300 <small>al mes</small></b><em>Permanencia mínima de 3 meses · USD 900 en total</em></div>
+     <ul class="pl-l">
+      <li><button data-srv="web"><b>Rediseño de tu web</b><small>La web que ves abajo, con cotizador y una página por seguro. <em>Ver detalle →</em></small></button></li>
+      <li><button data-srv="blog"><b>10 artículos de blog al mes</b><small>30 artículos en 3 meses, redactados para posicionar en Google. <em>Ver detalle →</em></small></button></li>
+      <li><button data-srv="seo"><b>Análisis SEO</b><small>Diagnóstico de tu web y plan de posicionamiento. <em>Ver detalle →</em></small></button></li>
+      <li><div><b>Entrega de la web</b><small>Al cumplir los 3 meses, te entregamos la web.</small></div></li>
+     </ul>
+     <div class="pl-p">Formas de pago: PayPal o Western Union.</div></div>
     <div class="p-btns"><a class="p-b2" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a><a class="p-b1" href="#web-antares">Ver tu web ↓</a></div>
    </div>
    <div>
-    <div class="p-sub">Elige lo que necesites · toca cada uno para ver cómo funcionaría</div>
+    <div class="p-sub">También podemos sumar · se cotizan aparte</div>
     <div class="p-serv">
-     <button data-srv="web"><i>✓</i><b>Diseño de tu web con cotizador</b><small>En tu dominio, con un formulario que precalifica a cada familia.</small><em>Ver cómo funcionaría →</em></button>
      <button data-srv="contenido"><i>✓</i><b>Fotografía y video para tu marca</b><small>Fotos y reels con tu equipo para la web y los anuncios.</small><em>Ver cómo funcionaría →</em></button>
      <button data-srv="google"><i>✓</i><b>Publicidad en Google</b><small>Para quien ya busca un agente de seguros en español.</small><em>Ver cómo funcionaría →</em></button>
      <button data-srv="meta"><i>✓</i><b>Publicidad en Meta</b><small>Instagram y Facebook en los estados donde atiendes.</small><em>Ver cómo funcionaría →</em></button>
-     <button data-srv="seo"><i>✓</i><b>Posicionamiento en Google</b><small>Tu ficha de Google Maps y tu blog atrayendo clientes.</small><em>Ver cómo funcionaría →</em></button>
      <button data-srv="ventas"><i>✓</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada conversación termine en una póliza.</small><em>Ver cómo funcionaría →</em></button>
     </div>
    </div>
@@ -603,8 +619,8 @@ $('#waM').onclick=e=>{if(e.target.id==='waM')$('#waM').classList.remove('on')};
 
 // ===== ventanas de servicio con ejemplo =====
 const SRV={
-web:{k:'Diseño de tu web con cotizador',t:'Una web que convierte visitas en cotizaciones',p:'Tus seguros, tus fechas, tus aseguradoras y tu equipo en una web rápida y pensada para celular, con un cotizador que precalifica a cada familia antes de que hable con tu agente. Es la misma web que ves debajo de esta propuesta.',
- a:['Una página por seguro (Obamacare, Medicare, dental, visión, vida, suplementarios) y por estado.','Cotizador en 2 pasos: seguro, estado, código postal, hogar, edades e ingreso.','Cada solicitud llega a tu WhatsApp con todos los datos y con el anuncio que la trajo.','Cuenta regresiva y mensajes que cambian con cada temporada de inscripción.'],
+web:{k:'Rediseño de tu web',t:'Una web que convierte visitas en cotizaciones',p:'Tus seguros, tus fechas, tus aseguradoras y tu equipo en una web rápida y pensada para celular, con un cotizador que precalifica a cada familia antes de que hable con tu agente. Es la misma web que ves debajo de esta propuesta.',
+ a:['Una página por seguro (Obamacare, Medicare, dental, visión, vida, suplementarios) y por estado.','Cotizador en 2 pasos: seguro, estado, código postal, hogar, edades e ingreso.','Cada solicitud llega a tu WhatsApp con todos los datos y con el anuncio que la trajo.','Al cumplir los 3 meses del plan, te entregamos la web.'],
  e:['La web es el destino de toda la publicidad: cada clic llega a una página clara, con un solo paso siguiente.','Ordenamos lo que ya tienes (blog, videos y aseguradoras) para que trabaje a tu favor.','Medición de cada visita: de qué búsqueda o anuncio vino y si pidió cotización.'],
  m:()=>`<div class="mock-l">Así se vería · antaresinsuranceus.com/cotizar</div><div class="br"><i></i><i></i><i></i><span>antaresinsuranceus.com/cotizar</span></div><div class="mf"><div class="h"><svg width="18" height="20" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg>ANTARES INSURANCE</div><div class="t">Cotiza tu seguro médico 2027</div><div class="r"><span>Florida</span><span>C.P. 33135</span></div><div class="r"><span>4 personas</span><span>$40,000 a $60,000</span></div><div class="s">Seguro médico + dental</div><div class="b">Enviar y recibir mi cotización</div></div><div class="mock-n">Puedes probarlo completo más abajo.</div>`},
 contenido:{k:'Fotografía y video para tu marca',t:'Que te conozcan antes de escribirte',p:'En seguros, la gente compra a personas en las que confía. Producimos fotos y videos con tu equipo y tus clientes para la web, Instagram, Facebook y los anuncios.',
@@ -619,10 +635,14 @@ meta:{k:'Publicidad en Meta',t:'Tus mensajes en Instagram y Facebook, en los est
  a:['Campañas por estado y por ciudad: Miami, Tampa, Orlando, Jacksonville y los otros estados donde atiendes.','Anuncios en carrusel y reels con tus agentes explicando, en español.','Campañas de mensajes a WhatsApp con preguntas que precalifican.','Reimpacto: quien visitó tu web o vio tus videos vuelve a ver tu anuncio antes del 15 de diciembre.'],
  e:['Un mensaje por temporada: «¿Calificas para subsidio?», «¿Te llegó la renovación?», «¿Cumples 65?».','Pruebas A/B de piezas y textos para quedarnos con lo que trae más cotizaciones.','Informe mensual corto: inversión, conversaciones y pólizas.'],
  m:()=>`<div class="mock-l">Así se vería en Instagram</div><div class="ig-h"><i><svg width="18" height="20" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg></i><div><b>antaresinsurance</b><small>Publicidad</small></div></div><div class="ig-car">${[['fe8bc1_220f0ccc2d1b42ed8b085d7a341fc527~mv2.jpg','Subsidio 2027'],['fe8bc1_50f8f52b87bf46789e686000adcd5b1c~mv2.jpg','Renovación'],['517796_df1119931a4b428aa33bcb58cebb6767~mv2.jpg','Para tu familia']].map(x=>`<div><img src="${W(x[0])}" alt=""><span>${x[1]}</span></div>`).join('')}</div><div class="ig-btn">Enviar mensaje</div><div class="ig-t"><b>antaresinsurance</b> ¿Sabes si calificas para el subsidio 2027? Te lo calculamos gratis y en español. Tienes hasta el 15 de diciembre.</div>`},
-seo:{k:'Posicionamiento en Google',t:'Aparecer sin pagar cuando buscan tu servicio',p:'Hoy tu marca aparece cuando te buscan por nombre. El siguiente paso es aparecer cuando buscan el servicio, en Google y en Google Maps, aprovechando tu blog y tus videos.',
- a:['Ficha de Google Maps (Perfil de Empresa) con fotos, horarios, servicios y reseñas de tus clientes.','Páginas por seguro y por ciudad: «seguro dental en Tampa», «Obamacare en Orlando».','Tu blog y tus videos ordenados por temas que la gente pregunta, con títulos que Google entiende.','Corrección técnica de la web y seguimiento mensual de posiciones en Search Console.'],
- e:['El posicionamiento suma clientes que no pagas por clic y crece mes a mes.','Se complementa con Google Ads: anuncios en temporada, posicionamiento todo el año.'],
+seo:{k:'Análisis SEO',t:'Aparecer sin pagar cuando buscan tu servicio',p:'Hoy tu marca aparece cuando te buscan por nombre. El análisis SEO marca el camino para aparecer también cuando buscan el servicio, en Google y en Google Maps.',
+ a:['Revisión técnica de la web: rastreo, indexación, velocidad en celular y enlaces que hoy llevan a otra página.','Palabras clave con volumen de búsqueda por seguro, por estado y por ciudad, en español.','Comparación con las agencias que hoy aparecen primero en tus búsquedas principales.','Recomendaciones para tu ficha de Google Maps (Perfil de Empresa).','Plan de prioridades que se aplica en el rediseño y en los artículos del blog.'],
+ e:['Cada página nueva de la web nace con su palabra clave, su título y su descripción.','Alta y seguimiento en Google Search Console para medir cómo crecen las visitas.','El posicionamiento suma clientes que no pagas por clic y crece mes a mes.'],
  m:()=>`<div class="mock-l">Así se vería en los resultados</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">seguro médico en español cerca de mí</div></div><div class="g-map"><i></i><div><b>Antares Insurance</b>Agencia de seguros · Miami, FL<br>Asesoría en español · Llamar · Cómo llegar</div></div><div class="g-org"><cite>antaresinsuranceus.com › obamacare-florida</cite><a>Obamacare en Florida 2027 | Antares Insurance</a><p>Aplica al subsidio con agentes que hablan español. Cotiza sin costo antes del 15 de diciembre.</p></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
+blog:{k:'10 artículos de blog al mes',t:'Responder en Google las preguntas de tus clientes',p:'Cada mes escribimos 10 artículos para tu blog sobre las dudas que la gente busca en Google: fechas, subsidio, renovación, Medicare, dental, visión y vida. Cada artículo lleva a tu cotizador.',
+ a:['Calendario mensual de temas según las palabras clave del análisis SEO y la temporada.','Redacción en español, clara y verificada con fuentes oficiales (HealthCare.gov, Medicare.gov).','Título, descripción, enlaces internos e imágenes listos para Google.','Publicación en tu web y versión corta para compartir en tus redes.'],
+ e:['30 artículos en 3 meses: cada uno es una puerta más para que te encuentren.','Temas por estado y ciudad donde atiendes: Florida, Texas, Georgia y las Carolinas.','Aprovechamos tus videos de YouTube dentro de los artículos.'],
+ m:()=>`<div class="mock-l">Así se vería tu blog · ejemplos de temas</div><div class="br"><i></i><i></i><i></i><span>antaresinsuranceus.com/blog</span></div><div class="g-org"><cite>antaresinsuranceus.com › blog</cite><a>Cómo calcular tu ingreso para el subsidio 2027</a><p>Qué ingreso cuenta, cómo estimarlo y qué pasa si cambia durante el año.</p></div><div class="g-org"><cite>antaresinsuranceus.com › blog</cite><a>Seguro dental en Florida: qué cubre y cuánto cuesta</a><p>Limpiezas, tratamientos y tiempos de espera explicados en español.</p></div><div class="g-org"><cite>antaresinsuranceus.com › blog</cite><a>Medicare a los 65: pasos para inscribirte</a><p>Partes A, B, C y D, fechas y ayudas que puedes solicitar.</p></div><div class="mock-n">Temas de ejemplo; el calendario final sale del análisis SEO.</div>`},
 ventas:{k:'Trabajo con tu equipo de ventas',t:'Que cada conversación termine en una póliza',p:'La publicidad trae conversaciones; las pólizas se cierran en WhatsApp y por teléfono. Trabajamos con tu equipo para ordenar cada contacto, darle seguimiento y medir cuántos se inscriben.',
  a:['Embudo en un CRM: cada persona con su etapa, su seguro y su agente.','Respuesta automática al instante y aviso al agente que le toca.','Seguimiento a quien cotizó y no se inscribió, antes de cada fecha límite.','Recordatorio de renovación a tus clientes cada año.'],
  e:['Conectamos la publicidad con las pólizas: sabemos qué anuncio trajo a cada cliente.','Revisiones con tu equipo para mejorar tiempos de respuesta y cierre.','Oportunidades de sumar dental, visión o vida a cada cliente de seguro médico.'],
