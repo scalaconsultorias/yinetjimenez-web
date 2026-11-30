@@ -154,11 +154,42 @@ details td{padding:6px 0;border-bottom:1px solid #eee;vertical-align:top}details
  .ficha{inset:0;border-radius:0}.fi{grid-template-columns:1fr;padding:14px}
  .gal{grid-template-columns:1fr}.mini{flex-direction:row;order:2;overflow-x:auto}
 }
+
+/* propuesta Scala */
+.demo{display:flex;justify-content:center;gap:12px;align-items:center;flex-wrap:wrap}
+.demo button{background:var(--negro);color:#fff;border:0;border-radius:20px;padding:4px 14px;font-size:12.5px;font-weight:600}
+.prop{position:fixed;inset:0;z-index:90;background:#FAF7EF;color:#1B1710;overflow:auto;display:none;font-family:Poppins,sans-serif}
+.prop.on{display:block}
+.pr-in{max-width:960px;margin:auto;padding:28px max(4vw,16px) 60px}
+.pr-top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #E4DDCB;padding-bottom:14px}
+.pr-top svg{height:40px;width:auto}
+.pr-top button{background:#1B1710;color:#FAF7EF;border:0;border-radius:30px;padding:10px 18px;font-weight:600}
+.prop .k{font-size:12px;font-weight:700;letter-spacing:.1em;color:#6B6458;text-transform:uppercase;margin-top:30px}
+.prop h1{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:6px 0 12px;font-weight:700;text-wrap:balance}
+.prop h2{font-size:24px;margin:6px 0 10px}
+.prop p{margin:0 0 12px;max-width:70ch}
+.pr-cta{display:inline-block;background:#F5C230;color:#1B1710;border:0;border-radius:30px;padding:13px 22px;font-weight:700;margin:6px 0 4px}
+.pr-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.pr-g div,.pr-c{background:#fff;border:1px solid #E4DDCB;border-radius:12px;padding:16px}
+.pr-g b{display:block;margin-bottom:4px}
+.pr-f{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.pr-f div{background:#1B1710;color:#FAF7EF;border-radius:10px;padding:12px;font-size:14px}
+.pr-f div b{display:block;color:#F5C230}
+.pr-f div:last-child{background:#F5C230;color:#1B1710}.pr-f div:last-child b{color:#1B1710}
+.prop table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border-radius:12px;overflow:hidden}
+.prop th{text-align:left;font-size:12.5px;color:#6B6458;border-bottom:2px solid #1B1710;padding:10px 12px}
+.prop td{border-bottom:1px solid #E4DDCB;padding:10px 12px;vertical-align:top}
+.prop td.n{white-space:nowrap;text-align:right;font-weight:700}
+.prop .ch{font-size:13px;color:#6B6458}
+.pr-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.pr-2 ul{margin:0;padding-left:18px}.pr-2 li{margin-bottom:6px}
+.pr-pie{margin-top:30px;border-top:1px solid #E4DDCB;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#6B6458}
+@media(max-width:720px){.pr-g,.pr-2{grid-template-columns:1fr}.pr-f{grid-template-columns:1fr 1fr}.prop table{font-size:13px}.prop th,.prop td{padding:8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="demo">Vista previa de la nueva tienda de Xival Muebles · propuesta de Scala Consultorías</div>
+<div class="demo"><span>Vista previa de la nueva tienda de Xival Muebles</span><button id="verProp">Ver la propuesta de Scala Consultorías</button></div>
 <header>
   <div class="hd">
     <a class="logo" href="#inicio" aria-label="Xival Muebles, inicio"><span class="sello">X</span><span><b>XIVAL</b><small>MUEBLES</small></span></a>
@@ -210,6 +241,78 @@ details td{padding:6px 0;border-bottom:1px solid #eee;vertical-align:top}details
 
 <a class="flota" href="https://wa.me/524423193151" data-wa aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.7 11.7 0 0 1-4.6-4.1c-.5-.7-1-1.8-1-2.8s.6-1.6.8-1.8.5-.3.6-.3h.5c.2 0 .4 0 .6.4l.9 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7.4 7.4 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3s.1.5-.1 1.1z"/></svg></a>
 
+<section class="prop" id="prop" aria-label="Propuesta de Scala Consultorías"><div class="pr-in">
+<div class="pr-top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218.158 64" width="218.158" height="64" role="img" aria-label="Scala Consultorías">
+<path d="M8 35 C12 21 26 12 43 11" stroke="#1B1710" stroke-width="4.6" stroke-linecap="round" fill="none"/>
+<path d="M35 5.5 L45.5 11 L36 17" stroke="#1B1710" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="6" y="39" width="13" height="18" rx="4" fill="#1B1710"/>
+<rect x="25" y="30" width="13" height="27" rx="4" fill="#1B1710"/>
+<rect x="44" y="20" width="13" height="37" rx="4" fill="#F5C230"/>
+<g fill="#1B1710" transform="translate(84.00 40)">
+<path transform="translate(0.00 0) scale(0.04600 -0.04600)" d="M42 210H224Q228 171 251.0 150.5Q274 130 311 130Q349 130 371.0 147.5Q393 165 393 196Q393 222 375.5 239.0Q358 256 332.5 267.0Q307 278 260 292Q192 313 149.0 334.0Q106 355 75.0 396.0Q44 437 44 503Q44 601 115.0 656.5Q186 712 300 712Q416 712 487.0 656.5Q558 601 563 502H378Q376 536 353.0 555.5Q330 575 294 575Q263 575 244.0 558.5Q225 542 225 511Q225 477 257.0 458.0Q289 439 357 417Q425 394 467.5 373.0Q510 352 541.0 312.0Q572 272 572 209Q572 149 541.5 100.0Q511 51 453.0 22.0Q395 -7 316 -7Q239 -7 178.0 18.0Q117 43 80.5 92.0Q44 141 42 210Z"/>
+<path transform="translate(28.29 0) scale(0.04600 -0.04600)" d="M308 566Q413 566 483.5 511.0Q554 456 576 356H394Q371 420 305 420Q258 420 230.0 383.5Q202 347 202 279Q202 211 230.0 174.5Q258 138 305 138Q371 138 394 202H576Q554 104 483.0 48.0Q412 -8 308 -8Q226 -8 162.5 27.0Q99 62 63.5 127.0Q28 192 28 279Q28 366 63.5 431.0Q99 496 162.5 531.0Q226 566 308 566Z"/>
+<path transform="translate(56.12 0) scale(0.04600 -0.04600)" d="M274 566Q333 566 377.5 542.0Q422 518 446 479V558H617V0H446V79Q421 40 376.5 16.0Q332 -8 273 -8Q205 -8 149.0 27.5Q93 63 60.5 128.5Q28 194 28 280Q28 366 60.5 431.0Q93 496 149.0 531.0Q205 566 274 566ZM324 417Q273 417 237.5 380.5Q202 344 202 280Q202 216 237.5 178.5Q273 141 324 141Q375 141 410.5 178.0Q446 215 446 279Q446 343 410.5 380.0Q375 417 324 417Z"/>
+<path transform="translate(87.35 0) scale(0.04600 -0.04600)" d="M233 740V0H62V740Z"/>
+<path transform="translate(100.92 0) scale(0.04600 -0.04600)" d="M274 566Q333 566 377.5 542.0Q422 518 446 479V558H617V0H446V79Q421 40 376.5 16.0Q332 -8 273 -8Q205 -8 149.0 27.5Q93 63 60.5 128.5Q28 194 28 280Q28 366 60.5 431.0Q93 496 149.0 531.0Q205 566 274 566ZM324 417Q273 417 237.5 380.5Q202 344 202 280Q202 216 237.5 178.5Q273 141 324 141Q375 141 410.5 178.0Q446 215 446 279Q446 343 410.5 380.0Q375 417 324 417Z"/>
+</g>
+<g fill="#8A8272" transform="translate(85.50 57)">
+<path transform="translate(0.00 0) scale(0.01100 -0.01100)" d="M392 704Q503 704 589.5 649.5Q676 595 715 495H578Q551 550 503.0 577.0Q455 604 392 604Q323 604 269.0 573.0Q215 542 184.5 484.0Q154 426 154 349Q154 272 184.5 214.0Q215 156 269.0 124.5Q323 93 392 93Q455 93 503.0 120.0Q551 147 578 202H715Q676 102 589.5 48.0Q503 -6 392 -6Q294 -6 213.0 39.5Q132 85 84.5 166.0Q37 247 37 349Q37 451 84.5 532.0Q132 613 213.5 658.5Q295 704 392 704Z"/>
+<path transform="translate(11.90 0) scale(0.01100 -0.01100)" d="M37 349Q37 451 84.5 532.0Q132 613 213.5 658.5Q295 704 392 704Q490 704 571.5 658.5Q653 613 700.0 532.0Q747 451 747 349Q747 247 700.0 165.5Q653 84 571.5 38.5Q490 -7 392 -7Q295 -7 213.5 38.5Q132 84 84.5 165.5Q37 247 37 349ZM630 349Q630 426 599.5 484.0Q569 542 515.0 573.0Q461 604 392 604Q323 604 269.0 573.0Q215 542 184.5 484.0Q154 426 154 349Q154 272 184.5 213.5Q215 155 269.0 123.5Q323 92 392 92Q461 92 515.0 123.5Q569 155 599.5 213.5Q630 272 630 349Z"/>
+<path transform="translate(23.93 0) scale(0.01100 -0.01100)" d="M646 0H532L189 519V0H75V696H189L532 178V696H646Z"/>
+<path transform="translate(35.26 0) scale(0.01100 -0.01100)" d="M58 192H180Q184 147 215.5 118.0Q247 89 304 89Q363 89 396.0 117.5Q429 146 429 191Q429 226 408.5 248.0Q388 270 357.5 282.0Q327 294 273 308Q205 326 162.5 344.5Q120 363 90.0 402.0Q60 441 60 506Q60 566 90.0 611.0Q120 656 174.0 680.0Q228 704 299 704Q400 704 464.5 653.5Q529 603 536 515H410Q407 553 374.0 580.0Q341 607 287 607Q238 607 207.0 582.0Q176 557 176 510Q176 478 195.5 457.5Q215 437 245.0 425.0Q275 413 327 399Q396 380 439.5 361.0Q483 342 513.5 302.5Q544 263 544 197Q544 144 515.5 97.0Q487 50 432.5 21.5Q378 -7 304 -7Q234 -7 178.0 17.5Q122 42 90.0 87.0Q58 132 58 192Z"/>
+<path transform="translate(45.30 0) scale(0.01100 -0.01100)" d="M188 695V252Q188 173 229.5 133.0Q271 93 345 93Q420 93 461.5 133.0Q503 173 503 252V695H617V254Q617 169 580.0 110.0Q543 51 481.0 22.0Q419 -7 344 -7Q269 -7 207.5 22.0Q146 51 110.0 110.0Q74 169 74 254V695Z"/>
+<path transform="translate(56.29 0) scale(0.01100 -0.01100)" d="M189 92H424V0H75V695H189Z"/>
+<path transform="translate(64.58 0) scale(0.01100 -0.01100)" d="M524 695V602H339V0H225V602H39V695Z"/>
+<path transform="translate(74.18 0) scale(0.01100 -0.01100)" d="M37 349Q37 451 84.5 532.0Q132 613 213.5 658.5Q295 704 392 704Q490 704 571.5 658.5Q653 613 700.0 532.0Q747 451 747 349Q747 247 700.0 165.5Q653 84 571.5 38.5Q490 -7 392 -7Q295 -7 213.5 38.5Q132 84 84.5 165.5Q37 247 37 349ZM630 349Q630 426 599.5 484.0Q569 542 515.0 573.0Q461 604 392 604Q323 604 269.0 573.0Q215 542 184.5 484.0Q154 426 154 349Q154 272 184.5 213.5Q215 155 269.0 123.5Q323 92 392 92Q461 92 515.0 123.5Q569 155 599.5 213.5Q630 272 630 349Z"/>
+<path transform="translate(86.20 0) scale(0.01100 -0.01100)" d="M436 0 276 278H189V0H75V695H315Q395 695 450.5 667.0Q506 639 533.5 592.0Q561 545 561 487Q561 419 521.5 363.5Q482 308 400 288L572 0ZM189 369H315Q379 369 411.5 401.0Q444 433 444 487Q444 541 412.0 571.5Q380 602 315 602H189Z"/>
+<path transform="translate(96.56 0) scale(0.01100 -0.01100)" d="M189 695V0H75V695ZM235 844 14 735V819L235 941Z"/>
+<path transform="translate(102.86 0) scale(0.01100 -0.01100)" d="M494 142H203L153 0H34L283 696H415L664 0H544ZM462 235 349 558 235 235Z"/>
+<path transform="translate(113.93 0) scale(0.01100 -0.01100)" d="M58 192H180Q184 147 215.5 118.0Q247 89 304 89Q363 89 396.0 117.5Q429 146 429 191Q429 226 408.5 248.0Q388 270 357.5 282.0Q327 294 273 308Q205 326 162.5 344.5Q120 363 90.0 402.0Q60 441 60 506Q60 566 90.0 611.0Q120 656 174.0 680.0Q228 704 299 704Q400 704 464.5 653.5Q529 603 536 515H410Q407 553 374.0 580.0Q341 607 287 607Q238 607 207.0 582.0Q176 557 176 510Q176 478 195.5 457.5Q215 437 245.0 425.0Q275 413 327 399Q396 380 439.5 361.0Q483 342 513.5 302.5Q544 263 544 197Q544 144 515.5 97.0Q487 50 432.5 21.5Q378 -7 304 -7Q234 -7 178.0 17.5Q122 42 90.0 87.0Q58 132 58 192Z"/>
+</g>
+</svg>
+<button id="cerrarProp">Ver la tienda funcionando →</button></div>
+<div class="k">Propuesta para Xival Muebles · 30 de noviembre de 2026</div>
+<h1>Tu nueva tienda en línea, ya funcionando con tus productos</h1>
+<p>Armamos esta vista previa con <b>tus 172 productos reales</b>, tus fotos y tus precios. Recórrela como lo haría un cliente: busca, filtra por categoría, abre una ficha, agrega al carrito y envía el pedido por WhatsApp.</p>
+<button class="pr-cta" data-cerrar-prop>Recorrer la tienda</button>
+<div class="pr-g">
+<div><b>Catálogo completo</b>Categorías, buscador y orden por precio, pensado primero para celular.</div>
+<div><b>Ficha de producto</b>Fotos, precio, envío, formas de pago y especificaciones en un solo lugar.</div>
+<div><b>Pedido a WhatsApp</b>Cada pedido llega con productos, total, código postal, forma de pago y de dónde vino el cliente.</div>
+</div>
+
+<div class="k">Estrategia de captación</div>
+<h2>Tienda propia + Google Ads + Meta Ads</h2>
+<p>Hoy la tienda en línea no aparece en los resultados de Google, y las búsquedas de muebles en la zona se reparten entre tiendas departamentales y Mercado Libre. La estrategia pone a Xival en esos mismos lugares y lleva cada visita a su propia tienda.</p>
+<div class="pr-f">
+<div><b>Google Ads</b>Shopping y Búsqueda para quien ya busca un mueble</div>
+<div><b>Meta Ads</b>Instagram y Facebook con tu catálogo, por ciudad</div>
+<div><b>Reimpacto</b>Vuelve a mostrar el mueble que miró en la tienda</div>
+<div><b>Venta</b>Tienda, WhatsApp o visita a sucursal</div>
+</div>
+
+<div class="k">Ventaja competitiva</div>
+<h2>Cómo competir con Mercado Libre</h2>
+<table><tr><th>Lo que pesa al comprar</th><th>Marketplace</th><th>Xival con tienda propia y publicidad</th></tr>
+<tr><td><b>Ver el mueble</b></td><td>Solo fotos</td><td>Fotos en línea y visita a la tienda en Querétaro</td></tr>
+<tr><td><b>Margen por venta</b></td><td>Comisión en cada venta</td><td>La venta es completa para Xival</td></tr>
+<tr><td><b>Atención</b></td><td>Mensajes dentro de la plataforma</td><td>Asesoría directa por WhatsApp</td></tr>
+<tr><td><b>El cliente</b></td><td>Pertenece a la plataforma</td><td>Queda en tu base para recompra y ofertas</td></tr></table>
+
+<div class="k">Inversión</div>
+<h2>Honorarios e inversión publicitaria</h2>
+<table><tr><th>Servicio</th><th>Alcance</th><th style="text-align:right">Honorarios</th></tr>
+<tr><td><b>Tienda en línea propia y SEO</b><div class="ch">Esta tienda en el dominio de Xival, con posicionamiento en Google.</div></td><td>Proyecto</td><td class="n">a cotizar</td></tr>
+<tr><td><b>Google Ads · Shopping y Búsqueda</b><div class="ch">Estudio de palabras clave con el Método Mil Puertas (MMP) de Scala Consultorías, negativas y optimización.</div></td><td>Mensual</td><td class="n">a cotizar</td></tr>
+<tr><td><b>Meta Ads · catálogo y mensajes</b><div class="ch">Hasta 1 campaña con 4 conjuntos de anuncios, pruebas A/B e informe mensual.</div></td><td>Mensual</td><td class="n">desde $2,500</td></tr></table>
+<p class="ch" style="margin-top:8px">Precios en MXN, no incluyen IVA. La inversión publicitaria se paga aparte, directo a Google y Meta con la tarjeta de Xival. Recomendamos que sea al menos el doble de los honorarios; es una recomendación y se puede conversar.</p>
+
+<div class="pr-2">
+<div class="pr-c"><b>Condiciones</b><ul style="margin-top:6px"><li>Honorarios por adelantado; el primer mes, 50 % al inicio y 50 % a los 15 días.</li><li>Recomendamos un mínimo de 3 meses de campañas.</li><li>Vigencia de la propuesta: 15 días.</li></ul></div>
+<div class="pr-c"><b>Siguiente paso</b><p style="margin:6px 0 10px">Una reunión de 30 minutos para revisar la tienda juntos y cerrar el plan.</p>Yinet Jiménez · CEO Scala Consultorías<br>WhatsApp +52 565 472 1277<br>contacto@scalaconsultorias.com</div>
+</div>
+<div class="pr-pie"><span>Scala Consultorías · scalaconsultorias.com</span><span>Sin ventas no hay negocio.</span></div>
+</div></section>
 <div class="capa" id="capa"></div>
 <div class="ficha" id="ficha" role="dialog" aria-modal="true"></div>
 <aside class="cajon" id="cajon" aria-label="Carrito">
@@ -373,6 +476,13 @@ $('#abrirCarrito').onclick=abrirCarrito;$('#cerrarCarrito').onclick=cerrarCarrit
 document.addEventListener('click',e=>{const w=e.target.closest('[data-wa]');if(w){ev('contacto_whatsapp');w.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hola Xival Muebles, quiero información.\nOrigen: '+origen())}});
 
 setCat('Todo');guardar();
+const prop=document.getElementById('prop');
+const abrirProp=()=>{prop.classList.add('on');prop.scrollTop=0;document.body.style.overflow='hidden';ev('ver_propuesta')};
+const cerrarProp=()=>{prop.classList.remove('on');document.body.style.overflow='';if(location.hash==='#propuesta')history.replaceState(null,'',location.pathname+location.search)};
+document.getElementById('verProp').onclick=abrirProp;
+prop.addEventListener('click',e=>{if(e.target.id==='cerrarProp'||e.target.closest('[data-cerrar-prop]'))cerrarProp()});
+if(location.hash==='#propuesta')abrirProp();
+
 const h=location.hash.match(/^#producto-(\d+)$/);if(h)ver(h[1]);
 }
 </script>
