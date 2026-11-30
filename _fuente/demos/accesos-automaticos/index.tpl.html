@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Accesos Automáticos · Propuesta de Scala Consultorías</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Propuesta arriba (marca Scala) + web de Accesos Automáticos debajo: catálogo industrial con cotizador */
+:root{--n:#0B2340;--n2:#13335A;--ac:#1FA2D6;--acw:#E3F3FA;--g:#4A5763;--g2:#74818C;--fondo:#EEF2F5;--linea:#D9E0E6;--papel:#FAF7EF;--am:#F5C230;--tinta:#1B1710;--oro:#1FA2D6;--verde:#0a8a00}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--n);font:15px/1.5 'Noto Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}img{display:block;max-width:100%}
+.w{max-width:1320px;margin:auto;padding:0 max(3.5vw,16px)}
+/* ===== PROPUESTA ===== */
+.prop{background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border-bottom:1px solid #e4ddcb}
+.prop .w{padding-top:22px;padding-bottom:26px}
+.p-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.p-top svg{height:36px;width:auto}
+.p-top span{font-size:12.5px;color:#6B6458}
+.p-main{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;margin-top:18px;align-items:start}
+.prop h1{font-size:clamp(26px,3.2vw,38px);line-height:1.1;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.prop h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--am) 62%)}
+.prop p{margin:0 0 14px;color:#3d372c;max-width:60ch}
+.p-btns{display:flex;gap:10px;flex-wrap:wrap}
+.p-b1{background:var(--tinta);color:var(--papel);border:0;border-radius:40px;padding:12px 22px;font-weight:600;text-decoration:none}
+.p-b2{background:var(--am);color:var(--tinta);border:0;border-radius:40px;padding:12px 22px;font-weight:600;text-decoration:none}
+.p-pasos{display:grid;gap:10px}
+.p-paso{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:center;background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:12px 14px}
+.p-paso i{width:38px;height:38px;border-radius:50%;background:var(--tinta);color:var(--am);display:grid;place-items:center;font-style:normal;font-weight:700}
+.p-paso b{display:block;font-size:14.5px}.p-paso small{color:#6B6458;font-size:12.5px;line-height:1.35;display:block}
+.p-paso .h{font-weight:700;font-size:13.5px;white-space:nowrap;text-align:right}
+.p-paso .h small{font-weight:400}
+.p-nota{font-size:12px;color:#6B6458;margin-top:8px}
+.prop details{margin-top:14px;background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:0 16px}
+.prop summary{padding:12px 0;font-weight:600;cursor:pointer;font-size:14px}
+.p-det{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;padding-bottom:16px;font-size:13.5px}
+.p-det table{width:100%;border-collapse:collapse}
+.p-det th{text-align:left;font-size:12px;color:#6B6458;border-bottom:2px solid var(--tinta);padding:6px 8px}
+.p-det td{border-bottom:1px solid #eee;padding:7px 8px;vertical-align:top}
+.p-det ul{margin:0;padding-left:18px}.p-det li{margin-bottom:5px}
+.p-precio{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:#fff;border:1px solid #e4ddcb;border-left:6px solid var(--am);border-radius:14px;padding:12px 16px;margin:4px 0 16px;max-width:520px}
+.p-precio span{font-size:13px;color:#6B6458}.p-precio span:last-child{flex-basis:100%}
+.p-precio b{font-size:30px;font-weight:800;line-height:1}.p-precio small{font-size:14px}
+.p-sub{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458;margin-bottom:8px}
+.p-serv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.p-serv div{background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:12px 14px 12px 46px;position:relative}
+.p-serv i{position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--tinta);color:var(--am);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
+.p-serv b{display:block;font-size:14px;line-height:1.25}.p-serv small{display:block;color:#6B6458;font-size:12.5px;line-height:1.35;margin-top:2px}
+@media(max-width:640px){.p-serv{grid-template-columns:1fr}}
+.p-serv button{text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:12px 14px 12px 46px;position:relative;cursor:pointer;transition:border-color .15s,transform .15s}
+.p-serv button:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.p-serv em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--tinta);margin-top:6px;text-decoration:underline;text-decoration-color:var(--am);text-decoration-thickness:2px;text-underline-offset:3px}
+/* modal de servicio */
+.sm{position:fixed;inset:0;z-index:97;background:rgba(27,23,16,.55);display:none;align-items:center;justify-content:center;padding:16px}
+.sm.on{display:flex}
+.sm-c{width:min(980px,100%);max-height:92vh;overflow:auto;background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border-radius:20px;position:relative}
+.sm-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:40px;height:40px;border-radius:50%;border:0;background:var(--tinta);color:var(--papel);font-size:20px;cursor:pointer;z-index:2}
+.sm-in{padding:26px 28px 28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px}
+.sm-k{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458}
+.sm h2{font-size:clamp(22px,3vw,30px);line-height:1.12;margin:4px 0 10px;font-weight:800}
+.sm p{margin:0 0 12px;font-size:14.5px;color:#3d372c}
+.sm h3{font-size:14px;margin:16px 0 6px;font-weight:700}
+.sm ol,.sm ul{margin:0;padding-left:20px;font-size:14px}.sm li{margin-bottom:6px}
+.sm-cta{display:inline-block;margin-top:16px;background:var(--am);color:var(--tinta);border-radius:40px;padding:11px 20px;font-weight:700;text-decoration:none}
+.mock{background:#fff;border:1px solid #e4ddcb;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#202124;align-self:start}
+.mock-l{font:600 11px Poppins,sans-serif;color:#6B6458;padding:8px 12px;background:#f3efe6;border-bottom:1px solid #e4ddcb}
+/* google */
+.g-bar{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #eee}
+.g-logo{font:700 20px Arial;letter-spacing:-1px}.g-logo span:nth-child(1){color:#4285f4}.g-logo span:nth-child(2){color:#ea4335}.g-logo span:nth-child(3){color:#fbbc05}.g-logo span:nth-child(4){color:#4285f4}.g-logo span:nth-child(5){color:#34a853}.g-logo span:nth-child(6){color:#ea4335}
+.g-q{flex:1;border:1px solid #dfe1e5;border-radius:24px;padding:7px 14px;font-size:13px}
+.g-sp{padding:10px 14px 4px;font-size:12px;font-weight:700}
+.g-shop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 14px 12px}
+.g-shop div{border:1px solid #eee;border-radius:8px;overflow:hidden;font-size:11px}
+.g-shop img{width:100%;aspect-ratio:1;object-fit:cover;background:#f5f5f5}
+.g-shop b{display:block;padding:4px 6px 0;font-size:11.5px}.g-shop span{display:block;padding:0 6px 6px;color:#5f6368}
+.g-ad{padding:10px 14px 14px;border-top:1px solid #eee;font-size:12.5px}
+.g-ad small{color:#202124;font-weight:700}.g-ad a{display:block;color:#1a0dab;font-size:16px;text-decoration:none;margin:2px 0}
+.g-ad p{margin:0;color:#4d5156;font-size:12.5px}
+.g-org{padding:10px 14px 14px;border-top:1px solid #eee;font-size:12.5px}
+.g-org cite{font-style:normal;color:#202124}.g-org a{display:block;color:#1a0dab;font-size:16px;text-decoration:none;margin:2px 0}.g-org p{margin:0;color:#4d5156}
+.g-map{margin:0 14px 14px;border:1px solid #eee;border-radius:8px;padding:10px;font-size:12.5px;display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center}
+.g-map i{height:60px;border-radius:6px;background:repeating-linear-gradient(45deg,#e8f0e3,#e8f0e3 8px,#dfe9d8 8px,#dfe9d8 16px);position:relative}
+.g-map i::after{content:'';position:absolute;left:28px;top:18px;width:14px;height:14px;border-radius:50% 50% 50% 0;background:#ea4335;transform:rotate(-45deg)}
+.g-map b{display:block;font-size:13.5px}
+/* instagram */
+.ig-h{display:flex;align-items:center;gap:8px;padding:10px 12px;font-size:13px}
+.ig-h i{width:30px;height:30px;border-radius:50%;background:#111;color:var(--oro);display:grid;place-items:center;font:700 14px 'Bodoni Moda',serif;font-style:normal;outline:2px solid #e1306c;outline-offset:1px}
+.ig-h small{display:block;color:#737373;font-size:11px}
+.ig-car{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px}
+.ig-car div{scroll-snap-align:start;position:relative}
+.ig-car img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.ig-car span{position:absolute;left:8px;bottom:8px;background:#fff;border-radius:4px;padding:3px 8px;font-size:12px;font-weight:700}
+.ig-btn{margin:8px 12px;background:#0095f6;color:#fff;border-radius:8px;padding:8px;text-align:center;font-weight:700;font-size:13px}
+.ig-t{padding:0 12px 12px;font-size:12.5px}
+/* fotos */
+.ft{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+.ft div{position:relative}
+.ft img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.ft span{position:absolute;left:6px;bottom:6px;background:rgba(27,23,16,.85);color:#fff;font:600 11px Poppins,sans-serif;padding:3px 8px;border-radius:20px}
+/* tienda */
+.br{display:flex;gap:6px;align-items:center;padding:8px 12px;background:#f1f3f4;font-size:12px}
+.br i{width:9px;height:9px;border-radius:50%;background:#ddd}.br span{flex:1;background:#fff;border-radius:20px;padding:4px 12px;margin-left:6px}
+.tw{padding:10px 12px;display:grid;gap:8px}
+.tw .h{display:flex;gap:8px;align-items:center;font:700 13px 'Bodoni Moda',serif;letter-spacing:.1em}
+.tw .h em{flex:1;height:22px;border-radius:20px;background:#f5f5f5}
+.tw .g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tw .g img{width:100%;aspect-ratio:1;object-fit:cover}
+.tw .g b{display:block;font-size:11px;margin-top:3px}
+/* crm */
+.crm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px;font-size:11.5px}
+.crm>div{background:#f5f2ea;border-radius:8px;padding:6px}
+.crm h4{margin:0 0 6px;font:700 11px Poppins,sans-serif;color:#6B6458;text-transform:uppercase}
+.crm p{background:#fff;border-radius:6px;padding:6px;margin:0 0 6px;font-size:11.5px;border-left:3px solid var(--am);color:#202124}
+.crm p small{display:block;color:#777}
+.crm-k{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 12px}
+.crm-k div{background:var(--tinta);color:var(--papel);border-radius:8px;padding:8px;font:600 11px Poppins,sans-serif}
+.crm-k b{display:block;color:var(--am);font-size:16px}
+.mock-n{font:500 11px Poppins,sans-serif;color:#8a8270;padding:0 12px 10px}
+@media(max-width:780px){.sm-in{grid-template-columns:1fr;padding:18px}.g-shop{grid-template-columns:repeat(2,1fr)}.crm{grid-template-columns:repeat(2,1fr)}}
+.flecha{display:flex;align-items:center;gap:10px;justify-content:center;margin-top:20px;font-weight:600;font-size:14px;color:#6B6458;text-decoration:none}
+.flecha span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:var(--am);animation:baja 1.6s infinite}
+@keyframes baja{50%{transform:translateY(4px)}}
+
+
+.tw .h{font-family:Archivo,sans-serif!important;letter-spacing:.04em!important;font-size:12px!important}
+.ig-h i,.wa-h i{font:800 13px Archivo,sans-serif!important;background:var(--n)!important;color:var(--ac)!important}
+.g-ad+.g-ad{border-top:1px solid #eee}
+.g-sl{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px}.g-sl a{font-size:13px!important;display:inline!important}
+.ig-cta{display:flex;justify-content:space-between;align-items:center;margin:8px 12px;background:#efefef;border-radius:8px;padding:8px 12px;font-size:13px;font-weight:700}
+.vid{position:relative}.vid::after{content:'▶';position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:30px;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+
+/* ===== WEB DEL CLIENTE ===== */
+.cliente{font-family:'Noto Sans',sans-serif}
+.cliente h2,.cliente h3,.logo b{font-family:Archivo,sans-serif}
+.topbar{background:var(--n);color:#fff;font-size:13.5px}
+.topbar .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+.topbar span,.topbar a{display:flex;align-items:center;gap:8px;text-decoration:none}
+.topbar svg{color:var(--ac);flex:none}
+header{position:sticky;top:29px;z-index:30;background:#fff;border-bottom:1px solid var(--linea)}
+.hd{display:flex;align-items:center;gap:22px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo .s{width:46px;height:46px;border-radius:8px;background:var(--n);color:var(--ac);display:grid;place-items:center;font:900 19px Archivo,sans-serif;letter-spacing:-.04em}
+.logo b{font-weight:800;font-size:17px;line-height:1;letter-spacing:.02em;display:block}
+.logo small{display:block;font-size:9.5px;letter-spacing:.26em;color:var(--ac);margin-top:4px;font-weight:700}
+.tnav{display:flex;gap:4px}
+.tnav a{text-decoration:none;font-size:14.5px;color:var(--g);padding:8px 10px;border-radius:30px}
+.tnav a:hover{background:var(--fondo);color:var(--n)}
+.buscar{flex:1;display:flex;align-items:center;gap:10px;background:var(--fondo);border-radius:40px;padding:0 18px;max-width:560px;border:2px solid transparent}
+.buscar:focus-within{border-color:var(--n);background:#fff}
+.buscar input{flex:1;border:0;background:none;padding:12px 0;font:inherit;font-size:15px;outline:none}
+.ic{display:flex;gap:6px;margin-left:auto;align-items:center}
+.ic a,.ic button{position:relative;height:44px;min-width:44px;border-radius:40px;border:0;background:none;display:flex;gap:8px;align-items:center;justify-content:center;text-decoration:none;padding:0 10px}
+.ic a:hover,.ic button:hover{background:var(--fondo)}
+.ic #abrirCot{background:var(--n);color:#fff;padding:0 16px 0 14px;font-weight:700;font-size:14px}
+.ic #abrirCot:hover{background:var(--n2)}
+.ic em{background:var(--ac);color:var(--n);font-style:normal;font-size:11.5px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:grid;place-items:center;padding:0 5px}
+.pills{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:16px}
+.pills button{flex:none;display:flex;align-items:center;gap:10px;border:0;background:var(--fondo);border-radius:40px;padding:5px 18px 5px 5px;font-weight:700;font-size:14px}
+.pills button img,.pills button .ti{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#dfe5ea}
+.pills button .ti{background:var(--n);color:var(--ac);display:grid;place-items:center;font:900 13px Archivo,sans-serif}
+.pills button:hover{background:#e3e8ec}.pills button.on{background:var(--n);color:#fff}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+.h-big{background:var(--n);color:#fff;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:440px;position:relative;overflow:hidden}
+.h-big::before{content:'';position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:38px solid rgba(31,162,214,.18)}
+.h-big small{color:var(--ac);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px}
+.h-big h2{font-size:clamp(38px,5vw,68px);line-height:.98;margin:0;font-weight:900;letter-spacing:-.025em;text-wrap:balance}
+.h-big p{font-size:clamp(16px,1.6vw,20px);line-height:1.35;margin:0;max-width:30ch;color:#cfd9e3}
+.h-btns{display:flex;gap:10px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:40px;padding:13px 24px;font-weight:700;text-decoration:none;width:max-content}
+.pill.bl{background:#fff;color:var(--n)}.pill.ng{background:var(--n);color:#fff}.pill.ac{background:var(--ac);color:var(--n)}.pill.ln{background:none;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.h-r{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.4fr 1fr;gap:12px}
+.h-img{position:relative;border:0;padding:0;overflow:hidden;background:#222;text-align:left;color:#fff;min-height:170px}
+.h-main{grid-column:1/-1}
+.h-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.h-img:hover img{transform:scale(1.04)}
+.h-img::after{content:'';position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,rgba(5,20,38,.75))}
+.h-img b{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;font:700 clamp(15px,1.5vw,20px)/1.2 Archivo,sans-serif;display:flex;justify-content:space-between;gap:10px;align-items:end}
+.badge{position:absolute;left:16px;top:16px;z-index:1;background:var(--ac);color:var(--n);font-size:12px;font-weight:800;padding:3px 8px}
+.sellos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--linea);border:1px solid var(--linea);margin-top:24px}
+.sellos div{background:#fff;padding:14px 16px;font-size:13px;display:flex;gap:12px;align-items:center;color:var(--g);line-height:1.35}
+.sellos b{display:block;font-size:14px;color:var(--n)}
+.sellos i{flex:none;width:38px;height:38px;border-radius:8px;background:var(--acw);color:var(--n2);display:grid;place-items:center;font-style:normal}
+
+.sec-t{font-size:clamp(22px,2.4vw,28px);font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+.ideas{display:grid;grid-template-columns:240px 1fr;gap:16px;margin-top:48px}
+.id-t{background:var(--n);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;min-height:270px}
+.id-t b{font:800 22px/1.2 Archivo,sans-serif}
+.id-t span{color:#b9c7d4;font-size:14px}
+.id-row{display:grid;grid-auto-flow:column;grid-auto-columns:240px;gap:16px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+.idea{border:0;background:none;padding:0;text-align:left;scroll-snap-align:start}
+.idea .im{aspect-ratio:240/270;overflow:hidden;background:var(--fondo);position:relative}
+.idea .im img,.idea .im svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.idea:hover img{transform:scale(1.04)}
+.idea b{display:block;font:800 16px Archivo,sans-serif;margin-top:10px}
+.idea span{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--g);line-height:1.35}
+.idea.on b{text-decoration:underline;text-decoration-color:var(--ac);text-decoration-thickness:3px;text-underline-offset:4px}
+.id-bar{height:2px;background:var(--linea);margin-top:18px;position:relative}
+.id-bar span{position:absolute;left:0;top:-1px;height:4px;background:var(--n);width:30%;transition:left .15s}
+
+.calc{margin-top:52px;display:grid;grid-template-columns:1fr 1.1fr;background:var(--fondo)}
+.calc-t{padding:clamp(24px,3.5vw,44px)}
+.calc-t small{color:var(--n2);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.calc-t h2{font-size:clamp(26px,3vw,38px);line-height:1.08;margin:8px 0 10px;font-weight:900}
+.calc-t p{color:var(--g);margin:0 0 18px;max-width:46ch}
+.calc-f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc-f label{font-size:13px;font-weight:700;display:grid;gap:5px}
+.calc-f input{border:1px solid #9aa6b1;border-radius:6px;padding:11px 12px;font:inherit;font-size:16px;width:100%;background:#fff}
+.calc-r{background:var(--n);color:#fff;padding:clamp(24px,3.5vw,44px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.calc-r .k{font-size:13px;color:#b9c7d4}
+.calc-r .v{font:900 clamp(34px,4.4vw,56px)/1 Archivo,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.calc-r .v2{font:800 clamp(24px,2.6vw,32px)/1 Archivo,sans-serif;color:var(--ac);font-variant-numeric:tabular-nums}
+.calc-r hr{border:0;border-top:1px solid rgba(255,255,255,.15);margin:2px 0;width:100%}
+.calc-r .nt{font-size:12.5px;color:#93a5b6}
+
+.lista{margin:52px auto 56px}
+.barra{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.barra .c{color:var(--g2);font-size:14px}
+.orden{display:flex;gap:8px;flex-wrap:wrap}
+.orden button{border:1px solid var(--linea);background:#fff;border-radius:40px;padding:8px 16px;font-weight:600;font-size:13.5px}
+.orden button.on{border-color:var(--n);background:var(--n);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:34px 22px}
+.card{display:flex;flex-direction:column;gap:4px}
+.card .im{position:relative;aspect-ratio:4/3;background:var(--fondo);overflow:hidden;cursor:pointer}
+.card .im img,.card .im svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card .im:hover img{transform:scale(1.04)}
+.card .tag{position:absolute;left:10px;top:10px;background:#fff;font-size:11.5px;font-weight:700;padding:3px 8px;z-index:1}
+.card h3{font-size:16px;font-weight:800;margin:10px 0 0;text-transform:uppercase;letter-spacing:.005em;cursor:pointer;line-height:1.2}
+.card .d{font-size:13.5px;color:var(--g);line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.chips span{font-size:11.5px;font-weight:600;background:var(--acw);color:var(--n2);border-radius:20px;padding:2px 9px}
+.cot-p{font:800 15px Archivo,sans-serif;margin-top:8px;display:flex;align-items:center;gap:6px}
+.cot-p i{width:8px;height:8px;border-radius:50%;background:var(--verde)}
+.card .add{margin-top:8px;align-self:start;border:0;border-radius:40px;background:var(--n);color:#fff;padding:10px 16px;font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center}
+.card .add:hover{background:var(--n2)}
+.card .add.ok{background:var(--ac);color:var(--n)}
+.vacio{padding:40px;text-align:center;color:var(--g);background:var(--fondo)}
+
+.bloques{margin:10px 0 60px}
+.bl-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bl{min-height:290px;padding:30px 26px;text-decoration:none;display:flex;flex-direction:column;gap:12px;position:relative}
+.bl b{font:800 clamp(22px,2.1vw,28px)/1.12 Archivo,sans-serif}
+.bl span{font-size:15px;line-height:1.4}
+.bl i{position:absolute;left:26px;bottom:26px;width:48px;height:48px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:20px}
+.b1{background:var(--n);color:#fff}.b2{background:var(--ac);color:var(--n)}.b3{background:var(--fondo);color:var(--n)}.b4{background:#1fa855;color:#fff}
+footer{background:var(--n);color:#b9c7d4;font-size:13px}
+footer .w{padding-top:22px;padding-bottom:22px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+/* ficha y cotización */
+.capa{position:fixed;inset:0;background:rgba(5,20,38,.5);z-index:50;display:none}.capa.on{display:block}
+.ficha{position:fixed;top:0;right:0;bottom:0;width:min(1100px,100vw);background:#fff;z-index:60;overflow:auto;transform:translateX(102%);transition:transform .28s}
+.ficha.on{transform:none}
+.f-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--fondo);font-size:22px}
+.fi{padding:28px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:34px}
+.gal .gr{position:relative;aspect-ratio:4/3;background:var(--fondo)}
+.gal .gr img,.gal .gr svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mini{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.mini img{width:84px;aspect-ratio:4/3;object-fit:cover;border:2px solid transparent;cursor:pointer;background:var(--fondo)}
+.mini img.on{border-color:var(--n)}
+.info .ln{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--n2)}
+.info h1{font:800 28px/1.12 Archivo,sans-serif;text-transform:uppercase;margin:4px 0 8px}
+.info>p{color:var(--g);margin:0 0 6px}
+.info ul{padding-left:18px;margin:14px 0}.info li{margin-bottom:6px}
+.compra{border:1px solid var(--linea);padding:16px;margin:16px 0}
+.compra .cot-p{margin:0 0 4px;font-size:20px}
+.compra .nt{font-size:12.5px;color:var(--g2);margin-bottom:12px}
+.cant{display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.cant button{width:40px;height:40px;border-radius:50%;border:1px solid var(--linea);background:#fff;font-size:18px}
+.cant span{width:34px;text-align:center;font-weight:700}
+.compra .pill{width:100%;justify-content:center;margin-bottom:8px}
+details.ac{border-top:1px solid var(--linea)}details.ac:last-child{border-bottom:1px solid var(--linea)}
+details.ac summary{padding:16px 0;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+details.ac summary::after{content:'›';font-size:22px;line-height:1;transform:rotate(90deg);transition:transform .2s}
+details.ac[open] summary::after{transform:rotate(-90deg)}
+details.ac div{padding-bottom:16px;font-size:14px;color:var(--g)}
+details.ac table{width:100%;border-collapse:collapse}details.ac td{padding:7px 0;border-bottom:1px solid #eee;vertical-align:top}details.ac td:first-child{width:40%;font-weight:600;color:var(--n)}
+.cajon{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);background:#fff;z-index:70;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column}
+.cajon.on{transform:none}
+.cj-h{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--linea)}
+.cj-h h3{margin:0;font:800 22px Archivo,sans-serif}
+.cj-h button{width:40px;height:40px;border-radius:50%;border:0;background:var(--fondo);font-size:20px}
+.cj-b{flex:1;overflow:auto;padding:14px 22px}
+.paso{font-size:12.5px;color:var(--g2);margin-bottom:8px}
+.item{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #eee;align-items:center;font-size:13.5px}
+.item img,.item svg{width:84px;aspect-ratio:4/3;object-fit:cover;background:var(--fondo)}
+.item b.n{display:block;text-transform:uppercase;font-size:13px;line-height:1.25}
+.item .q{display:flex;gap:6px;align-items:center;margin-top:6px}
+.item .q button{width:28px;height:28px;border-radius:50%;border:1px solid var(--linea);background:#fff}
+.item .x{border:0;background:none;color:var(--g2);font-size:12px;text-decoration:underline;padding:0;margin-left:8px}
+.cj-f{border-top:1px solid var(--linea);padding:16px 22px}
+.cj-f .nt{font-size:12.5px;color:var(--g2);margin:0 0 8px}
+.form{display:grid;gap:12px}.form label{font-size:13px;font-weight:700;display:grid;gap:4px}
+.form input,.form select,.form textarea{border:1px solid #929da7;border-radius:4px;padding:11px 12px;font:inherit;font-size:16px;width:100%;background:#fff}
+.form .dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cj-f .pill{width:100%;justify-content:center;margin-top:6px}
+.wa{background:#1fa855!important;color:#fff!important}
+.flota{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(140px);background:var(--n);color:#fff;padding:12px 20px;border-radius:40px;z-index:80;transition:transform .25s;font-size:14px;display:flex;gap:14px;align-items:center;white-space:nowrap}
+.toast.on{transform:translateX(-50%)}.toast button{background:none;border:0;color:var(--ac);font-weight:700;text-decoration:underline}
+/* notas de propuesta */
+.nota{position:fixed;left:18px;bottom:18px;z-index:95;width:min(380px,calc(100vw - 36px));background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border:1px solid #e4ddcb;border-left:6px solid var(--am);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.22);padding:14px 16px 12px;transform:translateY(calc(100% + 40px));transition:transform .3s}
+.nota.on{transform:none}
+.nota .k{font-size:11px;font-weight:700;letter-spacing:.08em;color:#6B6458;text-transform:uppercase}
+.nota b{display:block;font-size:15px;margin:3px 0 4px}
+.nota p{margin:0;font-size:13.5px;line-height:1.45;color:#3d372c}
+.nota button{margin-top:10px;border:0;background:var(--tinta);color:var(--papel);border-radius:30px;padding:7px 16px;font-size:12.5px;font-weight:600}
+.cinta{position:sticky;top:0;z-index:31;background:var(--tinta);color:var(--papel);font:500 12.5px Poppins,sans-serif;text-align:center;padding:6px 12px}
+.cinta b{color:var(--am)}
+.wa-m{position:fixed;inset:0;z-index:96;background:rgba(0,0,0,.5);display:none;place-items:center;padding:16px}
+.wa-m.on{display:grid}
+.wa-c{width:min(400px,100%);background:#efeae2;border-radius:16px;overflow:hidden;font-family:Poppins,sans-serif}
+.wa-h{background:#075e54;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.wa-h i{width:36px;height:36px;border-radius:50%;background:#111;color:var(--oro);display:grid;place-items:center;font:700 16px 'Bodoni Moda',serif;font-style:normal}
+.wa-h small{display:block;opacity:.8;font-size:11.5px}
+.wa-b{padding:16px;max-height:52vh;overflow:auto}
+.wa-msg{background:#d9fdd3;border-radius:10px 0 10px 10px;padding:10px 12px;font-size:13.5px;white-space:pre-wrap;margin-left:auto;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.wa-f{background:var(--papel);padding:12px 16px;font-size:13px;color:#3d372c}
+.wa-f button{margin-top:10px;border:0;background:var(--tinta);color:var(--papel);border-radius:30px;padding:9px 18px;font-weight:600;width:100%}
+
+@media(max-width:960px){.p-main,.hero,.fi,.calc{grid-template-columns:1fr}.h-big{min-height:320px}.ideas{grid-template-columns:1fr}.bl-row{grid-template-columns:repeat(2,minmax(0,1fr))}.tnav,.tb-c{display:none}.sellos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+ .hd{flex-wrap:wrap;gap:10px}.buscar{order:3;flex-basis:100%;max-width:none}
+ .logo b{font-size:15px}.ic #abrirCot span{display:none}
+ .grid{grid-template-columns:1fr;gap:28px}
+ .bl-row{grid-template-columns:1fr}.bl{min-height:200px}.h-r{grid-template-columns:1fr}.h-main{grid-column:auto}.id-t{min-height:150px}
+ .sellos{grid-template-columns:1fr}.calc-f{grid-template-columns:1fr 1fr}.fi{padding:16px}.toast{white-space:normal;width:calc(100vw - 32px)}
+ .topbar .w>span:first-child{font-size:12.5px}.topbar a{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- PROPUESTA -->
+<section class="prop" id="propuesta">
+ <div class="w">
+  <div class="p-top">{{LOGO_SVG}}<span>Propuesta para Accesos Automáticos de Latinoamérica · 30 de noviembre de 2026</span></div>
+  <div class="p-main">
+   <div>
+    <h1>Así se vería tu web, <em>Accesos Automáticos</em></h1>
+    <p>Armamos esta web con tus equipos, tus fotos y lo que ya fabricas en Celaya. Recórrela como lo haría el dueño de un balneario o de un baño público que busca automatizar su cobro: cada vez que toques algo, te explicamos qué es y cómo funcionaría para ti.</p>
+    <div class="p-precio"><span>Trabajamos desde</span><b>$3,000 <small>MXN</small></b><span>Tú defines qué servicios necesitas y armamos el plan a tu medida.</span></div>
+    <div class="p-btns"><a class="p-b2" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a><a class="p-b1" href="#web-accesos">Ver tu web ↓</a></div>
+   </div>
+   <div>
+    <div class="p-sub">Elige lo que necesites · toca cada uno para ver cómo funcionaría</div>
+    <div class="p-serv">
+     <button data-srv="web"><i>✓</i><b>Diseño de tu página web</b><small>Catálogo de equipos con cotizador, en tu dominio.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="contenido"><i>✓</i><b>Fotografía y video de tus equipos</b><small>Tu planta y tus instalaciones funcionando.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="google"><i>✓</i><b>Publicidad en Google</b><small>Para quien ya busca torniquetes o control de acceso.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="meta"><i>✓</i><b>Publicidad en Meta</b><small>Para dueños de negocios que cobran la entrada.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="seo"><i>✓</i><b>Posicionamiento en Google</b><small>Para aparecer sin pagar cuando te buscan.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="ventas"><i>✓</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada solicitud termine en instalación.</small><em>Ver cómo funcionaría →</em></button>
+    </div>
+   </div>
+  </div>
+  <a class="flecha" href="#web-accesos"><span>↓</span>Así se vería tu web</a>
+ </div>
+</section>
+
+<!-- WEB DEL CLIENTE -->
+<div id="web-accesos" class="cliente">
+<div class="cinta"><b>Propuesta de Scala Consultorías</b> · Así se vería tu web · toca cualquier parte y te explicamos qué es</div>
+<div class="topbar"><div class="w"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V9l6 4V9l6 4V5h6v16z"/></svg>Fabricamos en Celaya, Gto. · Instalamos en todo México</span><span class="tb-c">Cotización y visita técnica sin costo</span><a href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>461 266 8160</a></div></div>
+<header>
+ <div class="w hd">
+  <a class="logo" href="#web-accesos" aria-label="Accesos Automáticos de Latinoamérica"><span class="s">AA</span><span><b>ACCESOS AUTOMÁTICOS</b><small>DE LATINOAMÉRICA</small></span></a>
+  <nav class="tnav"><a href="#equipos" data-c="Todo">Equipos</a><a href="#sectores">Sectores</a><a href="#calculadora">Calculadora</a><a href="#contacto">Contacto</a></nav>
+  <form class="buscar" id="fBuscar" role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Busca un equipo: torniquete, regaderas, traila…" aria-label="Buscar equipos"></form>
+  <div class="ic">
+   <a href="#contacto" aria-label="Ubicación"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+   <button id="abrirCot" aria-label="Mi cotización"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4h6v3H9z"/><path d="M8 5H6v16h12V5h-2M9 12h6M9 16h4"/></svg><span>Mi cotización</span><em id="nCot">0</em></button>
+  </div>
+ </div>
+ <div class="w pills" id="nav"></div>
+</header>
+
+<main class="w">
+ <section class="hero" id="hero">
+  <div class="h-big"><small>Control de acceso con cobro</small><h2>Cobra la entrada sin manejar efectivo</h2><p>Torniquetes y taquillas que reciben monedas, billetes, tarjeta y QR, dan cambio y registran cada entrada. Fabricados en acero inoxidable.</p><div class="h-btns"><button class="pill ac" data-cotizar-hero>Solicitar cotización</button><a class="pill ln" href="#calculadora">Calcular mi retorno</a></div></div>
+  <div class="h-r">
+   <button class="h-img h-main" data-s="deportivos"><img src="" data-f="9db5" data-w="900" data-h="600" alt="Control de acceso doble con techo en un deportivo de Celaya"><span class="badge">Instalado en Celaya</span><b>Control de acceso total para deportivos <i>→</i></b></button>
+   <button class="h-img" data-s="parques"><img src="" data-f="6cff" data-w="500" data-h="400" alt="Taquilla automática en un parque" loading="lazy"><b>Taquillas para parques <i>→</i></b></button>
+   <button class="h-img" data-s="ferias"><img src="" data-f="783f" data-w="500" data-h="400" alt="Acceso portátil sobre traila" loading="lazy"><b>Acceso portátil para ferias <i>→</i></b></button>
+  </div>
+ </section>
+ <div class="sellos">
+  <div><i>◆</i><span><b>Acero inoxidable</b>Más de 15 años de vida útil</span></div>
+  <div><i>$</i><span><b>Recibe y da cambio</b>Monedas y billetes de circulación</span></div>
+  <div><i>▣</i><span><b>Tarjeta, QR y pago móvil</b>El dinero llega a tu cuenta</span></div>
+  <div><i>⌁</i><span><b>Control desde tu celular</b>Enciende, apaga y revisa ingresos por WiFi</span></div>
+ </div>
+
+ <section class="ideas" id="sectores">
+  <div class="id-t"><b>Soluciones para cada tipo de negocio</b><span>Elige tu giro y te mostramos los equipos que te sirven.</span></div>
+  <div class="id-row" id="ideaRow"></div>
+ </section>
+ <div class="id-bar"><span id="idBar"></span></div>
+
+ <section class="calc" id="calculadora">
+  <div class="calc-t"><small>Calculadora de retorno · ejemplo</small><h2>¿Cuánto pasa hoy por tu entrada?</h2><p>Pon tus números. Te mostramos cuánto ingresa por tu acceso al mes y cuánto representa lo que hoy no queda registrado.</p>
+   <form class="calc-f" id="calc" onsubmit="return false">
+    <label>Personas por día<input type="number" inputmode="numeric" min="0" name="p" value="300"></label>
+    <label>Tarifa por entrada ($)<input type="number" inputmode="decimal" min="0" name="t" value="10"></label>
+    <label>Días que abres al mes<input type="number" inputmode="numeric" min="0" max="31" name="d" value="30"></label>
+    <label>Lo que crees que no se registra (%)<input type="number" inputmode="numeric" min="0" max="100" name="f" value="15"></label>
+   </form>
+  </div>
+  <div class="calc-r" aria-live="polite">
+   <div><div class="k">Ingreso por tu acceso al mes</div><div class="v" id="cV">$90,000</div></div>
+   <hr>
+   <div><div class="k">Lo que hoy no queda registrado, al mes</div><div class="v2" id="cF">$13,500</div></div>
+   <div><div class="k">Al año</div><div class="v2" id="cA">$162,000</div></div>
+   <button class="pill ac" data-cotizar-calc style="margin-top:6px">Cotizar con estos números</button>
+   <div class="nt">Cálculo de ejemplo con los datos que escribes. Con el equipo, cada entrada queda registrada en la tarjeta de control.</div>
+  </div>
+ </section>
+
+ <section class="lista" id="equipos">
+  <div class="barra"><div><h2 class="sec-t" id="tituloLista" style="margin:0">Todos los equipos</h2><span class="c" id="cnt"></span></div>
+   <div class="orden" id="orden"><button data-o="rel" class="on">Destacados</button><button data-o="az">A–Z</button></div></div>
+  <div class="grid" id="grid"></div>
+ </section>
+
+ <section class="bloques" id="contacto">
+  <h2 class="sec-t">Hablemos de tu proyecto</h2>
+  <div class="bl-row">
+   <a class="bl b1" href="#contacto" data-blk="planta"><b>Fabricamos en Celaya</b><span>Más de 20 años diseñando y fabricando equipos a la medida de cada espacio.</span><i>→</i></a>
+   <a class="bl b2" href="#contacto" data-blk="inst"><b>Instalación y capacitación</b><span>Incluidas. Instalamos en todo México y buscamos distribuidores en Latinoamérica.</span><i>→</i></a>
+   <a class="bl b3" href="#calculadora" data-blk="pago"><b>Cobra como quieras</b><span>Monedas, billetes, tarjeta de crédito y débito, QR, pago móvil y tarjetas de prepago.</span><i>→</i></a>
+   <a class="bl b4" href="https://wa.me/524612668160" data-wa><b>Cotiza por WhatsApp</b><span>461 266 8160 · te respondemos con una propuesta para tu espacio.</span><i>→</i></a>
+  </div>
+ </section>
+</main>
+<footer><div class="w"><span>© 2026 Accesos Automáticos de Latinoamérica · Celaya, Guanajuato, México</span><span>Web diseñada por Scala Consultorías</span></div></footer>
+</div>
+
+<a class="flota" href="https://wa.me/524612668160" data-wa aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.7 11.7 0 0 1-4.6-4.1c-.5-.7-1-1.8-1-2.8s.6-1.6.8-1.8.5-.3.6-.3h.5c.2 0 .4 0 .6.4l.9 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7.4 7.4 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3s.1.5-.1 1.1z"/></svg></a>
+<div class="capa" id="capa"></div>
+<div class="ficha" id="ficha" role="dialog" aria-modal="true"></div>
+<aside class="cajon" id="cajon" aria-label="Mi cotización"><div class="cj-h"><h3>Mi cotización</h3><button id="cerrarCot" aria-label="Cerrar">×</button></div><div class="cj-b" id="cjB"></div><div class="cj-f" id="cjF"></div></aside>
+<div class="sm" id="sm" role="dialog" aria-modal="true"><div class="sm-c"><button class="sm-x" id="smX" aria-label="Cerrar">×</button><div class="sm-in" id="smIn"></div></div></div>
+<div class="nota" id="nota" role="status"><div class="k">Propuesta · ejemplo</div><b id="notaT"></b><p id="notaP"></p><button id="notaX">Entendido</button></div>
+<div class="wa-m" id="waM"><div class="wa-c"><div class="wa-h"><i>AA</i><div>Accesos Automáticos<small>WhatsApp Business</small></div></div><div class="wa-b"><div class="wa-msg" id="waTxt"></div></div><div class="wa-f"><b>Así te llegaría la solicitud a tu WhatsApp.</b> Ya viene con los equipos, el giro, la ciudad, la afluencia y de dónde vino el cliente (Google, Instagram o Facebook), para que tu equipo prepare la cotización sin repreguntar.<button id="waX">Seguir viendo la web</button></div></div></div>
+<div class="toast" id="toast"><span id="toastT"></span><button id="toastVer">Ver cotización</button></div>
+
+<script>
+{
+// Fotos reales de Accesos Automáticos (CDN de su sitio en Wix)
+const FID={
+ d56f:'d56fddb4bd57460ab33418633245c01a~mv2.jpg',fdf2:'fdf2981336bd4c6f84f3d9c1884ffa52~mv2.jpg',af7f:'af7f5715eb3d4b678c54fbb372fe2b82~mv2.jpg',
+ '9db5':'9db55fc4289541b78535d404245398b8~mv2.jpeg','0245':'0245940ab94e480fb7120708dac9229f~mv2.jpg',
+ '450e':'450e62f8ee5d4d1993a465b809668ae5~mv2.jpeg',ff26:'ff268d43a74a4012b098ea9eefd1d2a3~mv2.jpg',
+ d4f6:'d4f65c1199174657adc00b3f94b5623c~mv2.jpeg','555a':'555affbdbb814c3c83041b2febf08877~mv2.jpg',
+ '6cff':'6cffcbb788d24a76a9d69048e078aa33~mv2.jpg','6da0':'6da07cc663f543c9a54ccc739d851f10~mv2.jpg',
+ '0709':'0709d491e4524feda20c78fd0937876f~mv2.png','69be':'69be4862a51449d78a4f3dc3292dfce9~mv2.jpg',
+ '783f':'783f83a39cad45e58f82cbf96ba5d1fd~mv2.jpg',eced:'ecedfdd44bb1469bb44ca881443e33aa~mv2.jpeg',
+ '8285':'8285825e48a84a229d3cd4b31a54ef84~mv2.jpeg',d601:'d601bb69a98e49fcaadd70e54ebcd813~mv2.jpeg',
+ '8a80':'8a80ed4a0e094b97b79f594ba7f84347~mv2.jpg',a00f:'a00fd425f61948f2b0ac0cde6ff92306~mv2.jpg','1013':'1013e18512254b1b8d5d5ae3137cf656~mv2.jpg','3df1':'3df1a9581710423788b5aa815c880e2f~mv2.jpg',
+ e330:'e330c6b3eac34f559b088cbd368a6dc5~mv2.jpg','1948':'194825e0c61a4e0c936728aa1abcb9bb~mv2.jpg','2979':'29793ff3b6084a76bba40aacd7e12be8~mv2.jpg',
+ '0d61':'0d614261e3ed476da780f18b4e02e9c7~mv2.jpeg',a35a:'a35a8feb302c47c5b2b2e8f174ac0b4f~mv2.jpeg','3503':'3503dc54985b4dc9ba77a044e56d52ed~mv2.jpeg'
+};
+const F=(k,w=800,h=600)=>`https://static.wixstatic.com/media/cf915f_${FID[k]}/v1/fill/w_${w},h_${h},al_c,q_80,enc_auto/f.jpg`;
+// Equipo sin foto propia: ilustración + aviso (se resuelve con la sesión de fotografía)
+const PH=`<svg viewBox="0 0 400 300" role="img" aria-label="Ilustración de pluma vehicular"><rect width="400" height="300" fill="#13335A"/><rect y="230" width="400" height="70" fill="#0B2340"/><rect x="60" y="120" width="44" height="112" rx="4" fill="#9fb3c5"/><rect x="68" y="134" width="28" height="18" rx="2" fill="#1FA2D6"/><rect x="100" y="124" width="250" height="12" rx="6" fill="#fff"/><g fill="#e94b3c"><rect x="140" y="124" width="22" height="12"/><rect x="200" y="124" width="22" height="12"/><rect x="260" y="124" width="22" height="12"/><rect x="320" y="124" width="22" height="12"/></g><text x="200" y="272" fill="#b9c7d4" font-family="Arial" font-size="15" text-anchor="middle">Foto pendiente · sesión de fotografía</text></svg>`;
+const im=(k,w,h,alt='')=>k==='ph'?PH:`<img src="${F(k,w,h)}" alt="${alt.replace(/"/g,'&quot;')}" loading="lazy">`;
+document.querySelectorAll('img[data-f]').forEach(i=>i.src=F(i.dataset.f,+i.dataset.w,+i.dataset.h));
+
+const WA='524612668160';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mx=n=>'$'+Math.round(n).toLocaleString('es-MX');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+window.dataLayer=window.dataLayer||[];const ev=(e,p)=>dataLayer.push(Object.assign({event:e},p||{}));
+const qs=new URLSearchParams(location.search);
+if(qs.get('utm_source')||qs.get('gclid')||qs.get('fbclid'))store.set('aa_origen',[qs.get('utm_source')||(qs.get('gclid')?'google':'meta'),qs.get('utm_medium'),qs.get('utm_campaign')].filter(Boolean).join(' / '));
+const origen=()=>store.get('aa_origen','directo');
+
+const MAT='Acero inoxidable (más de 15 años de vida) o acero al carbón con pintura automotriz (más de 10 años)';
+const COBRO='Monedas y billetes con cambio · tarjeta de crédito y débito · QR y pago móvil';
+// [id, línea, nombre, descripción, fotos, sectores, chips, puntos]
+const P=[
+ [1,'Torniquetes y kioscos','Torniquete de cuerpo completo con kiosco de cobro','Peine de entrada y de salida con kiosco que recibe monedas, da cambio y registra cada acceso.',['fdf2','d56f','af7f'],['banos','parques','deportivos','escuelas'],['Acero inoxidable','Da cambio','WiFi'],['Peine de entrada y peine de salida','Kiosco de cobro con iluminación LED indicativa','Instrucciones, señales y tu logo en corte láser','Anclado para total rigidez · uso rudo']],
+ [2,'Torniquetes y kioscos','Control de acceso doble con techo','Dos torniquetes de cuerpo completo con kiosco central, barandales y techo con material aislante.',['9db5','0245'],['banos','deportivos','parques'],['Alto flujo','Techo aislante','Tarjeta de control'],['Dos accesos con un solo kiosco de cobro','Techo con material aislante y barandales del mismo acabado','Puerta de acceso para silla de ruedas','Tarjeta de control que registra los ingresos diarios']],
+ [3,'Torniquetes y kioscos','Torniquete de medio cuerpo','Ahorra espacio y da seguridad. Para lugares con flujo moderado de personas.',['d4f6','555a'],['banos','escuelas'],['Ahorra espacio','Monedero electrónico'],['Monedero electrónico y tarjeta de control','Cobro automático y cambio a alta velocidad','Ideal para baños y accesos de flujo moderado','Diseño con tu logo y señalización']],
+ [4,'Baños públicos','Contrachapa de cobro','La opción para espacios reducidos: cobra exacto y da cambio según la tarifa que programes.',['450e','ff26'],['banos'],['Espacios reducidos','Tarifa programable'],['Se instala en la puerta, sin torniquete','Cobro exacto con cambio según la tarifa programada','Panel iluminado con instrucciones para el usuario','Compatible con expendedor de papel']],
+ [5,'Baños públicos','Expendedor automático de papel higiénico','Se sincroniza con el acceso: el papel se paga desde el kiosco, sin doble cobro.',['8a80','a00f','1013','3df1'],['banos','balnearios'],['Antidesperdicio','Sincronizado'],['Sensor que detecta si ya se despachó papel','Sistema de rodillos que evita la manipulación','El cobro del papel se hace desde el kiosco de acceso','Recibe monedas y da cambio']],
+ [6,'Baños públicos','Sistema de cobro para regaderas','El usuario elige su regadera, paga y el agua corre por el tiempo pagado, con cronómetro a la vista.',['e330','1948','2979'],['balnearios','deportivos','banos'],['Cobro por tiempo','Ahorro de agua'],['Teclado para elegir el número de regadera','Pago con monedas o billetes, con cambio','El tiempo corre al abrir la llave, con cronómetro visible','Al terminar el tiempo se corta el flujo de agua']],
+ [7,'Baños públicos','Mamparas de acero inoxidable','Mamparas sencillas o con tambor y puertas del mismo acabado, para uso rudo.',['0d61','a35a','3503'],['banos','balnearios'],['Uso rudo','Sencillas o con tambor'],['Puertas con bisagras o pasador cerrojo','Mismo material y acabado que las mamparas','Ancladas para total rigidez','Ideales para ambientes húmedos']],
+ [8,'Taquillas automáticas','Taquilla automática para parques','Acceso para parques y zoológicos con peines de entrada y salida y cobro con cambio las 24 horas.',['6cff'],['parques','balnearios'],['24 horas','Media luna'],['Un peine de entrada y uno de salida','Dos barandales tipo media luna','Visibilidad las 24 horas con iluminación LED','Cobro con tarjeta y QR; el dinero llega a tu cuenta']],
+ [9,'Taquillas automáticas','Taquilla para deportivos','Acceso con cobro para unidades deportivas, con la imagen de tu instalación.',['6da0'],['deportivos'],['Imagen personalizada','Registro diario'],['Diseño con la imagen de tu deportivo','Registro detallado de ingresos en tiempo real','Monitoreo desde cualquier celular o computadora','Atención en caso de anomalías en el cobro']],
+ [10,'Taquillas automáticas','Acceso para escuelas y empresas','Torniquetes y kiosco para controlar la entrada y salida de alumnos, personal y visitantes.',['0709','69be'],['escuelas'],['Entrada y salida','Biométrico opcional'],['Peines de entrada y salida con registro','Compatible con lector biométrico (accesorios adicionales)','Adaptación a escáner, memoria USB e internet','Encendido y apagado programado']],
+ [11,'Acceso portátil','Acceso portátil sobre traila','Control de acceso y cobro para eventos en distintos lugares o temporadas. Se instala y desinstala fácil.',['783f','eced'],['ferias','parques'],['Se transporta','Gabinete portátil'],['Montado sobre traila, listo para mover','Cobro con monedas, billetes, tarjeta, QR y lector de boletos','Impresora de boletos y tarjeta de lealtad opcionales','Gabinete portátil con iluminación LED']],
+ [12,'Acceso portátil','Baños públicos portátiles','Sistema completo sobre traila: sanitarios de hombres y mujeres, torniquetes con cobro, lavamanos y expendedor de papel.',['8285','d601'],['ferias','banos'],['Panel solar','Llave en mano'],['Sanitarios para hombres y mujeres con ventilación, luz y desagüe','Torniquetes de acceso con cobro y cambio','Lavamanos portátil y expendedor automático de papel','Funciona con panel solar']],
+ [13,'Estacionamientos','Control de acceso vehicular','Para estacionamientos, pensiones y centrales: cobro por hora, día, semana o mes, con cambio.',['ph'],['estacionamientos'],['Pluma con sensores','Tarifa por tiempo'],['Plumas con sensores inteligentes de tiempo y acercamiento','Pago en efectivo, tarjeta o QR, con cambio','Tarifas por hora, día, semana o mes','Memoria con cada registro y movimiento']]
+].map(([id,lin,nom,d,fotos,sec,chips,pts])=>({id,lin,nom,d,fotos,sec,chips,pts}));
+const LINEAS=['Torniquetes y kioscos','Baños públicos','Taquillas automáticas','Acceso portátil','Estacionamientos'];
+const LF={'Torniquetes y kioscos':'fdf2','Baños públicos':'450e','Taquillas automáticas':'6cff','Acceso portátil':'783f','Estacionamientos':'ph'};
+const SECT=[['banos','Baños públicos','Cobra la entrada y el papel sin personal en caja','9db5'],['parques','Parques y zoológicos','Taquillas que funcionan las 24 horas','6cff'],['balnearios','Balnearios','Regaderas por tiempo y acero para ambiente húmedo','e330'],['deportivos','Deportivos','Acceso y regaderas con cobro automático','6da0'],['ferias','Ferias y eventos','Acceso y baños que se mueven contigo','783f'],['escuelas','Escuelas y empresas','Registro de cada entrada y salida','0709'],['estacionamientos','Estacionamientos','Cobro por hora, día o mes','ph']];
+const SN=Object.fromEntries(SECT.map(s=>[s[0],s[1]]));
+let lin='Todo',sec=null,q='',orden='rel',cot=store.get('aa_cot',[]);
+
+$('#nav').innerHTML=['Todo',...LINEAS].map(c=>`<button data-c="${esc(c)}">${c==='Todo'?'<span class="ti">AA</span>':LF[c]==='ph'?'<span class="ti">P</span>':`<img src="${F(LF[c],80,80)}" alt="" loading="lazy">`}${esc(c==='Todo'?'Todos los equipos':c)}</button>`).join('');
+$('#ideaRow').innerHTML=SECT.map(([k,t,s,f])=>`<button class="idea" data-s="${k}"><div class="im">${im(f,480,540)}</div><b>${esc(t)}</b><span>${esc(s)}<i>→</i></span></button>`).join('');
+const ir=$('#ideaRow');ir.addEventListener('scroll',()=>{const m=ir.scrollWidth-ir.clientWidth;$('#idBar').style.left=(m?ir.scrollLeft/m*70:0)+'%'});
+const marcar=()=>{document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('on',!sec&&b.dataset.c===lin));document.querySelectorAll('.idea').forEach(b=>b.classList.toggle('on',b.dataset.s===sec))};
+const setLin=c=>{lin=c;sec=null;marcar();pintar()};
+const setSec=s=>{sec=s;lin='Todo';q='';$('#q').value='';marcar();pintar()};
+document.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){q='';$('#q').value='';setLin(c.dataset.c);$('#equipos').scrollIntoView()}const s=e.target.closest('[data-s]');if(s){setSec(s.dataset.s);$('#equipos').scrollIntoView()}});
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+$('#fBuscar').onsubmit=e=>{e.preventDefault();ev('search',{search_term:q});$('#equipos').scrollIntoView()};
+$('#q').oninput=()=>{q=$('#q').value.trim();if(q&&(lin!=='Todo'||sec)){lin='Todo';sec=null;marcar()}pintar()};
+$('#orden').onclick=e=>{const o=e.target.dataset.o;if(!o)return;orden=o;document.querySelectorAll('#orden button').forEach(b=>b.classList.toggle('on',b.dataset.o===o));pintar()};
+function filtrados(){
+ let r=P.filter(p=>(lin==='Todo'||p.lin===lin)&&(!sec||p.sec.includes(sec))&&(!q||norm(p.nom+' '+p.lin+' '+p.d+' '+p.sec.map(s=>SN[s]).join(' ')).includes(norm(q))));
+ if(orden==='az')r=[...r].sort((a,b)=>a.nom.localeCompare(b.nom,'es'));
+ return r;
+}
+const enCot=id=>cot.some(x=>x.id===id);
+function pintar(){
+ const r=filtrados();
+ $('#tituloLista').textContent=q?`Resultados para «${q}»`:sec?'Equipos para '+SN[sec].toLowerCase():(lin==='Todo'?'Todos los equipos':lin);
+ $('#cnt').textContent=r.length+(r.length===1?' equipo':' equipos');
+ $('#grid').innerHTML=r.length?r.map(p=>`<article class="card"><div class="im" data-ver="${p.id}"><span class="tag">${esc(p.lin)}</span>${im(p.fotos[0],640,480,p.nom)}</div><h3 data-ver="${p.id}">${esc(p.nom)}</h3><span class="d">${esc(p.d)}</span><div class="chips">${p.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div><span class="cot-p"><i></i>Precio bajo cotización</span><button class="add${enCot(p.id)?' ok':''}" data-add="${p.id}">${enCot(p.id)?'✓ En tu cotización':'+ Agregar a mi cotización'}</button></article>`).join(''):'<div class="vacio">No encontramos equipos con esa búsqueda. Escríbenos por WhatsApp y te decimos qué te conviene.</div>';
+}
+
+// ficha
+let fp=null,fq=1;
+function ver(id){
+ const p=P.find(x=>x.id==id);if(!p)return;fp=p;fq=1;ev('view_item',{item_id:p.id,item_name:p.nom});
+ const ph=p.fotos[0]==='ph';
+ $('#ficha').innerHTML=`<button class="f-x" id="cerrarFicha" aria-label="Cerrar">×</button><div class="fi">
+ <div class="gal"><div class="gr" id="fGrande">${im(p.fotos[0],1000,750,p.nom)}</div>${p.fotos.length>1?`<div class="mini">${p.fotos.map((f,i)=>`<img src="${F(f,168,126)}" alt="" data-fo="${f}" class="${i?'':'on'}">`).join('')}</div>`:''}</div>
+ <div class="info"><div class="ln">${esc(p.lin)}</div><h1>${esc(p.nom)}</h1><p>${esc(p.d)}</p>
+ <ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <div class="compra"><div class="cot-p">Precio bajo cotización</div><div class="nt">Cada equipo se fabrica a la medida de tu espacio. Te enviamos la propuesta con precio, tiempos e instalación.</div><div class="cant"><button data-fq="-1" aria-label="Menos">−</button><span id="fq">1</span><button data-fq="1" aria-label="Más">+</button><span style="width:auto;font-weight:400;font-size:13px;color:var(--g2)">equipos</span></div>
+ <button class="pill ng" id="fAdd">Agregar a mi cotización</button><button class="pill ac" id="fBuy">Cotizar ahora</button></div>
+ <details class="ac" open><summary>Especificaciones</summary><div><table><tr><td>Material</td><td>${MAT}</td></tr><tr><td>Formas de cobro</td><td>${COBRO}</td></tr><tr><td>Control</td><td>Encendido y apagado por WiFi desde el celular · registro de ingresos</td></tr><tr><td>Para</td><td>${p.sec.map(s=>SN[s]).join(', ')}</td></tr></table></div></details>
+ <details class="ac"><summary>Instalación y capacitación</summary><div>Instalación rápida y capacitación incluidas. Instalamos en todo México; te acompañamos con refacciones y servicio porque el equipo lo fabricamos nosotros.</div></details>
+ <details class="ac"><summary>Personalización</summary><div>Instrucciones, señales y tu logo en corte láser, con iluminación LED indicativa para que el usuario sepa por dónde entrar.</div></details>
+ ${ph?'<p style="font-size:12.5px;color:var(--g2)">Este equipo aún no tiene foto propia: se produce en la sesión de fotografía.</p>':''}
+ </div></div>`;
+ $('#ficha').classList.add('on');$('#capa').classList.add('on');$('#ficha').scrollTop=0;
+}
+const cerrarFicha=()=>{$('#ficha').classList.remove('on');if(!$('#cajon').classList.contains('on'))$('#capa').classList.remove('on')};
+$('#ficha').onclick=e=>{const t=e.target;
+ if(t.id==='cerrarFicha')cerrarFicha();
+ if(t.dataset.fo){$('#fGrande').innerHTML=im(t.dataset.fo,1000,750,fp.nom);document.querySelectorAll('.mini img').forEach(i=>i.classList.toggle('on',i===t))}
+ if(t.dataset.fq){fq=Math.max(1,fq+ +t.dataset.fq);$('#fq').textContent=fq}
+ if(t.id==='fAdd')agregar(fp.id,fq);
+ if(t.id==='fBuy'){agregar(fp.id,fq,true);cerrarFicha();abrirCot()}};
+$('#grid').onclick=e=>{const v=e.target.closest('[data-ver]');if(v)ver(v.dataset.ver);const a=e.target.closest('[data-add]');if(a)agregar(+a.dataset.add,1)};
+$('#capa').onclick=()=>{cerrarFicha();cerrarCot()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){cerrarFicha();cerrarCot()}});
+
+// cotización
+function toast(t){$('#toastT').textContent=t;$('#toast').classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').classList.remove('on'),2600)}
+$('#toastVer').onclick=()=>{$('#toast').classList.remove('on');abrirCot()};
+function agregar(id,n,s){const it=cot.find(x=>x.id===id);if(it)it.n+=n;else cot.push({id,n});guardar();const p=P.find(x=>x.id===id);ev('add_to_quote',{item_id:id,item_name:p.nom,quantity:n});if(!s)toast('Agregado a tu cotización');pintar()}
+function guardar(){store.set('aa_cot',cot);$('#nCot').textContent=cot.reduce((a,x)=>a+x.n,0);pintarCot()}
+let paso=1,calcTxt='';
+function pintarCot(){
+ if(paso===1){
+  $('#cjB').innerHTML='<div class="paso">Paso 1 de 2 · Equipos que te interesan</div>'+(cot.length?cot.map(x=>{const p=P.find(y=>y.id===x.id);return `<div class="item">${im(p.fotos[0],168,126)}<div><b class="n">${esc(p.nom)}</b>${esc(p.lin)}<div class="q"><button data-cq="${p.id}" data-d="-1" aria-label="Menos">−</button>${x.n}<button data-cq="${p.id}" data-d="1" aria-label="Más">+</button><button class="x" data-del="${p.id}">Quitar</button></div></div></div>`}).join(''):'<div class="vacio">Aún no agregas equipos. También puedes pedir la cotización y contarnos tu proyecto.</div>')+(calcTxt?`<p class="paso" style="margin-top:12px">Desde la calculadora: ${esc(calcTxt)}</p>`:'');
+  $('#cjF').innerHTML=`<p class="nt">El precio depende de las medidas, el material y la forma de cobro. Te enviamos la propuesta sin costo.</p><button class="pill ng" id="seguir">Continuar con mis datos</button>`;
+ }else{
+  const v=store.get('aa_datos',{});
+  $('#cjB').innerHTML=`<div class="paso">Paso 2 de 2 · Cuéntanos de tu proyecto</div><form class="form" id="fDatos"><label>Nombre<input name="nombre" required value="${esc(v.nombre||'')}" autocomplete="name"></label><label>Empresa o negocio<input name="empresa" value="${esc(v.empresa||'')}" autocomplete="organization"></label><label>Giro<select name="giro">${SECT.map(s=>`<option${v.giro===s[1]?' selected':''}>${s[1]}</option>`).join('')}<option>Otro</option></select></label><div class="dos"><label>Ciudad y estado<input name="ciudad" required value="${esc(v.ciudad||'')}"></label><label>Personas por día<input name="afl" inputmode="numeric" value="${esc(v.afl||'')}" placeholder="aprox."></label></div><label>Teléfono / WhatsApp<input name="tel" required inputmode="tel" value="${esc(v.tel||'')}" autocomplete="tel"></label><label>¿Algo más que debamos saber?<textarea name="nota" rows="2" placeholder="Ej.: cerca de la playa, uso en temporada…"></textarea></label><button type="button" class="x" id="volver" style="justify-self:start;border:0;background:none;text-decoration:underline">← Volver a los equipos</button></form>`;
+  $('#cjF').innerHTML=`<p class="nt">Respondemos en horario laboral con una propuesta para tu espacio.</p><button class="pill wa" id="enviar">Enviar solicitud por WhatsApp</button>`;
+ }
+}
+$('#cajon').onclick=e=>{const t=e.target;
+ if(t.dataset.cq){const it=cot.find(x=>x.id==t.dataset.cq);it.n=Math.max(1,it.n+ +t.dataset.d);guardar();pintar()}
+ if(t.dataset.del){cot=cot.filter(x=>x.id!=t.dataset.del);guardar();pintar()}
+ if(t.id==='seguir'){paso=2;ev('begin_quote');pintarCot()}
+ if(t.id==='volver'){paso=1;pintarCot()}
+ if(t.id==='enviar'){const f=$('#fDatos');if(!f.reportValidity())return;const v=Object.fromEntries(new FormData(f));store.set('aa_datos',{nombre:v.nombre,empresa:v.empresa,giro:v.giro,ciudad:v.ciudad,afl:v.afl,tel:v.tel});
+  const txt='Hola Accesos Automáticos, quiero una cotización:\n'+(cot.length?cot.map(x=>{const p=P.find(y=>y.id===x.id);return `• ${x.n} × ${p.nom}`}).join('\n'):'• Aún no elijo equipo, quiero asesoría')+`\n${calcTxt?'\nCalculadora: '+calcTxt+'\n':''}\nNombre: ${v.nombre}${v.empresa?'\nNegocio: '+v.empresa:''}\nGiro: ${v.giro}\nCiudad: ${v.ciudad}${v.afl?'\nPersonas por día: '+v.afl:''}\nTeléfono: ${v.tel}${v.nota?'\nNota: '+v.nota:''}\nOrigen: ${origen()}`;
+  ev('generate_lead');
+  cerrarCot();waEjemplo(txt.replace('Origen: directo','Origen: Google / búsqueda «torniquetes para baños públicos»'))}
+};
+const abrirCot=()=>{paso=1;pintarCot();$('#cajon').classList.add('on');$('#capa').classList.add('on')};
+const cerrarCot=()=>{$('#cajon').classList.remove('on');if(!$('#ficha').classList.contains('on'))$('#capa').classList.remove('on')};
+$('#abrirCot').onclick=abrirCot;$('#cerrarCot').onclick=cerrarCot;
+document.querySelector('[data-cotizar-hero]').onclick=abrirCot;
+
+// calculadora
+function calc(){const f=Object.fromEntries([...new FormData($('#calc'))].map(([k,v])=>[k,Math.max(0,+v||0)]));const m=f.p*f.t*Math.min(f.d,31),fu=m*Math.min(f.f,100)/100;$('#cV').textContent=mx(m);$('#cF').textContent=mx(fu);$('#cA').textContent=mx(fu*12);return `${f.p} personas/día × $${f.t} × ${f.d} días = ${mx(m)} al mes`}
+$('#calc').oninput=()=>{calcTxt=calc()};calc();
+document.querySelector('[data-cotizar-calc]').onclick=()=>{calcTxt=calc();ev('calc_quote');abrirCot()};
+
+document.addEventListener('click',e=>{const y=e.target.closest('[data-wa-yinet]');if(y)y.href='https://wa.me/525654721277?text='+encodeURIComponent('Hola Yinet, vi la web que diseñaron para Accesos Automáticos. Me gustaría agendar una reunión por Meet.')});
+
+// ===== notas de propuesta =====
+const NOTAS={
+ buscar:['Buscador de equipos','Tu cliente escribe «regaderas», «traila» o «baño público» y encuentra el equipo al instante, aunque no ponga acentos.'],
+ sector:['Soluciones por giro','Ejemplo: el dueño de un balneario o de un deportivo elige su giro y ve solo los equipos que le sirven. Cada giro también puede tener su propia página para Google y para los anuncios.'],
+ nav:['Menú por línea de equipo','Ejemplo del menú fijo: el cliente cambia de línea (torniquetes, baños, taquillas, portátil, estacionamientos) sin perderse, en celular y computadora.'],
+ hero:['Portada con el argumento de venta','Ejemplo: la portada habla del beneficio para el negocio (cobrar sin manejar efectivo), no solo del equipo, y lleva directo a cotizar.'],
+ sellos:['Diferenciales a la vista','Ejemplo: lo que te distingue de los equipos importados baratos —acero inoxidable, cambio, cobro digital, control desde el celular— visible desde el inicio.'],
+ calc:['Calculadora de retorno','Ejemplo: ninguna empresa del sector en México publica este cálculo. El cliente pone sus números y llega a la cotización con su retorno ya entendido.'],
+ orden:['Ordenar equipos','Ejemplo: el cliente ordena el catálogo como prefiera.'],
+ ficha:['Ficha técnica del equipo','Así se vería cada equipo: fotos, características, materiales, formas de cobro e instalación. Es la página que se comparte por WhatsApp y que Google muestra en sus resultados.'],
+ add:['Agregar a la cotización','Ejemplo: como tus equipos se fabrican a la medida, el cliente no compra: arma su lista de equipos y pide la propuesta, como en un catálogo industrial.'],
+ cot:['Mi cotización','Así vería su solicitud: equipos y cantidades, en dos pasos sencillos.'],
+ datos:['Datos del proyecto','El cliente deja giro, ciudad y afluencia. Tu equipo recibe todo lo necesario para cotizar sin repreguntar.'],
+ planta:['Fabricación propia','Ejemplo: aquí iría el video de tu planta en Celaya. Mostrar que fabricas es tu mayor argumento frente al equipo importado.'],
+ inst:['Instalación en todo México','Ejemplo: deja claro desde el inicio que instalas y capacitas en todo el país, y que buscas distribuidores en Latinoamérica.'],
+ pago:['Formas de cobro','Ejemplo: todas las formas en que tus equipos cobran, para que el cliente vea que se adapta a su negocio.'],
+ foto:['Galería de fotos','Ejemplo con tus fotos actuales. Con la sesión de fotografía, cada equipo tendría fotos nuevas de producto, de detalle y funcionando.'],
+ ubic:['Contacto','Ejemplo: tu teléfono y ubicación en Celaya siempre a la mano.']
+};
+let notaT;
+function nota(k){const n=NOTAS[k];if(!n)return;$('#notaT').textContent=n[0];$('#notaP').textContent=n[1];$('#nota').classList.add('on');clearTimeout(notaT);notaT=setTimeout(()=>$('#nota').classList.remove('on'),7000);ev('nota_propuesta',{nota:k})}
+$('#notaX').onclick=()=>$('#nota').classList.remove('on');
+document.addEventListener('click',e=>{const t=e.target;
+ if(t.closest('#nota,#waM,.prop,#sm'))return;
+ if(t.closest('[data-wa]')){e.preventDefault();e.stopImmediatePropagation();waEjemplo('Hola Accesos Automáticos, tengo un balneario y quiero información de torniquetes con cobro y regaderas por tiempo.\n\nOrigen: Instagram / anuncio de balnearios');return}
+ if(t.closest('[data-cotizar-calc]'))return nota('calc');
+ if(t.closest('.idea'))return nota('sector');
+ if(t.closest('[data-blk=planta]'))return nota('planta');
+ if(t.closest('[data-blk=inst]'))return nota('inst');
+ if(t.closest('[data-blk=pago]'))return nota('pago');
+ if(t.closest('.tnav')||t.closest('#nav'))return nota('nav');
+ if(t.closest('.sellos'))return nota('sellos');
+ if(t.closest('#hero'))return nota('hero');
+ if(t.closest('#orden'))return nota('orden');
+ if(t.closest('[data-add]')||t.id==='fAdd')return nota('add');
+ if(t.closest('[data-ver]'))return nota('ficha');
+ if(t.dataset.fo)return nota('foto');
+ if(t.closest('#abrirCot')||t.id==='fBuy')return nota('cot');
+ if(t.id==='seguir')return nota('datos');
+ if(t.closest('a[href="#contacto"]'))return nota('ubic');
+},true);
+$('#q').addEventListener('focus',()=>nota('buscar'));
+document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('focus',()=>nota('calc')));
+function waEjemplo(txt){$('#waTxt').textContent=txt;$('#waM').classList.add('on');$('#nota').classList.remove('on')}
+$('#waX').onclick=()=>$('#waM').classList.remove('on');
+$('#waM').onclick=e=>{if(e.target.id==='waM')$('#waM').classList.remove('on')};
+
+// ===== ventanas de servicio con ejemplo =====
+const SRV={
+web:{k:'Diseño de tu página web',t:'Una web que trabaje como tu mejor vendedor',p:'Tu catálogo de equipos en tu propio dominio, con fichas técnicas, soluciones por giro, calculadora de retorno y solicitud de cotización que llega a tu WhatsApp. Es la misma web que ves debajo de esta propuesta.',
+ a:['Recuperar y asegurar tu dominio accesosautomaticosdelatinoamerica.com: hoy redirige a un sitio ajeno, y es lo primero que conviene resolver.','Catálogo de tus líneas de equipo con ficha técnica, fotos y formas de cobro.','Páginas por giro: baños públicos, parques, balnearios, deportivos, ferias, escuelas y estacionamientos.','Cotizador que entrega a tu WhatsApp los equipos, el giro, la ciudad, la afluencia y de dónde vino el cliente.','Medición de cada visita: qué anuncio o búsqueda trajo cada solicitud.'],
+ e:['La web habla al dueño del negocio que cobra la entrada, no solo al responsable de seguridad.','La calculadora de retorno convierte el precio en inversión: ninguna empresa del sector la publica en México.','Rápida en celular y lista para Google y para los anuncios.'],
+ m:()=>`<div class="mock-l">Así se vería · accesosautomaticosdelatinoamerica.com</div><div class="br"><i></i><i></i><i></i><span>accesosautomaticosdelatinoamerica.com/banos-publicos</span></div><div class="tw"><div class="h">ACCESOS AUTOMÁTICOS<em></em></div><div class="g">${[['fdf2','Torniquete con kiosco'],['450e','Contrachapa'],['e330','Regaderas']].map(x=>`<div><img src="${F(x[0],240,240)}" alt=""><b>${x[1]}</b>Bajo cotización</div>`).join('')}</div></div><div class="mock-n">Puedes recorrerla completa más abajo.</div>`},
+contenido:{k:'Fotografía y video de tus equipos',t:'Que se vea lo que ya fabricas',p:'Hoy tus mejores argumentos —la planta, el acero, los equipos funcionando en seis estados— casi no se ven. Hacemos una producción en tu planta y en instalaciones para que la web, las redes y tu equipo de ventas tengan material propio.',
+ a:['Guion de cada pieza, aprobado antes de grabar.','Fotografía de producto de cada línea: equipo completo, detalle del kiosco y acabado.','Video de proceso en planta: corte de acero, electrónica, ensamble y pruebas.','Equipos funcionando: moneda, cambio, apertura, registro y monitoreo desde el celular.','Video corporativo con tomas aéreas, en versión horizontal y vertical.'],
+ e:['Empezar por las líneas de mayor valor y por los giros con más oportunidad: balnearios, ferias y baños públicos.','Cada pieza sirve en tres lugares: la web, las redes y el WhatsApp de ventas.'],
+ m:()=>`<div class="mock-l">Así se vería el set de un equipo</div><div class="ft"><div><img src="${F('fdf2',300,300)}" alt=""><span>Producto</span></div><div class="vid"><img src="${F('9db5',300,300)}" alt=""><span>Video funcionando</span></div><div><img src="${F('ff26',300,300)}" alt=""><span>Detalle del kiosco</span></div><div><img src="${F('6cff',300,300)}" alt=""><span>Instalación real</span></div></div><div class="mock-n">Ejemplo con tus fotos actuales. En la sesión se hace este set para cada línea.</div>`},
+google:{k:'Publicidad en Google',t:'Aparecer cuando buscan «torniquetes para baños públicos»',p:'Quien busca un torniquete con cobro en Google ya tiene el problema y el presupuesto. Con Google Ads apareces arriba y el clic llega a la ficha del equipo o a la página de su giro.',
+ a:['Estudio de palabras clave con el Método Mil Puertas (MMP) de Scala Consultorías: miles de búsquedas de contratación con menos competencia, por giro y por ciudad.','Campañas por línea: torniquetes, baños públicos, taquillas, acceso portátil y estacionamientos.','Anuncios que llevan a la página del giro, con la calculadora y el cotizador.','Palabras negativas para no pagar por quien busca empleo, manuales o equipo usado.'],
+ e:['Cobertura nacional con prioridad a los estados donde ya tienes instalaciones.','Medimos solicitudes de cotización y conversaciones, no solo clics.','Más inversión antes de las temporadas: vacaciones, Semana Santa y ferias regionales.'],
+ m:()=>`<div class="mock-l">Así se vería en Google</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">torniquetes para baños públicos</div></div><div class="g-ad"><small>Patrocinado · accesosautomaticosdelatinoamerica.com</small><a>Torniquetes con Cobro y Cambio | Fabricantes en Celaya</a><p>Acero inoxidable, cobro con monedas, tarjeta y QR. Instalación en todo México. Cotización sin costo.</p><div class="g-sl"><a>Baños públicos</a><a>Regaderas por tiempo</a><a>Calcula tu retorno</a></div></div><div class="g-ad"><small>Patrocinado · accesosautomaticosdelatinoamerica.com</small><a>Acceso Portátil para Ferias | Torniquetes sobre Traila</a><p>Cobra la entrada en cualquier evento. Se instala y desinstala fácil.</p></div><div class="mock-n">Ejemplo ilustrativo con tus equipos.</div>`},
+meta:{k:'Publicidad en Meta',t:'Llegar al dueño del negocio mientras navega',p:'El dueño de un balneario, un deportivo o un baño concesionado no siempre busca en Google, pero sí entra a Facebook e Instagram. Ahí le mostramos tus equipos funcionando y la cuenta de cuánto efectivo se le escapa.',
+ a:['Campañas por giro con tus videos de equipos funcionando.','Públicos de dueños y administradores de negocios con cobro de acceso.','Anuncios de mensajes para quien prefiere preguntar por WhatsApp.','Reimpacto: quien vio la calculadora o una ficha la vuelve a ver en Instagram.'],
+ e:['Piezas que hablan de retorno: «con 300 personas al día, el equipo se paga solo».','Pruebas A/B de piezas y textos; informe mensual corto con inversión, conversaciones y cotizaciones.'],
+ m:()=>`<div class="mock-l">Así se vería en Instagram</div><div class="ig-h"><i>AA</i><div><b>accesosautomaticoslat</b><small>Publicidad</small></div></div><div class="ig-car">${[['9db5','Deportivo · Celaya'],['e330','Regaderas por tiempo'],['783f','Acceso portátil']].map(x=>`<div><img src="${F(x[0],400,400)}" alt=""><span>${x[1]}</span></div>`).join('')}</div><div class="ig-cta">Enviar mensaje <span>›</span></div><div class="ig-t"><b>accesosautomaticoslat</b> ¿Cuánto efectivo se te escapa en la entrada? Torniquetes que cobran, dan cambio y registran cada peso. Fabricados en Celaya.</div>`},
+seo:{k:'Posicionamiento en Google',t:'Que te encuentren sin pagar por cada clic',p:'Hoy, al buscar tu nombre en Google, tu web no aparece entre los resultados. Trabajamos para que tu sitio y tu ficha de Google Maps aparezcan cuando buscan tus equipos o tu empresa.',
+ a:['Páginas por equipo y por giro con títulos y textos que Google entiende.','Contenido que nadie en el sector publica: cálculo de retorno y guías por giro.','Ficha de Google Maps unificada, con fotos, horarios y reseñas de tus clientes.','Alta en Google Search Console y seguimiento mensual de posiciones.'],
+ e:['El posicionamiento suma visitas que no pagas por clic y crece mes a mes.','Se complementa con Google Ads: anuncios hoy, posicionamiento a mediano plazo.'],
+ m:()=>`<div class="mock-l">Así se vería en los resultados</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">accesos automáticos de latinoamérica</div></div><div class="g-map"><i></i><div><b>Accesos Automáticos de Latinoamérica</b>Fabricante de control de acceso · Celaya<br>Abierto · 461 266 8160</div></div><div class="g-org"><cite>accesosautomaticosdelatinoamerica.com › torniquetes</cite><a>Torniquetes con cobro y cambio | Accesos Automáticos</a><p>Fabricamos en Celaya torniquetes, taquillas y accesos portátiles en acero inoxidable. Instalación en todo México.</p></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
+ventas:{k:'Trabajo con tu equipo de ventas',t:'Que cada solicitud termine en instalación',p:'Un equipo de más de $200,000 no se vende en un mensaje. Ordenamos cada solicitud en un embudo, con seguimiento, visita técnica y propuesta, y medimos cuántas se convierten en venta.',
+ a:['Embudo de ventas en un CRM: cada prospecto con su etapa, su giro y su vendedor.','Respuesta inmediata por WhatsApp con la ficha del equipo y la calculadora.','Seguimiento programado a quien cotizó y no ha decidido.','Indicadores mensuales: solicitudes, visitas, propuestas, ventas y costo por venta.'],
+ e:['Conectar la publicidad con las ventas reales: saber qué anuncio trajo cada instalación.','Material de apoyo para el vendedor: video, ficha y casos por giro, listos para mandar.'],
+ m:()=>`<div class="mock-l">Así se vería tu embudo de ventas</div><div class="crm"><div><h4>Nuevo</h4><p>Balneario<small>Instagram · hace 5 min</small></p><p>Feria regional<small>Google</small></p></div><div><h4>Visita técnica</h4><p>Baños públicos<small>Querétaro</small></p></div><div><h4>Propuesta</h4><p>Deportivo<small>2 accesos + regaderas</small></p></div><div><h4>Instalado</h4><p>Parque<small>Taquilla automática</small></p></div></div><div class="crm-k"><div><b>32</b>solicitudes</div><div><b>9</b>propuestas</div><div><b>3</b>ventas</div></div><div class="mock-n">Cifras de ejemplo, solo para ilustrar.</div>`}
+};
+function srv(k){const d=SRV[k];if(!d)return;
+ $('#smIn').innerHTML=`<div><div class="sm-k">Propuesta · ${d.k}</div><h2>${d.t}</h2><p>${d.p}</p><h3>Acciones</h3><ol>${d.a.map(x=>`<li>${x}</li>`).join('')}</ol><h3>Estrategia para Accesos Automáticos</h3><ul>${d.e.map(x=>`<li>${x}</li>`).join('')}</ul><a class="sm-cta" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a></div><div class="mock">${d.m()}</div>`;
+ $('#sm').classList.add('on');$('#sm .sm-c').scrollTop=0;ev('ver_servicio',{servicio:k})}
+document.querySelectorAll('[data-srv]').forEach(b=>b.onclick=()=>srv(b.dataset.srv));
+$('#smX').onclick=()=>$('#sm').classList.remove('on');
+$('#sm').addEventListener('click',e=>{if(e.target.id==='sm')$('#sm').classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#sm').classList.remove('on')});
+setLin('Todo');guardar();
+}
+
+</script>
+</body>
+</html>
