@@ -252,6 +252,7 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
 .avf .note,.pay .note{grid-column:1/-1;font-size:13px;color:var(--sub);margin:0}
 .avf label:has(textarea){grid-column:1/-1}
 .avf .bad{border-color:#B85C38}
+.avf .sec{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;background:light-dark(#EEF6EE,#1f2a1f);border:1px solid light-dark(#cfe3cf,#344634);border-radius:12px;padding:12px 14px}.avf .sec svg{flex:none;color:#2e7d32}.avf .sec p{margin:0;font-size:14px}
 .avb{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.avb .vw{width:auto;flex:0 0 auto}.avb button{border:0;cursor:pointer;font:700 15px Poppins,system-ui,sans-serif}
 .avmsg{font-weight:600;margin-top:10px;min-height:1.4em}
 .pay{position:sticky;top:50px;background:#1B1710;color:#F3EEE2;border-radius:20px;padding:22px}
@@ -344,11 +345,8 @@ foot,.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;fo
         <label>Página web actual (si tienen)<input name="Web actual"></label>
       </fieldset>
       <fieldset><legend>5 · Tarjeta para pagar la publicidad</legend>
-        <p class="note">La publicidad la pagas tú directo a Meta y a Google. Aquí solo pedimos los <b>últimos 4 dígitos</b>; nunca el número completo.</p>
-        <label>Titular de la tarjeta<input name="Titular de la tarjeta" required></label>
-        <label>Últimos 4 dígitos<input name="Tarjeta (últimos 4)" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required></label>
-        <label>Tipo<select name="Tipo de tarjeta"><option>Crédito</option><option>Débito</option></select></label>
-        <label>Datos de facturación (razón social y RUT, si es distinto)<input name="Facturación"></label>
+        <div class="sec"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><b>Tus datos están protegidos.</b> Solo pedimos los últimos 4 dígitos para identificar la tarjeta. Nunca te vamos a pedir el número completo, el código de seguridad ni la fecha de vencimiento: la tarjeta la cargas tú directamente en Meta y en Google, y la publicidad la pagas a ellos.</p></div>
+        <label>Últimos 4 dígitos de la tarjeta<input name="Tarjeta (últimos 4)" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="••••" autocomplete="off" required></label>
       </fieldset>
       <fieldset><legend>6 · Accesos</legend>
         <label>¿Cómo prefieres darnos acceso?<select name="Accesos"><option>Me guían y lo hago yo</option><option>Prefiero coordinarlo por WhatsApp</option></select></label>
@@ -553,7 +551,7 @@ document.querySelectorAll('.site .demoform').forEach(f=>f.addEventListener('subm
 
 {const f=document.getElementById('fav'),msg=document.getElementById('avmsg'),K='lab-avanzar';
 try{const d=JSON.parse(localStorage.getItem(K)||'{}');for(const[k,v] of Object.entries(d)){const el=f.elements.namedItem(k);if(el)el.value=v}}catch(e){}
-f.addEventListener('input',()=>{try{const d={};for(const el of f.elements)if(el.name)d[el.name]=el.value;localStorage.setItem(K,JSON.stringify(d))}catch(e){}});
+f.addEventListener('input',ev=>{if(ev.target.name==='Tarjeta (últimos 4)')ev.target.value=ev.target.value.replace(/\D/g,'').slice(0,4);try{const d={};for(const el of f.elements)if(el.name)d[el.name]=el.value;localStorage.setItem(K,JSON.stringify(d))}catch(e){}});
 const texto=()=>{let t='Hola Yinet, te envío los datos para crear las cuentas publicitarias (Paquete 1):\n';let leg='';for(const fs of f.querySelectorAll('fieldset')){t+='\n*'+fs.querySelector('legend').textContent+'*\n';for(const el of fs.querySelectorAll('input,select,textarea'))if(el.value.trim())t+='• '+el.name+': '+el.value.trim()+'\n'}return t};
 const ok=()=>{let bad=null;for(const el of f.querySelectorAll('[required]')){const v=el.value.trim();const fail=!v||(el.pattern&&!new RegExp('^'+el.pattern+'$').test(v));el.classList.toggle('bad',fail);if(fail&&!bad)bad=el}if(bad){msg.textContent='Falta completar: '+bad.name+'.';bad.focus();return false}return true};
 f.addEventListener('submit',e=>{e.preventDefault();if(!ok())return;const u='https://wa.me/525654721277?text='+encodeURIComponent(texto());const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();msg.textContent='Se abrió WhatsApp con tus datos. Solo toca Enviar. Si no se abrió, usa "Copiar mis datos" y pégalo en el chat.'});
