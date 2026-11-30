@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Antares Insurance · Propuesta de Scala Consultorías</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Propuesta arriba (marca Scala) + web de Antares debajo: blanco, cian y azul marino, fotos grandes, píldoras */
+:root{--n:#13293D;--az:#20455E;--ci:#05A3C9;--ci2:#03C9F3;--cl:#E6F7FC;--g:#4a5563;--g2:#6b7480;--fondo:#f3f6f8;--linea:#dde3e8;--papel:#FAF7EF;--am:#F5C230;--tinta:#1B1710}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:150px}
+body{margin:0;background:#fff;color:var(--n);font:15px/1.5 'Noto Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}img{display:block;max-width:100%}
+.w{max-width:1320px;margin:auto;padding:0 max(3.5vw,16px)}
+
+/* ===== PROPUESTA ===== */
+.prop{background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border-bottom:1px solid #e4ddcb}
+.prop .w{padding-top:22px;padding-bottom:26px}
+.p-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.p-top svg{height:36px;width:auto}
+.p-top span{font-size:12.5px;color:#6B6458}
+.p-main{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;margin-top:18px;align-items:start}
+.prop h1{font-size:clamp(26px,3.2vw,38px);line-height:1.1;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.prop h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--am) 62%)}
+.prop p{margin:0 0 14px;color:#3d372c;max-width:60ch}
+.p-btns{display:flex;gap:10px;flex-wrap:wrap}
+.p-b1{background:var(--tinta);color:var(--papel);border:0;border-radius:40px;padding:12px 22px;font-weight:600;text-decoration:none}
+.p-b2{background:var(--am);color:var(--tinta);border:0;border-radius:40px;padding:12px 22px;font-weight:600;text-decoration:none}
+.p-precio{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:#fff;border:1px solid #e4ddcb;border-left:6px solid var(--am);border-radius:14px;padding:12px 16px;margin:4px 0 16px;max-width:520px}
+.p-precio span{font-size:13px;color:#6B6458}.p-precio span:last-child{flex-basis:100%}
+.p-precio b{font-size:30px;font-weight:800;line-height:1}.p-precio small{font-size:14px}
+.p-sub{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458;margin-bottom:8px}
+.p-serv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.p-serv button{text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #e4ddcb;border-radius:14px;padding:12px 14px 12px 46px;position:relative;cursor:pointer;transition:border-color .15s,transform .15s}
+.p-serv button:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.p-serv i{position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--tinta);color:var(--am);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
+.p-serv b{display:block;font-size:14px;line-height:1.25}.p-serv small{display:block;color:#6B6458;font-size:12.5px;line-height:1.35;margin-top:2px}
+.p-serv em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--tinta);margin-top:6px;text-decoration:underline;text-decoration-color:var(--am);text-decoration-thickness:2px;text-underline-offset:3px}
+@media(max-width:640px){.p-serv{grid-template-columns:1fr}}
+.flecha{display:flex;align-items:center;gap:10px;justify-content:center;margin-top:20px;font-weight:600;font-size:14px;color:#6B6458;text-decoration:none}
+.flecha span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:var(--am);animation:baja 1.6s infinite}
+@keyframes baja{50%{transform:translateY(4px)}}
+/* ventana de servicio */
+.sm{position:fixed;inset:0;z-index:97;background:rgba(27,23,16,.55);display:none;align-items:center;justify-content:center;padding:16px}
+.sm.on{display:flex}
+.sm-c{width:min(980px,100%);max-height:92vh;overflow:auto;background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border-radius:20px;position:relative}
+.sm-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:40px;height:40px;border-radius:50%;border:0;background:var(--tinta);color:var(--papel);font-size:20px;cursor:pointer;z-index:2}
+.sm-in{padding:26px 28px 28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px}
+.sm-k{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6458}
+.sm h2{font-size:clamp(22px,3vw,30px);line-height:1.12;margin:4px 0 10px;font-weight:800}
+.sm p{margin:0 0 12px;font-size:14.5px;color:#3d372c}
+.sm h3{font-size:14px;margin:16px 0 6px;font-weight:700}
+.sm ol,.sm ul{margin:0;padding-left:20px;font-size:14px}.sm li{margin-bottom:6px}
+.sm-cta{display:inline-block;margin-top:16px;background:var(--am);color:var(--tinta);border-radius:40px;padding:11px 20px;font-weight:700;text-decoration:none}
+.mock{background:#fff;border:1px solid #e4ddcb;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#202124;align-self:start}
+.mock-l{font:600 11px Poppins,sans-serif;color:#6B6458;padding:8px 12px;background:#f3efe6;border-bottom:1px solid #e4ddcb}
+.mock-n{font:500 11px Poppins,sans-serif;color:#8a8270;padding:0 12px 10px}
+.g-bar{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #eee}
+.g-logo{font:700 20px Arial;letter-spacing:-1px}.g-logo span:nth-child(1){color:#4285f4}.g-logo span:nth-child(2){color:#ea4335}.g-logo span:nth-child(3){color:#fbbc05}.g-logo span:nth-child(4){color:#4285f4}.g-logo span:nth-child(5){color:#34a853}.g-logo span:nth-child(6){color:#ea4335}
+.g-q{flex:1;border:1px solid #dfe1e5;border-radius:24px;padding:7px 14px;font-size:13px}
+.g-ad{padding:12px 14px 14px;border-bottom:1px solid #eee;font-size:12.5px}
+.g-ad small{color:#202124;font-weight:700}.g-ad a{display:block;color:#1a0dab;font-size:16px;text-decoration:none;margin:2px 0}
+.g-ad p{margin:0;color:#4d5156;font-size:12.5px}
+.g-sl{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.g-sl span{border:1px solid #dadce0;border-radius:16px;padding:3px 10px;color:#1a0dab;font-size:12px}
+.g-call{display:inline-flex;gap:6px;align-items:center;margin-top:8px;border:1px solid #dadce0;border-radius:16px;padding:4px 12px;color:#1a73e8;font-weight:700;font-size:12.5px}
+.g-org{padding:10px 14px 14px;font-size:12.5px}
+.g-org cite{font-style:normal;color:#202124}.g-org a{display:block;color:#1a0dab;font-size:16px;text-decoration:none;margin:2px 0}.g-org p{margin:0;color:#4d5156}
+.g-map{margin:12px 14px;border:1px solid #eee;border-radius:8px;padding:10px;font-size:12.5px;display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center}
+.g-map i{height:60px;border-radius:6px;background:repeating-linear-gradient(45deg,#e8f0e3,#e8f0e3 8px,#dfe9d8 8px,#dfe9d8 16px);position:relative}
+.g-map i::after{content:'';position:absolute;left:28px;top:18px;width:14px;height:14px;border-radius:50% 50% 50% 0;background:#ea4335;transform:rotate(-45deg)}
+.g-map b{display:block;font-size:13.5px}
+.kw{padding:10px 14px 12px;font-size:12px}.kw b{display:block;font:700 11px Poppins,sans-serif;color:#6B6458;text-transform:uppercase;margin-bottom:6px}
+.kw span{display:inline-block;background:#f3efe6;border-radius:14px;padding:3px 10px;margin:0 4px 5px 0}
+.ig-h{display:flex;align-items:center;gap:8px;padding:10px 12px;font-size:13px}
+.ig-h i{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;outline:2px solid #e1306c;outline-offset:1px}
+.ig-h small{display:block;color:#737373;font-size:11px}
+.ig-car{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px}
+.ig-car div{scroll-snap-align:start;position:relative}
+.ig-car img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.ig-car span{position:absolute;left:8px;bottom:8px;background:#fff;border-radius:4px;padding:3px 8px;font-size:12px;font-weight:700}
+.ig-btn{margin:8px 12px;background:#0095f6;color:#fff;border-radius:8px;padding:8px;text-align:center;font-weight:700;font-size:13px}
+.ig-t{padding:0 12px 12px;font-size:12.5px}
+.ft{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+.ft div{position:relative}
+.ft img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.ft span{position:absolute;left:6px;bottom:6px;background:rgba(27,23,16,.85);color:#fff;font:600 11px Poppins,sans-serif;padding:3px 8px;border-radius:20px}
+.br{display:flex;gap:6px;align-items:center;padding:8px 12px;background:#f1f3f4;font-size:12px}
+.br i{width:9px;height:9px;border-radius:50%;background:#ddd}.br span{flex:1;background:#fff;border-radius:20px;padding:4px 12px;margin-left:6px}
+.mf{padding:12px;display:grid;gap:8px;font-size:12px}
+.mf .h{display:flex;gap:8px;align-items:center;font:700 13px Poppins,sans-serif;color:var(--az)}
+.mf .t{background:var(--ci);color:#fff;border-radius:8px;padding:10px;font:700 14px Poppins,sans-serif}
+.mf .r{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.mf .r span,.mf .s{border:1px solid #dadce0;border-radius:6px;padding:7px 8px;color:#5f6368}
+.mf .b{background:var(--n);color:#fff;border-radius:30px;padding:8px;text-align:center;font-weight:700}
+.crm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px;font-size:11.5px}
+.crm>div{background:#f5f2ea;border-radius:8px;padding:6px}
+.crm h4{margin:0 0 6px;font:700 11px Poppins,sans-serif;color:#6B6458;text-transform:uppercase}
+.crm p{background:#fff;border-radius:6px;padding:6px;margin:0 0 6px;font-size:11.5px;border-left:3px solid var(--am);color:#202124}
+.crm p small{display:block;color:#777}
+.crm-k{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 12px}
+.crm-k div{background:var(--tinta);color:var(--papel);border-radius:8px;padding:8px;font:600 11px Poppins,sans-serif}
+.crm-k b{display:block;color:var(--am);font-size:16px}
+@media(max-width:780px){.sm-in{grid-template-columns:1fr;padding:18px}.crm{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== WEB DE ANTARES ===== */
+.cinta{position:sticky;top:0;z-index:31;background:var(--tinta);color:var(--papel);font:500 12.5px Poppins,sans-serif;text-align:center;padding:6px 12px}
+.cinta b{color:var(--am)}
+.topbar{background:var(--n);color:#fff;font-size:13.5px}
+.topbar .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+.topbar span,.topbar a{display:flex;align-items:center;gap:8px;text-decoration:none}
+.topbar svg{color:var(--ci2);flex:none}
+header{position:sticky;top:29px;z-index:30;background:#fff;border-bottom:1px solid var(--linea)}
+.hd{display:flex;align-items:center;gap:22px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo svg{width:42px;height:46px}
+.logo b{font:700 22px/1 Poppins,sans-serif;letter-spacing:.1em;color:var(--az)}
+.logo small{display:block;font:600 9.5px Poppins,sans-serif;letter-spacing:.42em;color:var(--ci);margin-top:3px}
+.tnav{display:flex;gap:4px}
+.tnav a{text-decoration:none;font-size:14.5px;color:var(--g);padding:8px 10px;border-radius:30px}
+.tnav a:hover{background:var(--fondo);color:var(--n)}
+.buscar{flex:1;display:flex;align-items:center;gap:10px;background:var(--fondo);border-radius:40px;padding:0 18px;max-width:560px;border:2px solid transparent}
+.buscar:focus-within{border-color:var(--n);background:#fff}
+.buscar input{flex:1;border:0;background:none;padding:12px 0;font:inherit;font-size:15px;outline:none}
+.ic{display:flex;gap:8px;margin-left:auto;align-items:center}
+.ic a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;text-decoration:none}
+.ic a:hover{background:var(--fondo)}
+.mi{position:relative;display:flex;align-items:center;gap:8px;border:0;background:var(--ci);color:#fff;border-radius:40px;padding:10px 18px;font-weight:700;font-size:14px}
+.mi em{background:#fff;color:var(--n);font-style:normal;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:grid;place-items:center;padding:0 5px}
+.pills{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:16px}
+.pills button{flex:none;display:flex;align-items:center;gap:10px;border:0;background:var(--fondo);border-radius:40px;padding:5px 18px 5px 5px;font-weight:700;font-size:14px}
+.pills button img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#e9e9e9}
+.pills button .ti{width:38px;height:38px;border-radius:50%;background:var(--n);display:grid;place-items:center}
+.pills button:hover{background:#e6ecf0}.pills button.on{background:var(--n);color:#fff}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+.h-big{background:var(--ci);color:#fff;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:420px}
+.h-big small{font:700 13px Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--n);background:#fff;width:max-content;padding:4px 10px;border-radius:20px}
+.h-big h2{font:800 clamp(38px,4.6vw,68px)/1.02 Poppins,sans-serif;margin:0;letter-spacing:-.02em}
+.h-big p{font-size:clamp(17px,1.6vw,22px);line-height:1.35;margin:0;max-width:26ch}
+.cuenta{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.cuenta b{background:var(--n);color:#fff;border-radius:10px;padding:8px 12px;font:800 22px/1 Poppins,sans-serif}
+.cuenta span{font-weight:700;font-size:14.5px;max-width:22ch;line-height:1.3}
+.h-arr{width:52px;height:52px;border-radius:50%;border:2px solid currentColor;background:none;font-size:22px;display:grid;place-items:center;color:inherit;flex:none}
+.h-cta{display:flex;align-items:center;gap:14px;font-weight:700}
+.h-r{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.4fr 1fr;gap:12px}
+.h-img{position:relative;border:0;padding:0;overflow:hidden;background:#222;text-align:left;color:#fff;min-height:170px}
+.h-main{grid-column:1/-1}
+.h-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.h-img:hover img{transform:scale(1.04)}
+.h-img::after{content:'';position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,rgba(10,30,45,.75))}
+.h-img b{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;font-size:clamp(15px,1.5vw,21px);line-height:1.2;display:flex;justify-content:space-between;gap:10px;align-items:end}
+.h-img b i{font-style:normal;font-size:22px}
+.badge{position:absolute;left:16px;top:16px;z-index:1;background:#fff;color:var(--n);font-size:12px;font-weight:800;padding:3px 8px}
+.legal{font-size:13px;color:var(--g);margin:12px 0 0}
+
+.sec-t{font:800 26px/1.15 Poppins,sans-serif;margin:0 0 14px}
+.lista{margin:46px auto 30px}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.barra .c{color:var(--g2);font-size:14px}
+.orden{display:flex;gap:8px;flex-wrap:wrap}
+.orden button{border:1px solid var(--linea);background:#fff;border-radius:40px;padding:8px 16px;font-weight:600;font-size:13.5px}
+.orden button.on{border-color:var(--n);background:var(--n);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:34px 22px}
+.card{display:flex;flex-direction:column;gap:4px}
+.card .im{position:relative;aspect-ratio:4/3;background:var(--fondo);overflow:hidden;cursor:pointer}
+.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:hover .im img{transform:scale(1.04)}
+.card .tag{position:absolute;left:10px;top:10px;background:var(--ci);color:#fff;font-size:11.5px;font-weight:700;padding:3px 8px}
+.card h3{font:800 16px/1.25 Poppins,sans-serif;margin:10px 0 0;text-transform:uppercase;letter-spacing:.01em;cursor:pointer}
+.card .d{font-size:13.5px;color:var(--g)}
+.desde{font:800 22px/1.1 Poppins,sans-serif;margin-top:6px;color:var(--n)}
+.desde small{font-size:13px;font-weight:600;color:var(--g2)}
+.card .env{font-size:12.5px;color:var(--g2);display:flex;align-items:center;gap:6px}
+.card .env i{width:8px;height:8px;border-radius:50%;background:var(--ci)}
+.card .acc{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.card .acc button{white-space:nowrap}
+.card .add{border:0;background:var(--n);color:#fff;border-radius:40px;padding:10px 16px;font-weight:700;font-size:13.5px;display:flex;align-items:center;gap:6px}
+.card .add.on{background:var(--ci)}
+.card .ver{border:1px solid var(--linea);background:#fff;border-radius:40px;padding:10px 16px;font-weight:700;font-size:13.5px}
+.vacio{padding:40px;text-align:center;color:var(--g);background:var(--fondo)}
+
+.aseg{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:22px 0;margin:10px 0 0}
+.aseg h2{font:700 14px Poppins,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--g2);margin:0 0 12px}
+.aseg div{display:flex;flex-wrap:wrap;gap:10px}
+.aseg button{border:1px solid var(--linea);background:#fff;border-radius:8px;padding:10px 16px;font:700 15px Poppins,sans-serif;color:var(--az)}
+
+.ideas{display:grid;grid-template-columns:240px 1fr;gap:16px;margin-top:44px}
+.id-t{background:var(--n);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;min-height:270px}
+.id-t b{font:700 21px/1.2 Poppins,sans-serif}
+.id-t .h-arr{color:var(--ci2)}
+.id-row{display:grid;grid-auto-flow:column;grid-auto-columns:260px;gap:16px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+.idea{border:0;background:none;padding:0;text-align:left;scroll-snap-align:start}
+.idea .im{aspect-ratio:16/10;overflow:hidden;background:var(--fondo);position:relative}
+.idea .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.idea .im .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.idea:hover img{transform:scale(1.04)}
+.idea small{display:block;color:var(--ci);font-weight:700;font-size:12px;margin-top:10px;text-transform:uppercase;letter-spacing:.05em}
+.idea span{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:14px;line-height:1.3;margin-top:2px}
+.id-bar{height:2px;background:var(--linea);margin-top:18px;position:relative}
+.id-bar span{position:absolute;left:0;top:-1px;height:4px;background:var(--n);width:30%;transition:left .15s}
+
+.fechas{margin-top:54px}
+.fe-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fe{border:2px solid var(--linea);padding:22px;display:flex;flex-direction:column;gap:8px;text-align:left;background:#fff}
+.fe.on{border-color:var(--ci);background:var(--cl)}
+.fe small{font-weight:700;color:var(--ci);text-transform:uppercase;font-size:12px;letter-spacing:.06em}
+.fe b{font:800 20px/1.2 Poppins,sans-serif}
+.fe span{font-size:14px;color:var(--g)}
+.estados{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.estados b{font-size:14px;margin-right:4px}
+.estados button{border:0;background:var(--fondo);border-radius:30px;padding:7px 14px;font-weight:700;font-size:13.5px}
+
+.equipo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:54px}
+.eq-f{position:relative;min-height:360px;overflow:hidden;border:0;padding:0;background:var(--fondo)}
+.eq-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.eq-t{background:var(--cl);padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.eq-t h2{font:800 clamp(26px,3vw,38px)/1.1 Poppins,sans-serif;margin:0}
+.eq-t p{margin:0;color:var(--g);max-width:52ch}
+.ag{display:flex;gap:14px;align-items:center;background:#fff;padding:12px;border:0;text-align:left;width:max-content;max-width:100%}
+.ag img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#ddd}
+.ag b{display:block;font-size:16px}.ag span{font-size:13px;color:var(--g2)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:40px;padding:13px 24px;font-weight:700;text-decoration:none;width:max-content}
+.pill.ng{background:var(--n);color:#fff}.pill.ci{background:var(--ci);color:#fff}.pill.bl{background:#fff;color:var(--n)}
+
+.faq{margin-top:54px;max-width:900px}
+details.ac{border-top:1px solid var(--linea)}details.ac:last-child{border-bottom:1px solid var(--linea)}
+details.ac summary{padding:16px 0;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.ac summary::-webkit-details-marker{display:none}
+details.ac summary::after{content:'›';font-size:22px;line-height:1;transform:rotate(90deg);transition:transform .2s;flex:none}
+details.ac[open] summary::after{transform:rotate(-90deg)}
+details.ac div{padding-bottom:16px;font-size:14px;color:var(--g)}
+details.ac ul{margin:0;padding-left:18px}
+
+.bloques{margin:54px 0 60px}
+.bl-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bl{min-height:280px;padding:30px 26px;text-decoration:none;display:flex;flex-direction:column;gap:12px;position:relative}
+.bl b{font:800 clamp(22px,2.2vw,28px)/1.12 Poppins,sans-serif}
+.bl span{font-size:15px;line-height:1.4}
+.bl i{position:absolute;left:26px;bottom:26px;width:48px;height:48px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:20px}
+.b1{background:var(--n);color:#fff}.b2{background:var(--ci);color:#fff}.b3{background:var(--cl);color:var(--n)}.b4{background:var(--az);color:#fff}
+footer{background:var(--n);color:#b9c6d2;font-size:13px}
+footer .w{padding-top:26px;padding-bottom:26px;display:grid;gap:10px}
+footer .fr{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer small{font-size:12px;color:#8fa1b2;max-width:110ch}
+
+@media(max-width:960px){.p-main,.hero,.ideas,.equipo{grid-template-columns:1fr}.h-big{min-height:300px}.bl-row{grid-template-columns:repeat(2,minmax(0,1fr))}.fe-row{grid-template-columns:1fr}.tnav,.tb-c{display:none}.fi{grid-template-columns:1fr!important}}
+@media(max-width:640px){
+ .hd{flex-wrap:wrap;gap:10px}.buscar{order:3;flex-basis:100%;max-width:none}
+ .mi span{display:none}
+ .bl-row{grid-template-columns:1fr}.bl{min-height:200px}.h-r{grid-template-columns:1fr}.h-main{grid-column:auto}.id-t{min-height:150px}
+ .eq-f{min-height:260px}.topbar .w{font-size:12.5px}.tb-r{display:none!important}
+ .grid{grid-template-columns:1fr}
+}
+
+/* ficha lateral y cotizador */
+.capa{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:none}.capa.on{display:block}
+.ficha{position:fixed;top:0;right:0;bottom:0;width:min(1040px,100vw);background:#fff;z-index:60;overflow:auto;transform:translateX(102%);transition:transform .28s}
+.ficha.on{transform:none}
+.f-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--fondo);font-size:22px}
+.fi{padding:28px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:34px}
+.gal .gr{position:relative;aspect-ratio:4/3;background:var(--fondo)}
+.gal .gr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mini{display:flex;gap:8px;margin-top:8px}
+.mini img{width:84px;aspect-ratio:4/3;object-fit:cover;border:2px solid transparent;cursor:pointer;background:var(--fondo)}
+.mini img.on{border-color:var(--n)}
+.info h1{font:800 26px/1.15 Poppins,sans-serif;text-transform:uppercase;margin:0}
+.info .d{color:var(--g);margin:4px 0 8px}
+.info .desde{font-size:32px}
+.info .iva{font-size:12.5px;color:var(--g2);margin-top:4px}
+.info ul{padding-left:18px;margin:16px 0}.info li{margin-bottom:6px}
+.compra{border:1px solid var(--linea);padding:16px;margin:16px 0}
+.compra .pill{width:100%;justify-content:center;margin-bottom:8px}
+.pagos{font-size:12.5px;color:var(--g2)}
+.cajon{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);background:#fff;z-index:70;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column}
+.cajon.on{transform:none}
+.cj-h{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--linea)}
+.cj-h h3{margin:0;font:800 22px Poppins,sans-serif}
+.cj-h button{width:40px;height:40px;border-radius:50%;border:0;background:var(--fondo);font-size:20px}
+.cj-b{flex:1;overflow:auto;padding:14px 22px}
+.paso{font-size:12.5px;color:var(--g2);margin-bottom:8px}
+.aviso{background:var(--cl);border-left:4px solid var(--ci);padding:10px 12px;font-size:13px;margin-bottom:12px}
+.sel{display:grid;gap:8px;margin-bottom:12px}
+.sel label{display:flex;gap:10px;align-items:center;border:1px solid var(--linea);padding:10px 12px;font-weight:700;font-size:14px;cursor:pointer}
+.sel label img{width:44px;height:34px;object-fit:cover}
+.sel input{width:18px;height:18px;accent-color:var(--ci)}
+.form{display:grid;gap:12px}.form label{font-size:13px;font-weight:700;display:grid;gap:4px}
+.form .dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form input,.form select{border:1px solid #929da8;border-radius:4px;padding:11px 12px;font:inherit;font-size:16px;width:100%;background:#fff}
+.cj-f{border-top:1px solid var(--linea);padding:16px 22px}
+.cj-f .pill{width:100%;justify-content:center;margin-top:8px}
+.msg{font-size:12.5px;min-height:18px;color:var(--g2)}
+.lnk{border:0;background:none;text-decoration:underline;padding:0;font-size:13px;color:var(--g)}
+.wa{background:#1fa855!important;color:#fff!important}
+.flota{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+
+/* notas de propuesta y simulación de WhatsApp */
+.nota{position:fixed;left:18px;bottom:18px;z-index:95;width:min(380px,calc(100vw - 36px));background:var(--papel);color:var(--tinta);font-family:Poppins,sans-serif;border:1px solid #e4ddcb;border-left:6px solid var(--am);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.22);padding:14px 16px 12px;transform:translateY(calc(100% + 40px));transition:transform .3s}
+.nota.on{transform:none}
+.nota .k{font-size:11px;font-weight:700;letter-spacing:.08em;color:#6B6458;text-transform:uppercase}
+.nota b{display:block;font-size:15px;margin:3px 0 4px}
+.nota p{margin:0;font-size:13.5px;line-height:1.45;color:#3d372c}
+.nota button{margin-top:10px;border:0;background:var(--tinta);color:var(--papel);border-radius:30px;padding:7px 16px;font-size:12.5px;font-weight:600}
+.wa-m{position:fixed;inset:0;z-index:96;background:rgba(0,0,0,.5);display:none;place-items:center;padding:16px}
+.wa-m.on{display:grid}
+.wa-c{width:min(400px,100%);background:#efeae2;border-radius:16px;overflow:hidden;font-family:Poppins,sans-serif}
+.wa-h{background:#075e54;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.wa-h i{width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.wa-h small{display:block;opacity:.8;font-size:11.5px}
+.wa-b{padding:16px;max-height:52vh;overflow:auto}
+.wa-msg{background:#d9fdd3;border-radius:10px 0 10px 10px;padding:10px 12px;font-size:13.5px;white-space:pre-wrap;margin-left:auto;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.wa-f{background:var(--papel);padding:12px 16px;font-size:13px;color:#3d372c}
+.wa-f button{margin-top:10px;border:0;background:var(--tinta);color:var(--papel);border-radius:30px;padding:9px 18px;font-weight:600;width:100%}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- PROPUESTA -->
+<section class="prop" id="propuesta">
+ <div class="w">
+  <div class="p-top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218.158 64" width="218.158" height="64" role="img" aria-label="Scala Consultorías">
+<path d="M8 35 C12 21 26 12 43 11" stroke="#1B1710" stroke-width="4.6" stroke-linecap="round" fill="none"/>
+<path d="M35 5.5 L45.5 11 L36 17" stroke="#1B1710" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="6" y="39" width="13" height="18" rx="4" fill="#1B1710"/>
+<rect x="25" y="30" width="13" height="27" rx="4" fill="#1B1710"/>
+<rect x="44" y="20" width="13" height="37" rx="4" fill="#F5C230"/>
+<g fill="#1B1710" transform="translate(84.00 40)">
+<path transform="translate(0.00 0) scale(0.04600 -0.04600)" d="M42 210H224Q228 171 251.0 150.5Q274 130 311 130Q349 130 371.0 147.5Q393 165 393 196Q393 222 375.5 239.0Q358 256 332.5 267.0Q307 278 260 292Q192 313 149.0 334.0Q106 355 75.0 396.0Q44 437 44 503Q44 601 115.0 656.5Q186 712 300 712Q416 712 487.0 656.5Q558 601 563 502H378Q376 536 353.0 555.5Q330 575 294 575Q263 575 244.0 558.5Q225 542 225 511Q225 477 257.0 458.0Q289 439 357 417Q425 394 467.5 373.0Q510 352 541.0 312.0Q572 272 572 209Q572 149 541.5 100.0Q511 51 453.0 22.0Q395 -7 316 -7Q239 -7 178.0 18.0Q117 43 80.5 92.0Q44 141 42 210Z"/>
+<path transform="translate(28.29 0) scale(0.04600 -0.04600)" d="M308 566Q413 566 483.5 511.0Q554 456 576 356H394Q371 420 305 420Q258 420 230.0 383.5Q202 347 202 279Q202 211 230.0 174.5Q258 138 305 138Q371 138 394 202H576Q554 104 483.0 48.0Q412 -8 308 -8Q226 -8 162.5 27.0Q99 62 63.5 127.0Q28 192 28 279Q28 366 63.5 431.0Q99 496 162.5 531.0Q226 566 308 566Z"/>
+<path transform="translate(56.12 0) scale(0.04600 -0.04600)" d="M274 566Q333 566 377.5 542.0Q422 518 446 479V558H617V0H446V79Q421 40 376.5 16.0Q332 -8 273 -8Q205 -8 149.0 27.5Q93 63 60.5 128.5Q28 194 28 280Q28 366 60.5 431.0Q93 496 149.0 531.0Q205 566 274 566ZM324 417Q273 417 237.5 380.5Q202 344 202 280Q202 216 237.5 178.5Q273 141 324 141Q375 141 410.5 178.0Q446 215 446 279Q446 343 410.5 380.0Q375 417 324 417Z"/>
+<path transform="translate(87.35 0) scale(0.04600 -0.04600)" d="M233 740V0H62V740Z"/>
+<path transform="translate(100.92 0) scale(0.04600 -0.04600)" d="M274 566Q333 566 377.5 542.0Q422 518 446 479V558H617V0H446V79Q421 40 376.5 16.0Q332 -8 273 -8Q205 -8 149.0 27.5Q93 63 60.5 128.5Q28 194 28 280Q28 366 60.5 431.0Q93 496 149.0 531.0Q205 566 274 566ZM324 417Q273 417 237.5 380.5Q202 344 202 280Q202 216 237.5 178.5Q273 141 324 141Q375 141 410.5 178.0Q446 215 446 279Q446 343 410.5 380.0Q375 417 324 417Z"/>
+</g>
+<g fill="#8A8272" transform="translate(85.50 57)">
+<path transform="translate(0.00 0) scale(0.01100 -0.01100)" d="M392 704Q503 704 589.5 649.5Q676 595 715 495H578Q551 550 503.0 577.0Q455 604 392 604Q323 604 269.0 573.0Q215 542 184.5 484.0Q154 426 154 349Q154 272 184.5 214.0Q215 156 269.0 124.5Q323 93 392 93Q455 93 503.0 120.0Q551 147 578 202H715Q676 102 589.5 48.0Q503 -6 392 -6Q294 -6 213.0 39.5Q132 85 84.5 166.0Q37 247 37 349Q37 451 84.5 532.0Q132 613 213.5 658.5Q295 704 392 704Z"/>
+<path transform="translate(11.90 0) scale(0.01100 -0.01100)" d="M37 349Q37 451 84.5 532.0Q132 613 213.5 658.5Q295 704 392 704Q490 704 571.5 658.5Q653 613 700.0 532.0Q747 451 747 349Q747 247 700.0 165.5Q653 84 571.5 38.5Q490 -7 392 -7Q295 -7 213.5 38.5Q132 84 84.5 165.5Q37 247 37 349ZM630 349Q630 426 599.5 484.0Q569 542 515.0 573.0Q461 604 392 604Q323 604 269.0 573.0Q215 542 184.5 484.0Q154 426 154 349Q154 272 184.5 213.5Q215 155 269.0 123.5Q323 92 392 92Q461 92 515.0 123.5Q569 155 599.5 213.5Q630 272 630 349Z"/>
+<path transform="translate(23.93 0) scale(0.01100 -0.01100)" d="M646 0H532L189 519V0H75V696H189L532 178V696H646Z"/>
+<path transform="translate(35.26 0) scale(0.01100 -0.01100)" d="M58 192H180Q184 147 215.5 118.0Q247 89 304 89Q363 89 396.0 117.5Q429 146 429 191Q429 226 408.5 248.0Q388 270 357.5 282.0Q327 294 273 308Q205 326 162.5 344.5Q120 363 90.0 402.0Q60 441 60 506Q60 566 90.0 611.0Q120 656 174.0 680.0Q228 704 299 704Q400 704 464.5 653.5Q529 603 536 515H410Q407 553 374.0 580.0Q341 607 287 607Q238 607 207.0 582.0Q176 557 176 510Q176 478 195.5 457.5Q215 437 245.0 425.0Q275 413 327 399Q396 380 439.5 361.0Q483 342 513.5 302.5Q544 263 544 197Q544 144 515.5 97.0Q487 50 432.5 21.5Q378 -7 304 -7Q234 -7 178.0 17.5Q122 42 90.0 87.0Q58 132 58 192Z"/>
+<path transform="translate(45.30 0) scale(0.01100 -0.01100)" d="M188 695V252Q188 173 229.5 133.0Q271 93 345 93Q420 93 461.5 133.0Q503 173 503 252V695H617V254Q617 169 580.0 110.0Q543 51 481.0 22.0Q419 -7 344 -7Q269 -7 207.5 22.0Q146 51 110.0 110.0Q74 169 74 254V695Z"/>
+<path transform="translate(56.29 0) scale(0.01100 -0.01100)" d="M189 92H424V0H75V695H189Z"/>
+<path transform="translate(64.58 0) scale(0.01100 -0.01100)" d="M524 695V602H339V0H225V602H39V695Z"/>
+<path transform="translate(74.18 0) scale(0.01100 -0.01100)" d="M37 349Q37 451 84.5 532.0Q132 613 213.5 658.5Q295 704 392 704Q490 704 571.5 658.5Q653 613 700.0 532.0Q747 451 747 349Q747 247 700.0 165.5Q653 84 571.5 38.5Q490 -7 392 -7Q295 -7 213.5 38.5Q132 84 84.5 165.5Q37 247 37 349ZM630 349Q630 426 599.5 484.0Q569 542 515.0 573.0Q461 604 392 604Q323 604 269.0 573.0Q215 542 184.5 484.0Q154 426 154 349Q154 272 184.5 213.5Q215 155 269.0 123.5Q323 92 392 92Q461 92 515.0 123.5Q569 155 599.5 213.5Q630 272 630 349Z"/>
+<path transform="translate(86.20 0) scale(0.01100 -0.01100)" d="M436 0 276 278H189V0H75V695H315Q395 695 450.5 667.0Q506 639 533.5 592.0Q561 545 561 487Q561 419 521.5 363.5Q482 308 400 288L572 0ZM189 369H315Q379 369 411.5 401.0Q444 433 444 487Q444 541 412.0 571.5Q380 602 315 602H189Z"/>
+<path transform="translate(96.56 0) scale(0.01100 -0.01100)" d="M189 695V0H75V695ZM235 844 14 735V819L235 941Z"/>
+<path transform="translate(102.86 0) scale(0.01100 -0.01100)" d="M494 142H203L153 0H34L283 696H415L664 0H544ZM462 235 349 558 235 235Z"/>
+<path transform="translate(113.93 0) scale(0.01100 -0.01100)" d="M58 192H180Q184 147 215.5 118.0Q247 89 304 89Q363 89 396.0 117.5Q429 146 429 191Q429 226 408.5 248.0Q388 270 357.5 282.0Q327 294 273 308Q205 326 162.5 344.5Q120 363 90.0 402.0Q60 441 60 506Q60 566 90.0 611.0Q120 656 174.0 680.0Q228 704 299 704Q400 704 464.5 653.5Q529 603 536 515H410Q407 553 374.0 580.0Q341 607 287 607Q238 607 207.0 582.0Q176 557 176 510Q176 478 195.5 457.5Q215 437 245.0 425.0Q275 413 327 399Q396 380 439.5 361.0Q483 342 513.5 302.5Q544 263 544 197Q544 144 515.5 97.0Q487 50 432.5 21.5Q378 -7 304 -7Q234 -7 178.0 17.5Q122 42 90.0 87.0Q58 132 58 192Z"/>
+</g>
+</svg>
+<span>Propuesta para Antares Insurance · 30 de noviembre de 2026</span></div>
+  <div class="p-main">
+   <div>
+    <h1>Así se vería tu web, <em>Antares Insurance</em></h1>
+    <p>Diseñamos esta web con tus seguros, tus fotos, tus aseguradoras y tus datos de contacto. Recórrela como lo haría una familia que busca seguro médico: cada vez que toques algo, te explicamos qué es y cómo funcionaría para ti.</p>
+    <div class="p-precio"><span>Trabajamos desde</span><b>USD 200 <small>al mes</small></b><span>Tú defines qué servicios necesitas y armamos el plan a tu medida.</span></div>
+    <div class="p-btns"><a class="p-b2" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a><a class="p-b1" href="#web-antares">Ver tu web ↓</a></div>
+   </div>
+   <div>
+    <div class="p-sub">Elige lo que necesites · toca cada uno para ver cómo funcionaría</div>
+    <div class="p-serv">
+     <button data-srv="web"><i>✓</i><b>Diseño de tu web con cotizador</b><small>En tu dominio, con un formulario que precalifica a cada familia.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="contenido"><i>✓</i><b>Fotografía y video para tu marca</b><small>Fotos y reels con tu equipo para la web y los anuncios.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="google"><i>✓</i><b>Publicidad en Google</b><small>Para quien ya busca un agente de seguros en español.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="meta"><i>✓</i><b>Publicidad en Meta</b><small>Instagram y Facebook en los estados donde atiendes.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="seo"><i>✓</i><b>Posicionamiento en Google</b><small>Tu ficha de Google Maps y tu blog atrayendo clientes.</small><em>Ver cómo funcionaría →</em></button>
+     <button data-srv="ventas"><i>✓</i><b>Trabajo con tu equipo de ventas</b><small>Para que cada conversación termine en una póliza.</small><em>Ver cómo funcionaría →</em></button>
+    </div>
+   </div>
+  </div>
+  <a class="flecha" href="#web-antares"><span>↓</span>Así se vería tu web</a>
+ </div>
+</section>
+
+<!-- WEB DE ANTARES -->
+<div id="web-antares">
+<div class="cinta"><b>Propuesta de Scala Consultorías</b> · Así se vería tu web · toca cualquier parte y te explicamos qué es</div>
+<div class="topbar"><div class="w"><span data-nt="fechas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Inscripción abierta 2027: del 1 de noviembre al 15 de diciembre</span><span class="tb-c">Asesoría gratis y en español</span><a class="tb-r" href="tel:+13057961261" data-tel><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(305) 796-1261</a></div></div>
+<header>
+ <div class="w hd">
+  <a class="logo" href="#web-antares" aria-label="Antares Insurance"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 1 39 12 29 17 20 12z" fill="#03C9F3"/><path d="M39 12v22l-10-6V17z" fill="#0B7FA6"/><path d="M39 34 20 45V34l9-6z" fill="#05A3C9"/><path d="M20 45 1 34l10-6 9 6z" fill="#0B7FA6"/><path d="M1 34V12l10 5v11z" fill="#03C9F3"/><path d="M1 12 20 1v11l-9 5z" fill="#0B7FA6"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg><span><b>ANTARES</b><small>INSURANCE</small></span></a>
+  <nav class="tnav"><a href="#seguros" data-c="Todos">Seguros</a><a href="#fechas">Fechas 2027</a><a href="#equipo">Nosotros</a><a href="#preguntas">Preguntas</a></nav>
+  <form class="buscar" id="fBuscar" role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="¿Qué seguro buscas? Ej.: dental, Medicare, subsidio" aria-label="Buscar seguros"></form>
+  <div class="ic">
+   <a href="tel:+13057961261" data-tel aria-label="Llamar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+   <button class="mi" id="abrirCot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Mi cotización</span><em id="nCot">0</em></button>
+  </div>
+ </div>
+ <div class="w pills" id="nav"></div>
+</header>
+
+<main class="w">
+ <section class="hero" id="hero">
+  <div class="h-big"><small>Inscripción abierta 2027</small><h2>Obamacare desde $0 al mes</h2><p>Según tu ingreso y tu hogar. Te ayudamos a aplicar al subsidio en español y sin costo.</p><div class="cuenta" id="cuenta"></div><div class="h-cta"><button class="h-arr" data-cot="obamacare" aria-label="Cotizar Obamacare">→</button>Cotiza tu plan 2027</div></div>
+  <div class="h-r">
+   <button class="h-img h-main" data-ver="obamacare"><img src="" data-w="11062b_04314148f3e246cc9f921b84338db23e~mv2.jpg" alt="Asesoría de seguro médico en Florida"><span class="badge">Plan 2027</span><b>Seguro médico para ti y tu familia <i>→</i></b></button>
+   <button class="h-img" data-ver="medicare"><img src="" data-w="11062b_47edfed0487345d9b1c46dd756687641~mv2.jpg" alt="Medicare" loading="lazy"><b>Medicare: elige tu plan <i>→</i></b></button>
+   <button class="h-img" data-ver="vision"><img src="" data-w="11062b_e7d1fc4d648c4449a725c8822ff912c3~mv2.jpeg" alt="Seguro de visión" loading="lazy"><b>Visión desde $13.28 al mes <i>→</i></b></button>
+  </div>
+ </section>
+ <p class="legal">El costo depende del ingreso, del tamaño del hogar, del estado y del plan elegido. Un agente licenciado confirma tu elegibilidad y tu cotización.</p>
+
+ <section class="lista" id="seguros">
+  <div class="barra"><div><h2 class="sec-t" id="tituloLista" style="margin:0">Todos nuestros seguros</h2><span class="c" id="cnt"></span></div>
+   <div class="orden" id="orden"><button data-o="todos" class="on">Para todos</button><button data-o="familia">Para mi familia</button><button data-o="65">Tengo 65 o más</button></div></div>
+  <div class="grid" id="grid"></div>
+ </section>
+
+ <section class="aseg" id="aseg"><h2>Compañías con las que trabajamos</h2><div id="asegRow"></div></section>
+
+ <section class="ideas" id="ideas">
+  <div class="id-t"><b>Respuestas claras sobre tu seguro, en español</b><button class="h-arr" data-ir="preguntas" aria-label="Ver preguntas">→</button></div>
+  <div class="id-row" id="ideaRow"></div>
+ </section>
+ <div class="id-bar"><span id="idBar"></span></div>
+
+ <section class="fechas" id="fechas">
+  <h2 class="sec-t">Fechas importantes 2027</h2>
+  <div class="fe-row">
+   <button class="fe on" data-nt="fechas"><small>Obamacare · ahora</small><b>1 de noviembre al 15 de diciembre de 2026</b><span>Inscripción abierta. Si te inscribes antes del 15 de diciembre, tu cobertura empieza el 1 de enero de 2027.</span></button>
+   <button class="fe" data-ver="medicare"><small>Medicare</small><b>15 de octubre al 7 de diciembre</b><span>Periodo anual para cambiar tu plan Medicare Advantage o de medicamentos.</span></button>
+   <button class="fe" data-nt="especial"><small>Todo el año</small><b>Periodo especial</b><span>Si te mudaste, te casaste, tuviste un bebé o perdiste tu cobertura, puedes inscribirte fuera de fecha.</span></button>
+  </div>
+  <div class="estados" id="estados"><b>Te atendemos en:</b></div>
+ </section>
+
+ <section class="equipo" id="equipo">
+  <button class="eq-f" data-nt="equipo"><img src="" data-w="fe8bc1_35ef10765dbd443a8aebd0f269a27909~mv2.jpg" alt="Oficina de Antares Insurance" loading="lazy"></button>
+  <div class="eq-t">
+   <h2>Agentes que te explican todo, en tu idioma</h2>
+   <p>Comparamos planes de las principales aseguradoras para encontrar el que cuida tu salud y tu bolsillo. Te acompañamos al inscribirte, cuando necesitas usar tu seguro y cuando llega la renovación.</p>
+   <button class="ag" data-nt="agente"><img src="" data-w="fe8bc1_e37f473570b241ffafd8a42c000c475d~mv2.jpg" alt="Jorge Luis, Antares Insurance" loading="lazy"><span><b>Jorge Luis</b><span>Antares Insurance · Miami, Florida</span></span></button>
+   <button class="pill ci" data-cot="obamacare">Cotizar con un agente</button>
+  </div>
+ </section>
+
+ <section class="faq" id="preguntas">
+  <h2 class="sec-t">Preguntas frecuentes</h2>
+  <details class="ac"><summary>¿El Obamacare es un seguro?</summary><div>No exactamente. Obamacare es el nombre popular de la Ley de Cuidado de Salud Asequible, que creó el mercado donde las aseguradoras ofrecen sus planes. Tú eliges un plan de una aseguradora (por ejemplo, Florida Blue, Ambetter u Oscar) y el gobierno puede ayudarte a pagarlo con un subsidio.</div></details>
+  <details class="ac"><summary>¿Cuánto me cuesta el seguro médico?</summary><div>Depende de tu ingreso anual, de cuántas personas hay en tu hogar, de tu código postal y del plan que elijas. Con el subsidio, muchas familias pagan muy poco o $0 al mes. Te lo calculamos sin costo.</div></details>
+  <details class="ac"><summary>¿Qué necesito para cotizar?</summary><div><ul><li>Código postal y estado donde vives.</li><li>Cuántas personas viven en tu hogar y sus edades.</li><li>Tu ingreso aproximado del año.</li><li>Para inscribirte, un agente te dice qué documentos necesitas según tu caso.</li></ul></div></details>
+  <details class="ac"><summary>¿Me cobran por la asesoría?</summary><div>No. La asesoría y la inscripción con nuestros agentes no tienen costo para ti.</div></details>
+  <details class="ac"><summary>Ya tengo seguro. ¿Me ayudan con la renovación?</summary><div>Sí. Revisamos tu plan antes del 15 de diciembre para ver si te conviene mantenerlo o cambiarlo, y actualizamos tu ingreso para que el subsidio sea el correcto.</div></details>
+ </section>
+
+ <section class="bloques" id="contacto">
+  <h2 class="sec-t">Estamos para ayudarte</h2>
+  <div class="bl-row">
+   <a class="bl b1" href="#preguntas" data-blk="gratis"><b>Asesoría sin costo</b><span>Comparamos planes y te ayudamos a inscribirte sin cobrarte nada.</span><i>→</i></a>
+   <a class="bl b2" href="#estados" data-blk="estados"><b>En 6 estados</b><span>Florida, Texas, Georgia, Kentucky, Carolina del Norte y Carolina del Sur.</span><i>→</i></a>
+   <a class="bl b3" href="tel:+13057961261" data-tel><b>Llámanos</b><span>(305) 796-1261 · antaresinsuranceusa@gmail.com</span><i>→</i></a>
+   <a class="bl b4" href="https://wa.me/13057961261" data-wa><b>Escríbenos por WhatsApp</b><span>Te respondemos en español y te enviamos tu cotización.</span><i>→</i></a>
+  </div>
+ </section>
+</main>
+<footer><div class="w"><div class="fr"><span>© 2026 Antares Insurance · Seguro médico, Medicare, dental, visión y vida</span><span>Web diseñada por Scala Consultorías</span></div><small>No ofrecemos todos los planes disponibles en tu área. Actualmente representamos 15 organizaciones. Para conocer todas tus opciones de Medicare, visita Medicare.gov o llama al 1-800-MEDICARE.</small></div></footer>
+</div>
+
+<a class="flota" href="https://wa.me/13057961261" data-wa aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.7 11.7 0 0 1-4.6-4.1c-.5-.7-1-1.8-1-2.8s.6-1.6.8-1.8.5-.3.6-.3h.5c.2 0 .4 0 .6.4l.9 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7.4 7.4 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3s.1.5-.1 1.1z"/></svg></a>
+<div class="capa" id="capa"></div>
+<div class="ficha" id="ficha" role="dialog" aria-modal="true"></div>
+<aside class="cajon" id="cajon" aria-label="Mi cotización"><div class="cj-h"><h3>Mi cotización</h3><button id="cerrarCot" aria-label="Cerrar">×</button></div><div class="cj-b" id="cjB"></div><div class="cj-f" id="cjF"></div></aside>
+<div class="sm" id="sm" role="dialog" aria-modal="true"><div class="sm-c"><button class="sm-x" id="smX" aria-label="Cerrar">×</button><div class="sm-in" id="smIn"></div></div></div>
+<div class="nota" id="nota" role="status"><div class="k">Propuesta · ejemplo</div><b id="notaT"></b><p id="notaP"></p><button id="notaX">Entendido</button></div>
+<div class="wa-m" id="waM"><div class="wa-c"><div class="wa-h"><i><svg width="22" height="25" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg></i><div>Antares Insurance<small>WhatsApp Business</small></div></div><div class="wa-b"><div class="wa-msg" id="waTxt"></div></div><div class="wa-f"><b>Así te llegaría el mensaje a tu WhatsApp.</b> Ya viene con el seguro que busca, los datos de su hogar y de dónde vino (Google, Instagram o Facebook), para que tu agente cotice en el primer contacto.<button id="waX">Seguir viendo la web</button></div></div></div>
+
+<script>
+{
+const W=k=>`https://static.wixstatic.com/media/${k}/v1/fill/w_900,h_675,al_c,q_80/antares.jpg`;
+const WS=k=>`https://static.wixstatic.com/media/${k}/v1/fill/w_120,h_120,al_c,q_80/antares.jpg`;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+window.dataLayer=window.dataLayer||[];const ev=(e,p)=>dataLayer.push(Object.assign({event:e},p||{}));
+const qs=new URLSearchParams(location.search);
+if(qs.get('utm_source')||qs.get('gclid')||qs.get('fbclid'))store.set('an_origen',[qs.get('utm_source')||(qs.get('gclid')?'google':'meta'),qs.get('utm_medium'),qs.get('utm_campaign')].filter(Boolean).join(' / '));
+const origen=()=>{const o=store.get('an_origen','directo');return o==='directo'?'Google / anuncio «seguro médico en español Miami»':o};
+document.querySelectorAll('img[data-w]').forEach(i=>i.src=W(i.dataset.w));
+
+// ===== seguros (datos de su web actual) =====
+const S=[
+ {id:'obamacare',cat:'Obamacare',nom:'Seguro médico Obamacare',d:'Para ti y tu familia, con subsidio según tu ingreso.',desde:'$0',dp:'al mes*',tag:'Inscripción abierta',para:['todos','familia'],f:['11062b_04314148f3e246cc9f921b84338db23e~mv2.jpg','517796_df1119931a4b428aa33bcb58cebb6767~mv2.jpg','11062b_b2e9e7bd48c4422a95417ebed5fc2df4~mv2.jpg'],
+  b:['Consultas preventivas, especialistas y emergencias','Hospitalización, cirugía y medicamentos','Maternidad, recién nacidos y pediatría','Salud mental y condiciones preexistentes'],
+  cubre:'Planes Bronce, Plata y Oro con acceso a doctores, medicamentos y clínicas dentro de la red. Las condiciones preexistentes no impiden inscribirte.',ase:'Florida Blue, Ambetter, Oscar, Aetna, Molina Healthcare y UnitedHealthcare, según tu estado y código postal.'},
+ {id:'medicare',cat:'Medicare',nom:'Medicare',d:'Partes A, B, C y D. Revisamos Ayuda Adicional y beneficios duales.',desde:'Cotiza',dp:'sin costo',para:['65'],f:['11062b_47edfed0487345d9b1c46dd756687641~mv2.jpg','11062b_cf1e0473365e45448e7d0979b94ad1c3~mv2.jpg','11062b_dce734b3074d448c8f6e7e85d63c7a02~mv2.jpg'],
+  b:['Orientación sobre Medicare Parte A, B, C y D','Revisión de Ayuda Adicional (Extra Help)','Beneficios duales: Medicare + Medicaid','Comparación de planes Medicare Advantage y de medicamentos'],
+  cubre:'Te ayudamos a elegir el plan de Medicare que mejor se adapta a tu salud y presupuesto, y verificamos si calificas para ayudas adicionales.',ase:'Representamos 15 organizaciones en tu área.'},
+ {id:'dental',cat:'Dental',nom:'Seguro dental',d:'Limpiezas, consultas y tratamientos para toda la familia.',desde:'Cotiza',dp:'sin costo',para:['todos','familia','65'],f:['11062b_b3b8f42af81648c3990292cd30854930~mv2.jpg','11062b_867346f7338546529566f87eb2af0957~mv2.jpeg'],
+  b:['Limpiezas y consultas preventivas','Tratamientos básicos y mayores según el plan','Planes individuales y familiares','Se puede sumar a tu seguro médico'],
+  cubre:'Planes dentales para cuidar la sonrisa de toda la familia. Un agente te explica qué cubre cada plan y los tiempos de espera.',ase:'Según tu estado y el plan elegido.'},
+ {id:'vision',cat:'Visión',nom:'Seguro de visión',d:'Exámenes, lentes y descuentos en ópticas.',desde:'$13.28',dp:'al mes',para:['todos','familia','65'],f:['11062b_e7d1fc4d648c4449a725c8822ff912c3~mv2.jpeg','11062b_a483a08fed8f4987b1c826fa2fd31c70~mv2.jpg'],
+  b:['Examen de la vista','Lentes y armazones','Descuentos en ópticas','Para adultos y niños'],
+  cubre:'Planes de visión con exámenes, lentes y descuentos en ópticas, desde $13.28 al mes.',ase:'Ambetter, Cigna, UnitedHealthcare y Ameritas.'},
+ {id:'vida',cat:'Vida',nom:'Seguro de vida',d:'Protege a tu familia. Planes que pagan en vida.',desde:'Cotiza',dp:'sin costo',para:['todos','familia'],f:['11062b_34dad0a2b1b743669b97a56238790a1c~mv2.jpeg','11062b_1974e29ad716460f8caf65051c6fc28d~mv2.jpeg'],
+  b:['Protección para tu familia en caso de fallecimiento','Planes que pagan en vida','Beneficios por diagnóstico de enfermedad crítica','Se adapta a tu presupuesto'],
+  cubre:'Seguros de vida para proteger a tu familia ante fallecimiento, enfermedad o emergencia, con planes que pagan en vida.',ase:'Según el plan elegido.'},
+ {id:'suplementarios',cat:'Suplementarios',nom:'Seguros suplementarios',d:'Coberturas que complementan tu seguro médico.',desde:'Cotiza',dp:'sin costo',para:['todos','familia','65'],f:['11062b_fa15cdab137b419e9ae58c3c1337eb96~mv2.jpeg','517796_a588f4f012c14a22a310ae68b0b2d556~mv2.jpg'],
+  b:['Complementan los gastos que tu seguro médico no cubre','Para individuos y familias','Un agente te recomienda solo lo que necesitas'],
+  cubre:'Coberturas complementarias a tu seguro médico. Un agente revisa tu plan actual y te dice si te conviene sumar alguna.',ase:'Según el plan elegido.'}
+];
+const CATS=['Todos',...S.map(s=>s.cat)];
+let cat='Todos',q='',para='todos',cot=store.get('an_cot',[]);
+
+// cuenta regresiva al 15 de diciembre
+(()=>{const fin=new Date('2026-12-15T23:59:00-05:00');const d=Math.ceil((fin-new Date())/864e5);$('#cuenta').innerHTML=d>0?`<b>${d}</b><span>${d===1?'día':'días'} para inscribirte antes del 15 de diciembre</span>`:'<span>¿Te mudaste, te casaste o perdiste tu seguro? Pregunta por el periodo especial.</span>'})();
+
+// menú en píldoras, aseguradoras, estados, videos
+$('#nav').innerHTML=CATS.map(c=>{const s=S.find(x=>x.cat===c);return `<button data-c="${esc(c)}">${s?`<img src="${WS(s.f[0])}" alt="" loading="lazy">`:'<span class="ti"><svg width="20" height="22" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#13293D"/></svg></span>'}${esc(c==='Todos'?'Todos los seguros':c)}</button>`}).join('');
+$('#asegRow').innerHTML=['Florida Blue','Ambetter','Oscar','Aetna','Molina Healthcare','UnitedHealthcare','AIG','SureBridge','Cigna','Ameritas'].map(a=>`<button>${a}</button>`).join('');
+$('#estados').innerHTML+=['Florida','Texas','Georgia','Kentucky','Carolina del Norte','Carolina del Sur'].map(e=>`<button data-nt="estados">${e}</button>`).join('');
+const VID=[['roSQgxQqxic','Video','Diferencias entre urgencias y emergencias médicas'],['ySZiy9WRrf8','Video','¿Qué hacer si perdí Medicaid o CHIP?'],['X4goQE4THJg','Video','El Obamacare no es un seguro: te explicamos'],['BbAkR23N4D8','Video','La Ley de Cuidado de Salud Asequible'],['w:fe8bc1_220f0ccc2d1b42ed8b085d7a341fc527~mv2.jpg','Blog','¿Calificas para el subsidio del Obamacare 2027?'],['w:fe8bc1_50f8f52b87bf46789e686000adcd5b1c~mv2.jpg','Blog','¿Te llegó la renovación automática 2027?']];
+$('#ideaRow').innerHTML=VID.map(([k,t,n])=>`<button class="idea" data-nt="${t==='Video'?'video':'blog'}"><div class="im"><img src="${k.startsWith('w:')?W(k.slice(2)):'https://i.ytimg.com/vi/'+k+'/mqdefault.jpg'}" alt="" loading="lazy">${t==='Video'?'<span class="pl"><svg width="18" height="18" viewBox="0 0 24 24" fill="#13293D"><path d="M7 4v16l13-8z"/></svg></span>':''}</div><small>${t}</small><span>${esc(n)}<i>→</i></span></button>`).join('');
+const ir=$('#ideaRow');ir.addEventListener('scroll',()=>{const m=ir.scrollWidth-ir.clientWidth;$('#idBar').style.left=(m?ir.scrollLeft/m*70:0)+'%'});
+
+// filtros y búsqueda
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const setCat=c=>{cat=c;document.querySelectorAll('#nav [data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===c));pintar()};
+document.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){q='';$('#q').value='';setCat(c.dataset.c);$('#seguros').scrollIntoView()}const i=e.target.closest('[data-ir]');if(i)$('#'+i.dataset.ir).scrollIntoView()});
+$('#fBuscar').onsubmit=e=>{e.preventDefault();ev('search',{search_term:q});$('#seguros').scrollIntoView()};
+$('#q').oninput=()=>{q=$('#q').value.trim();if(q&&cat!=='Todos')setCat('Todos');else pintar()};
+$('#orden').onclick=e=>{const o=e.target.dataset.o;if(!o)return;para=o;document.querySelectorAll('#orden button').forEach(b=>b.classList.toggle('on',b.dataset.o===o));pintar()};
+function pintar(){
+ const r=S.filter(s=>(cat==='Todos'||s.cat===cat)&&(para==='todos'||s.para.includes(para))&&(!q||norm([s.nom,s.cat,s.d,s.cubre,s.b.join(' '),s.ase,s.id==='obamacare'?'subsidio salud medico aseguranza familia':''].join(' ')).includes(norm(q))));
+ $('#tituloLista').textContent=q?`Resultados para «${q}»`:(cat==='Todos'?'Todos nuestros seguros':cat);
+ $('#cnt').textContent=r.length+(r.length===1?' seguro':' seguros');
+ $('#grid').innerHTML=r.length?r.map(s=>{const on=cot.includes(s.id);return `<article class="card"><div class="im" data-ver="${s.id}"><img src="${W(s.f[0])}" alt="${esc(s.nom)}" loading="lazy">${s.tag?`<span class="tag">${s.tag}</span>`:''}</div><h3 data-ver="${s.id}">${esc(s.nom)}</h3><span class="d">${esc(s.d)}</span><div class="desde">${s.desde==='Cotiza'?'Cotiza <small>sin costo</small>':`<small>Desde</small> ${s.desde} <small>${s.dp}</small>`}</div><span class="env"><i></i>Asesoría en español · sin costo</span><div class="acc"><button class="add${on?' on':''}" data-add="${s.id}">${on?'✓ Agregado':'+ A mi cotización'}</button><button class="ver" data-ver="${s.id}">Ver detalle</button></div></article>`}).join(''):'<div class="vacio">No encontramos un seguro con esa búsqueda. Prueba otra palabra o escríbenos por WhatsApp.</div>';
+}
+
+// ficha
+let fs=null;
+function ver(id){
+ const s=S.find(x=>x.id===id);if(!s)return;fs=s;ev('view_item',{item_id:s.id});
+ $('#ficha').innerHTML=`<button class="f-x" id="cerrarFicha" aria-label="Cerrar">×</button><div class="fi">
+ <div class="gal"><div class="gr"><img id="fGrande" src="${W(s.f[0])}" alt="${esc(s.nom)}"></div><div class="mini">${s.f.map((f,i)=>`<img src="${W(f)}" alt="" data-f="${f}" class="${i?'':'on'}">`).join('')}</div></div>
+ <div class="info"><h1>${esc(s.nom)}</h1><div class="d">${esc(s.d)}</div><div class="desde">${s.desde==='Cotiza'?'Cotiza <small>sin costo</small>':`<small>Desde</small> ${s.desde} <small>${s.dp}</small>`}</div><div class="iva">${s.id==='obamacare'?'*Según tu ingreso, tu hogar y tu elegibilidad para el subsidio.':'El precio final depende de tu edad, tu estado y el plan.'}</div>
+ <ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <div class="compra"><button class="pill ng" id="fAdd">${cot.includes(s.id)?'✓ Ya está en tu cotización':'Agregar a mi cotización'}</button><button class="pill ci" id="fCot">Cotizar ahora</button><div class="pagos">Un agente licenciado te contacta por WhatsApp o llamada, en español.</div></div>
+ <details class="ac" open><summary>Qué cubre</summary><div>${s.cubre}</div></details>
+ <details class="ac"><summary>Qué necesitas para cotizar</summary><div><ul><li>Estado y código postal.</li><li>Personas en tu hogar y sus edades.</li><li>Ingreso aproximado del año${s.id==='obamacare'?' (define tu subsidio)':''}.</li></ul></div></details>
+ <details class="ac"><summary>Aseguradoras</summary><div>${s.ase}</div></details>
+ </div></div>`;
+ $('#ficha').classList.add('on');$('#capa').classList.add('on');$('#ficha').scrollTop=0;
+}
+const cerrarFicha=()=>{$('#ficha').classList.remove('on');if(!$('#cajon').classList.contains('on'))$('#capa').classList.remove('on')};
+$('#ficha').onclick=e=>{const t=e.target;
+ if(t.id==='cerrarFicha')cerrarFicha();
+ if(t.dataset.f){$('#fGrande').src=W(t.dataset.f);document.querySelectorAll('.mini img').forEach(i=>i.classList.toggle('on',i===t))}
+ if(t.id==='fAdd'){agregar(fs.id);t.textContent='✓ Ya está en tu cotización'}
+ if(t.id==='fCot'){agregar(fs.id);cerrarFicha();abrirCot()}};
+document.addEventListener('click',e=>{if(e.target.closest('#ficha'))return;const v=e.target.closest('[data-ver]');if(v)ver(v.dataset.ver);const a=e.target.closest('[data-add]');if(a){const id=a.dataset.add;cot.includes(id)?quitar(id):agregar(id)}const c=e.target.closest('[data-cot]');if(c){agregar(c.dataset.cot);abrirCot()}});
+$('#capa').onclick=()=>{cerrarFicha();cerrarCot()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){cerrarFicha();cerrarCot()}});
+
+// cotizador (precalificación en 2 pasos)
+function agregar(id){if(!cot.includes(id)){cot.push(id);ev('add_to_cart',{item_id:id})}guardar()}
+function quitar(id){cot=cot.filter(x=>x!==id);guardar()}
+function guardar(){store.set('an_cot',cot);$('#nCot').textContent=cot.length;pintar();pintarCot()}
+let paso=1;
+function pintarCot(){
+ if(paso===1){
+  $('#cjB').innerHTML=`<div class="paso">Paso 1 de 2 · ¿Qué seguro te interesa?</div><div class="aviso">Inscripción abierta 2027: tienes hasta el <b>15 de diciembre</b> para que tu cobertura empiece el 1 de enero.</div><div class="sel">${S.map(s=>`<label><input type="checkbox" data-sel="${s.id}" ${cot.includes(s.id)?'checked':''}><img src="${WS(s.f[0])}" alt="">${esc(s.nom)}</label>`).join('')}</div>`;
+  $('#cjF').innerHTML=`<div class="msg" id="cMsg">${cot.length?cot.length+(cot.length===1?' seguro elegido':' seguros elegidos'):'Elige al menos un seguro.'}</div><button class="pill ng" id="seguir">Continuar con mis datos</button>`;
+ }else{
+  const v=store.get('an_datos',{});
+  $('#cjB').innerHTML=`<div class="paso">Paso 2 de 2 · Datos para tu cotización</div><form class="form" id="fDatos"><label>Nombre<input name="nombre" required value="${esc(v.nombre||'')}" autocomplete="name"></label><label>Teléfono (WhatsApp)<input name="tel" required inputmode="tel" value="${esc(v.tel||'')}" autocomplete="tel"></label><div class="dos"><label>Estado<select name="estado">${['Florida','Texas','Georgia','Kentucky','Carolina del Norte','Carolina del Sur'].map(e=>`<option>${e}</option>`).join('')}</select></label><label>Código postal<input name="zip" required inputmode="numeric" maxlength="5" value="${esc(v.zip||'')}"></label></div><div class="dos"><label>Personas en tu hogar<select name="hogar">${[1,2,3,4,5,'6 o más'].map(n=>`<option>${n}</option>`).join('')}</select></label><label>Edades<input name="edades" placeholder="Ej.: 38, 35, 9" value="${esc(v.edades||'')}"></label></div><label>Ingreso aproximado del hogar al año<select name="ingreso"><option>Menos de $25,000</option><option>$25,000 a $40,000</option><option>$40,000 a $60,000</option><option>$60,000 a $90,000</option><option>Más de $90,000</option></select></label><label>¿Tienes seguro médico hoy?<select name="actual"><option>No tengo seguro</option><option>Sí, quiero renovar o cambiar</option><option>Sí, por mi trabajo</option></select></label><label>¿Cómo prefieres que te contactemos?<select name="contacto"><option>WhatsApp</option><option>Llamada</option></select></label><button type="button" class="lnk" id="volver" style="justify-self:start">← Volver</button></form>`;
+  $('#cjF').innerHTML=`<button class="pill wa" id="enviar">Enviar y recibir mi cotización</button><div class="msg">Un agente licenciado te contacta en español. Sin costo.</div>`;
+ }
+}
+$('#cajon').onclick=e=>{const t=e.target;
+ if(t.dataset.sel){t.checked?agregar(t.dataset.sel):quitar(t.dataset.sel)}
+ if(t.id==='seguir'){if(!cot.length){$('#cMsg').textContent='Elige al menos un seguro para continuar.';return}paso=2;ev('begin_checkout');pintarCot()}
+ if(t.id==='volver'){paso=1;pintarCot()}
+ if(t.id==='enviar'){const f=$('#fDatos');if(!f.reportValidity())return;const v=Object.fromEntries(new FormData(f));store.set('an_datos',{nombre:v.nombre,tel:v.tel,zip:v.zip,edades:v.edades});
+  const txt='Hola Antares Insurance, quiero cotizar:\n'+cot.map(id=>'• '+S.find(s=>s.id===id).nom).join('\n')+`\n\nNombre: ${v.nombre}\nTeléfono: ${v.tel}\nEstado: ${v.estado} · C.P. ${v.zip}\nHogar: ${v.hogar} ${v.hogar==1?'persona':'personas'}${v.edades?' (edades: '+v.edades+')':''}\nIngreso anual: ${v.ingreso}\nSeguro actual: ${v.actual}\nPrefiere: ${v.contacto}\n\nOrigen: ${origen()}`;
+  ev('generate_lead');cerrarCot();waEjemplo(txt)}
+};
+const abrirCot=()=>{paso=1;pintarCot();$('#cajon').classList.add('on');$('#capa').classList.add('on')};
+const cerrarCot=()=>{$('#cajon').classList.remove('on');if(!$('#ficha').classList.contains('on'))$('#capa').classList.remove('on')};
+$('#abrirCot').onclick=abrirCot;$('#cerrarCot').onclick=cerrarCot;
+document.addEventListener('click',e=>{const y=e.target.closest('[data-wa-yinet]');if(y)y.href='https://wa.me/525654721277?text='+encodeURIComponent('Hola Yinet, vi la web que diseñaron para Antares Insurance. Me gustaría agendar una reunión por Meet.')});
+
+// ===== notas de propuesta =====
+const NOTAS={
+ buscar:['Buscador de seguros','La familia escribe «dental», «Medicare» o «subsidio» y encuentra el seguro al instante, aunque no ponga acentos.'],
+ nav:['Menú de seguros','Cada seguro tiene su propia sección. Así la persona va directo a lo que busca y Google entiende de qué trata cada página.'],
+ hero:['Portada de temporada','Ejemplo con la inscripción abierta: mensaje principal, cuenta regresiva al 15 de diciembre y acceso directo al cotizador. En enero cambia a «periodo especial» o a dental y vida.'],
+ cuenta:['Cuenta regresiva','Recordar la fecha límite empuja a decidir hoy. Se actualiza sola cada día.'],
+ orden:['Filtro por necesidad','La persona elige si busca para sí, para su familia o si tiene 65 años o más, y ve solo los seguros que le sirven.'],
+ ficha:['Página de cada seguro','Así se vería cada seguro: qué cubre, desde cuánto, qué necesitas para cotizar y con qué aseguradoras trabajas. Es la página a la que llegan los anuncios.'],
+ add:['Mi cotización','La persona junta los seguros que le interesan (médico + dental, por ejemplo). Tu agente recibe la solicitud completa y puede ofrecer más de un seguro.'],
+ cot:['Cotizador con precalificación','En dos pasos deja su estado, código postal, hogar, edades e ingreso. Tu agente llega a la primera conversación con todo lo necesario para cotizar.'],
+ datos:['Datos que precalifican','Con el ingreso y el tamaño del hogar tu agente sabe de inmediato si califica para subsidio. Menos preguntas por WhatsApp y respuestas más rápidas.'],
+ aseg:['Aseguradoras','Mostrar con quién trabajas da confianza. Cada aseguradora puede tener su propia página para aparecer cuando buscan «Florida Blue en español» o «Ambetter Miami».'],
+ video:['Tus videos en la web','Tus videos de YouTube se ven dentro de tu web. Cada video responde una duda frecuente y mantiene a la persona más tiempo con tu marca.'],
+ blog:['Tu blog','Tus artículos sobre subsidio y renovación, ordenados para que Google los muestre y para compartirlos en tus campañas.'],
+ fechas:['Fechas de inscripción','Las fechas clave a la vista. Cada temporada (inscripción abierta, Medicare, periodo especial) se vuelve una campaña.'],
+ especial:['Periodo especial','Fuera de la inscripción abierta también se vende: quien se mudó, se casó o perdió su seguro puede inscribirse. Es una campaña para todo el año.'],
+ estados:['Estados donde atiendes','Cada estado puede tener su página y su campaña: «seguro médico en Texas», «Obamacare Georgia», en español.'],
+ equipo:['Tu oficina y tu equipo','Fotos reales de tu equipo generan confianza. Con nuestra sesión de fotos y video tendrías este material para la web y los anuncios.'],
+ agente:['Agentes con nombre y rostro','Cada agente con su foto y su WhatsApp. La gente compra seguros a personas en las que confía.'],
+ gratis:['Asesoría sin costo','Uno de tus mejores argumentos, siempre visible: la persona sabe que no paga por la asesoría.'],
+ tel:['Botón para llamar','En el celular, un toque y te llama. Cada llamada se puede medir para saber qué anuncio la trajo.'],
+ foto:['Galería','Varias fotos por seguro. Con la sesión de fotos, aquí irían fotos de tu equipo atendiendo familias reales.']
+};
+let notaT;
+function nota(k){const n=NOTAS[k];if(!n)return;$('#notaT').textContent=n[0];$('#notaP').textContent=n[1];$('#nota').classList.add('on');clearTimeout(notaT);notaT=setTimeout(()=>$('#nota').classList.remove('on'),7000);ev('nota_propuesta',{nota:k})}
+$('#notaX').onclick=()=>$('#nota').classList.remove('on');
+document.addEventListener('click',e=>{const t=e.target;
+ if(t.closest('#nota,#waM,.prop,#sm'))return;
+ if(t.closest('[data-wa]')){e.preventDefault();e.stopImmediatePropagation();waEjemplo('Hola Antares Insurance, quiero información sobre el seguro médico 2027 para mi familia.\n\nOrigen: Instagram / anuncio «¿Calificas para subsidio?»');return}
+ if(t.closest('[data-tel]')){e.preventDefault();return nota('tel')}
+ const nt=t.closest('[data-nt]');if(nt)return nota(nt.dataset.nt);
+ if(t.closest('[data-blk=gratis]'))return nota('gratis');
+ if(t.closest('[data-blk=estados]'))return nota('estados');
+ if(t.closest('#nav,.tnav'))return nota('nav');
+ if(t.closest('#cuenta'))return nota('cuenta');
+ if(t.closest('[data-cot]'))return nota('cot');
+ if(t.closest('#hero')&&!t.closest('[data-ver]'))return nota('hero');
+ if(t.closest('#orden'))return nota('orden');
+ if(t.closest('#aseg'))return nota('aseg');
+ if(t.closest('[data-add]')||t.id==='fAdd')return nota('add');
+ if(t.dataset.f)return nota('foto');
+ if(t.closest('[data-ver]'))return nota('ficha');
+ if(t.closest('#abrirCot')||t.id==='fCot')return nota('cot');
+ if(t.id==='seguir')return nota('datos');
+},true);
+$('#q').addEventListener('focus',()=>nota('buscar'));
+function waEjemplo(txt){$('#waTxt').textContent=txt;$('#waM').classList.add('on');$('#nota').classList.remove('on')}
+$('#waX').onclick=()=>$('#waM').classList.remove('on');
+$('#waM').onclick=e=>{if(e.target.id==='waM')$('#waM').classList.remove('on')};
+
+// ===== ventanas de servicio con ejemplo =====
+const SRV={
+web:{k:'Diseño de tu web con cotizador',t:'Una web que convierte visitas en cotizaciones',p:'Tus seguros, tus fechas, tus aseguradoras y tu equipo en una web rápida y pensada para celular, con un cotizador que precalifica a cada familia antes de que hable con tu agente. Es la misma web que ves debajo de esta propuesta.',
+ a:['Una página por seguro (Obamacare, Medicare, dental, visión, vida, suplementarios) y por estado.','Cotizador en 2 pasos: seguro, estado, código postal, hogar, edades e ingreso.','Cada solicitud llega a tu WhatsApp con todos los datos y con el anuncio que la trajo.','Cuenta regresiva y mensajes que cambian con cada temporada de inscripción.'],
+ e:['La web es el destino de toda la publicidad: cada clic llega a una página clara, con un solo paso siguiente.','Ordenamos lo que ya tienes (blog, videos y aseguradoras) para que trabaje a tu favor.','Medición de cada visita: de qué búsqueda o anuncio vino y si pidió cotización.'],
+ m:()=>`<div class="mock-l">Así se vería · antaresinsuranceus.com/cotizar</div><div class="br"><i></i><i></i><i></i><span>antaresinsuranceus.com/cotizar</span></div><div class="mf"><div class="h"><svg width="18" height="20" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg>ANTARES INSURANCE</div><div class="t">Cotiza tu seguro médico 2027</div><div class="r"><span>Florida</span><span>C.P. 33135</span></div><div class="r"><span>4 personas</span><span>$40,000 a $60,000</span></div><div class="s">Seguro médico + dental</div><div class="b">Enviar y recibir mi cotización</div></div><div class="mock-n">Puedes probarlo completo más abajo.</div>`},
+contenido:{k:'Fotografía y video para tu marca',t:'Que te conozcan antes de escribirte',p:'En seguros, la gente compra a personas en las que confía. Producimos fotos y videos con tu equipo y tus clientes para la web, Instagram, Facebook y los anuncios.',
+ a:['Sesión de fotos en tu oficina: equipo, agentes con nombre y atención a familias.','Guiones de reels sobre las dudas que más te hacen: fechas, subsidio, renovación y qué cubre cada plan.','Videos cortos para anuncios, pensados para los primeros 3 segundos.','Entrega en los formatos de la web, Instagram, Facebook y YouTube.'],
+ e:['Tus agentes como rostro de la marca: Jorge y el equipo explicando en español.','Contenido por temporada: inscripción abierta, Medicare, periodo especial y vida.','Las mismas piezas se reutilizan en la web, en tus redes y en la publicidad.'],
+ m:()=>`<div class="mock-l">Así se vería el material de tu marca</div><div class="ft"><div><img src="${W('fe8bc1_35ef10765dbd443a8aebd0f269a27909~mv2.jpg')}" alt=""><span>Oficina</span></div><div><img src="${W('fe8bc1_e37f473570b241ffafd8a42c000c475d~mv2.jpg')}" alt=""><span>Agente</span></div><div><img src="${W('517796_df1119931a4b428aa33bcb58cebb6767~mv2.jpg')}" alt=""><span>Familias</span></div><div><img src="${W('fe8bc1_220f0ccc2d1b42ed8b085d7a341fc527~mv2.jpg')}" alt=""><span>Pieza para anuncio</span></div></div><div class="mock-n">Ejemplo con tus fotos actuales.</div>`},
+google:{k:'Publicidad en Google',t:'Aparecer cuando alguien busca «agente de seguro médico en español»',p:'Quien busca un agente en Google ya decidió que quiere ayuda para inscribirse. Con Google Ads apareces arriba, con tu teléfono y tu cotizador a un toque.',
+ a:['Estudio de palabras clave con el Método Mil Puertas (MMP) de Scala Consultorías: miles de búsquedas de personas que buscan un agente, con menos competencia y clics más baratos.','Separamos a quien busca ayuda para inscribirse de quien solo busca información, y pagamos por los primeros.','Campañas por seguro y por estado (Florida, Texas, Georgia…), en español.','Palabras negativas para no pagar por búsquedas que no compran (empleos, «gratis», trámites del gobierno).'],
+ e:['Más inversión en inscripción abierta y en el periodo de Medicare; campañas de periodo especial el resto del año.','Anuncios con llamada directa y con enlace al cotizador.','Medimos llamadas y cotizaciones, no solo clics.'],
+ m:()=>`<div class="mock-l">Así se vería en Google</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">agente de obamacare en español miami</div></div><div class="g-ad"><small>Patrocinado · antaresinsuranceus.com</small><a>Agente de Obamacare en Español | Cotiza tu Plan 2027</a><p>Te ayudamos a aplicar al subsidio sin costo. Planes desde $0 al mes según tu ingreso. Inscríbete antes del 15 de diciembre.</p><div class="g-sl"><span>Cotizar ahora</span><span>Medicare</span><span>Dental y visión</span></div><span class="g-call">✆ Llamar (305) 796-1261</span></div><div class="kw"><b>Ejemplos de búsquedas con intención de contratar</b><span>agente de seguros obamacare en miami</span><span>ayuda para aplicar al obamacare tampa</span><span>aseguranza médica en español orlando</span><span>agente de medicare que hable español</span><span>quien me ayuda con el obamacare houston</span></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
+meta:{k:'Publicidad en Meta',t:'Tus mensajes en Instagram y Facebook, en los estados donde atiendes',p:'En Meta llegamos a personas hispanas de tu zona antes de que salgan a buscar, con mensajes claros sobre fechas, subsidio y renovación, y las llevamos a tu WhatsApp o a tu cotizador.',
+ a:['Campañas por estado y por ciudad: Miami, Tampa, Orlando, Jacksonville y los otros estados donde atiendes.','Anuncios en carrusel y reels con tus agentes explicando, en español.','Campañas de mensajes a WhatsApp con preguntas que precalifican.','Reimpacto: quien visitó tu web o vio tus videos vuelve a ver tu anuncio antes del 15 de diciembre.'],
+ e:['Un mensaje por temporada: «¿Calificas para subsidio?», «¿Te llegó la renovación?», «¿Cumples 65?».','Pruebas A/B de piezas y textos para quedarnos con lo que trae más cotizaciones.','Informe mensual corto: inversión, conversaciones y pólizas.'],
+ m:()=>`<div class="mock-l">Así se vería en Instagram</div><div class="ig-h"><i><svg width="18" height="20" viewBox="0 0 40 46"><path d="M20 1 39 12v22L20 45 1 34V12z" fill="#05A3C9"/><path d="M20 12l9 5v11l-9 6-9-6V17z" fill="#fff"/></svg></i><div><b>antaresinsurance</b><small>Publicidad</small></div></div><div class="ig-car">${[['fe8bc1_220f0ccc2d1b42ed8b085d7a341fc527~mv2.jpg','Subsidio 2027'],['fe8bc1_50f8f52b87bf46789e686000adcd5b1c~mv2.jpg','Renovación'],['517796_df1119931a4b428aa33bcb58cebb6767~mv2.jpg','Para tu familia']].map(x=>`<div><img src="${W(x[0])}" alt=""><span>${x[1]}</span></div>`).join('')}</div><div class="ig-btn">Enviar mensaje</div><div class="ig-t"><b>antaresinsurance</b> ¿Sabes si calificas para el subsidio 2027? Te lo calculamos gratis y en español. Tienes hasta el 15 de diciembre.</div>`},
+seo:{k:'Posicionamiento en Google',t:'Aparecer sin pagar cuando buscan tu servicio',p:'Hoy tu marca aparece cuando te buscan por nombre. El siguiente paso es aparecer cuando buscan el servicio, en Google y en Google Maps, aprovechando tu blog y tus videos.',
+ a:['Ficha de Google Maps (Perfil de Empresa) con fotos, horarios, servicios y reseñas de tus clientes.','Páginas por seguro y por ciudad: «seguro dental en Tampa», «Obamacare en Orlando».','Tu blog y tus videos ordenados por temas que la gente pregunta, con títulos que Google entiende.','Corrección técnica de la web y seguimiento mensual de posiciones en Search Console.'],
+ e:['El posicionamiento suma clientes que no pagas por clic y crece mes a mes.','Se complementa con Google Ads: anuncios en temporada, posicionamiento todo el año.'],
+ m:()=>`<div class="mock-l">Así se vería en los resultados</div><div class="g-bar"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span><div class="g-q">seguro médico en español cerca de mí</div></div><div class="g-map"><i></i><div><b>Antares Insurance</b>Agencia de seguros · Miami, FL<br>Asesoría en español · Llamar · Cómo llegar</div></div><div class="g-org"><cite>antaresinsuranceus.com › obamacare-florida</cite><a>Obamacare en Florida 2027 | Antares Insurance</a><p>Aplica al subsidio con agentes que hablan español. Cotiza sin costo antes del 15 de diciembre.</p></div><div class="mock-n">Ejemplo ilustrativo.</div>`},
+ventas:{k:'Trabajo con tu equipo de ventas',t:'Que cada conversación termine en una póliza',p:'La publicidad trae conversaciones; las pólizas se cierran en WhatsApp y por teléfono. Trabajamos con tu equipo para ordenar cada contacto, darle seguimiento y medir cuántos se inscriben.',
+ a:['Embudo en un CRM: cada persona con su etapa, su seguro y su agente.','Respuesta automática al instante y aviso al agente que le toca.','Seguimiento a quien cotizó y no se inscribió, antes de cada fecha límite.','Recordatorio de renovación a tus clientes cada año.'],
+ e:['Conectamos la publicidad con las pólizas: sabemos qué anuncio trajo a cada cliente.','Revisiones con tu equipo para mejorar tiempos de respuesta y cierre.','Oportunidades de sumar dental, visión o vida a cada cliente de seguro médico.'],
+ m:()=>`<div class="mock-l">Así se vería tu embudo de ventas</div><div class="crm"><div><h4>Nuevo</h4><p>Familia de 4 · FL<small>Instagram · hace 5 min</small></p><p>Medicare<small>Google · llamada</small></p></div><div><h4>Precalificado</h4><p>Obamacare + dental<small>Ingreso $40k–60k</small></p></div><div><h4>Cotizado</h4><p>Plan Plata · TX<small>Seguimiento mañana</small></p></div><div><h4>Inscrito</h4><p>Obamacare 2027<small>Renovación en nov</small></p></div></div><div class="crm-k"><div><b>60</b>conversaciones</div><div><b>22</b>cotizaciones</div><div><b>9</b>inscritos</div></div><div class="mock-n">Cifras de ejemplo, solo para ilustrar.</div>`}
+};
+function srv(k){const d=SRV[k];if(!d)return;
+ $('#smIn').innerHTML=`<div><div class="sm-k">Propuesta · ${d.k}</div><h2>${d.t}</h2><p>${d.p}</p><h3>Acciones</h3><ol>${d.a.map(x=>`<li>${x}</li>`).join('')}</ol><h3>Estrategia para Antares Insurance</h3><ul>${d.e.map(x=>`<li>${x}</li>`).join('')}</ul><a class="sm-cta" href="https://wa.me/525654721277" data-wa-yinet>Agendar una reunión por Meet</a></div><div class="mock">${d.m()}</div>`;
+ $('#sm').classList.add('on');$('#sm .sm-c').scrollTop=0;ev('ver_servicio',{servicio:k})}
+document.querySelectorAll('[data-srv]').forEach(b=>b.onclick=()=>srv(b.dataset.srv));
+$('#smX').onclick=()=>$('#sm').classList.remove('on');
+$('#sm').addEventListener('click',e=>{if(e.target.id==='sm')$('#sm').classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#sm').classList.remove('on')});
+setCat('Todos');guardar();
+}
+</script>
+</body>
+</html>
