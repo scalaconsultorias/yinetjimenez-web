@@ -268,6 +268,7 @@ $('#mas').onclick=()=>{lim+=24;pintar()};
 
 function filtrados(){
  let r=prods.filter(p=>(cat==='Todo'||p.cat===cat)&&(!q||norm(p.nom+' '+p.cat).includes(norm(q))));
+ if(orden==='rel'&&!q&&cat==='Todo'){const ord=['Salas esquineras','Recámaras','Comedores 6 personas','Salas 3-2-1 y reposets','Roperos','Comedores 8 personas','Libreros y muebles de TV','Tocadores y cómodas','Sofá camas','Comedores 4 personas','Mesas de centro','Sillas'];const g=ord.map(c=>r.filter(p=>p.cat===c).sort((a,b)=>b.pre-a.pre));r=[];for(let i=0;g.some(x=>x[i]);i++)g.forEach(x=>{if(x[i])r.push(x[i])})}
  if(orden==='asc')r.sort((a,b)=>a.pre-b.pre);else if(orden==='desc')r.sort((a,b)=>b.pre-a.pre);else if(orden==='az')r.sort((a,b)=>a.nom.localeCompare(b.nom,'es'));
  return r;
 }
