@@ -184,7 +184,7 @@ ED_CSS = '''
 /* portada del blog */
 .eb-top{background:#fff;padding:128px 20px 30px;text-align:center}
 .ap .eb-top h1{font-family:"Inter Tight",sans-serif;font-weight:400;font-size:clamp(40px,6vw,78px);letter-spacing:-0.045em;line-height:1.02;margin:0}
-.eb-top h1 em{font-style:italic;font-weight:500;color:#B5532B}
+.eb-top h1 em{font-style:italic;font-weight:500;color:#B5532B}.eb-top h1 .nw{white-space:nowrap}
 .eb-top p{max-width:56ch;margin:20px auto 0;font-size:17.5px;line-height:1.6;color:var(--gray);font-style:italic}
 .eb-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:980px;margin:30px auto 0;padding:0 20px}
 .eb-chips button{font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);background:#fff;border-radius:999px;padding:12px 18px;cursor:pointer;color:var(--ink);transition:background .25s,color .25s,border-color .25s}
@@ -202,6 +202,7 @@ a:hover .eb-f img{scale:1.035}
 .eb-ir{font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
 .eb-ir i{font-style:normal;display:inline-block;transition:translate .3s}
 a:hover .eb-ir i{translate:5px 0}
+.eb>.eb-blq:nth-last-child(2),.eb>.eb-fin{border-bottom:0;margin-bottom:0;padding-bottom:0}
 .eb-blq{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;padding:0 0 46px;margin:0 0 46px;border-bottom:1px solid var(--rule)}
 .eb-blq.der{grid-template-columns:1fr 1.35fr}
 .eb-blq.der .eb-may{order:2}
@@ -501,18 +502,22 @@ cnt = Counter(c for a in arts for c in cats(a))
 chips = f'<button type="button" aria-pressed="true" data-f="">Todo<sup>{len(arts)}</sup></button>' + ''.join(
     f'<button type="button" aria-pressed="false" data-f="{s}">{c}<sup>{cnt[c]}</sup></button>' for c, s in CAT_SLUG.items() if cnt[c])
 d = arts[0]
-eb = (f'<header class="eb-top"><h1>El blog de <em>Yinet Jiménez.</em></h1><p>Precios, publicidad, ventas, números e IA aplicada a negocios, con calculadoras '
-      f'y casos reales. Para escuelas, clínicas, inmobiliarias, despachos, tiendas online, turismo y eventos.</p></header>'
+eb = (f'<header class="eb-top"><h1><span class="nw">Blog #1 de</span> <em><span class="nw">IA aplicado</span> <span class="nw">a empresas.</span></em></h1><p>Especializados en IA, y también en ventas, Google Ads, Meta Ads, precios y estrategias. Con calculadoras '
+      f'y casos reales para escuelas, clínicas, inmobiliarias, despachos, tiendas online, turismo y&nbsp;eventos.</p></header>'
       f'<div class="eb-chips" role="group" aria-label="Filtrar por tema">{chips}</div><div class="eb" id="eb">'
       f'<a class="eb-dest" href="{d["slug"]}.html">{_img(d, False)}<div>{_k(d)}<h2>{d["TITULO"]}</h2><p>{d["DESC"]}</p><span class="eb-ir">Leer la guía <i>→</i></span></div></a>')
 resto = arts[1:]
 for i in range(0, len(resto), 3):
     _gr = resto[i:i + 3]
+    if len(_gr) == 1:  # una guía suelta al final: tarjeta ancha, sin columna vacía al lado
+        d = _gr[0]
+        eb += f'<a class="eb-dest eb-fin" href="{d["slug"]}.html">{_img(d)}<div>{_k(d)}<h2>{d["TITULO"]}</h2><p>{d["DESC"]}</p><span class="eb-ir">Leer la guía <i>→</i></span></div></a>'
+        continue
     eb += f'<section class="eb-blq{" der" if (i // 3) % 2 else ""}">{eb_may(_gr[0])}<div class="eb-mens">{"".join(eb_men(x) for x in _gr[1:])}</div></section>'
 eb += '<div class="eb-lista">' + ''.join(eb_may(a) for a in arts) + '</div></div>'
 EB_JS = '''<script>(function(){var q=new URLSearchParams(location.search).get('cat')||'';var bs=document.querySelectorAll('.eb-chips button'),w=document.getElementById('eb'),cs=w.querySelectorAll('.eb-lista .eb-may');
 function f(v){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===v)});w.classList.toggle('filtrado',!!v);cs.forEach(function(c){c.style.display=!v||c.dataset.cat.split(' ').indexOf(v)>-1?'':'none'})}
 bs.forEach(function(b){b.onclick=function(){f(b.dataset.f);history.replaceState(null,'',b.dataset.f?'?cat='+b.dataset.f:location.pathname)}});f(q)})();</script>'''
-t = pagina2('blog', 'Blog de ventas, marketing e IA para negocios | Yinet Jiménez', 'Calculadoras, guías y casos reales de publicidad, ventas, administración e IA aplicada a negocios. El blog de Yinet Jiménez.', eb, 'blog.html')
+t = pagina2('blog', 'Blog #1 de IA aplicado a empresas | Yinet Jiménez', 'Blog especializado en IA aplicada a empresas, con guías de ventas, Google Ads, Meta Ads, precios y estrategias. Calculadoras y casos reales.', eb, 'blog.html')
 open(OUT + 'blog.html', 'w').write(t.replace('</style>', ED_CSS + '</style>', 1).replace('</body>', EB_JS + '</body>'))
 print('blog editorial ok', len(arts))

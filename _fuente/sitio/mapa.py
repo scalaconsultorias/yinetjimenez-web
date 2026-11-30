@@ -77,7 +77,15 @@ CRUMB_CSS = '<style id="crumb-css">.crumbs{position:absolute;top:64px;left:0;rig
 def _miga(items, st=False):
     li = ''.join(f'<li><a href="{h}">{t}</a></li>' if h else f'<li><span aria-current="page">{t}</span></li>' for h, t in items)
     c = ' pie' if st == 'pie' else (' st' if st else '')
-    return f'<nav class="crumbs{c}" aria-label="Migas de pan"><ol>{li}</ol></nav>'
+    js = PIE_JS if st == 'pie' else ''
+    return f'<nav class="crumbs{c}" aria-label="Migas de pan"><ol>{li}</ol>{js}</nav>'
+# Migas del pie pegadas al último bloque: sin hueco en blanco ni franja de otro color antes del pie oscuro.
+# Recorta el relleno inferior del bloque anterior y pinta la franja de las migas con el mismo fondo.
+PIE_JS = ('<script>(function(){var n=document.currentScript.parentNode,e=n.previousElementSibling,s;'
+  'while(e&&(/^(SCRIPT|STYLE|LINK)$/.test(e.tagName)||(s=getComputedStyle(e)).display=="none"||s.position=="fixed"))e=e.previousElementSibling;'
+  'if(!e)return;s=getComputedStyle(e);var b=s.backgroundColor,t=/rgba\\(0, 0, 0, 0\\)|transparent|rgb\\(255, 255, 255\\)/.test(b);'
+  'e.style.paddingBottom=Math.min(parseFloat(s.paddingBottom)||0,t?8:56)+"px";e.style.marginBottom="0";'
+  'if(!t){n.style.background=b;n.style.boxShadow="0 0 0 100vmax "+b;n.style.clipPath="inset(0 -100vmax)"}})()</script>')
 INI = ('index.html', 'Inicio'); SRV = ('servicios.html', 'Servicios'); BLOG = ('blog.html', 'Blog')
 MIGAS = {p['slug']: [INI, SRV, (None, p['menu'])] for p in PAGINAS}
 for a in LISTA['arts']: MIGAS[a['slug']] = [INI, BLOG, (None, a['TITULO'])]
@@ -97,7 +105,7 @@ for slug, items in MIGAS.items():
     t = open(f).read()
     t = re.sub(r'<style id="crumb-css">.*?</style>', '', t, flags=re.S); t = re.sub(r'<nav class="crumbs[^"]*".*?</nav>', '', t, flags=re.S)
     if '<footer' in t:
-        i = t.index('<footer')
+        i = t.rindex('<footer')  # el pie del sitio es el último <footer> (los testimonios usan <footer> dentro de <figure>)
         t = t[:i] + _miga(items, 'pie') + t[i:]
     elif '<nav class="nav sn"' in t:
         i = t.index('</nav>', t.index('<nav class="nav sn"')) + 6
