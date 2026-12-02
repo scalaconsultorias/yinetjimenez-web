@@ -12,6 +12,7 @@ pages=sorted(f for f in os.listdir(SRC) if f.endswith('.html') and f!='mapa.html
 for _f in os.listdir(SRC):
     if _f.startswith('herramienta-'): shutil.copy(os.path.join(SRC,_f), os.path.join(DST,_f))  # calculadoras: van tal cual (noindex), se muestran dentro de los posts  # mapa.html = revisión interna viejo→nuevo, no se publica
 import sys; sys.path.insert(0,'sitio/seo_final'); import seo_pass
+sys.path.insert(0,'sitio/medicion'); import medicion  # Google Analytics 4 / Ads: los ID se cambian en medicion.py
 ENVIO_JS=open('sitio/envio/envio.js',encoding='utf-8').read()
 shutil.copy('sitio/envio/enviar.php', DST+'/enviar.php')
 shutil.copy('sitio/envio/enviar-scala.php', DST+'/enviar-scala.php')  # formularios de scalaconsultorias.com (Cloudflare)
@@ -49,6 +50,7 @@ for f in pages:
     h=h.replace('2026 Yinet Jiménez · CEO de Scala Consultorías. Todos los derechos reservados.','2026 Yinet Jiménez · CEO de <a href="https://scalaconsultorias.com/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Scala Consultorías</a>. Todos los derechos reservados.')
     k=h.rfind('</body>'); h=h+PUSH if k==-1 else h[:k]+PUSH+h[k:]
     h=seo_pass.aplicar(h, slug, canon, f in NOINDEX)
+    h=medicion.aplicar(h)
     open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
 # sitemap
 hoy=datetime.date.today().isoformat()
@@ -85,3 +87,8 @@ p404=p404.replace('</head>','<meta name="robots" content="noindex"></head>',1)
 open(DST+'/404.html','w',encoding='utf-8').write(p404)
 import optimizar; optimizar.optimizar(DST)  # WebP y CSS sin usar (sitio/seo_final/optimizar.py), siempre al final
 print(len(pages),'paginas',len(urls),'en sitemap',len(red),'redirecciones')
+
+# calculadoras (iframes): solo avisan del formulario enviado a la página que las contiene
+for _f in os.listdir(DST):
+    if _f.startswith('herramienta-') and _f.endswith('.html'):
+        _p=os.path.join(DST,_f); open(_p,'w',encoding='utf-8').write(medicion.aplicar(open(_p,encoding='utf-8').read(), solo_eventos=True))
