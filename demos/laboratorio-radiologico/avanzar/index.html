@@ -59,7 +59,7 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
 <div class="top"><img class="logo" src="../img/logo.svg" alt="Scala Consultorías"><a class="back" href="../?demo=1">← Volver a la propuesta</a></div>
 <main class="wrap">
   <p class="kick">Paquete 1 · Creación de cuentas publicitarias · ✓ Elegido</p>
-  <h1>Datos para crear tus cuentas publicitarias</h1>
+  <h1>Datos para crear tus cuentas publicitarias y tu web</h1>
   <p class="sub" style="max-width:48em">Elegiste el Paquete 1. Con este formulario tenemos todo lo necesario para crear tus cuentas de Meta Ads y Google Ads. Te lleva unos 5 minutos. Al enviarlo, los datos y los archivos le llegan directo a Yinet.</p>
   <div class="av">
     <form id="fav" class="avf" novalidate>
@@ -96,12 +96,33 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
         <label>¿Cómo prefieres darnos acceso?<select name="Accesos"><option>Me guían y lo hago yo</option><option>Prefiero coordinarlo por WhatsApp</option></select></label>
         <p class="note">Por seguridad, nunca escribas contraseñas en este formulario.</p>
       </fieldset>
-      <fieldset><legend>7 · Archivos del laboratorio</legend>
-        <p class="note">Adjunta lo que tengas a mano: logo, fotos del local y de los equipos, lista de estudios o precios, constancia de RUT. Hasta 8 archivos (PDF, fotos, Word o Excel), 8 MB cada uno.</p>
+      <fieldset><legend>7 · Archivos del laboratorio y fotos para la web</legend>
+        <p class="note">Adjunta lo que tengas a mano: logo, fotos del local, del equipo de trabajo y de los equipos (se usan en la web), lista de estudios o precios, constancia de RUT. Hasta 8 archivos (PDF, fotos, Word o Excel), 8 MB cada uno.</p>
         <label class="drop" style="grid-column:1/-1">Elegir archivos<input type="file" name="archivos[]" id="archivos" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.gif,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip"></label>
         <ul class="flist" id="flist"></ul>
       </fieldset>
-      <fieldset><legend>8 · Pago</legend>
+      <fieldset><legend>8 · Información para tu página web</legend>
+        <p class="note" style="grid-column:1/-1;margin:0;font-size:.9rem;color:#5b5446">Con esto armamos los textos de tu web. Responde lo que sepas; lo que falte lo completamos juntos. El logo y las fotos súbelos en la sección 7.</p>
+        <label>Frase o eslogan del laboratorio<input name="Web · Eslogan" placeholder="Ej.: El mismo estudio, a mejor precio"></label>
+        <label>Años de experiencia / desde cuándo trabajan<input name="Web · Experiencia"></label>
+        <label style="grid-column:1/-1">Estudios que realizan (y precio, si quieres mostrarlo)<textarea name="Web · Estudios y precios" rows="4" placeholder="Ej.: Panorámica $..., Tomografía 3D $..., Periapical $..., Teleradiografía $..."></textarea></label>
+        <label style="grid-column:1/-1">¿Por qué elegirlos a ustedes y no a otro laboratorio?<textarea name="Web · Diferencial" rows="3" placeholder="Precio, rapidez, equipos, atención, ubicación..."></textarea></label>
+        <label>Equipos y tecnología que usan<input name="Web · Equipos"></label>
+        <label>Horarios de atención<input name="Web · Horarios" placeholder="Lun a vie 9 a 18 h, sáb 9 a 13 h"></label>
+        <label>¿Atienden con cita o por orden de llegada?<select name="Web · Agenda"><option>No sé</option><option>Con cita</option><option>Por orden de llegada</option><option>Las dos</option></select></label>
+        <label>¿El paciente necesita orden del odontólogo?<select name="Web · Orden"><option>No sé</option><option>Sí, siempre</option><option>No, puede venir directo</option><option>Depende del estudio</option></select></label>
+        <label>Tiempo de entrega de los resultados<input name="Web · Tiempo de entrega" placeholder="Ej.: en el día, 24 h..."></label>
+        <label>¿Cómo se entregan los resultados?<input name="Web · Entrega" placeholder="Correo, nube, impreso, WhatsApp..."></label>
+        <label>Formas de pago<input name="Web · Formas de pago" placeholder="Efectivo, tarjetas, transferencia..."></label>
+        <label>Convenios con mutualistas o seguros<input name="Web · Convenios" placeholder="Si no tienen, déjalo vacío"></label>
+        <label style="grid-column:1/-1">Para odontólogos: ¿cómo les envían pacientes o pedidos?<textarea name="Web · Odontólogos" rows="3" placeholder="Orden en papel, WhatsApp, correo, beneficios para clínicas..."></textarea></label>
+        <label style="grid-column:1/-1">Indicaciones para el paciente antes del estudio<textarea name="Web · Indicaciones" rows="2" placeholder="Qué traer, cuánto dura, si hay que hacer algo antes..."></textarea></label>
+        <label style="grid-column:1/-1">Preguntas que más les hacen los clientes<textarea name="Web · Preguntas frecuentes" rows="3"></textarea></label>
+        <label>WhatsApp para la web<input name="Web · WhatsApp" type="tel"></label>
+        <label>Colores o estilo que te gustan<input name="Web · Colores y estilo" placeholder="Ej.: azul y blanco, moderno, sobrio..."></label>
+        <label style="grid-column:1/-1">Webs que te gustan (enlaces)<textarea name="Web · Referencias" rows="2" placeholder="Si no tienes, déjalo vacío"></textarea></label>
+      </fieldset>
+      <fieldset><legend>9 · Pago</legend>
         <label>¿Ya hiciste la transferencia?<select name="Transferencia"><option>Todavía no</option><option>Sí, ya transferí</option></select></label>
         <label>Fecha de la transferencia<input name="Fecha de transferencia" type="date"></label>
         <label>Comentarios<textarea name="Comentarios" rows="3"></textarea></label>
