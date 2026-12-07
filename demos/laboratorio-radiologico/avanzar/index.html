@@ -95,6 +95,8 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
       </fieldset>
       <fieldset><legend>3 · Logo y fotos para la web</legend>
         <p class="note">Adjunta lo que tengas a mano: logo, fotos del local, del equipo de trabajo y de los equipos y la lista de estudios o precios. Hasta 8 archivos (PDF, fotos, Word o Excel), 8 MB cada uno.</p>
+        <label style="grid-column:1/-1">Marca de los equipos y web del proveedor<textarea name="Web · Proveedores de equipos" rows="2" placeholder="Ej.: tomógrafo marca X, proveedor www.... (de ahí podemos tomar fotos de los equipos)"></textarea></label>
+        <label>¿Tienen fotos de pacientes haciéndose el estudio?<select name="Web · Fotos de pacientes"><option>No sé</option><option>Sí, las subo aquí</option><option>No</option></select><small>Solo fotos de pacientes que hayan dado su autorización.</small></label>
         <label class="drop" style="grid-column:1/-1">Elegir archivos<input type="file" name="archivos[]" id="archivos" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.gif,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip"></label>
         <ul class="flist" id="flist"></ul>
       </fieldset>
