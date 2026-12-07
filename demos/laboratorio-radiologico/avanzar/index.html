@@ -27,7 +27,7 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
 .foot{text-align:center;font-size:14px;color:var(--sub);padding:24px 16px 40px}
 .pill.ok2{background:#1B1710;color:#F5C230}
 .vw.go{background:#F5C230;color:#1B1710}.vw.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
-.av{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:22px;align-items:start}
+.av{display:grid;grid-template-columns:minmax(0,1fr);max-width:860px;gap:24px;margin-top:22px;align-items:start}
 .avf fieldset{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px 18px;margin:0 0 14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .avf legend{font-weight:700;padding:0 6px}
 .avf label{display:grid;gap:5px;font-size:14px;font-weight:600}
@@ -58,51 +58,23 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
 </style></head><body>
 <div class="top"><img class="logo" src="../img/logo.svg" alt="Scala Consultorías"><a class="back" href="../?demo=1">← Volver a la propuesta</a></div>
 <main class="wrap">
-  <p class="kick">Paquete 1 · Creación de cuentas publicitarias · ✓ Elegido</p>
-  <h1>Datos para crear tus cuentas publicitarias y tu web</h1>
-  <p class="sub" style="max-width:48em">Elegiste el Paquete 1. Con este formulario tenemos todo lo necesario para crear tus cuentas de Meta Ads y Google Ads. Te lleva unos 5 minutos. Al enviarlo, los datos y los archivos le llegan directo a Yinet.</p>
+  <p class="kick">Tu página web</p>
+  <h1>Información para hacer tu página web</h1>
+  <p class="sub" style="max-width:48em">Con este formulario tenemos lo necesario para armar los textos y las fotos de tu web. Responde lo que sepas; lo que falte lo completamos juntos. Al enviarlo, los datos y los archivos le llegan directo a Yinet.</p>
   <div class="av">
     <form id="fav" class="avf" novalidate>
-      <fieldset><legend>1 · Datos del laboratorio</legend>
-        <label>Nombre comercial<input name="Nombre comercial" required></label>
-        <label>Razón social<input name="Razón social"></label>
-        <label>RUT<input name="RUT" inputmode="numeric"></label>
-        <label>Dirección<input name="Dirección" required></label>
-        <label>Teléfono del laboratorio<input name="Teléfono" type="tel" required></label>
-        <label>Correo del laboratorio<input name="Correo del laboratorio" type="email" required></label>
+      <fieldset><legend>1 · Datos básicos</legend>
+        <label>Nombre del laboratorio<input name="Nombre comercial" required></label>
+        <label>Quién completa este formulario<input name="Responsable" required></label>
+        <label>Dominio de la web<input name="Dominio" required placeholder="tulaboratorio.com.uy"><small>El que compraron o van a comprar.</small></label>
+        <label>Dirección del laboratorio<input name="Dirección"></label>
+        <label>Teléfono<input name="Teléfono" type="tel"></label>
+        <label>Correo para la web<input name="Correo del laboratorio" type="email"></label>
+        <label>Instagram<input name="Instagram" placeholder="@tulaboratorio"></label>
+        <label>Perfil en Google Maps (enlace)<input name="Enlace Maps" placeholder="Si no tienes, déjalo vacío"></label>
       </fieldset>
-      <fieldset><legend>2 · Persona responsable de las cuentas</legend>
-        <label>Nombre y apellido<input name="Responsable" required></label>
-        <label>Cargo<input name="Cargo"></label>
-        <label>WhatsApp<input name="WhatsApp del responsable" type="tel" required></label>
-        <label>Correo Gmail para administrar las cuentas<input name="Gmail administrador" type="text" required placeholder="nombre@gmail.com o «no tengo»"><small>Google Ads se crea con una cuenta de Google. Si no tienes una, escribe «no tengo» y te ayudamos a crearla.</small></label>
-      </fieldset>
-      <fieldset><legend>3 · Meta (Instagram y Facebook)</legend>
-        <label>Usuario de Instagram<input name="Instagram" placeholder="@tulaboratorio o «no tengo»"></label>
-        <label>Página de Facebook (enlace)<input name="Página de Facebook" placeholder="facebook.com/... o «no tengo»"></label>
-      </fieldset>
-      <fieldset><legend>4 · Google</legend>
-        <label>Perfil en Google Maps (si lo tienen)<input name="Enlace Maps" placeholder="Si no tienes, déjalo vacío"></label>
-        <label>Dominio de la web<select name="Dominio comprado"><option>Ya lo compramos</option><option>Lo vamos a comprar</option><option>No sé</option></select><small>El dominio lo compran ustedes, a nombre del laboratorio.</small></label>
-        <label>Nombre exacto del dominio<input name="Dominio" required placeholder="tulaboratorio.com.uy"><small>Si todavía no lo compraron, escribe el que van a comprar.</small></label>
-        <label style="grid-column:1/-1">Correo que van a usar en las cuentas publicitarias<input name="Correo para las cuentas" type="email" required placeholder="contacto@tulaboratorio.com.uy"><small>Con este correo se crean Google Ads y Meta. Puede ser del dominio o un Gmail del laboratorio.</small></label>
-        <label>Página web actual (si tienen)<input name="Web actual" placeholder="Si no tienes, déjalo vacío"></label>
-      </fieldset>
-      <fieldset><legend>5 · Tarjeta para pagar la publicidad</legend>
-        <div class="sec"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><b>Tus datos están protegidos.</b> Solo pedimos los últimos 4 dígitos para identificar la tarjeta. Nunca te vamos a pedir el número completo, el código de seguridad ni la fecha de vencimiento: la tarjeta la cargas tú directamente en Meta y en Google, y la publicidad la pagas a ellos.</p></div>
-        <label>Últimos 4 dígitos de la tarjeta<input name="Tarjeta (últimos 4)" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="••••" autocomplete="off" required></label>
-      </fieldset>
-      <fieldset><legend>6 · Accesos</legend>
-        <label>¿Cómo prefieres darnos acceso?<select name="Accesos"><option>Me guían y lo hago yo</option><option>Prefiero coordinarlo por WhatsApp</option></select></label>
-        <p class="note">Por seguridad, nunca escribas contraseñas en este formulario.</p>
-      </fieldset>
-      <fieldset><legend>7 · Archivos del laboratorio y fotos para la web</legend>
-        <p class="note">Adjunta lo que tengas a mano: logo, fotos del local, del equipo de trabajo y de los equipos (se usan en la web), lista de estudios o precios, constancia de RUT. Hasta 8 archivos (PDF, fotos, Word o Excel), 8 MB cada uno.</p>
-        <label class="drop" style="grid-column:1/-1">Elegir archivos<input type="file" name="archivos[]" id="archivos" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.gif,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip"></label>
-        <ul class="flist" id="flist"></ul>
-      </fieldset>
-      <fieldset><legend>8 · Información para tu página web</legend>
-        <p class="note" style="grid-column:1/-1;margin:0;font-size:.9rem;color:#5b5446">Con esto armamos los textos de tu web. Responde lo que sepas; lo que falte lo completamos juntos. El logo y las fotos súbelos en la sección 7.</p>
+      <fieldset><legend>2 · Información para tu página web</legend>
+        <p class="note" style="grid-column:1/-1;margin:0;font-size:.9rem;color:#5b5446">Con esto armamos los textos de tu web. Responde lo que sepas; lo que falte lo completamos juntos. El logo y las fotos súbelos en la sección 3.</p>
         <label>Frase o eslogan del laboratorio<input name="Web · Eslogan" placeholder="Ej.: El mismo estudio, a mejor precio"></label>
         <label>Años de experiencia / desde cuándo trabajan<input name="Web · Experiencia"></label>
         <label style="grid-column:1/-1">Estudios que realizan (y precio, si quieres mostrarlo)<textarea name="Web · Estudios y precios" rows="4" placeholder="Ej.: Panorámica $..., Tomografía 3D $..., Periapical $..., Teleradiografía $..."></textarea></label>
@@ -122,31 +94,23 @@ h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:6px 0 10px;text-wrap:b
         <label>Colores o estilo que te gustan<input name="Web · Colores y estilo" placeholder="Ej.: azul y blanco, moderno, sobrio..."></label>
         <label style="grid-column:1/-1">Webs que te gustan (enlaces)<textarea name="Web · Referencias" rows="2" placeholder="Si no tienes, déjalo vacío"></textarea></label>
       </fieldset>
-      <fieldset><legend>9 · Pago</legend>
-        <label>¿Ya hiciste la transferencia?<select name="Transferencia"><option>Todavía no</option><option>Sí, ya transferí</option></select></label>
-        <label>Fecha de la transferencia<input name="Fecha de transferencia" type="date"></label>
-        <label>Comentarios<textarea name="Comentarios" rows="3"></textarea></label>
+      <fieldset><legend>3 · Logo y fotos para la web</legend>
+        <p class="note">Adjunta lo que tengas a mano: logo, fotos del local, del equipo de trabajo y de los equipos y la lista de estudios o precios. Hasta 8 archivos (PDF, fotos, Word o Excel), 8 MB cada uno.</p>
+        <label class="drop" style="grid-column:1/-1">Elegir archivos<input type="file" name="archivos[]" id="archivos" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.gif,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip"></label>
+        <ul class="flist" id="flist"></ul>
       </fieldset>
-      <input type="text" name="sitio_web_confirmar" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp"><input type="hidden" name="_demo" value="laboratorio-radiologico"><input type="hidden" name="_titulo" value="Datos para crear las cuentas publicitarias (laboratorio)">
+      <input type="text" name="sitio_web_confirmar" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp"><input type="hidden" name="_demo" value="laboratorio-radiologico"><input type="hidden" name="_titulo" value="Información para la web (laboratorio)">
       <div class="avb"><button type="submit" class="vw go" id="send">Enviar mis datos</button><button type="button" class="vw ghost" id="wa2">Avisar por WhatsApp</button><button type="button" class="vw ghost" id="cpy">Copiar mis datos</button></div>
       <p class="avmsg" id="avmsg" role="status"></p>
     </form>
-    <aside class="pay">
-      <span class="pill dk">Pago del Paquete 1</span>
-      <div class="price" style="margin:10px 0 2px">$4.000 <small>pesos uruguayos · pago único</small></div>
-      <p>Se paga por adelantado, por transferencia a:</p>
-      <dl><dt>Cuenta Prex</dt><dd><b id="prex">21162441</b> <button type="button" class="mini-b" id="cpx">Copiar</button></dd><dt>Titular</dt><dd>Yinet Jiménez</dd><dt>Importe</dt><dd>$4.000 (UYU)</dd></dl>
-      <p class="note" style="color:inherit">Envía el comprobante por WhatsApp privado a Yinet. Con el pago y este formulario, arrancamos.</p>
-      <ol class="pasos2"><li>Transfiere los $4.000 a la cuenta Prex.</li><li>Completa y envía el formulario.</li><li>Te escribimos para coordinar los accesos.</li><li>Te entregamos tus cuentas creadas y listas.</li></ol>
-    </aside>
   </div>
 </main>
 <p class="foot">Scala Consultorías · Sin ventas no hay negocio · scalaconsultorias.com</p>
 <script>
-{const f=document.getElementById('fav'),msg=document.getElementById('avmsg'),K='lab-avanzar';
+{const f=document.getElementById('fav'),msg=document.getElementById('avmsg'),K='lab-web';
 try{const d=JSON.parse(localStorage.getItem(K)||'{}');for(const[k,v] of Object.entries(d)){const el=f.elements.namedItem(k);if(el&&el.type!=='file'&&el.type!=='hidden')el.value=v}}catch(e){}
 f.addEventListener('input',ev=>{if(ev.target.name==='Tarjeta (últimos 4)')ev.target.value=ev.target.value.replace(/\D/g,'').slice(0,4);try{const d={};for(const el of f.elements)if(el.name&&el.type!=='file'&&el.type!=='hidden'&&el.name!=='sitio_web_confirmar')d[el.name]=el.value;localStorage.setItem(K,JSON.stringify(d))}catch(e){}});
-const texto=()=>{let t='Hola Yinet, te envío los datos para crear las cuentas publicitarias (Paquete 1):\n';let leg='';for(const fs of f.querySelectorAll('fieldset')){t+='\n*'+fs.querySelector('legend').textContent+'*\n';for(const el of fs.querySelectorAll('input,select,textarea'))if(el.type!=='file'&&el.value.trim())t+='• '+el.name+': '+el.value.trim()+'\n'}return t};
+const texto=()=>{let t='Hola Yinet, te envío la información para la web:\n';let leg='';for(const fs of f.querySelectorAll('fieldset')){t+='\n*'+fs.querySelector('legend').textContent+'*\n';for(const el of fs.querySelectorAll('input,select,textarea'))if(el.type!=='file'&&el.value.trim())t+='• '+el.name+': '+el.value.trim()+'\n'}return t};
 const ok=()=>{let bad=null;for(const el of f.querySelectorAll('[required]')){const v=el.value.trim();const fail=!v||(el.pattern&&!new RegExp('^'+el.pattern+'$').test(v));el.classList.toggle('bad',fail);if(fail&&!bad)bad=el}if(bad){msg.textContent='Falta completar: '+bad.name+'.';bad.focus();return false}return true};
 const fi=document.getElementById('archivos'),fl=document.getElementById('flist'),OKX=/\.(pdf|jpe?g|png|webp|heic|gif|docx?|xlsx?|csv|txt|zip)$/i;
 const valid=()=>{let tot=0;return [...fi.files].slice(0,8).filter(x=>{const g=OKX.test(x.name)&&x.size<=8*1048576&&tot+x.size<=20*1048576;if(g)tot+=x.size;return g})};
@@ -155,10 +119,10 @@ const wa=()=>{const a=document.createElement('a');a.href='https://wa.me/52565472
 document.getElementById('wa2').addEventListener('click',wa);
 f.addEventListener('submit',async e=>{e.preventDefault();if(!ok())return;const btn=document.getElementById('send');btn.disabled=true;btn.textContent='Enviando…';msg.textContent='';
 const fd=new FormData();for(const el of f.elements){if(!el.name||el.type==='file')continue;fd.append(el.name,el.value)}for(const x of valid())fd.append('archivos[]',x,x.name);
-try{const r=await fetch('/demos/enviar-demo.php',{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw 0;msg.textContent='¡Listo! Tus datos'+(j.adjuntos?' y '+j.adjuntos+' archivo(s)':'')+' le llegaron a Yinet. Si ya transferiste, mándale el comprobante por WhatsApp.';btn.textContent='Enviado ✓';try{localStorage.removeItem(K)}catch(x){}}
+try{const r=await fetch('/demos/enviar-demo.php',{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw 0;msg.textContent='¡Listo! Tus datos'+(j.adjuntos?' y '+j.adjuntos+' archivo(s)':'')+' le llegaron a Yinet. ¡Gracias!';btn.textContent='Enviado ✓';try{localStorage.removeItem(K)}catch(x){}}
 catch(x){btn.disabled=false;btn.textContent='Enviar mis datos';msg.textContent='No se pudo enviar en este momento. Toca "Avisar por WhatsApp" y se abre con tus datos (los archivos los puedes mandar por ahí).'}});
 document.getElementById('cpy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto());msg.textContent='Datos copiados. Pégalos en el WhatsApp de Yinet: +52 565 472 1277.'}catch(e){msg.textContent='No se pudo copiar automáticamente.'}});
-document.getElementById('cpx').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('21162441');e.target.textContent='Copiado'}catch(x){}});}
+}
 
 </script>
 </body></html>
