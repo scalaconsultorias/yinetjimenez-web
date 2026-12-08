@@ -23,7 +23,7 @@ def wzform(fid, inline=False):
     cuando = ''.join(f'<label class="nx-ch"><input type="radio" name="cu" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["Hoy", "Mañana", "Esta semana", "Un sábado", "Más adelante"]))
     cerrar = '' if inline else '<button type="button" class="nx-x" aria-label="Cerrar">×</button>'
     return f'''<form class="nx-wz" id="{fid}" data-modo="pac">{cerrar}
-<p class="nx-wt" data-pac>Te respondemos por WhatsApp</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
+<p class="nx-wt" data-pac>Te pasamos el precio por WhatsApp</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
 <label>Estudio<select name="es"><option>No estoy seguro</option>{est}</select></label>
 <label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
 <label><span data-pac>Tu nombre</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
@@ -445,24 +445,24 @@ def contacto_mapa():
 <div class="cm-f"><h2>¿Cómo te ayudamos?</h2>{wzform('wzh', True)}</div></div></section>'''
 
 INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
-<span class="h2-k">Radiología dental · Montevideo</span>
-<h1>Tu radiografía dental, <em>lista hoy.</em></h1>
-<p>Escríbenos, ven y llévate tu estudio el mismo día.</p>
+<span class="h2-k">Radiología accesible en Montevideo</span>
+<h1>La radiografía dental que <em>sí puedes pagar.</em></h1>
+<p>Precios accesibles, hasta 6 cuotas y tu estudio listo el mismo día.</p>
 <div class="nx-ctas"><a class="nx-btn p h2-cta" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div>
 <a class="h2-od" href="odontologos/">¿Eres odontólogo? Envíanos pacientes →</a></div>
 <figure class="h2-f"><img src="img/hero-sonrisa-1100.webp" srcset="img/hero-sonrisa-600.webp 600w,img/hero-sonrisa-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="1258" alt="Paciente sonriendo junto a su odontólogo" fetchpriority="high">
-<figcaption class="h2-chip"><span class="dot"></span>Resultado en el día</figcaption></figure></div></section>
+<figcaption class="h2-chip"><span class="dot"></span>Precio accesible · en el día</figcaption></figure></div></section>
 <section class="h2-bar"><div class="nx-w">
 <a href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></a>
 <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lun a sáb</b>con o sin hora</span></div>
 <div><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span><b>En el día</b>entrega digital</span></div>
-<div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>6 cuotas</b>con tarjeta</span></div></div></section>
+<div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>Hasta 6 cuotas</b>sin complicarte</span></div></div></section>
 <section class="nx-sec"><div class="nx-w"><div class="h2-hd"><h2 class="nx-h2">Nuestros estudios</h2><a class="h2-more" href="estudios/">Ver todos →</a></div>
 <div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></section>
 <section class="nx-sec cl"><div class="nx-w"><h2 class="nx-h2" style="text-align:center">Así de simple</h2>
-<ol class="h2-steps"><li><i>1</i><b>Escríbenos</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
+<ol class="h2-steps"><li><i>1</i><b>Pregunta el precio</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
 <div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></section>
-<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
+<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Un precio que tus pacientes sí pueden pagar, y el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
 {contacto_mapa()}'''
 
 PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
@@ -485,7 +485,7 @@ FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><spa
 
 
 ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1100.webp" srcset="../img/odonto-700.webp 700w,../img/odonto-1100.webp 1100w" sizes="100vw" width="1100" height="734" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
-<div class="od-t nx-w"><p class="od-k">aliados de los odontólogos de Montevideo</p><h1>Tus pacientes, en buenas manos</h1>
+<div class="od-t nx-w"><p class="od-k">aliados de los odontólogos de Montevideo</p><h1>Para que tu paciente sí se haga el estudio</h1>
 <div class="nx-ctas"><a class="nx-btn od-b1" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2">Un laboratorio pensado para tu consultorio</h2>
 <div class="nx-g2"><div class="nx-cd">{ic('archivo')}<h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
@@ -539,8 +539,8 @@ GRACIAS = f'''<section class="gr-s"><div class="nx-w gr-g">
 <script>(function(){{var t=new URLSearchParams(location.search).get('t');(window.dataLayer=window.dataLayer||[]).push({{event:'gracias_formulario'}});if(!t)return;var u='https://wa.me/{WA_NUM}?text='+encodeURIComponent(t);document.getElementById('grwa').href=u;setTimeout(function(){{location.href=u}},1500)}})()</script>'''
 
 PAGES = [
- ('', '', 'Radiografía dental en Montevideo · Ortopantomografía en el día | Nexora Imagen', 'Centro de radiología dental en Montevideo, dentro de CIEL Clínicas. Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con resultados en el día. Consulta el precio por WhatsApp.', INICIO, LD),
- ('estudios/', '../', 'Ortopantomografía, telerradiografía y estudios de ortodoncia en Montevideo | Nexora Imagen', 'Radiografías dentales en Montevideo: ortopantomografía, bitewing, ATM, senos maxilares, telerradiografía, carpal y carpeta de ortodoncia. Ejemplos, cómo prepararte y cuánto cuesta.', EST.pagina(WA_GEN, ICON['wa']).replace('<section class="nx-sec os">', PREP + FAQ + '<section class="nx-sec os">'), None),
+ ('', '', 'Radiografía dental a precio accesible en Montevideo · Hasta 6 cuotas | Nexora Imagen', 'La radiografía dental que sí puedes pagar: ortopantomografía, telerradiografía y estudios de ortodoncia a precio accesible, hasta 6 cuotas y resultado en el día. Dentro de CIEL Clínicas, Montevideo.', INICIO, LD),
+ ('estudios/', '../', 'Precio de ortopantomografía y estudios de ortodoncia en Montevideo | Nexora Imagen', 'Radiografías dentales en Montevideo: ortopantomografía, bitewing, ATM, senos maxilares, telerradiografía, carpal y carpeta de ortodoncia. Ejemplos, cómo prepararte y cuánto cuesta.', EST.pagina(WA_GEN, ICON['wa']).replace('<section class="nx-sec os">', PREP + FAQ + '<section class="nx-sec os">'), None),
  ('odontologos/', '../', 'Radiología odontológica para odontólogos en Montevideo | Nexora Imagen', 'Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.', ODONTO, None),
  ('contacto/', '../', 'Dónde hacer una radiografía dental en Montevideo | Nexora Imagen', 'Agenda tu radiografía dental por WhatsApp al 094 056 919. Av. Rivera 3784, dentro de CIEL Clínicas, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.', CONTACTO, LD),
  ('gracias/', '../', 'Gracias · Nexora Imagen', 'Gracias por escribir a Nexora Imagen.', GRACIAS, None),

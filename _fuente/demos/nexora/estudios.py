@@ -50,7 +50,7 @@ def visual(t):
     return f'<div class="nx-ei">{ILU[t]}</div>'
 def pagina(WA_GEN, ICONWA):
     defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
-    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Radiografías y estudios dentales</h1><p>Mira un ejemplo real de cada estudio, qué muestra y para qué se usa. Consulta el precio por WhatsApp y recibe tu estudio el mismo día.</p>
+    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Mira un ejemplo real de cada estudio y para qué sirve. Pregunta el precio por WhatsApp: puedes pagar hasta en 6 cuotas y te llevas tu estudio el mismo día.</p>
 <div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'<a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div></section>'
     for i,(g,sub,items) in enumerate(GRUPOS):
         out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><span class="nx-k">{len(items)} estudios</span><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="nx-eg">'
