@@ -161,6 +161,30 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+
+/* contacto con mapa */
+.cm-s{content-visibility:auto;contain-intrinsic-size:auto 640px}
+.cm-g{display:grid;grid-template-columns:1.7fr 1fr;min-height:560px}
+.cm-m{position:relative;background:#dfe8f3}
+.cm-m .nx-map{position:absolute;inset:0;border-radius:0;min-height:0}
+.cm-m .nx-map iframe,.cm-m .nx-mapb{min-height:100%;height:100%;filter:grayscale(.35)}
+.cm-c{position:absolute;left:6%;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1.3fr 1fr;max-width:640px;box-shadow:0 24px 50px rgba(18,40,74,.2);border-radius:20px;overflow:hidden;z-index:2}
+.cm-t{background:#fff;padding:34px 30px}
+.cm-t h2{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--nv)}
+.cm-d{background:var(--ce);padding:30px 24px;display:grid;gap:12px;align-content:center;font-size:15px;color:var(--tx)}
+.cm-d a{color:var(--az);font-weight:700;text-decoration:none}
+.cm-f{background:var(--nv);padding:48px 36px;display:grid;align-content:center;gap:18px}
+.cm-f h2{color:#fff;font-size:30px;font-weight:800;text-align:center;letter-spacing:-.02em}
+.cm-f .nx-wz{padding:22px}
+@media(max-width:860px){
+ .cm-g{grid-template-columns:1fr;min-height:0}
+ .cm-m{min-height:0;display:grid}
+ .cm-m .nx-map{position:relative;inset:auto;height:260px;order:2}
+ .cm-c{position:static;transform:none;grid-template-columns:1fr;max-width:none;border-radius:0;box-shadow:none;order:1}
+ .cm-t{padding:40px 20px 18px}.cm-t h2{font-size:26px}
+ .cm-d{padding:22px 20px;grid-template-columns:1fr 1fr}
+ .cm-f{padding:40px 20px}.cm-f h2{font-size:26px}
+}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -371,6 +395,12 @@ def ubicacion(cls='cl'):
 <a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
 {MAPF}</div></div></section>'''
 
+def contacto_mapa():
+    return f'''<section class="cm-s"><div class="cm-g"><div class="cm-m">{MAPF}
+<div class="cm-c"><div class="cm-t"><span class="nx-k">Contacto</span><h2>Ven a vernos, te atendemos con gusto</h2></div>
+<div class="cm-d"><p>Av. Rivera 3784<br>dentro de CIEL Clínicas</p><p>Lun a vie 10 a 18<br>Sáb 10 a 14</p><a href="tel:+59894056919">094 056 919</a><a href="{MAPS}" target="_blank" rel="noopener">› Cómo llegar</a></div></div></div>
+<div class="cm-f"><h2>¿Cómo te ayudamos?</h2>{wzform('wzh', True)}</div></div></section>'''
+
 INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <span class="h2-k">Radiología dental · Montevideo</span>
 <h1>Tu radiografía dental, <em>lista hoy.</em></h1>
@@ -390,7 +420,7 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <ol class="h2-steps"><li><i>1</i><b>Escríbenos</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
 <div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></section>
 <section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
-{ubicacion()}'''
+{contacto_mapa()}'''
 
 PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
 <ul class="nx-li"><li>Trae la indicación escrita de tu odontólogo con el estudio que te pidió. Si no la tienes, en Nexora hay odontólogos que pueden indicarlo.</li>

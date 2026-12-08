@@ -136,6 +136,30 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+
+/* contacto con mapa */
+.cm-s{content-visibility:auto;contain-intrinsic-size:auto 640px}
+.cm-g{display:grid;grid-template-columns:1.7fr 1fr;min-height:560px}
+.cm-m{position:relative;background:#dfe8f3}
+.cm-m .nx-map{position:absolute;inset:0;border-radius:0;min-height:0}
+.cm-m .nx-map iframe,.cm-m .nx-mapb{min-height:100%;height:100%;filter:grayscale(.35)}
+.cm-c{position:absolute;left:6%;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1.3fr 1fr;max-width:640px;box-shadow:0 24px 50px rgba(18,40,74,.2);border-radius:20px;overflow:hidden;z-index:2}
+.cm-t{background:#fff;padding:34px 30px}
+.cm-t h2{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--nv)}
+.cm-d{background:var(--ce);padding:30px 24px;display:grid;gap:12px;align-content:center;font-size:15px;color:var(--tx)}
+.cm-d a{color:var(--az);font-weight:700;text-decoration:none}
+.cm-f{background:var(--nv);padding:48px 36px;display:grid;align-content:center;gap:18px}
+.cm-f h2{color:#fff;font-size:30px;font-weight:800;text-align:center;letter-spacing:-.02em}
+.cm-f .nx-wz{padding:22px}
+@media(max-width:860px){
+ .cm-g{grid-template-columns:1fr;min-height:0}
+ .cm-m{min-height:0;display:grid}
+ .cm-m .nx-map{position:relative;inset:auto;height:260px;order:2}
+ .cm-c{position:static;transform:none;grid-template-columns:1fr;max-width:none;border-radius:0;box-shadow:none;order:1}
+ .cm-t{padding:40px 20px 18px}.cm-t h2{font-size:26px}
+ .cm-d{padding:22px 20px;grid-template-columns:1fr 1fr}
+ .cm-f{padding:40px 20px}.cm-f h2{font-size:26px}
+}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -301,14 +325,17 @@ p{margin:0;text-wrap:pretty}
 <ol class="h2-steps"><li><i>1</i><b>Escríbenos</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
 <div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Agendar por WhatsApp</a></div></div></section>
 <section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Dónde estamos</span><h2 class="nx-h2">Centro de radiología dental en Montevideo</h2><p class="nx-sub">Estamos dentro de CIEL Clínicas, en Av. Rivera 3784.</p>
-<div class="nx-ub"><div class="nx-dt">
-<div><small>Dirección</small><b>Av. Rivera 3784, Montevideo · dentro de CIEL Clínicas</b></div>
-<div><small>Horario</small><b>Lunes a viernes de 10 a 18 h · sábados de 10 a 14 h</b></div>
-<div><small>WhatsApp y teléfono</small><b>094 056 919</b></div>
-<div><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito (hasta 6 cuotas)</b></div>
-<a class="nx-btn p" href="https://www.google.com/maps/search/?api=1&query=Avenida%20Rivera%203784%2C%20Montevideo%2C%20Uruguay" target="_blank" rel="noopener">Cómo llegar</a></div>
-<div class="nx-map" data-src="https://maps.google.com/maps?q=Avenida%20Rivera%203784%2C%20Montevideo%2C%20Uruguay&z=16&output=embed"><button type="button" class="nx-mapb"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Av. Rivera 3784</b><span>Ver mapa</span></button></div></div></div></section></main>
+<section class="cm-s"><div class="cm-g"><div class="cm-m"><div class="nx-map" data-src="https://maps.google.com/maps?q=Avenida%20Rivera%203784%2C%20Montevideo%2C%20Uruguay&z=16&output=embed"><button type="button" class="nx-mapb"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Av. Rivera 3784</b><span>Ver mapa</span></button></div>
+<div class="cm-c"><div class="cm-t"><span class="nx-k">Contacto</span><h2>Ven a vernos, te atendemos con gusto</h2></div>
+<div class="cm-d"><p>Av. Rivera 3784<br>dentro de CIEL Clínicas</p><p>Lun a vie 10 a 18<br>Sáb 10 a 14</p><a href="tel:+59894056919">094 056 919</a><a href="https://www.google.com/maps/search/?api=1&query=Avenida%20Rivera%203784%2C%20Montevideo%2C%20Uruguay" target="_blank" rel="noopener">› Cómo llegar</a></div></div></div>
+<div class="cm-f"><h2>¿Cómo te ayudamos?</h2><form class="nx-wz" id="wzh" data-modo="pac">
+<p class="nx-wt" data-pac>Te respondemos por WhatsApp con el precio y el horario</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
+<label>¿Qué estudio necesitas?<select name="es"><option>No estoy seguro</option><option>Ortopantomografía (panorámica)</option><option>Telerradiografía</option><option>Carpeta de estudio para ortodoncia</option><option>Cefalometría oblicua</option><option>Mediciones · telemetría</option><option>Frontal AP / PA</option><option>Bitewing</option><option>ATM</option><option>Carpal</option><option>Senos maxilares</option><option>Fotografía clínica</option></select></label>
+<label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
+<fieldset><legend>¿Cuándo te gustaría venir?</legend><div class="nx-chs"><label class="nx-ch"><input type="radio" name="cu" value="Hoy" checked><span>Hoy</span></label><label class="nx-ch"><input type="radio" name="cu" value="Mañana"><span>Mañana</span></label><label class="nx-ch"><input type="radio" name="cu" value="Esta semana"><span>Esta semana</span></label><label class="nx-ch"><input type="radio" name="cu" value="Un sábado"><span>Un sábado</span></label><label class="nx-ch"><input type="radio" name="cu" value="Más adelante"><span>Más adelante</span></label></div></fieldset>
+<label><span data-pac>Tu nombre (opcional)</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
+<button class="nx-btn p" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Continuar en WhatsApp</button>
+<small class="nx-wn">Se abre WhatsApp con tu mensaje listo para enviar.</small></form></div></div></section></main>
 <footer class="nx-ft"><div class="nx-w"><b>Nexora Imagen</b><span>Radiología odontológica en Montevideo.</span>
 <div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="privacidad/">Aviso de privacidad</a><span class="nw">Sitio por Yinet Jiménez</span></div></div></footer>
 <dialog class="nx-dlg" id="dlg"><form class="nx-wz" id="wzd" data-modo="pac"><button type="button" class="nx-x" aria-label="Cerrar">×</button>
