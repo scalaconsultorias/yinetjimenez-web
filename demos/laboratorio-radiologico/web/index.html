@@ -202,6 +202,44 @@ p{margin:0;text-wrap:pretty}
 .gr-m{background:#fff;color:var(--nv)}
 .gr-v{color:var(--nv);font-weight:600;text-decoration:none;margin-top:4px}
 @media(max-width:860px){.gr-s{padding:28px 0 50px}.gr-g{grid-template-columns:1fr;gap:26px}.gr-i{max-width:300px;justify-self:center}}
+/* preparacion */
+.pr-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.pr-g>div{background:var(--ce);border-radius:18px;padding:20px;display:grid;gap:4px}
+.pr-g i{font-style:normal;font-size:28px}.pr-g b{font-size:17px;color:var(--nv)}.pr-g span{font-size:15px;color:var(--su)}
+@media(max-width:860px){.pr-g{grid-template-columns:1fr 1fr;gap:10px}.pr-g>div{padding:16px}}
+
+/* formulario lindo */
+.nx-wz:not(.nx-ped){gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.25)}
+.wz-hd{display:flex;align-items:center;gap:12px;padding-bottom:16px;margin-bottom:2px;background:linear-gradient(90deg,transparent,transparent)}
+.wz-av{width:48px;height:48px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;flex:none;box-shadow:0 8px 18px rgba(37,211,102,.35)}
+.wz-av svg{width:26px;height:26px}
+.wz-hd>span:last-child{display:grid}.wz-hd b{font-size:20px;color:var(--nv);line-height:1.2}
+.wz-hd small{display:flex;align-items:center;gap:6px;color:#15803d;font-size:13px;font-weight:600}
+.wz-hd small i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:cmp 1.8s infinite}
+.wz-f{display:grid;gap:8px}.wz-f>span{font-size:14px;font-weight:700;color:var(--nv)}
+.nx-wz:not(.nx-ped) select,.nx-wz:not(.nx-ped) input:not([type=radio]){border:2px solid #e3ebf6;background:#f5f8fd;border-radius:14px;padding:14px 16px;font-size:16px;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.nx-wz:not(.nx-ped) select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%232457D6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
+.nx-wz:not(.nx-ped) select:focus,.nx-wz:not(.nx-ped) input:focus{outline:0;border-color:var(--az);background-color:#fff;box-shadow:0 0 0 4px rgba(36,87,214,.12)}
+.wz-go{background:linear-gradient(135deg,#25D366,#12a150);color:#fff;font-size:17px;padding:16px 22px;box-shadow:0 12px 26px rgba(18,161,80,.35);transition:transform .15s,box-shadow .15s}
+.wz-go:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(18,161,80,.45)}
+.wz-ok{text-align:center;color:var(--su);font-size:13px}
+
+/* odontologos animado */
+.od-i{animation:odkb 18s ease-out both}
+@keyframes odkb{from{transform:scale(1.14)}to{transform:scale(1)}}
+.od-t>*{opacity:0;transform:translateY(24px);animation:odup .8s cubic-bezier(.2,.7,.2,1) forwards}
+.od-t>*:nth-child(1){animation-delay:.2s}.od-t>*:nth-child(2){animation-delay:.4s}.od-t>*:nth-child(3){animation-delay:.65s}
+@keyframes odup{to{opacity:1;transform:none}}
+.od-b1{position:relative;overflow:hidden}.od-b1:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:odsh 3.2s 1.6s infinite}
+@keyframes odsh{0%{left:-60%}35%,100%{left:130%}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.vi{opacity:1;transform:none}
+.nx-g2>.rv:nth-child(2),.od-ps>.rv:nth-child(2){transition-delay:.12s}.nx-g2>.rv:nth-child(3),.od-ps>.rv:nth-child(3){transition-delay:.24s}.nx-g2>.rv:nth-child(4){transition-delay:.36s}
+.nx-cd.rv.vi:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(18,40,74,.14)}
+.od-scan{position:relative;overflow:hidden}
+.od-scan:after{content:"";position:absolute;left:0;right:0;top:-30%;height:30%;background:linear-gradient(180deg,transparent,rgba(95,224,200,.35),transparent);animation:odsc 3.5s linear infinite;pointer-events:none}
+@keyframes odsc{to{top:110%}}
+@media(prefers-reduced-motion:reduce){.od-i,.od-t>*,.od-b1:after,.od-scan:after{animation:none!important;opacity:1;transform:none}.rv{opacity:1;transform:none;transition:none}}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -298,6 +336,16 @@ p{margin:0;text-wrap:pretty}
 .nx-hxc.c2 img{width:170px;height:auto;border-radius:10px;display:block}
 @media(max-width:860px){.nx-hx{padding:40px 0 56px}.nx-hxg{grid-template-columns:1fr;gap:34px}.nx-hxbg img{width:160%;right:-60%;top:24%;opacity:.35}.nx-hxp{transform:none}.nx-hxc.c1{left:8px;top:-14px}.nx-hxc.c2{right:6px;bottom:4px}.nx-hxc.c2 img{width:120px}.nx-hxf{padding:0 0 30px}.nx-hxs{gap:20px}}
 
+.es-g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.es-c{display:flex;flex-direction:column;background:#05080d;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s,box-shadow .25s}
+.es-c:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,40,74,.25)}
+.es-i{display:block;height:200px;overflow:hidden}
+.es-i img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;transition:transform .5s}
+.es-c:hover .es-i img{transform:scale(1.06)}
+.es-b{display:grid;gap:4px;padding:16px 18px 18px}
+.es-b b{font-size:18px}.es-b span{font-size:15px;color:#b9c8dc;line-height:1.4}.es-b em{font-style:normal;color:var(--ac);font-weight:700;font-size:14px;margin-top:6px}
+@media(max-width:860px){.es-g{grid-template-columns:1fr 1fr;gap:12px}.es-i{height:130px}.es-b{padding:12px 14px 14px}.es-b b{font-size:16px}.es-b span{font-size:13px}}
+
 .nx-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .nx-jump a{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
 .nx-eg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
@@ -374,20 +422,20 @@ p{margin:0;text-wrap:pretty}
 <li><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span><b><a href="tel:+59894056919">094 056 919</a></b>llamada o WhatsApp</span></li>
 <li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div></div>
 <div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p><form class="nx-wz" id="wzh" data-modo="pac">
-<p class="nx-wt" data-pac>Te pasamos el precio por WhatsApp</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
-<label>Estudio<select name="es"><option>No estoy seguro</option><option>Ortopantomografía (panorámica)</option><option>Telerradiografía</option><option>Carpeta de estudio para ortodoncia</option><option>Cefalometría oblicua</option><option>Mediciones · telemetría</option><option>Frontal AP / PA</option><option>Bitewing</option><option>ATM</option><option>Carpal</option><option>Senos maxilares</option><option>Fotografía clínica</option></select></label>
+<div class="wz-hd"><span class="wz-av"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></span><span><b data-pac>Te pasamos el precio</b><b data-od hidden>Envíanos a tu paciente</b><small><i></i>Respondemos por WhatsApp</small></span></div>
+<label class="wz-f"><span>¿Qué estudio necesitas?</span><select name="es"><option>No estoy seguro</option><option>Ortopantomografía (panorámica)</option><option>Telerradiografía</option><option>Carpeta de estudio para ortodoncia</option><option>Cefalometría oblicua</option><option>Mediciones · telemetría</option><option>Frontal AP / PA</option><option>Bitewing</option><option>ATM</option><option>Carpal</option><option>Senos maxilares</option><option>Fotografía clínica</option></select></label>
 <label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
-<label><span data-pac>Tu nombre</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
-<button class="nx-btn p" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Continuar en WhatsApp</button>
+<label class="wz-f"><span data-pac>¿Cómo te llamas?</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name" placeholder="Tu nombre"></label>
+<button class="nx-btn wz-go" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Quiero mi precio</button><small class="wz-ok">🔒 Solo usamos tus datos para responderte.</small>
 </form></div></div></section><script>(function(){var e=document.getElementById('cmab');if(!e)return;var n=new Date(Date.now()-3*3600e3),d=n.getUTCDay(),h=n.getUTCHours()+n.getUTCMinutes()/60,c=d>=1&&d<=5?18:d==6?14:0,ab=c&&h>=10&&h<c;e.querySelector('b').textContent=ab?'Abierto ahora · hasta las '+c+' h':'Cerrado ahora · abrimos '+(d==6&&h>=14||d==0?'el lunes':h<10&&c?'hoy':'mañana')+' a las 10';if(!ab)e.classList.add('ce')})()</script></main>
 <footer class="nx-ft"><div class="nx-w"><b>Nexora Imagen</b><span>Radiología odontológica en Montevideo.</span>
 <div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="privacidad/">Aviso de privacidad</a><a class="nw" href="https://yinetjimenez.com/" target="_blank" rel="noopener">Sitio por Yinet Jiménez</a></div></div></footer>
 <dialog class="nx-dlg" id="dlg"><form class="nx-wz" id="wzd" data-modo="pac"><button type="button" class="nx-x" aria-label="Cerrar">×</button>
-<p class="nx-wt" data-pac>Te pasamos el precio por WhatsApp</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
-<label>Estudio<select name="es"><option>No estoy seguro</option><option>Ortopantomografía (panorámica)</option><option>Telerradiografía</option><option>Carpeta de estudio para ortodoncia</option><option>Cefalometría oblicua</option><option>Mediciones · telemetría</option><option>Frontal AP / PA</option><option>Bitewing</option><option>ATM</option><option>Carpal</option><option>Senos maxilares</option><option>Fotografía clínica</option></select></label>
+<div class="wz-hd"><span class="wz-av"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></span><span><b data-pac>Te pasamos el precio</b><b data-od hidden>Envíanos a tu paciente</b><small><i></i>Respondemos por WhatsApp</small></span></div>
+<label class="wz-f"><span>¿Qué estudio necesitas?</span><select name="es"><option>No estoy seguro</option><option>Ortopantomografía (panorámica)</option><option>Telerradiografía</option><option>Carpeta de estudio para ortodoncia</option><option>Cefalometría oblicua</option><option>Mediciones · telemetría</option><option>Frontal AP / PA</option><option>Bitewing</option><option>ATM</option><option>Carpal</option><option>Senos maxilares</option><option>Fotografía clínica</option></select></label>
 <label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
-<label><span data-pac>Tu nombre</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
-<button class="nx-btn p" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Continuar en WhatsApp</button>
+<label class="wz-f"><span data-pac>¿Cómo te llamas?</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name" placeholder="Tu nombre"></label>
+<button class="nx-btn wz-go" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Quiero mi precio</button><small class="wz-ok">🔒 Solo usamos tus datos para responderte.</small>
 </form></dialog>
 <script>(()=>{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)});
 window.dataLayer=window.dataLayer||[];const N='59894056919',d=document.getElementById('dlg');
@@ -400,6 +448,7 @@ dataLayer.push({event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}
 const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();const es=[...pe.querySelectorAll('[name=es]:checked')].map(x=>x.value);const r=n=>(pe.querySelector('[name='+n+']:checked')||{}).value||'';
 const t='Pedido de estudio para Nexora Imagen\nOdontólogo: '+g('od')+'\nPaciente: '+g('pa')+'\nEstudios: '+(es.join(', ')||'a definir')+'\nCarpeta de ortodoncia: '+r('ca')+'\nEnviar a: '+r('en')+(g('ob')?'\nIndicaciones: '+g('ob'):'');
 dataLayer.push({event:'pedido_odontologo',estudios:es.length});location.href=R+'gracias/?t='+encodeURIComponent(t)});
+const rvs=document.querySelectorAll('.rv');if('IntersectionObserver' in window){const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('vi');ro.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});rvs.forEach(x=>ro.observe(x))}else rvs.forEach(x=>x.classList.add('vi'));
 const cargarMapa=x=>{if(!x.dataset.ok){x.dataset.ok=1;x.innerHTML='<iframe src="'+x.dataset.src+'" title="Mapa de Nexora Imagen en Av. Rivera 3784, dentro de CIEL Clínicas" referrerpolicy="no-referrer-when-downgrade"></iframe>'}};
 const mapas=document.querySelectorAll('.nx-map');if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){cargarMapa(en.target);io.unobserve(en.target)}}),{rootMargin:'400px'});mapas.forEach(m=>io.observe(m))}else mapas.forEach(cargarMapa);
 mapas.forEach(x=>x.querySelector('button').addEventListener('click',()=>cargarMapa(x)))})()</script>

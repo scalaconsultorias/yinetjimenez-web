@@ -43,6 +43,7 @@ GRUPOS=[
 RX={'Ortopantomografía (panorámica)':('panoramica',760,341),'Bitewing':('bitewing',760,461),'ATM':('atm',760,461),'Senos maxilares':('senos',760,702),
  'Telerradiografía':('tele-lateral',760,616),'Cefalometría oblicua':('oblicua',760,602),'Frontal AP / PA':('frontal',760,600),'Carpal':('carpal',760,601),
  'Carpeta de estudio para ortodoncia':('orto',760,462),'Mediciones · telemetría':('mediciones',760,600),'Fotografía clínica':('foto-clinica',760,528)}
+CORTO={'Ortopantomografía (panorámica)': 'Todos tus dientes en una sola imagen.', 'Bitewing': 'Para encontrar caries entre los dientes.', 'ATM': 'Si te duele o te suena la mandíbula.', 'Senos maxilares': 'Antes de un implante arriba.', 'Carpeta de estudio para ortodoncia': 'Todo lo que pide tu ortodoncista, junto.', 'Telerradiografía': 'Tu perfil, para planificar la ortodoncia.', 'Mediciones · telemetría': 'Las medidas para planificar tu tratamiento.', 'Cefalometría oblicua': 'Una vista en ángulo que completa el perfil.', 'Frontal AP / PA': 'Tu cara de frente, para ver la simetría.', 'Carpal': 'Para saber cuánto te falta crecer.', 'Fotografía clínica': 'Fotos de tu cara y tu sonrisa.'}
 def visual(t):
     if t in RX:
         n,w,h=RX[t]
@@ -50,18 +51,28 @@ def visual(t):
     return f'<div class="nx-ei">{ILU[t]}</div>'
 def pagina(WA_GEN, ICONWA):
     defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
-    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Mira un ejemplo real de cada estudio y para qué sirve. Pregunta el precio por WhatsApp: puedes pagar hasta en 6 cuotas y te llevas tu estudio el mismo día.</p>
+    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
 <div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'<a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div></section>'
     for i,(g,sub,items) in enumerate(GRUPOS):
-        out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><span class="nx-k">{len(items)} estudios</span><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="nx-eg">'
+        out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="es-g">'
         for t,alias,que,para in items:
-            out+=f'''<article class="nx-ec">{visual(t)}<div class="nx-eb"><h3>{t}</h3><span class="nx-ea">{alias}</span>
-<p><b>Qué muestra:</b> {que}</p><p><b>Para qué se usa:</b> {para}</p>
-<a class="nx-el" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener">{ICONWA}Consultar precio</a></div></article>'''
+            n,w,h=RX[t]
+            out+=f'''<a class="es-c" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-{n}.webp" width="{w}" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"></span>
+<span class="es-b"><b>{t.replace(" (panorámica)","")}</b><span>{CORTO[t]}</span><em>Ver precio →</em></span></a>'''
         out+='</div><p class="nx-nota">Radiografías de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
     out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué radiografía es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
     return out
 CSS=r"""
+.es-g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.es-c{display:flex;flex-direction:column;background:#05080d;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s,box-shadow .25s}
+.es-c:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,40,74,.25)}
+.es-i{display:block;height:200px;overflow:hidden}
+.es-i img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;transition:transform .5s}
+.es-c:hover .es-i img{transform:scale(1.06)}
+.es-b{display:grid;gap:4px;padding:16px 18px 18px}
+.es-b b{font-size:18px}.es-b span{font-size:15px;color:#b9c8dc;line-height:1.4}.es-b em{font-style:normal;color:var(--ac);font-weight:700;font-size:14px;margin-top:6px}
+@media(max-width:860px){.es-g{grid-template-columns:1fr 1fr;gap:12px}.es-i{height:130px}.es-b{padding:12px 14px 14px}.es-b b{font-size:16px}.es-b span{font-size:13px}}
+
 .nx-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .nx-jump a{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
 .nx-eg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
