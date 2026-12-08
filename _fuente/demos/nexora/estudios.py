@@ -25,12 +25,12 @@ ILU={
 }
 GRUPOS=[
  ('Diagnóstico general','Para controles, caries, dolor y planificación de tratamientos.',[
-  ('Ortopantomografía (panorámica)','Panorámica u OPT','Muestra en una sola imagen todos los dientes, las raíces, los maxilares y las articulaciones.','Controles generales, muelas de juicio y planificación de tratamientos.'),
+  ('Ortopantomografía (panorámica)','Panorámica dental, placa panorámica u OPT','Muestra en una sola imagen todos los dientes, las raíces, los maxilares y las articulaciones.','Controles generales, muelas de juicio y planificación de tratamientos.'),
   ('Bitewing','Aleta de mordida','Muestra las coronas de los dientes de arriba y de abajo, una junto a la otra.','Detectar caries entre los dientes y controlar el nivel del hueso.'),
   ('ATM','Articulación temporomandibular','Muestra las articulaciones que unen la mandíbula con el cráneo.','Dolor, ruidos o dificultad para abrir y cerrar la boca.'),
   ('Senos maxilares','Senos paranasales','Muestra los senos maxilares, por encima de las muelas superiores.','Estudios previos a implantes o molestias en el maxilar superior.'),
  ]),
- ('Ortodoncia','Los estudios que pide tu ortodoncista para planificar el tratamiento.',[
+ ('Estudios de ortodoncia','Los estudios que pide tu ortodoncista para planificar el tratamiento.',[
   ('Carpeta de estudio para ortodoncia','Con o sin mediciones','Reúne en un solo paquete los estudios que pide tu ortodoncista. La versión con mediciones incluye también el análisis de medidas.','Diagnóstico y planificación del tratamiento de ortodoncia.'),
   ('Telerradiografía','Lateral de cráneo','Muestra el perfil del cráneo, los maxilares y los dientes.','Base de la cefalometría y del diagnóstico de ortodoncia.'),
   ('Mediciones · telemetría','Análisis de medidas','Trazados de puntos, ángulos y distancias sobre las radiografías.','Que el ortodoncista planifique el tratamiento con datos precisos.'),
@@ -50,8 +50,8 @@ def visual(t):
     return f'<div class="nx-ei">{ILU[t]}</div>'
 def pagina(WA_GEN, ICONWA):
     defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
-    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Todos nuestros estudios</h1><p>Mira un ejemplo real de cada estudio, qué muestra y para qué se usa. Consulta el precio por WhatsApp y recibe tu estudio el mismo día.</p>
-<div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'</div></div></section>'
+    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Radiografías y estudios dentales</h1><p>Mira un ejemplo real de cada estudio, qué muestra y para qué se usa. Consulta el precio por WhatsApp y recibe tu estudio el mismo día.</p>
+<div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'<a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div></section>'
     for i,(g,sub,items) in enumerate(GRUPOS):
         out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><span class="nx-k">{len(items)} estudios</span><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="nx-eg">'
         for t,alias,que,para in items:
@@ -59,7 +59,7 @@ def pagina(WA_GEN, ICONWA):
 <p><b>Qué muestra:</b> {que}</p><p><b>Para qué se usa:</b> {para}</p>
 <a class="nx-el" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener">{ICONWA}Consultar precio</a></div></article>'''
         out+='</div><p class="nx-nota">Imágenes de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
-    out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué estudio es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
+    out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué radiografía es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
     return out
 CSS=r"""
 .nx-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}

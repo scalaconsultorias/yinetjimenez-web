@@ -7,7 +7,7 @@ WA_NUM = '59894056919'
 def wa(msg): return f'https://wa.me/{WA_NUM}?text=' + urllib.parse.quote(msg)
 WA_GEN = wa('Hola Nexora, quiero consultar por un estudio.')
 WA_OD = wa('Hola Nexora, soy odontólogo y quiero enviarles un paciente.')
-DIR = 'Av. Rivera 3784, Montevideo'
+DIR = 'Av. Rivera 3784, Montevideo · dentro de CIEL Clínicas'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay')
 MAPF = None
 MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay') + '&z=16&output=embed'
@@ -160,6 +160,34 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .lg a{color:#b9cde6}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
+
+/* portada impactante */
+.nx-hx{position:relative;background:#071a33;color:#fff;overflow:hidden;padding:70px 0 84px;isolation:isolate}
+.nx-hxbg{position:absolute;inset:0;z-index:-1}
+.nx-hxbg img{position:absolute;right:-6%;top:50%;transform:translateY(-50%);width:86%;max-width:1500px;height:auto;opacity:.5;mix-blend-mode:screen;filter:sepia(1) hue-rotate(160deg) saturate(2.2) brightness(.95);-webkit-mask-image:radial-gradient(ellipse 70% 75% at 60% 50%,#000 35%,transparent 75%);mask-image:radial-gradient(ellipse 70% 75% at 60% 50%,#000 35%,transparent 75%)}
+.nx-hxbg:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 20%,rgba(95,224,200,.18),transparent 40%),linear-gradient(90deg,#071a33 0%,rgba(7,26,51,.85) 38%,rgba(7,26,51,.2) 70%,rgba(7,26,51,.6) 100%)}
+.nx-scan{position:absolute;top:8%;bottom:8%;width:3px;left:30%;background:linear-gradient(#5FE0C8,#7CC4FF);box-shadow:0 0 18px 6px rgba(95,224,200,.55),0 0 60px 20px rgba(95,224,200,.18);border-radius:3px;animation:nxscan 6s cubic-bezier(.45,0,.55,1) infinite alternate}
+@keyframes nxscan{from{left:34%}to{left:96%}}
+@media(prefers-reduced-motion:reduce){.nx-scan{animation:none;left:70%}}
+@media(max-width:860px){.nx-scan{display:none}}
+.nx-hxg{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.nx-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(124,196,255,.25);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;color:#cfe8ff}
+.nx-pill i{width:8px;height:8px;border-radius:50%;background:#5FE0C8;box-shadow:0 0 10px #5FE0C8}
+.nx-hx h1{font-size:clamp(38px,6.6vw,66px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:18px 0 18px}
+.nx-hx h1 em{font-style:normal;background:linear-gradient(90deg,#5FE0C8,#7CC4FF 60%,#a9d4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nx-hx p.ld{font-size:18px;color:#c9daf0;max-width:520px}
+.nx-hxs{list-style:none;padding:0;margin:30px 0 0;display:flex;gap:28px;flex-wrap:wrap}
+.nx-hxs li{display:grid}
+.nx-hxs b{font-size:22px;font-weight:800;color:#fff}
+.nx-hxs span{font-size:13px;color:#9fb8d6}
+.nx-hxf{position:relative;padding:10px 20px 40px 0}
+.nx-hxp{width:100%;height:auto;display:block;border-radius:26px;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(124,196,255,.18);transform:perspective(1200px) rotateY(-6deg);transform-origin:left center}
+.nx-hxc{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.96);color:var(--nv);font-weight:700;font-size:14px;border-radius:16px;padding:10px 14px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.nx-hxc.c1{top:-6px;left:-26px}
+.nx-hxc .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.nx-hxc.c2{bottom:0;right:-10px;flex-direction:column;align-items:flex-start;gap:6px;padding:8px 8px 10px;font-size:12px;background:#0b1c33;color:#cfe8ff}
+.nx-hxc.c2 img{width:170px;height:auto;border-radius:10px;display:block}
+@media(max-width:860px){.nx-hx{padding:40px 0 56px}.nx-hxg{grid-template-columns:1fr;gap:34px}.nx-hxbg img{width:160%;right:-60%;top:24%;opacity:.35}.nx-hxp{transform:none}.nx-hxc.c1{left:8px;top:-14px}.nx-hxc.c2{right:6px;bottom:4px}.nx-hxc.c2 img{width:120px}.nx-hxf{padding:0 0 30px}.nx-hxs{gap:20px}}
 """+EST.CSS+r"""
 
 /* formulario que lleva a WhatsApp */
@@ -205,7 +233,7 @@ PANO = '''<svg viewBox="0 0 400 210" aria-hidden="true"><defs><radialGradient id
 <g fill="none" stroke="#7CC4FF" stroke-width="2" opacity=".55"><path d="M30 40 Q200 -10 370 40"/><path d="M30 172 Q200 222 370 172"/></g></svg>'''
 
 def page(slug, title, desc, body, on, rel, ld=None):
-    menu = [('', 'inicio'), ('estudios/', 'estudios'), ('pacientes/', 'pacientes'), ('odontologos/', 'odontólogos'), ('contacto/', 'contacto')]
+    menu = [('', 'inicio'), ('estudios/', 'estudios'), ('odontologos/', 'odontólogos'), ('contacto/', 'contacto')]
     mn = ''.join(f'<a href="{rel}{h}"' + (' class="on" aria-current="page"' if h == on else '') + f'>{t}</a>' for h, t in menu)
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     return f'''<!DOCTYPE html><html lang="es-UY"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -249,16 +277,16 @@ def estudios(rel=''): return '<div class="nx-es">' + ''.join(f'<div><b>{t}</b><s
 
 HORARIO = 'Lunes a viernes de 10 a 18 h · sábados de 10 a 14 h'
 LD = {"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Nexora Imagen",
-      "description": "Radiología odontológica en Montevideo: panorámica, telerradiografía y carpeta de ortodoncia con resultados en el día.",
+      "description": "Centro de radiología dental en Montevideo, dentro de CIEL Clínicas: ortopantomografía, telerradiografía y estudios de ortodoncia con resultados en el día.",
       "telephone": "+598 94 056 919", "email": "nexoraimagen@gmail.com",
-      "address": {"@type": "PostalAddress", "streetAddress": "Avenida Rivera 3784", "addressLocality": "Montevideo", "addressCountry": "UY"},
+      "address": {"@type": "PostalAddress", "streetAddress": "Avenida Rivera 3784 (dentro de CIEL Clínicas)", "addressLocality": "Montevideo", "addressCountry": "UY"},
       "openingHoursSpecification": [
         {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"},
         {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00"}],
       "paymentAccepted": "Efectivo, transferencia, tarjeta de débito, tarjeta de crédito"}
 
 def ubicacion(cls='cl'):
-    return f'''<section class="nx-sec {cls}"><div class="nx-w"><span class="nx-k">Dónde estamos</span><h2 class="nx-h2">Ven a Nexora Imagen</h2>
+    return f'''<section class="nx-sec {cls}"><div class="nx-w"><span class="nx-k">Dónde estamos</span><h2 class="nx-h2">Centro de radiología dental en Montevideo</h2><p class="nx-sub">Estamos dentro de CIEL Clínicas, en Av. Rivera 3784.</p>
 <div class="nx-ub"><div class="nx-dt">
 <div><small>Dirección</small><b>{DIR}</b></div>
 <div><small>Horario</small><b>{HORARIO}</b></div>
@@ -267,16 +295,19 @@ def ubicacion(cls='cl'):
 <a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
 {MAPF}</div></div></section>'''
 
-INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">Radiología odontológica en Montevideo</span>
-<h1>Tus estudios dentales, <em>con resultados en el día.</em></h1>
-<p class="ld">Consulta el precio por WhatsApp y ven cuando te quede cómodo, también los sábados.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-tl" href="odontologos/">Soy odontólogo →</a></div></div>
-<img class="nx-hf" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="(max-width:860px) 92vw,520px" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle" fetchpriority="high"></div></section>
+INICIO = f'''<section class="nx-hx"><div class="nx-hxbg" aria-hidden="true"><img src="img/hero-pano-1600.webp" srcset="img/hero-pano-900.webp 900w,img/hero-pano-1600.webp 1600w" sizes="100vw" width="1600" height="716" alt="" fetchpriority="high"><span class="nx-scan"></span></div>
+<div class="nx-w nx-hxg"><div class="nx-hxt"><span class="nx-pill"><i></i>Centro de radiología dental · Montevideo</span>
+<h1>Tu radiografía dental, <em>lista el mismo día.</em></h1>
+<p class="ld">Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con equipo Eagle de Dabi Atlante. Consulta el precio por WhatsApp y ven cuando te quede cómodo.</p>
+<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-tl" href="odontologos/">Soy odontólogo →</a></div>
+<ul class="nx-hxs"><li><b>En el día</b><span>entrega digital</span></li><li><b>Lun a sáb</b><span>con o sin hora</span></li><li><b>6 cuotas</b><span>con tarjeta</span></li></ul></div>
+<div class="nx-hxf"><img class="nx-hxp" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="(max-width:860px) 92vw,540px" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle">
+<div class="nx-hxc c1"><span class="dot"></span>Tu estudio, listo hoy</div><div class="nx-hxc c2"><img src="img/rx-panoramica.webp" width="760" height="341" alt="" loading="lazy">Ortopantomografía</div></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
 <div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo Eagle de Dabi Atlante y su programa Eagle Eye, que busca el mejor foco de cada panorámica.</p></div>
 <div class="nx-cd">{ic('reloj')}<h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>
 <div class="nx-cd">{ic('pago')}<h3>Precios competitivos</h3><p>Aceptamos efectivo, transferencia, débito y crédito hasta en 6 cuotas.</p></div></div></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2><p class="nx-sub">Consulta el precio de tu estudio por WhatsApp antes de venir.</p>{estudios()}</div></section>
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Radiografías dentales que realizamos</h2><p class="nx-sub">Consulta el precio de tu estudio por WhatsApp antes de venir.</p>{estudios()}</div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Cómo funciona</span><h2 class="nx-h2">Tu estudio en tres pasos</h2>
 <ol class="nx-ps"><li><b>Escríbenos por WhatsApp</b><span>Cuéntanos qué estudio te indicó tu odontólogo.</span></li>
 <li><b>Te confirmamos precio y horario</b><span>Puedes venir con hora o sin agendar, de lunes a sábado.</span></li>
@@ -284,25 +315,23 @@ INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">
 <section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes por WhatsApp y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Ver cómo trabajamos</a></div></section>
 {ubicacion()}'''
 
-PACIENTES = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para pacientes</span><h1>Tu radiografía dental, fácil y rápida</h1><p>Consulta el precio por WhatsApp, ven con hora o sin agendar y recibe tu estudio el mismo día.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Consultar por WhatsApp</a></div></div></section>
-<section class="nx-sec"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
+PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
 <ul class="nx-li"><li>Trae la indicación escrita de tu odontólogo con el estudio que te pidió. Si no la tienes, en Nexora hay odontólogos que pueden indicarlo.</li>
 <li>No necesitas venir en ayunas: puedes comer y tomar agua normalmente antes de tu panorámica, telerradiografía o carpeta de ortodoncia.</li>
 <li>Al llegar te pediremos que te quites lentes, aretes, piercings de la cara, cadenas y prótesis o aparatos removibles. No intentes quitarte brackets ni aparatos fijos.</li>
 <li>Si estás embarazada o crees que podrías estarlo, avísanos antes del estudio.</li>
-<li>Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</li></ul></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2>{estudios('../')}</div></section>
-<section class="nx-sec"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
-<details><summary>¿Cuánto cuesta mi estudio?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
+<li>Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</li></ul></div></section>'''
+FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
+<details><summary>¿Cuánto cuesta una ortopantomografía o una radiografía dental?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
+<details><summary>¿Dónde hacerme una radiografía dental en Montevideo?</summary><p>En Nexora Imagen, en Av. Rivera 3784, dentro de CIEL Clínicas. Atendemos de lunes a sábado, con hora o por orden de llegada.</p></details>
 <details><summary>¿Hacen el estudio que me pidió mi odontólogo?</summary><p>Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes.</p></details>
 <details><summary>¿Necesito orden del odontólogo?</summary><p>Sí, trae la indicación escrita de tu odontólogo. Si no la tienes, en Nexora hay odontólogos que pueden indicar el estudio.</p></details>
-<details><summary>¿Cómo agendo? ¿Atienden los sábados?</summary><p>Por WhatsApp al 094 056 919. Atendemos con hora o por orden de llegada, de lunes a viernes de 10 a 18 h y los sábados de 10 a 14 h, en Av. Rivera 3784.</p></details>
+<details><summary>¿Cómo agendo? ¿Atienden los sábados?</summary><p>Por WhatsApp al 094 056 919. Atendemos con hora o por orden de llegada, de lunes a viernes de 10 a 18 h y los sábados de 10 a 14 h, en Av. Rivera 3784, dentro de CIEL Clínicas.</p></details>
 <details><summary>¿Cuándo me entregan el estudio y cómo lo recibo?</summary><p>Te lo entregamos en el día, en formato digital. Si quieres que también le llegue a tu odontólogo, avísanos por WhatsApp.</p></details>
 <details><summary>¿Qué medios de pago aceptan?</summary><p>Efectivo, transferencia, tarjeta de débito y tarjeta de crédito hasta en 6 cuotas.</p></details>
 <details><summary>¿Tengo que ir en ayunas o quitarme los brackets?</summary><p>No hace falta ayuno ni quitarte aparatos fijos. El equipo te indica qué accesorios removibles debes sacarte.</p></details>
-</div></div></section>
-{ubicacion()}'''
+</div></div></section>'''
+
 
 ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para odontólogos</span><h1>Envíanos a tus pacientes por WhatsApp</h1><p>Imágenes nítidas, entrega digital en el día y todos los medios de pago para tu paciente.</p>
 <div class="nx-ctas"><a class="nx-btn b" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>
@@ -334,16 +363,15 @@ CONTACTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style
 
 PRIV = '''<section class="nx-ph"><div class="nx-w"><h1>Aviso de privacidad</h1></div></section>
 <section class="nx-sec"><div class="nx-w" style="max-width:760px;display:grid;gap:14px">
-<p>Nexora Imagen (Av. Rivera 3784, Montevideo) trata los datos personales que nos compartes por WhatsApp, teléfono o correo solo para coordinar tus estudios, entregarte los resultados y responder tus consultas.</p>
+<p>Nexora Imagen (Av. Rivera 3784, dentro de CIEL Clínicas, Montevideo) trata los datos personales que nos compartes por WhatsApp, teléfono o correo solo para coordinar tus estudios, entregarte los resultados y responder tus consultas.</p>
 <p>Los estudios y datos de salud se guardan con confidencialidad y solo se comparten contigo o con el profesional que tú nos indiques.</p>
 <p>Puedes pedir el acceso, la corrección o la eliminación de tus datos escribiendo a nexoraimagen@gmail.com o al 094 056 919, de acuerdo con la Ley N.º 18.331 de Protección de Datos Personales.</p></div></section>'''
 
 PAGES = [
- ('', '', 'Nexora Imagen · Radiología odontológica en Montevideo', 'Panorámica, telerradiografía y carpeta de ortodoncia en Av. Rivera 3784. Resultados en el día, abrimos los sábados. Consulta el precio por WhatsApp.', INICIO, LD),
- ('estudios/', '../', 'Estudios · Nexora Imagen', 'Panorámica, telerradiografía, carpeta de ortodoncia, bitewing, ATM, carpal y más: qué muestra cada estudio y para qué se usa. Resultados en el día.', EST.pagina(WA_GEN, ICON['wa']), None),
- ('pacientes/', '../', 'Pacientes · Nexora Imagen', 'Cómo prepararte para tu radiografía dental, estudios, precios por WhatsApp y preguntas frecuentes.', PACIENTES, None),
- ('odontologos/', '../', 'Odontólogos · Nexora Imagen', 'Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.', ODONTO, None),
- ('contacto/', '../', 'Contacto · Nexora Imagen', 'Agenda tu estudio por WhatsApp al 094 056 919. Av. Rivera 3784, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.', CONTACTO, LD),
+ ('', '', 'Radiografía dental en Montevideo · Ortopantomografía en el día | Nexora Imagen', 'Centro de radiología dental en Montevideo, dentro de CIEL Clínicas. Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con resultados en el día. Consulta el precio por WhatsApp.', INICIO, LD),
+ ('estudios/', '../', 'Ortopantomografía, telerradiografía y estudios de ortodoncia en Montevideo | Nexora Imagen', 'Radiografías dentales en Montevideo: ortopantomografía, bitewing, ATM, senos maxilares, telerradiografía, carpal y carpeta de ortodoncia. Ejemplos, cómo prepararte y cuánto cuesta.', EST.pagina(WA_GEN, ICON['wa']).replace('<section class="nx-sec os">', PREP + FAQ + '<section class="nx-sec os">'), None),
+ ('odontologos/', '../', 'Radiología odontológica para odontólogos en Montevideo | Nexora Imagen', 'Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.', ODONTO, None),
+ ('contacto/', '../', 'Dónde hacer una radiografía dental en Montevideo | Nexora Imagen', 'Agenda tu radiografía dental por WhatsApp al 094 056 919. Av. Rivera 3784, dentro de CIEL Clínicas, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.', CONTACTO, LD),
  ('privacidad/', '../', 'Aviso de privacidad · Nexora Imagen', 'Aviso de privacidad de Nexora Imagen.', PRIV, None),
 ]
 
