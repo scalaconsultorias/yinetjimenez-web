@@ -161,6 +161,31 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+/* portada de foto a todo lo ancho */
+.nx-hv{position:relative;min-height:640px;display:flex;align-items:center;background:#0d2342;color:#fff;overflow:hidden;isolation:isolate}
+.nx-hvbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%;z-index:-2}
+.nx-hv:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,27,54,.96) 0%,rgba(9,27,54,.88) 30%,rgba(9,27,54,.35) 50%,rgba(9,27,54,0) 62%)}
+.nx-hvc{width:100%;padding-top:60px;padding-bottom:70px}
+.nx-hvc>*{max-width:560px}
+.nx-hvk{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ac)}
+.nx-hv h1{font-size:clamp(34px,5.2vw,58px);font-weight:800;line-height:1.04;letter-spacing:.01em;text-transform:uppercase;margin:14px 0 16px}
+.nx-hv p.ld{font-size:18px;color:#d3e2f4}
+.nx-hvx{position:absolute;right:max(20px,calc((100vw - 1120px)/2));bottom:28px;display:flex;align-items:center;gap:12px;background:rgba(9,27,54,.82);backdrop-filter:blur(8px);border:1px solid rgba(124,196,255,.25);border-radius:18px;padding:10px 16px 10px 10px}
+.nx-hvx img{width:150px;height:auto;border-radius:10px;display:block}
+.nx-hvx span{display:grid;font-size:13px;color:#b9cde6}.nx-hvx b{color:#fff;font-size:15px}
+.nx-hvb{background:#0d2342;color:#fff;padding:22px 0}
+.nx-hvb .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.nx-hvb div div{display:grid}
+.nx-hvb b{font-size:22px;font-weight:800}.nx-hvb span{font-size:13px;color:#9fb8d6}
+@media(max-width:860px){
+ .nx-hv{display:block;min-height:0;padding-top:min(54vw,400px)}
+ .nx-hvbg{height:min(54vw,400px);object-position:60% 30%}
+ .nx-hv:before{background:linear-gradient(180deg,rgba(9,27,54,0) 0,rgba(9,27,54,0) min(40vw,300px),#0d2342 min(54vw,400px))}
+ .nx-hvc{padding-top:22px;padding-bottom:30px}
+ .nx-hvx{position:static;margin:0 20px 26px}
+ .nx-hvb .nx-w{grid-template-columns:1fr 1fr}
+}
+
 /* portada impactante */
 .nx-hx{position:relative;background:#071a33;color:#fff;overflow:hidden;padding:70px 0 84px;isolation:isolate}
 .nx-hxbg{position:absolute;inset:0;z-index:-1}
@@ -307,15 +332,14 @@ def ubicacion(cls='cl'):
 <a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
 {MAPF}</div></div></section>'''
 
-INICIO = f'''<section class="nx-hx"><div class="nx-hxbg" aria-hidden="true"><img src="img/hero-pano-1600.webp" srcset="img/hero-pano-900.webp 900w,img/hero-pano-1600.webp 1600w" sizes="100vw" width="1600" height="716" alt="" fetchpriority="high"><span class="nx-scan"></span></div>
-<div class="nx-w nx-hxg"><div class="nx-hxt"><span class="nx-pill"><i></i>Centro de radiología dental · Montevideo</span>
-<h1>Tu radiografía dental, <em>lista el mismo día.</em></h1>
-<p class="ld">Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con equipo Eagle de Dabi Atlante. Consulta el precio por WhatsApp y ven cuando te quede cómodo.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-tl" href="odontologos/">Soy odontólogo →</a></div>
-<ul class="nx-hxs"><li><b>En el día</b><span>entrega digital</span></li><li><b>Lun a sáb</b><span>con o sin hora</span></li><li><b>6 cuotas</b><span>con tarjeta</span></li></ul>
+INICIO = f'''<section class="nx-hv"><img class="nx-hvbg" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="100vw" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle" fetchpriority="high">
+<div class="nx-w nx-hvc"><span class="nx-hvk">Centro de radiología dental en Montevideo</span>
+<h1>Tu radiografía dental, lista el mismo día</h1>
+<p class="ld">Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con equipo Eagle de Dabi Atlante.</p>
+<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-btn g" href="tel:+59894056919">094 056 919</a></div>
 <a class="nx-loc" href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784, Montevideo</b>Dentro de CIEL Clínicas · Cómo llegar →</span></a></div>
-<div class="nx-hxf"><img class="nx-hxp" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="(max-width:860px) 92vw,540px" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle">
-<div class="nx-hxc c1"><span class="dot"></span>Tu estudio, listo hoy</div><div class="nx-hxc c2"><img src="img/rx-panoramica.webp" width="760" height="341" alt="" loading="lazy">Ortopantomografía</div></div></div></section>
+<div class="nx-hvx"><img src="img/rx-panoramica.webp" width="760" height="341" alt="" loading="lazy"><span><b>Tu estudio, listo hoy</b>Entrega digital en el día</span></div></section>
+<section class="nx-hvb"><div class="nx-w"><div><b>En el día</b><span>entrega digital</span></div><div><b>Lun a sáb</b><span>con o sin hora</span></div><div><b>6 cuotas</b><span>con tarjeta</span></div><div><b>Eagle</b><span>equipo Dabi Atlante</span></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
 <div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo Eagle de Dabi Atlante y su programa Eagle Eye, que busca el mejor foco de cada panorámica.</p></div>
 <div class="nx-cd">{ic('reloj')}<h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>

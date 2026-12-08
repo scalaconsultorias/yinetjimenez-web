@@ -136,6 +136,31 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+/* portada de foto a todo lo ancho */
+.nx-hv{position:relative;min-height:640px;display:flex;align-items:center;background:#0d2342;color:#fff;overflow:hidden;isolation:isolate}
+.nx-hvbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%;z-index:-2}
+.nx-hv:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,27,54,.96) 0%,rgba(9,27,54,.88) 30%,rgba(9,27,54,.35) 50%,rgba(9,27,54,0) 62%)}
+.nx-hvc{width:100%;padding-top:60px;padding-bottom:70px}
+.nx-hvc>*{max-width:560px}
+.nx-hvk{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ac)}
+.nx-hv h1{font-size:clamp(34px,5.2vw,58px);font-weight:800;line-height:1.04;letter-spacing:.01em;text-transform:uppercase;margin:14px 0 16px}
+.nx-hv p.ld{font-size:18px;color:#d3e2f4}
+.nx-hvx{position:absolute;right:max(20px,calc((100vw - 1120px)/2));bottom:28px;display:flex;align-items:center;gap:12px;background:rgba(9,27,54,.82);backdrop-filter:blur(8px);border:1px solid rgba(124,196,255,.25);border-radius:18px;padding:10px 16px 10px 10px}
+.nx-hvx img{width:150px;height:auto;border-radius:10px;display:block}
+.nx-hvx span{display:grid;font-size:13px;color:#b9cde6}.nx-hvx b{color:#fff;font-size:15px}
+.nx-hvb{background:#0d2342;color:#fff;padding:22px 0}
+.nx-hvb .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.nx-hvb div div{display:grid}
+.nx-hvb b{font-size:22px;font-weight:800}.nx-hvb span{font-size:13px;color:#9fb8d6}
+@media(max-width:860px){
+ .nx-hv{display:block;min-height:0;padding-top:min(54vw,400px)}
+ .nx-hvbg{height:min(54vw,400px);object-position:60% 30%}
+ .nx-hv:before{background:linear-gradient(180deg,rgba(9,27,54,0) 0,rgba(9,27,54,0) min(40vw,300px),#0d2342 min(54vw,400px))}
+ .nx-hvc{padding-top:22px;padding-bottom:30px}
+ .nx-hvx{position:static;margin:0 20px 26px}
+ .nx-hvb .nx-w{grid-template-columns:1fr 1fr}
+}
+
 /* portada impactante */
 .nx-hx{position:relative;background:#071a33;color:#fff;overflow:hidden;padding:70px 0 84px;isolation:isolate}
 .nx-hxbg{position:absolute;inset:0;z-index:-1}
