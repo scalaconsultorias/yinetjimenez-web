@@ -8,13 +8,29 @@ WA_GEN = wa('Hola Nexora, quiero consultar por un estudio.')
 WA_OD = wa('Hola Nexora, soy odontólogo y quiero enviarles un paciente.')
 DIR = 'Av. Rivera 3784, Montevideo'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay')
+MAPF = None
 MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay') + '&z=16&output=embed'
 
+MAPF = f'<div class="nx-map" data-src="{MAP_EMBED}"><button type="button" class="nx-mapb"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Av. Rivera 3784</b><span>Ver mapa</span></button></div>'
+
+def wzform(fid, inline=False):
+    est = ''.join(f'<option>{t}</option>' for t, _ in ESTUDIOS)
+    cuando = ''.join(f'<label class="nx-ch"><input type="radio" name="cu" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["Hoy", "Mañana", "Esta semana", "Un sábado", "Más adelante"]))
+    cerrar = '' if inline else '<button type="button" class="nx-x" aria-label="Cerrar">×</button>'
+    return f'''<form class="nx-wz" id="{fid}" data-modo="pac">{cerrar}
+<p class="nx-wt" data-pac>Te respondemos por WhatsApp con el precio y el horario</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
+<label>¿Qué estudio necesitas?<select name="es"><option>No estoy seguro</option>{est}</select></label>
+<label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
+<fieldset><legend>¿Cuándo te gustaría venir?</legend><div class="nx-chs">{cuando}</div></fieldset>
+<label><span data-pac>Tu nombre (opcional)</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
+<button class="nx-btn p" type="submit">{ICON["wa"]}Continuar en WhatsApp</button>
+<small class="nx-wn">Se abre WhatsApp con tu mensaje listo para enviar.</small></form>'''
+
 CSS = r"""
-@font-face{font-family:Jakarta;font-weight:400;font-display:swap;src:url(%(r)sfuentes/j400.woff2) format('woff2')}
-@font-face{font-family:Jakarta;font-weight:600;font-display:swap;src:url(%(r)sfuentes/j600.woff2) format('woff2')}
-@font-face{font-family:Jakarta;font-weight:800;font-display:swap;src:url(%(r)sfuentes/j800.woff2) format('woff2')}
-:root{--nv:#0B2E59;--az:#1565C0;--ce:#EAF2FB;--tx:#16263d;--su:#4a5b72;--bl:#fff;--ac:#7CC4FF}
+@font-face{font-family:Jakarta;font-weight:400;font-display:optional;src:url(%(r)sfuentes/j400.woff2) format('woff2')}
+@font-face{font-family:Jakarta;font-weight:600;font-display:optional;src:url(%(r)sfuentes/j600.woff2) format('woff2')}
+@font-face{font-family:Jakarta;font-weight:800;font-display:optional;src:url(%(r)sfuentes/j800.woff2) format('woff2')}
+:root{--nv:#12284A;--az:#2457D6;--ce:#EBF3FC;--tx:#16263d;--su:#4a5b72;--bl:#fff;--ac:#5FE0C8}
 *{box-sizing:border-box}
 html,body{margin:0;overflow-x:clip}
 body{font-family:Jakarta,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--tx);background:var(--bl);font-size:17px;line-height:1.6}
@@ -22,7 +38,7 @@ a{color:inherit}
 h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
 .nx-w{max-width:1120px;margin:0 auto;padding:0 20px}
-.nx-sec{padding:64px 0}
+.nx-sec{padding:64px 0;content-visibility:auto;contain-intrinsic-size:auto 800px}
 .nx-sec.cl{background:var(--ce)}
 .nx-sec.os{background:var(--nv);color:#fff}
 .nx-k{font-size:13px;font-weight:600;color:var(--az);margin-bottom:10px;display:block}
@@ -38,9 +54,10 @@ p{margin:0;text-wrap:pretty}
 /* cabecera */
 .nx-hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(11,46,89,.07)}
 .nx-hd .nx-w{display:flex;align-items:center;gap:14px;height:66px}
-.nx-logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:20px;color:var(--nv);white-space:nowrap;letter-spacing:-.01em}
-.nx-logo i{width:34px;height:34px;border-radius:10px;background:var(--nv);display:grid;place-items:center}
-.nx-logo span b{color:var(--az);font-weight:800}
+.nx-logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:#1E2B47;white-space:nowrap}
+.nx-logo img{width:44px;height:44px;display:block}
+.nx-logo span{font-weight:600;font-size:21px;letter-spacing:.14em;line-height:1;display:grid}
+.nx-logo small{font-size:11px;letter-spacing:.32em;color:var(--az);font-weight:600;margin-top:3px}
 .nx-mn{display:flex;gap:4px;margin-left:auto}
 .nx-mn a{text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;color:var(--su)}
 .nx-mn a.on{background:var(--ce);color:var(--nv);font-weight:600}
@@ -137,6 +154,28 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .lg a{color:#b9cde6}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
+
+/* formulario que lleva a WhatsApp */
+.nx-dlg{border:0;padding:0;border-radius:22px;max-width:460px;width:calc(100% - 24px);box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.nx-dlg::backdrop{background:rgba(10,25,50,.55)}
+@media(max-width:600px){.nx-dlg{margin:auto auto 0;border-radius:22px 22px 0 0;width:100%;max-width:100%}}
+.nx-wz{display:grid;gap:14px;padding:24px;position:relative;background:#fff;border-radius:18px}
+.nx-wt{font-weight:800;font-size:20px;line-height:1.25;padding-right:30px;color:var(--nv)}
+.nx-wz label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.nx-wz select,.nx-wz input:not([type=radio]){font:inherit;font-weight:400;padding:12px 14px;border-radius:12px;border:1.5px solid #c9d7e8;background:#f7faff;width:100%}
+.nx-wz fieldset{border:0;padding:0;margin:0}
+.nx-wz legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
+.nx-chs{display:flex;flex-wrap:wrap;gap:8px}
+.nx-ch{display:inline-flex!important;cursor:pointer}
+.nx-ch input{position:absolute;opacity:0;pointer-events:none}
+.nx-ch span{padding:9px 14px;border-radius:999px;background:var(--ce);font-weight:600;font-size:14px;color:var(--nv)}
+.nx-ch input:checked+span{background:var(--az);color:#fff}
+.nx-ch input:focus-visible+span{outline:2px solid var(--az);outline-offset:2px}
+.nx-wn{font-size:13px;color:var(--su);text-align:center}
+.nx-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:var(--ce);font-size:22px;line-height:1;cursor:pointer;color:var(--nv)}
+.nx-mapb{width:100%;height:100%;min-height:340px;border:0;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:6px;background:linear-gradient(135deg,#dbe9f8,#c7ddf3);color:var(--nv);font:inherit}
+.nx-mapb b{font-size:18px}.nx-mapb span{font-size:15px;color:var(--az);font-weight:600}
+[hidden]{display:none!important}
 """
 
 ICON = {
@@ -165,15 +204,25 @@ def page(slug, title, desc, body, on, rel, ld=None):
     return f'''<!DOCTYPE html><html lang="es-UY"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="noindex, nofollow">
 <link rel="preload" href="{rel}fuentes/j800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{rel}fuentes/j400.woff2" as="font" type="font/woff2" crossorigin>
-<meta name="theme-color" content="#0B2E59"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
-<header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="{rel}" aria-label="Nexora Imagen, inicio"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7CC4FF" stroke-width="2.4" stroke-linecap="round"><path d="M4 10c4-5 12-5 16 0M4 14c4 5 12 5 16 0"/></svg></i><span>Nexora <b>Imagen</b></span></a>
+<meta name="theme-color" content="#12284A"><link rel="icon" type="image/png" sizes="32x32" href="{rel}img/favicon-32.png"><link rel="apple-touch-icon" href="{rel}img/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nexora Imagen"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://yinetjimenez.com/demos/laboratorio-radiologico/web/img/compartir.jpg"><meta property="og:locale" content="es_UY"><meta name="twitter:card" content="summary_large_image"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
+<header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="{rel}" aria-label="Nexora Imagen, inicio"><img src="{rel}img/icono-96.webp" srcset="{rel}img/icono-48.webp 48w,{rel}img/icono-96.webp 96w,{rel}img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
 <nav class="nx-mn" id="mn" aria-label="Menú">{mn}</nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-<a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp">{ICON['wa']}<span class="tx">Agendar</span></a></div></header>
-<main>{body}</main>
+<a class="nx-btn p" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp">{ICON['wa']}<span class="tx">Agendar</span></a></div></header>
+<main>{body.replace(f'href="{WA_GEN}"', f'href="{WA_GEN}" data-wz="pac"').replace(f'href="{WA_OD}"', f'href="{WA_OD}" data-wz="od"')}</main>
 <footer class="nx-ft"><div class="nx-w"><b>Nexora Imagen</b><span>Radiología odontológica en Montevideo.</span>
 <div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="{rel}privacidad/">Aviso de privacidad</a><span class="nw">Sitio por Yinet Jiménez</span></div></div></footer>
-<script>(()=>{{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)}})}})()</script>
+<dialog class="nx-dlg" id="dlg">{wzform('wzd')}</dialog>
+<script>(()=>{{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)}});
+window.dataLayer=window.dataLayer||[];const N='{WA_NUM}',d=document.getElementById('dlg');
+const modo=(f,k)=>{{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od')}};
+document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();modo(d.querySelector('form'),a.dataset.wz);d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
+d.addEventListener('click',e=>{{if(e.target===d||e.target.closest('.nx-x'))d.close()}});
+document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
+const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'. Disponibilidad: '+cu+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'. Me gustaría ir: '+cu+'.';
+dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});const u='https://wa.me/'+N+'?text='+encodeURIComponent(t);if(!window.open(u,'_blank','noopener'))location.href=u;if(d.open)d.close()}}));
+document.querySelectorAll('.nx-map').forEach(x=>x.querySelector('button').addEventListener('click',()=>{{x.innerHTML='<iframe src="'+x.dataset.src+'" title="Mapa de Nexora Imagen en Av. Rivera 3784" referrerpolicy="no-referrer-when-downgrade"></iframe>'}}))}})()</script>
 </body></html>'''
 
 ESTUDIOS = [
@@ -209,7 +258,7 @@ def ubicacion(cls='cl'):
 <div><small>WhatsApp y teléfono</small><b>094 056 919</b></div>
 <div><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito (hasta 6 cuotas)</b></div>
 <a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
-<div class="nx-map"><iframe src="{MAP_EMBED}" loading="lazy" title="Mapa de Nexora Imagen en Av. Rivera 3784" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></div></section>'''
+{MAPF}</div></div></section>'''
 
 INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">Radiología odontológica en Montevideo</span>
 <h1>Tus estudios dentales, <em>con resultados en el día.</em></h1>
@@ -229,7 +278,7 @@ INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">
 <section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes por WhatsApp y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Ver cómo trabajamos</a></div></section>
 {ubicacion()}'''
 
-PACIENTES = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:#7CC4FF">Para pacientes</span><h1>Tu radiografía dental, fácil y rápida</h1><p>Consulta el precio por WhatsApp, ven con hora o sin agendar y recibe tu estudio el mismo día.</p>
+PACIENTES = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para pacientes</span><h1>Tu radiografía dental, fácil y rápida</h1><p>Consulta el precio por WhatsApp, ven con hora o sin agendar y recibe tu estudio el mismo día.</p>
 <div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Consultar por WhatsApp</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
 <ul class="nx-li"><li>Trae la indicación escrita de tu odontólogo con el estudio que te pidió. Si no la tienes, en Nexora hay odontólogos que pueden indicarlo.</li>
@@ -249,7 +298,7 @@ PACIENTES = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" styl
 </div></div></section>
 {ubicacion()}'''
 
-ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:#7CC4FF">Para odontólogos</span><h1>Envíanos a tus pacientes por WhatsApp</h1><p>Imágenes nítidas, entrega digital en el día y todos los medios de pago para tu paciente.</p>
+ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para odontólogos</span><h1>Envíanos a tus pacientes por WhatsApp</h1><p>Imágenes nítidas, entrega digital en el día y todos los medios de pago para tu paciente.</p>
 <div class="nx-ctas"><a class="nx-btn b" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2">Un laboratorio pensado para tu consultorio</h2>
 <div class="nx-g2"><div class="nx-cd">{ic('archivo')}<h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
@@ -263,20 +312,15 @@ ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="
 <section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Estudios disponibles</h2>{estudios()}
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>'''
 
-CONTACTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:#7CC4FF">Contacto</span><h1>Agenda tu estudio</h1><p>Escríbenos por WhatsApp o déjanos tus datos y te respondemos con el precio y el horario.</p></div></section>
+CONTACTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Contacto</span><h1>Agenda tu estudio</h1><p>Elige tu estudio y el día, y te respondemos por WhatsApp con el precio y el horario.</p></div></section>
 <section class="nx-sec"><div class="nx-w nx-g2" style="margin-top:0;align-items:start">
-<form class="nx-fm" id="fc"><h2 style="font-size:22px;font-weight:800">Consulta por WhatsApp</h2>
-<label>Tu nombre<input name="n" required autocomplete="name"></label>
-<label>Estudio que necesitas<select name="e"><option>No estoy seguro</option>{''.join(f'<option>{t}</option>' for t, _ in ESTUDIOS)}</select></label>
-<label>¿Cuándo te gustaría venir?<input name="d" placeholder="Ej.: sábado por la mañana"></label>
-<label>Comentario<textarea name="c" rows="3"></textarea></label>
-<button class="nx-btn p" type="submit">{ICON['wa']}Enviar por WhatsApp</button></form>
+{wzform('wzc', True)}
 <div class="nx-dt"><div><small>WhatsApp y teléfono</small><b>094 056 919</b></div><div><small>Correo</small><b>nexoraimagen@gmail.com</b></div>
 <div><small>Dirección</small><b>{DIR}</b></div><div><small>Horario</small><b>{HORARIO}</b></div>
 <div><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito (hasta 6 cuotas)</b></div></div></div></section>
-<section class="nx-sec cl"><div class="nx-w"><div class="nx-map"><iframe src="{MAP_EMBED}" loading="lazy" title="Mapa de Nexora Imagen en Av. Rivera 3784" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<section class="nx-sec cl"><div class="nx-w">{MAPF}
 <div class="nx-ctas"><a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div></div></section>
-<script>document.getElementById('fc').addEventListener('submit',e=>{{e.preventDefault();const f=e.target;const t='Hola Nexora, soy '+f.n.value.trim()+'. Quiero consultar por: '+f.e.value+(f.d.value.trim()?'. Me gustaría ir: '+f.d.value.trim():'')+(f.c.value.trim()?'. '+f.c.value.trim():'');window.open('https://wa.me/{WA_NUM}?text='+encodeURIComponent(t),'_blank','noopener')}})</script>'''
+'''
 
 PRIV = '''<section class="nx-ph"><div class="nx-w"><h1>Aviso de privacidad</h1></div></section>
 <section class="nx-sec"><div class="nx-w" style="max-width:760px;display:grid;gap:14px">
@@ -297,6 +341,7 @@ if __name__ == '__main__':
     os.makedirs(OUT + '/fuentes')
     for w in (400, 600, 800):
         shutil.copy(f'package/files/plus-jakarta-sans-latin-{w}-normal.woff2', f'{OUT}/fuentes/j{w}.woff2')
+    shutil.copytree('img', OUT + '/img')
     for slug, rel, title, desc, body, ld in PAGES:
         os.makedirs(OUT + '/' + slug, exist_ok=True)
         open(f'{OUT}/{slug}index.html', 'w', encoding='utf-8').write(page(slug, title, desc, body, slug, rel, ld))
