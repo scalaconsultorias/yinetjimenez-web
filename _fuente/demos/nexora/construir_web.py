@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+# Genera la web de Nexora Imagen (4 páginas + aviso de privacidad)
+import os, shutil, json, urllib.parse
+OUT = '/home/claude/yinetjimenez-web/demos/laboratorio-radiologico/web'
+WA_NUM = '59894056919'
+def wa(msg): return f'https://wa.me/{WA_NUM}?text=' + urllib.parse.quote(msg)
+WA_GEN = wa('Hola Nexora, quiero consultar por un estudio.')
+WA_OD = wa('Hola Nexora, soy odontólogo y quiero enviarles un paciente.')
+DIR = 'Av. Rivera 3784, Montevideo'
+MAPS = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay')
+MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay') + '&z=16&output=embed'
+
+CSS = r"""
+@font-face{font-family:Jakarta;font-weight:400;font-display:swap;src:url(%(r)sfuentes/j400.woff2) format('woff2')}
+@font-face{font-family:Jakarta;font-weight:600;font-display:swap;src:url(%(r)sfuentes/j600.woff2) format('woff2')}
+@font-face{font-family:Jakarta;font-weight:800;font-display:swap;src:url(%(r)sfuentes/j800.woff2) format('woff2')}
+:root{--nv:#0B2E59;--az:#1565C0;--ce:#EAF2FB;--tx:#16263d;--su:#4a5b72;--bl:#fff;--ac:#7CC4FF}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+body{font-family:Jakarta,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--tx);background:var(--bl);font-size:17px;line-height:1.6}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.nx-w{max-width:1120px;margin:0 auto;padding:0 20px}
+.nx-sec{padding:64px 0}
+.nx-sec.cl{background:var(--ce)}
+.nx-sec.os{background:var(--nv);color:#fff}
+.nx-k{font-size:13px;font-weight:600;color:var(--az);margin-bottom:10px;display:block}
+.os .nx-k,.nx-hero .nx-k{color:var(--ac)}
+.nx-h2{font-size:clamp(26px,5vw,38px);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.nx-sub{color:var(--su);max-width:640px}
+.os .nx-sub{color:#cfe0f5}
+.nx-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;line-height:1.2;border:0;cursor:pointer}
+.nx-btn.p{background:var(--az);color:#fff}
+.nx-btn.b{background:#fff;color:var(--nv)}
+.nx-btn.g{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.nx-btn svg{width:20px;height:20px;flex:none}
+/* cabecera */
+.nx-hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(11,46,89,.07)}
+.nx-hd .nx-w{display:flex;align-items:center;gap:14px;height:66px}
+.nx-logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:20px;color:var(--nv);white-space:nowrap;letter-spacing:-.01em}
+.nx-logo i{width:34px;height:34px;border-radius:10px;background:var(--nv);display:grid;place-items:center}
+.nx-logo span b{color:var(--az);font-weight:800}
+.nx-mn{display:flex;gap:4px;margin-left:auto}
+.nx-mn a{text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;color:var(--su)}
+.nx-mn a.on{background:var(--ce);color:var(--nv);font-weight:600}
+.nx-hd .nx-btn{padding:10px 16px;font-size:15px}
+.nx-tg{display:none;margin-left:auto;background:var(--ce);border:0;border-radius:10px;width:42px;height:42px;cursor:pointer}
+@media(max-width:860px){
+ .nx-mn{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 20px 18px;box-shadow:0 12px 20px rgba(11,46,89,.08)}
+ .nx-mn.ab{display:flex}
+ .nx-tg{display:grid;place-items:center}
+ .nx-hd .nx-btn .tx{display:none}
+ .nx-hd .nx-btn{padding:10px 12px}
+}
+/* portada */
+.nx-hero{background:var(--nv);color:#fff;padding:48px 0 60px}
+.nx-hero .nx-w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.nx-hero h1{font-size:clamp(34px,7vw,56px);font-weight:800;letter-spacing:-.03em;margin:4px 0 16px}
+.nx-hero h1 em{font-style:normal;color:var(--ac)}
+.nx-hero p.ld{font-size:19px;color:#d6e4f5;max-width:540px}
+.nx-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.nx-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.nx-chips span{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 13px;font-size:14px;color:#e6eef9}
+.nx-pano{background:#06203f;border-radius:22px;padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.nx-pano svg{width:100%;height:auto;display:block}
+.nx-pano .lb{display:flex;justify-content:space-between;font-size:13px;color:#9fc1e6;margin-top:12px}
+@media(max-width:860px){.nx-hero .nx-w{grid-template-columns:1fr}.nx-hero{padding:34px 0 48px}}
+/* tarjetas */
+.nx-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.nx-g2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.nx-cd{background:#fff;border-radius:18px;padding:24px}
+.cl .nx-cd{background:#fff}
+.nx-sec:not(.cl):not(.os) .nx-cd{background:var(--ce)}
+.os .nx-cd{background:rgba(255,255,255,.07)}
+.nx-cd h3{font-size:19px;font-weight:800;margin:12px 0 6px}
+.nx-cd p{color:var(--su);font-size:16px}
+.os .nx-cd p{color:#cfe0f5}
+.nx-ic{width:46px;height:46px;border-radius:14px;background:var(--az);display:grid;place-items:center}
+.nx-ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:860px){.nx-g3,.nx-g2{grid-template-columns:1fr}}
+/* estudios */
+.nx-es{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.nx-es div{background:#fff;border-radius:16px;padding:18px 20px}
+.nx-es b{display:block;font-size:17px;color:var(--nv)}
+.nx-es span{font-size:15px;color:var(--su);display:block;margin-top:4px}
+@media(max-width:860px){.nx-es{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.nx-es{grid-template-columns:1fr}}
+/* pasos */
+.nx-ps{counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;padding:0;list-style:none}
+.nx-ps li{background:var(--ce);border-radius:18px;padding:24px;counter-increment:p}
+.os .nx-ps li{background:rgba(255,255,255,.07)}
+.nx-ps li:before{content:counter(p);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--az);color:#fff;font-weight:800;margin-bottom:12px}
+.nx-ps b{display:block;font-size:18px;margin-bottom:4px}
+.nx-ps span{color:var(--su);font-size:16px}
+.os .nx-ps span{color:#cfe0f5}
+@media(max-width:860px){.nx-ps{grid-template-columns:1fr}}
+/* banda */
+.nx-bd{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.nx-bd h2{font-size:clamp(24px,4.5vw,34px);font-weight:800;max-width:620px}
+/* ubicación */
+.nx-ub{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;margin-top:30px;align-items:start}
+.nx-dt{display:grid;gap:14px}
+.nx-dt div{background:#fff;border-radius:16px;padding:16px 20px}
+.nx-dt small{display:block;font-size:13px;color:var(--su);font-weight:600}
+.nx-dt b{font-size:17px}
+.nx-map{border-radius:18px;overflow:hidden;background:#dfe8f3;min-height:340px}
+.nx-map iframe{border:0;width:100%;height:100%;min-height:340px;display:block}
+@media(max-width:860px){.nx-ub{grid-template-columns:1fr}}
+/* listas e indicaciones */
+.nx-li{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.nx-li li{background:#fff;border-radius:16px;padding:16px 20px 16px 56px;position:relative}
+.nx-sec:not(.cl) .nx-li li{background:var(--ce)}
+.nx-li li:before{content:"";position:absolute;left:20px;top:19px;width:22px;height:22px;border-radius:50%;background:var(--az) url("data:image/svg+xml,%%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%%3E%%3Cpath d='M5 12l5 5L20 7'/%%3E%%3C/svg%%3E") center/14px no-repeat}
+/* preguntas */
+.nx-fq{margin-top:26px;display:grid;gap:10px}
+.nx-fq details{background:#fff;border-radius:16px;padding:0 20px}
+.nx-sec:not(.cl) .nx-fq details{background:var(--ce)}
+.nx-fq summary{cursor:pointer;font-weight:600;padding:18px 28px 18px 0;list-style:none;position:relative;font-size:17px}
+.nx-fq summary::-webkit-details-marker{display:none}
+.nx-fq summary:after{content:"+";position:absolute;right:0;top:14px;font-size:24px;color:var(--az);font-weight:400}
+.nx-fq details[open] summary:after{content:"–"}
+.nx-fq details p{padding:0 0 18px;color:var(--su)}
+/* portada de página interna */
+.nx-ph{background:var(--nv);color:#fff;padding:46px 0 52px}
+.nx-ph h1{font-size:clamp(32px,6vw,48px);font-weight:800;letter-spacing:-.02em;margin:4px 0 14px}
+.nx-ph p{font-size:19px;color:#d6e4f5;max-width:640px}
+/* formulario */
+.nx-fm{display:grid;gap:14px;background:#fff;border-radius:18px;padding:24px}
+.nx-fm label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.nx-fm input,.nx-fm select,.nx-fm textarea{font:inherit;font-weight:400;padding:12px 14px;border-radius:12px;border:1.5px solid #c9d7e8;background:#f7faff}
+/* pie */
+.nx-ft{background:#06203f;color:#b9cde6;padding:38px 0 30px;font-size:15px}
+.nx-ft .nx-w{display:grid;gap:10px}
+.nx-ft b{color:#fff;font-size:18px}
+.nx-ft .lg{font-size:13px;color:#8fa9c9;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
+.nx-ft .lg a{color:#b9cde6}
+.nx-ft .nw{white-space:nowrap}
+.nx-an{scroll-margin-top:90px}
+"""
+
+ICON = {
+ 'wa':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>',
+ 'tec':'<path d="M4 7h16v10H4z"/><path d="M8 21h8M12 17v4"/><path d="M7 12h3l1.5-3 2 6 1.5-3H17"/>',
+ 'reloj':'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ 'pago':'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+ 'chat':'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/>',
+ 'archivo':'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/>',
+ 'cal':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ 'diente':'<path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .5 3 1 6.5 2.5 6.5S9.5 16 12 16s3 5 4.5 5S18.5 17.5 19 14.5c.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/>',
+}
+def ic(n): return f'<div class="nx-ic"><svg viewBox="0 0 24 24">{ICON[n]}</svg></div>'
+
+PANO = '''<svg viewBox="0 0 400 210" aria-hidden="true"><defs><radialGradient id="g" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs>
+<rect width="400" height="210" rx="14" fill="url(#g)"/>
+<g fill="#e8f1fb" opacity=".88">''' + ''.join(
+  f'<rect x="{38+i*20.5}" y="{52+abs(i-7.5)**2*0.55:.1f}" width="16" height="{46-abs(i-7.5)*1.6:.1f}" rx="6"/>' for i in range(16)) + ''.join(
+  f'<rect x="{42+i*19.8}" y="{112-abs(i-7.5)**2*0.45:.1f}" width="15" height="{42-abs(i-7.5)*1.4:.1f}" rx="6"/>' for i in range(16)) + '''</g>
+<g fill="none" stroke="#7CC4FF" stroke-width="2" opacity=".55"><path d="M30 40 Q200 -10 370 40"/><path d="M30 172 Q200 222 370 172"/></g></svg>'''
+
+def page(slug, title, desc, body, on, rel, ld=None):
+    menu = [('', 'inicio'), ('pacientes/', 'pacientes'), ('odontologos/', 'odontólogos'), ('contacto/', 'contacto')]
+    mn = ''.join(f'<a href="{rel}{h}"' + (' class="on" aria-current="page"' if h == on else '') + f'>{t}</a>' for h, t in menu)
+    ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
+    return f'''<!DOCTYPE html><html lang="es-UY"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="{rel}fuentes/j800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{rel}fuentes/j400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0B2E59"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
+<header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="{rel}" aria-label="Nexora Imagen, inicio"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7CC4FF" stroke-width="2.4" stroke-linecap="round"><path d="M4 10c4-5 12-5 16 0M4 14c4 5 12 5 16 0"/></svg></i><span>Nexora <b>Imagen</b></span></a>
+<nav class="nx-mn" id="mn" aria-label="Menú">{mn}</nav>
+<button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp">{ICON['wa']}<span class="tx">Agendar</span></a></div></header>
+<main>{body}</main>
+<footer class="nx-ft"><div class="nx-w"><b>Nexora Imagen</b><span>Radiología odontológica en Montevideo.</span>
+<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="{rel}privacidad/">Aviso de privacidad</a><span class="nw">Sitio por Yinet Jiménez</span></div></div></footer>
+<script>(()=>{{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)}})}})()</script>
+</body></html>'''
+
+ESTUDIOS = [
+ ('Ortopantomografía (panorámica)', 'Una sola imagen con todos los dientes, los maxilares y las articulaciones.'),
+ ('Telerradiografía', 'Radiografía lateral de cráneo, base del estudio de ortodoncia.'),
+ ('Carpeta de estudio para ortodoncia', 'Los estudios que pide tu ortodoncista, juntos, con o sin mediciones.'),
+ ('Cefalometría oblicua', 'Estudio de cráneo para el diagnóstico y la planificación de ortodoncia.'),
+ ('Mediciones · telemetría', 'Medidas sobre las radiografías para planificar el tratamiento.'),
+ ('Frontal AP / PA', 'Radiografía frontal de cráneo para evaluar la simetría.'),
+ ('Bitewing', 'Muestra las caras entre los dientes para detectar caries.'),
+ ('ATM', 'Estudio de la articulación temporomandibular.'),
+ ('Carpal', 'Radiografía de mano y muñeca para conocer la edad ósea.'),
+ ('Senos maxilares', 'Imagen de los senos maxilares.'),
+ ('Fotografía clínica', 'Fotos de la cara y la boca para el registro del caso.'),
+]
+def estudios(): return '<div class="nx-es">' + ''.join(f'<div><b>{t}</b><span>{d}</span></div>' for t, d in ESTUDIOS) + '</div>'
+
+HORARIO = 'Lunes a viernes de 10 a 18 h · sábados de 10 a 14 h'
+LD = {"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Nexora Imagen",
+      "description": "Radiología odontológica en Montevideo: panorámica, telerradiografía y carpeta de ortodoncia con resultados en el día.",
+      "telephone": "+598 94 056 919", "email": "nexoraimagen@gmail.com",
+      "address": {"@type": "PostalAddress", "streetAddress": "Avenida Rivera 3784", "addressLocality": "Montevideo", "addressCountry": "UY"},
+      "openingHoursSpecification": [
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"},
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00"}],
+      "paymentAccepted": "Efectivo, transferencia, tarjeta de débito, tarjeta de crédito"}
+
+def ubicacion(cls='cl'):
+    return f'''<section class="nx-sec {cls}"><div class="nx-w"><span class="nx-k">Dónde estamos</span><h2 class="nx-h2">Ven a Nexora Imagen</h2>
+<div class="nx-ub"><div class="nx-dt">
+<div><small>Dirección</small><b>{DIR}</b></div>
+<div><small>Horario</small><b>{HORARIO}</b></div>
+<div><small>WhatsApp y teléfono</small><b>094 056 919</b></div>
+<div><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito (hasta 6 cuotas)</b></div>
+<a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
+<div class="nx-map"><iframe src="{MAP_EMBED}" loading="lazy" title="Mapa de Nexora Imagen en Av. Rivera 3784" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></div></section>'''
+
+INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">Radiología odontológica en Montevideo</span>
+<h1>Tus estudios dentales, <em>con resultados en el día.</em></h1>
+<p class="ld">En Nexora sabes qué estudio te vas a hacer, cuánto cuesta y cuándo puedes venir. Todo por WhatsApp.</p>
+<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Consultar por WhatsApp</a><a class="nx-btn g" href="odontologos/">Soy odontólogo</a></div>
+<div class="nx-chips"><span>Resultados en el día</span><span>Entrega digital</span><span>Abrimos los sábados</span><span>Hasta 6 cuotas</span></div></div>
+<div class="nx-pano">{PANO}<div class="lb"><span>Ortopantomografía</span><span>Eagle Eye · panorámico 2D</span></div></div></div></section>
+<section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
+<div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo panorámico Eagle Eye para obtener imágenes nítidas.</p></div>
+<div class="nx-cd">{ic('reloj')}<h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>
+<div class="nx-cd">{ic('pago')}<h3>Precios competitivos</h3><p>Aceptamos efectivo, transferencia, débito y crédito hasta en 6 cuotas.</p></div></div></div></section>
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2><p class="nx-sub">Consulta el precio de tu estudio por WhatsApp antes de venir.</p>{estudios()}</div></section>
+<section class="nx-sec"><div class="nx-w"><span class="nx-k">Cómo funciona</span><h2 class="nx-h2">Tu estudio en tres pasos</h2>
+<ol class="nx-ps"><li><b>Escríbenos por WhatsApp</b><span>Cuéntanos qué estudio te indicó tu odontólogo.</span></li>
+<li><b>Te confirmamos precio y horario</b><span>Puedes venir con hora o sin agendar, de lunes a sábado.</span></li>
+<li><b>Recibes tu estudio el mismo día</b><span>Te lo entregamos en formato digital.</span></li></ol></div></section>
+<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes por WhatsApp y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Ver cómo trabajamos</a></div></section>
+{ubicacion()}'''
+
+PACIENTES = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:#7CC4FF">Para pacientes</span><h1>Tu radiografía dental, fácil y rápida</h1><p>Consulta el precio por WhatsApp, ven con hora o sin agendar y recibe tu estudio el mismo día.</p>
+<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Consultar por WhatsApp</a></div></div></section>
+<section class="nx-sec"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
+<ul class="nx-li"><li>Trae la indicación escrita de tu odontólogo con el estudio que te pidió. Si no la tienes, en Nexora hay odontólogos que pueden indicarlo.</li>
+<li>No necesitas venir en ayunas: puedes comer y tomar agua normalmente antes de tu panorámica, telerradiografía o carpeta de ortodoncia.</li>
+<li>Al llegar te pediremos que te quites lentes, aretes, piercings de la cara, cadenas y prótesis o aparatos removibles. No intentes quitarte brackets ni aparatos fijos.</li>
+<li>Si estás embarazada o crees que podrías estarlo, avísanos antes del estudio.</li>
+<li>Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</li></ul></div></section>
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2>{estudios()}</div></section>
+<section class="nx-sec"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
+<details><summary>¿Cuánto cuesta mi estudio?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
+<details><summary>¿Hacen el estudio que me pidió mi odontólogo?</summary><p>Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes.</p></details>
+<details><summary>¿Necesito orden del odontólogo?</summary><p>Sí, trae la indicación escrita de tu odontólogo. Si no la tienes, en Nexora hay odontólogos que pueden indicar el estudio.</p></details>
+<details><summary>¿Cómo agendo? ¿Atienden los sábados?</summary><p>Por WhatsApp al 094 056 919. Atendemos con hora o por orden de llegada, de lunes a viernes de 10 a 18 h y los sábados de 10 a 14 h, en Av. Rivera 3784.</p></details>
+<details><summary>¿Cuándo me entregan el estudio y cómo lo recibo?</summary><p>Te lo entregamos en el día, en formato digital. Si quieres que también le llegue a tu odontólogo, avísanos por WhatsApp.</p></details>
+<details><summary>¿Qué medios de pago aceptan?</summary><p>Efectivo, transferencia, tarjeta de débito y tarjeta de crédito hasta en 6 cuotas.</p></details>
+<details><summary>¿Tengo que ir en ayunas o quitarme los brackets?</summary><p>No hace falta ayuno ni quitarte aparatos fijos. El equipo te indica qué accesorios removibles debes sacarte.</p></details>
+</div></div></section>
+{ubicacion()}'''
+
+ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:#7CC4FF">Para odontólogos</span><h1>Envíanos a tus pacientes por WhatsApp</h1><p>Imágenes nítidas, entrega digital en el día y todos los medios de pago para tu paciente.</p>
+<div class="nx-ctas"><a class="nx-btn b" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>
+<section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2">Un laboratorio pensado para tu consultorio</h2>
+<div class="nx-g2"><div class="nx-cd">{ic('archivo')}<h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
+<div class="nx-cd">{ic('diente')}<h3>Carpeta de ortodoncia</h3><p>Telerradiografía, cefalometría, mediciones y fotografía clínica, con o sin mediciones.</p></div>
+<div class="nx-cd">{ic('cal')}<h3>Abrimos los sábados</h3><p>{HORARIO}, con hora o por orden de llegada.</p></div>
+<div class="nx-cd">{ic('pago')}<h3>Facilidades para tu paciente</h3><p>Precios competitivos y pago en efectivo, transferencia, débito o crédito hasta en 6 cuotas.</p></div></div></div></section>
+<section class="nx-sec os"><div class="nx-w"><span class="nx-k">Cómo derivar</span><h2 class="nx-h2">Tres pasos, todo por WhatsApp</h2>
+<ol class="nx-ps"><li><b>Escríbenos</b><span>Envía por WhatsApp el nombre del paciente y el estudio que indicas.</span></li>
+<li><b>Coordinamos con tu paciente</b><span>Le confirmamos precio y horario.</span></li>
+<li><b>Recibe el estudio</b><span>Entregamos el estudio en formato digital el mismo día.</span></li></ol></div></section>
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Estudios disponibles</h2>{estudios()}
+<div class="nx-ctas"><a class="nx-btn p" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>'''
+
+CONTACTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:#7CC4FF">Contacto</span><h1>Agenda tu estudio</h1><p>Escríbenos por WhatsApp o déjanos tus datos y te respondemos con el precio y el horario.</p></div></section>
+<section class="nx-sec"><div class="nx-w nx-g2" style="margin-top:0;align-items:start">
+<form class="nx-fm" id="fc"><h2 style="font-size:22px;font-weight:800">Consulta por WhatsApp</h2>
+<label>Tu nombre<input name="n" required autocomplete="name"></label>
+<label>Estudio que necesitas<select name="e"><option>No estoy seguro</option>{''.join(f'<option>{t}</option>' for t, _ in ESTUDIOS)}</select></label>
+<label>¿Cuándo te gustaría venir?<input name="d" placeholder="Ej.: sábado por la mañana"></label>
+<label>Comentario<textarea name="c" rows="3"></textarea></label>
+<button class="nx-btn p" type="submit">{ICON['wa']}Enviar por WhatsApp</button></form>
+<div class="nx-dt"><div><small>WhatsApp y teléfono</small><b>094 056 919</b></div><div><small>Correo</small><b>nexoraimagen@gmail.com</b></div>
+<div><small>Dirección</small><b>{DIR}</b></div><div><small>Horario</small><b>{HORARIO}</b></div>
+<div><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito (hasta 6 cuotas)</b></div></div></div></section>
+<section class="nx-sec cl"><div class="nx-w"><div class="nx-map"><iframe src="{MAP_EMBED}" loading="lazy" title="Mapa de Nexora Imagen en Av. Rivera 3784" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<div class="nx-ctas"><a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div></div></section>
+<script>document.getElementById('fc').addEventListener('submit',e=>{{e.preventDefault();const f=e.target;const t='Hola Nexora, soy '+f.n.value.trim()+'. Quiero consultar por: '+f.e.value+(f.d.value.trim()?'. Me gustaría ir: '+f.d.value.trim():'')+(f.c.value.trim()?'. '+f.c.value.trim():'');window.open('https://wa.me/{WA_NUM}?text='+encodeURIComponent(t),'_blank','noopener')}})</script>'''
+
+PRIV = '''<section class="nx-ph"><div class="nx-w"><h1>Aviso de privacidad</h1></div></section>
+<section class="nx-sec"><div class="nx-w" style="max-width:760px;display:grid;gap:14px">
+<p>Nexora Imagen (Av. Rivera 3784, Montevideo) trata los datos personales que nos compartes por WhatsApp, teléfono o correo solo para coordinar tus estudios, entregarte los resultados y responder tus consultas.</p>
+<p>Los estudios y datos de salud se guardan con confidencialidad y solo se comparten contigo o con el profesional que tú nos indiques.</p>
+<p>Puedes pedir el acceso, la corrección o la eliminación de tus datos escribiendo a nexoraimagen@gmail.com o al 094 056 919, de acuerdo con la Ley N.º 18.331 de Protección de Datos Personales.</p></div></section>'''
+
+PAGES = [
+ ('', '', 'Nexora Imagen · Radiología odontológica en Montevideo', 'Panorámica, telerradiografía y carpeta de ortodoncia en Av. Rivera 3784. Resultados en el día, abrimos los sábados. Consulta el precio por WhatsApp.', INICIO, LD),
+ ('pacientes/', '../', 'Pacientes · Nexora Imagen', 'Cómo prepararte para tu radiografía dental, estudios, precios por WhatsApp y preguntas frecuentes.', PACIENTES, None),
+ ('odontologos/', '../', 'Odontólogos · Nexora Imagen', 'Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.', ODONTO, None),
+ ('contacto/', '../', 'Contacto · Nexora Imagen', 'Agenda tu estudio por WhatsApp al 094 056 919. Av. Rivera 3784, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.', CONTACTO, LD),
+ ('privacidad/', '../', 'Aviso de privacidad · Nexora Imagen', 'Aviso de privacidad de Nexora Imagen.', PRIV, None),
+]
+
+if __name__ == '__main__':
+    if os.path.isdir(OUT): shutil.rmtree(OUT)
+    os.makedirs(OUT + '/fuentes')
+    for w in (400, 600, 800):
+        shutil.copy(f'package/files/plus-jakarta-sans-latin-{w}-normal.woff2', f'{OUT}/fuentes/j{w}.woff2')
+    for slug, rel, title, desc, body, ld in PAGES:
+        os.makedirs(OUT + '/' + slug, exist_ok=True)
+        open(f'{OUT}/{slug}index.html', 'w', encoding='utf-8').write(page(slug, title, desc, body, slug, rel, ld))
+    print('ok')
