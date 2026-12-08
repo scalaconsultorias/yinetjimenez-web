@@ -143,13 +143,23 @@ p{margin:0;text-wrap:pretty}
 .cm-m{position:relative;background:#dfe8f3}
 .cm-m .nx-map{position:absolute;inset:0;border-radius:0;min-height:0}
 .cm-m .nx-map iframe,.cm-m .nx-mapb{min-height:100%;height:100%;filter:grayscale(.35)}
-.cm-c{position:absolute;left:6%;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1.3fr 1fr;max-width:640px;box-shadow:0 24px 50px rgba(18,40,74,.2);border-radius:20px;overflow:hidden;z-index:2}
-.cm-t{background:#fff;padding:34px 30px}
-.cm-t h2{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--nv)}
-.cm-d{background:var(--ce);padding:30px 24px;display:grid;gap:12px;align-content:center;font-size:15px;color:var(--tx)}
-.cm-d a{color:var(--az);font-weight:700;text-decoration:none}
-.cm-f{background:var(--nv);padding:48px 36px;display:grid;align-content:center;gap:18px}
-.cm-f h2{color:#fff;font-size:30px;font-weight:800;text-align:center;letter-spacing:-.02em}
+.cm-c{position:absolute;left:5%;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1.15fr 1fr;max-width:720px;box-shadow:0 30px 60px rgba(18,40,74,.28);border-radius:24px;overflow:hidden;z-index:2}
+.cm-t{background:#fff;padding:34px 30px;display:grid;gap:14px;align-content:center}
+.cm-t h2{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--nv);line-height:1.1}
+.cm-t>p{color:var(--su);font-size:16px}
+.cm-ab{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:#e9f9ef;color:#15803d;border-radius:999px;padding:7px 14px;font-size:14px}
+.cm-ab .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:cmp 1.8s infinite}
+.cm-ab.ce{background:#fff3e6;color:#b45309}.cm-ab.ce .dot{background:#f59e0b;animation:none}
+@keyframes cmp{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.cm-bt{display:flex;gap:10px;flex-wrap:wrap}.cm-bt .nx-btn{padding:12px 20px}
+.cm-ll{background:var(--ce);color:var(--nv)}
+.cm-d{list-style:none;margin:0;background:linear-gradient(160deg,var(--az),var(--nv));padding:28px 24px;display:grid;gap:16px;align-content:center;color:#fff}
+.cm-d li{display:flex;gap:12px;align-items:center}
+.cm-d i{width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.14);display:grid;place-items:center}
+.cm-d svg{width:22px;height:22px;fill:none;stroke:var(--ac);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cm-d span{display:grid;font-size:13px;color:#cfe0f5;line-height:1.35}.cm-d b{font-size:16px;color:#fff}.cm-d a{color:#fff;text-decoration:none}
+.cm-f{background:radial-gradient(circle at 20% 0%,#2457d6 0,var(--nv) 60%);padding:48px 36px;display:grid;align-content:center;gap:18px}
+.cm-f h2{color:#fff;font-size:30px;font-weight:800;text-align:center;letter-spacing:-.02em}.cm-fs{color:#cfe0f5;text-align:center;margin-top:-8px}
 .cm-f .nx-wz{padding:22px}
 @media(max-width:860px){
  .cm-g{grid-template-columns:1fr;min-height:0}
@@ -157,7 +167,7 @@ p{margin:0;text-wrap:pretty}
  .cm-m .nx-map{position:relative;inset:auto;height:260px;order:2}
  .cm-c{position:static;transform:none;grid-template-columns:1fr;max-width:none;border-radius:0;box-shadow:none;order:1}
  .cm-t{padding:40px 20px 18px}.cm-t h2{font-size:26px}
- .cm-d{padding:22px 20px;grid-template-columns:1fr 1fr}
+ .cm-d{padding:26px 20px}
  .cm-f{padding:40px 20px}.cm-f h2{font-size:26px}
 }
 
@@ -378,7 +388,7 @@ p{margin:0;text-wrap:pretty}
 <details><summary>¿Tengo que ir en ayunas o quitarme los brackets?</summary><p>No hace falta ayuno ni quitarte aparatos fijos. El equipo te indica qué accesorios removibles debes sacarte.</p></details>
 </div></div></section><section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué radiografía es y cuánto cuesta.</h2></div><a class="nx-btn b" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Consultar por WhatsApp</a></div></section></main>
 <footer class="nx-ft"><div class="nx-w"><b>Nexora Imagen</b><span>Radiología odontológica en Montevideo.</span>
-<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="../privacidad/">Aviso de privacidad</a><span class="nw">Sitio por Yinet Jiménez</span></div></div></footer>
+<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="../privacidad/">Aviso de privacidad</a><a class="nw" href="https://yinetjimenez.com/" target="_blank" rel="noopener">Sitio por Yinet Jiménez</a></div></div></footer>
 <dialog class="nx-dlg" id="dlg"><form class="nx-wz" id="wzd" data-modo="pac"><button type="button" class="nx-x" aria-label="Cerrar">×</button>
 <p class="nx-wt" data-pac>Te pasamos el precio por WhatsApp</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
 <label>Estudio<select name="es"><option>No estoy seguro</option><option>Ortopantomografía (panorámica)</option><option>Telerradiografía</option><option>Carpeta de estudio para ortodoncia</option><option>Cefalometría oblicua</option><option>Mediciones · telemetría</option><option>Frontal AP / PA</option><option>Bitewing</option><option>ATM</option><option>Carpal</option><option>Senos maxilares</option><option>Fotografía clínica</option></select></label>
