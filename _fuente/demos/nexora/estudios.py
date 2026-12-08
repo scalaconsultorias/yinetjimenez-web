@@ -40,9 +40,9 @@ GRUPOS=[
   ('Fotografía clínica','Fotos de cara y boca','Fotos de frente, de perfil y del interior de la boca.','Registrar el caso y comparar el antes y el después.'),
  ]),
 ]
-RX={'Ortopantomografía (panorámica)':('panoramica',609,274),'Bitewing':('bitewing',453,275),'ATM':('atm',452,275),'Senos maxilares':('senos',449,415),
- 'Telerradiografía':('tele-lateral',453,368),'Cefalometría oblicua':('oblicua',452,358),'Frontal AP / PA':('frontal',453,358),'Carpal':('carpal',453,359),
- 'Carpeta de estudio para ortodoncia':('orto',452,275)}
+RX={'Ortopantomografía (panorámica)':('panoramica',760,341),'Bitewing':('bitewing',760,461),'ATM':('atm',760,461),'Senos maxilares':('senos',760,702),
+ 'Telerradiografía':('tele-lateral',760,616),'Cefalometría oblicua':('oblicua',760,602),'Frontal AP / PA':('frontal',760,600),'Carpal':('carpal',760,601),
+ 'Carpeta de estudio para ortodoncia':('orto',760,462)}
 def visual(t):
     if t in RX:
         n,w,h=RX[t]

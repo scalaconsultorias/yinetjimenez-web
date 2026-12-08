@@ -80,6 +80,8 @@ p{margin:0;text-wrap:pretty}
 .nx-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .nx-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .nx-chips span{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 13px;font-size:14px;color:#e6eef9}
+.nx-hf{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.nx-tl{color:#fff;font-weight:600;text-decoration:none;align-self:center;padding:10px 6px}
 .nx-eq{margin:0;background:#fff;border-radius:22px;padding:18px 18px 12px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
 .nx-eq img{width:100%;height:auto;display:block}
 .nx-eq figcaption{font-size:13px;color:var(--su);text-align:center;margin-top:6px}
@@ -267,10 +269,9 @@ def ubicacion(cls='cl'):
 
 INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">Radiología odontológica en Montevideo</span>
 <h1>Tus estudios dentales, <em>con resultados en el día.</em></h1>
-<p class="ld">En Nexora sabes qué estudio te vas a hacer, cuánto cuesta y cuándo puedes venir. Todo por WhatsApp.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Consultar por WhatsApp</a><a class="nx-btn g" href="odontologos/">Soy odontólogo</a></div>
-<div class="nx-chips"><span>Resultados en el día</span><span>Entrega digital</span><span>Abrimos los sábados</span><span>Hasta 6 cuotas</span></div></div>
-<figure class="nx-eq"><img src="img/eagle-2d-ceph-900.webp" srcset="img/eagle-2d-ceph-480.webp 480w,img/eagle-2d-ceph-900.webp 900w" sizes="(max-width:860px) 92vw,480px" width="900" height="787" alt="Equipo panorámico y cefalométrico Eagle de Dabi Atlante" fetchpriority="high"><figcaption>Equipo Eagle de Dabi Atlante · panorámica y telerradiografía</figcaption></figure></div></div></section>
+<p class="ld">Consulta el precio por WhatsApp y ven cuando te quede cómodo, también los sábados.</p>
+<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-tl" href="odontologos/">Soy odontólogo →</a></div></div>
+<img class="nx-hf" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="(max-width:860px) 92vw,520px" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle" fetchpriority="high"></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
 <div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo Eagle de Dabi Atlante y su programa Eagle Eye, que busca el mejor foco de cada panorámica.</p></div>
 <div class="nx-cd">{ic('reloj')}<h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>
