@@ -1,0 +1,519 @@
+{
+ "exportFormatVersion": 2,
+ "exportTime": "2026-12-08 14:00:00",
+ "containerVersion": {
+  "path": "accounts/0/containers/0/versions/0",
+  "accountId": "0",
+  "containerId": "0",
+  "containerVersionId": "0",
+  "container": {
+   "path": "accounts/0/containers/0",
+   "accountId": "0",
+   "containerId": "0",
+   "name": "Nexora Diagnóstico - Web",
+   "publicId": "GTM-5K4HHWGW",
+   "usageContext": [
+    "WEB"
+   ]
+  },
+  "tag": [
+   {
+    "tagId": "201",
+    "name": "GA4 - Etiqueta de Google",
+    "type": "googtag",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "tagId",
+      "value": "G-E4Y9CFY88C"
+     }
+    ],
+    "firingTriggerId": [
+     "2147479573"
+    ],
+    "tagFiringOption": "ONCE_PER_EVENT"
+   },
+   {
+    "tagId": "202",
+    "name": "GA4 - Eventos de formulario",
+    "type": "gaawe",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "{{Event}}"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "G-E4Y9CFY88C"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
+      "list": [
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "tipo"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{dlv - tipo}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "estudio"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{dlv - estudio}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_fuente"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Fuente}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_medio"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Medio}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_campana"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Campana}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_anuncio"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Anuncio}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_palabra_clave"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Palabra clave}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_gclid"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - GCLID}}"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "firingTriggerId": [
+     "101"
+    ],
+    "tagFiringOption": "ONCE_PER_EVENT"
+   },
+   {
+    "tagId": "203",
+    "name": "GA4 - generate_lead (gracias)",
+    "type": "gaawe",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "generate_lead"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "G-E4Y9CFY88C"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
+      "list": [
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "tipo"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{dlv - tipo}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_fuente"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Fuente}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_medio"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Medio}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_campana"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Campana}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_anuncio"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Anuncio}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_palabra_clave"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - Palabra clave}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "ag_gclid"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{Origen - GCLID}}"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "firingTriggerId": [
+     "102"
+    ],
+    "tagFiringOption": "ONCE_PER_EVENT"
+   }
+  ],
+  "trigger": [
+   {
+    "triggerId": "101",
+    "name": "CE - Formularios Nexora",
+    "type": "CUSTOM_EVENT",
+    "customEventFilter": [
+     {
+      "type": "MATCH_REGEX",
+      "parameter": [
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "^(abrir_formulario|whatsapp_formulario|pedido_odontologo)$"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "triggerId": "102",
+    "name": "CE - Gracias formulario",
+    "type": "CUSTOM_EVENT",
+    "customEventFilter": [
+     {
+      "type": "MATCH_REGEX",
+      "parameter": [
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "^gracias_formulario$"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "variable": [
+   {
+    "name": "Origen - Fuente",
+    "type": "k",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "ag_source"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "decodeCookie",
+      "value": "true"
+     }
+    ],
+    "variableId": "1"
+   },
+   {
+    "name": "Origen - Medio",
+    "type": "k",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "ag_medium"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "decodeCookie",
+      "value": "true"
+     }
+    ],
+    "variableId": "2"
+   },
+   {
+    "name": "Origen - Campana",
+    "type": "k",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "ag_campaign"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "decodeCookie",
+      "value": "true"
+     }
+    ],
+    "variableId": "3"
+   },
+   {
+    "name": "Origen - Anuncio",
+    "type": "k",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "ag_content"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "decodeCookie",
+      "value": "true"
+     }
+    ],
+    "variableId": "4"
+   },
+   {
+    "name": "Origen - Palabra clave",
+    "type": "k",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "ag_term"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "decodeCookie",
+      "value": "true"
+     }
+    ],
+    "variableId": "5"
+   },
+   {
+    "name": "Origen - GCLID",
+    "type": "k",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "ag_gclid"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "decodeCookie",
+      "value": "true"
+     }
+    ],
+    "variableId": "6"
+   },
+   {
+    "name": "dlv - tipo",
+    "type": "v",
+    "parameter": [
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "tipo"
+     }
+    ],
+    "variableId": "7"
+   },
+   {
+    "name": "dlv - estudio",
+    "type": "v",
+    "parameter": [
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "estudio"
+     }
+    ],
+    "variableId": "8"
+   }
+  ],
+  "builtInVariable": [
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "type": "EVENT",
+    "name": "Event"
+   }
+  ]
+ }
+}
