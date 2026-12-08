@@ -180,6 +180,10 @@ p{margin:0;text-wrap:pretty}
 .nx-hxs li{display:grid}
 .nx-hxs b{font-size:22px;font-weight:800;color:#fff}
 .nx-hxs span{font-size:13px;color:#9fb8d6}
+.nx-loc{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:12px 18px 12px 14px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(124,196,255,.25);color:#fff;text-decoration:none}
+.nx-loc svg{color:#5FE0C8;flex:none}
+.nx-loc span{display:grid;font-size:13px;color:#9fb8d6}
+.nx-loc b{font-size:16px;color:#fff}
 .nx-hxf{position:relative;padding:10px 20px 40px 0}
 .nx-hxp{width:100%;height:auto;display:block;border-radius:26px;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(124,196,255,.18);transform:perspective(1200px) rotateY(-6deg);transform-origin:left center}
 .nx-hxc{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.96);color:var(--nv);font-weight:700;font-size:14px;border-radius:16px;padding:10px 14px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
@@ -300,7 +304,8 @@ INICIO = f'''<section class="nx-hx"><div class="nx-hxbg" aria-hidden="true"><img
 <h1>Tu radiografía dental, <em>lista el mismo día.</em></h1>
 <p class="ld">Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con equipo Eagle de Dabi Atlante. Consulta el precio por WhatsApp y ven cuando te quede cómodo.</p>
 <div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-tl" href="odontologos/">Soy odontólogo →</a></div>
-<ul class="nx-hxs"><li><b>En el día</b><span>entrega digital</span></li><li><b>Lun a sáb</b><span>con o sin hora</span></li><li><b>6 cuotas</b><span>con tarjeta</span></li></ul></div>
+<ul class="nx-hxs"><li><b>En el día</b><span>entrega digital</span></li><li><b>Lun a sáb</b><span>con o sin hora</span></li><li><b>6 cuotas</b><span>con tarjeta</span></li></ul>
+<a class="nx-loc" href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784, Montevideo</b>Dentro de CIEL Clínicas · Cómo llegar →</span></a></div>
 <div class="nx-hxf"><img class="nx-hxp" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="(max-width:860px) 92vw,540px" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle">
 <div class="nx-hxc c1"><span class="dot"></span>Tu estudio, listo hoy</div><div class="nx-hxc c2"><img src="img/rx-panoramica.webp" width="760" height="341" alt="" loading="lazy">Ortopantomografía</div></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
