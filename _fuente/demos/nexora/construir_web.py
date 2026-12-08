@@ -421,9 +421,9 @@ SUAVE = r'''
 .hx-h{position:relative;min-height:min(86vh,740px);display:flex;align-items:flex-end;background:#1F3356;overflow:hidden}
 .hx-sl{position:absolute;inset:0}
 .hx-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:0;animation:hxf 18s infinite}
-.hx-i:nth-child(1){opacity:1;animation-delay:0s}.hx-sl:not(.ok) .hx-i{animation:none}.hx-sl:not(.ok) .hx-i:not(:first-child){opacity:0}.hx-i:nth-child(2){animation-delay:6s}.hx-i:nth-child(3){animation-delay:12s}
-@keyframes hxf{0%{opacity:0;transform:scale(1.06)}5%{opacity:1}33%{opacity:1}38%{opacity:0;transform:scale(1)}100%{opacity:0}}
-.hx-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.88));z-index:1}
+.hx-i:nth-child(1){opacity:1;animation-name:hxf1;animation-delay:0s}.hx-sl:not(.ok) .hx-i{animation:none}.hx-sl:not(.ok) .hx-i:not(:first-child){opacity:0}.hx-i:nth-child(2){animation-delay:6s}.hx-i:nth-child(3){animation-delay:12s}
+@keyframes hxf{0%{opacity:0}5%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}@keyframes hxf1{0%{opacity:1}33%{opacity:1}38%{opacity:0}95%{opacity:0}100%{opacity:1}}
+.hx-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(180deg,rgba(37,70,122,0),rgba(37,70,122,.38) 45%,rgba(37,70,122,.66));z-index:1}.hx-t h1,.hx-p,.hx-k{text-shadow:0 2px 14px rgba(20,35,60,.35)}
 .hx-t{position:relative;z-index:2;width:100%;padding-bottom:56px;color:#fff;display:grid;gap:10px;justify-items:start}
 .hx-k{font-size:clamp(18px,2.2vw,26px);font-weight:400;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .hx-t h1{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.02;max-width:760px}
@@ -435,7 +435,7 @@ SUAVE = r'''
  .hx-h{display:block;min-height:0}
  .hx-sl{position:relative;aspect-ratio:4/3}
  .hx-h:after{display:none}
- .hx-t{background:#1F3356;padding:26px 20px 36px}
+ .hx-t{background:#2B4C82;padding:26px 20px 36px}
 }
 @media(prefers-reduced-motion:reduce){.hx-i{animation:none}.hx-i:not(:first-child){display:none}}
 
@@ -534,8 +534,14 @@ SUAVE = r'''
 .nx-h2,h2{color:#25467A}
 .oq-s{background:#1F3356}.oq-s .nx-h2{color:#fff}
 .nx-btn.b{background:var(--az);color:#fff}
-@media(max-width:860px){.hx-t{gap:8px;padding:24px 20px 32px}}
+@media(max-width:860px){.hx-t{gap:8px;padding:24px 20px 32px;background:#2B4C82}}
 
+.cm-l{grid-template-columns:1fr 1fr;gap:56px;align-items:center}.cm-g{grid-template-columns:1fr}.cm-m{height:340px}
+@media(max-width:860px){.cm-l{grid-template-columns:1fr;gap:32px}.cm-m{height:220px}}
+.h2-steps{grid-template-columns:1fr!important;gap:12px!important;margin:26px 0 28px!important;max-width:none}
+.h2-steps li{display:flex!important;text-align:left;align-items:center;gap:16px;background:#fff;border:1px solid #E6ECF5;border-radius:18px;padding:16px 20px;justify-items:start}
+.h2-steps li div{display:grid;gap:2px}.h2-steps i{width:42px!important;height:42px!important;font-size:18px!important;margin:0!important;flex:none}
+.h2-steps b{font-size:18px!important}.h2-steps span{font-size:15px!important}
 '''
 ICON = {
  'wa':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>',
@@ -643,12 +649,11 @@ def ubicacion(cls='cl'):
 
 def contacto_mapa():
     return f'''<section class="cm-s"><div class="nx-w cm-g"><div class="cm-l"><div class="cm-c"><div class="cm-t"><span class="cm-ab"><span class="dot"></span><b>Lun a sáb</b></span><h2>Ven hoy, sin turno, y vuelve a casa con tu radiografía</h2><p>Te esperamos dentro de CIEL Clínicas, sobre Av. Rivera. Pagas como te quede cómodo.</p>
-<div class="cm-bt"><a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a><a class="nx-btn cm-ll" href="tel:+59894056919">Llamar</a></div></div>
+<div class="cm-bt"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">Agendar mi estudio</a><a class="nx-btn cm-ll" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div></div>
 <ul class="cm-d"><li><i><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></li>
 <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Lun a vie 10 a 18</b>Sábados 10 a 14</span></li>
 <li><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span><b><a href="tel:+59894056919">094 056 919</a></b>llamada o WhatsApp</span></li>
-<li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div><div class="cm-m">{MAPF}</div></div>
-<div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p>{wzform('wzh', True)}</div></div></section>'''
+<li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div><div class="cm-m">{MAPF}</div></div></div></section>'''
 
 INICIO = f'''<section class="hx-h"><div class="hx-sl"><img class="hx-i" src="img/paciente-panoramica-sonrie-1400.webp" srcset="img/paciente-panoramica-sonrie-700.webp 700w,img/paciente-panoramica-sonrie-1000.webp 1000w,img/paciente-panoramica-sonrie-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="Paciente sonriendo mientras se hace una radiografía panorámica" fetchpriority="high"><img class="hx-i" data-src="img/tecnica-paciente-mayor-1400.webp" data-srcset="img/tecnica-paciente-mayor-700.webp 700w,img/tecnica-paciente-mayor-1000.webp 1000w,img/tecnica-paciente-mayor-1400.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Técnica acompañando a un paciente en el equipo panorámico" fetchpriority="low"><img class="hx-i" data-src="img/odonto-1400.webp" data-srcset="img/odonto-800.webp 800w,img/odonto-1400.webp 1400w,img/odonto-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="low"></div>
 <div class="hx-t nx-w"><span class="cm-ab"><span class="dot"></span><b>Lun a sáb</b></span>
@@ -664,8 +669,8 @@ INICIO = f'''<section class="hx-h"><div class="hx-sl"><img class="hx-i" src="img
 <section class="nx-sec"><div class="nx-w"><div class="h2-hd"><div><h2 class="nx-h2">Nuestros estudios</h2><p class="nx-sub" style="margin-top:-6px">Con equipo de última tecnología y resultados en el día.</p></div><a class="h2-more" href="estudios/">Ver todos →</a></div>
 <div class="h2-mq"><div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}{''.join(f'<a class="h2-card" href="estudios/" aria-hidden="true" tabindex="-1"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></div></section>
 <section class="nx-sec cl"><div class="nx-w sp-w"><img class="sp-i" src="img/sala-panoramica-1400.webp" srcset="img/sala-panoramica-700.webp 700w,img/sala-panoramica-1400.webp 1400w" sizes="(max-width:860px) 92vw,520px" width="1400" height="1050" alt="Sala de radiografía panorámica con la radiografía en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Así de simple</h2><p class="nx-sub">En Nexora sabes qué estudio te vas a hacer, cuánto te va a costar y cuándo puedes venir, todo por WhatsApp.</p>
-<ol class="h2-steps"><li><i>1</i><b>Pregunta el precio</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
-<div class="nx-ctas"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></div></section>
+<ol class="h2-steps"><li><i>1</i><div><b>Elige día y hora</b><span>o pregunta el precio por WhatsApp</span></div></li><li><i>2</i><div><b>Ven a Nexora</b><span>con o sin turno, dentro de CIEL Clínicas</span></div></li><li><i>3</i><div><b>Llévate tu estudio</b><span>el mismo día, en formato digital</span></div></li></ol>
+<div class="nx-ctas"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">Agendar mi estudio</a></div></div></div></section>
 {contacto_mapa()}'''
 
 PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w pr-w"><img class="pr-i" src="../img/sala-panoramica-700.webp" srcset="../img/sala-panoramica-700.webp 700w,../img/sala-panoramica-1400.webp 1400w" sizes="(max-width:860px) 92vw,460px" width="1400" height="1050" alt="Sala de radiografía panorámica con delantal protector y radiografía en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Antes de venir</h2>

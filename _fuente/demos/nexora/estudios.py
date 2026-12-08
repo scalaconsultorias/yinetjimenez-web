@@ -53,16 +53,19 @@ def pagina(WA_GEN, ICONWA):
     defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
     out=defs+'''<section class="nx-ph es-h"><div class="nx-w es-hg"><div><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
 <div class="nx-ctas" style="margin-top:22px"><a class="nx-btn b" href="'''+WA_GEN+'''" data-wz="pac" target="_blank" rel="noopener">'''+ICONWA+'''Consultar precio</a></div>'''+'</div><img class="es-hi" src="../img/odontologo-explica-rx-1400.webp" srcset="../img/odontologo-explica-rx-700.webp 700w,../img/odontologo-explica-rx-1400.webp 1400w" sizes="(max-width:860px) 92vw,520px" width="1400" height="788" alt="Odontólogo explicando una radiografía panorámica a su paciente" fetchpriority="high"></div></section>'
+    out+='<section class="nx-sec nx-an" id="g0"><div class="nx-w"><h2 class="nx-h2">Todos nuestros estudios</h2><p class="nx-sub">Diagnóstico general y ortodoncia, en un mismo lugar. Toca el que te pidieron.</p><div class="es-g">'
     for i,(g,sub,items) in enumerate(GRUPOS):
-        out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="es-g">'
+        tg='General' if i==0 else 'Ortodoncia'
         for t,alias,que,para in items:
             n,w,h=RX[t]
-            out+=f'''<a class="es-c" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-{n}.webp" width="{w}" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"></span>
+            out+=f'''<a class="es-c" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-{n}.webp" width="{w}" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><small class="es-tg">{tg}</small></span>
 <span class="es-b"><b>{t.replace(" (panorámica)","")}</b><span>{CORTO[t]}</span><em>Ver precio →</em></span></a>'''
-        out+='</div><p class="nx-nota">Radiografías de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
+    out+='</div><p class="nx-nota">Radiografías de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
     out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué radiografía es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
     return out
 CSS=r"""
+.es-i{position:relative}.es-tg{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--nv);font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;letter-spacing:.02em}
+
 .es-hg{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
 .es-hi{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.35)}
 @media(max-width:860px){.es-hg{grid-template-columns:1fr;gap:28px}.es-hi{margin-top:8px}}

@@ -355,6 +355,8 @@ p{margin:0;text-wrap:pretty}
 .nx-hxc.c2 img{width:170px;height:auto;border-radius:10px;display:block}
 @media(max-width:860px){.nx-hx{padding:40px 0 56px}.nx-hxg{grid-template-columns:1fr;gap:34px}.nx-hxbg img{width:160%;right:-60%;top:24%;opacity:.35}.nx-hxp{transform:none}.nx-hxc.c1{left:8px;top:-14px}.nx-hxc.c2{right:6px;bottom:4px}.nx-hxc.c2 img{width:120px}.nx-hxf{padding:0 0 30px}.nx-hxs{gap:20px}}
 
+.es-i{position:relative}.es-tg{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--nv);font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;letter-spacing:.02em}
+
 .es-hg{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
 .es-hi{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.35)}
 @media(max-width:860px){.es-hg{grid-template-columns:1fr;gap:28px}.es-hi{margin-top:8px}}
@@ -419,9 +421,9 @@ p{margin:0;text-wrap:pretty}
 .hx-h{position:relative;min-height:min(86vh,740px);display:flex;align-items:flex-end;background:#1F3356;overflow:hidden}
 .hx-sl{position:absolute;inset:0}
 .hx-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:0;animation:hxf 18s infinite}
-.hx-i:nth-child(1){opacity:1;animation-delay:0s}.hx-sl:not(.ok) .hx-i{animation:none}.hx-sl:not(.ok) .hx-i:not(:first-child){opacity:0}.hx-i:nth-child(2){animation-delay:6s}.hx-i:nth-child(3){animation-delay:12s}
-@keyframes hxf{0%{opacity:0;transform:scale(1.06)}5%{opacity:1}33%{opacity:1}38%{opacity:0;transform:scale(1)}100%{opacity:0}}
-.hx-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.88));z-index:1}
+.hx-i:nth-child(1){opacity:1;animation-name:hxf1;animation-delay:0s}.hx-sl:not(.ok) .hx-i{animation:none}.hx-sl:not(.ok) .hx-i:not(:first-child){opacity:0}.hx-i:nth-child(2){animation-delay:6s}.hx-i:nth-child(3){animation-delay:12s}
+@keyframes hxf{0%{opacity:0}5%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}@keyframes hxf1{0%{opacity:1}33%{opacity:1}38%{opacity:0}95%{opacity:0}100%{opacity:1}}
+.hx-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(180deg,rgba(37,70,122,0),rgba(37,70,122,.38) 45%,rgba(37,70,122,.66));z-index:1}.hx-t h1,.hx-p,.hx-k{text-shadow:0 2px 14px rgba(20,35,60,.35)}
 .hx-t{position:relative;z-index:2;width:100%;padding-bottom:56px;color:#fff;display:grid;gap:10px;justify-items:start}
 .hx-k{font-size:clamp(18px,2.2vw,26px);font-weight:400;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .hx-t h1{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.02;max-width:760px}
@@ -433,7 +435,7 @@ p{margin:0;text-wrap:pretty}
  .hx-h{display:block;min-height:0}
  .hx-sl{position:relative;aspect-ratio:4/3}
  .hx-h:after{display:none}
- .hx-t{background:#1F3356;padding:26px 20px 36px}
+ .hx-t{background:#2B4C82;padding:26px 20px 36px}
 }
 @media(prefers-reduced-motion:reduce){.hx-i{animation:none}.hx-i:not(:first-child){display:none}}
 
@@ -532,8 +534,14 @@ p{margin:0;text-wrap:pretty}
 .nx-h2,h2{color:#25467A}
 .oq-s{background:#1F3356}.oq-s .nx-h2{color:#fff}
 .nx-btn.b{background:var(--az);color:#fff}
-@media(max-width:860px){.hx-t{gap:8px;padding:24px 20px 32px}}
+@media(max-width:860px){.hx-t{gap:8px;padding:24px 20px 32px;background:#2B4C82}}
 
+.cm-l{grid-template-columns:1fr 1fr;gap:56px;align-items:center}.cm-g{grid-template-columns:1fr}.cm-m{height:340px}
+@media(max-width:860px){.cm-l{grid-template-columns:1fr;gap:32px}.cm-m{height:220px}}
+.h2-steps{grid-template-columns:1fr!important;gap:12px!important;margin:26px 0 28px!important;max-width:none}
+.h2-steps li{display:flex!important;text-align:left;align-items:center;gap:16px;background:#fff;border:1px solid #E6ECF5;border-radius:18px;padding:16px 20px;justify-items:start}
+.h2-steps li div{display:grid;gap:2px}.h2-steps i{width:42px!important;height:42px!important;font-size:18px!important;margin:0!important;flex:none}
+.h2-steps b{font-size:18px!important}.h2-steps span{font-size:15px!important}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/"}, {"@type": "ListItem", "position": 2, "name": "Odontólogos", "item": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/odontologos/"}]}</script></head><body>
 <header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="../" aria-label="Nexora Imagen, inicio"><img src="../img/icono-96.webp" srcset="../img/icono-48.webp 48w,../img/icono-96.webp 96w,../img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
 <nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../estudios/">estudios</a><a href="../odontologos/" class="on" aria-current="page">odontólogos</a><a href="../contacto/">contacto</a></nav>
