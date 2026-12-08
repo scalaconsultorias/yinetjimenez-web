@@ -268,6 +268,15 @@ p{margin:0;text-wrap:pretty}
 .od-scan:after{content:"";position:absolute;left:0;right:0;top:-30%;height:30%;background:linear-gradient(180deg,transparent,rgba(95,224,200,.35),transparent);animation:odsc 3.5s linear infinite;pointer-events:none}
 @keyframes odsc{to{top:110%}}
 @media(prefers-reduced-motion:reduce){.od-i,.od-t>*,.od-b1:after,.od-scan:after{animation:none!important;opacity:1;transform:none}.rv{opacity:1;transform:none;transition:none}}
+/* hazte socio */
+.so-s{background:linear-gradient(135deg,#eef5fd,#fff)}
+.so-g{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.so-l{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.so-l li{display:flex;gap:10px;align-items:center;font-weight:600;color:var(--nv)}
+.so-l li:before{content:"✓";width:26px;height:26px;border-radius:50%;background:var(--ac);color:var(--nv);display:grid;place-items:center;font-size:14px;flex:none}
+.so-f.nx-wz{gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.18)}
+.so-f input{border:2px solid #e3ebf6!important;background:#f5f8fd!important;border-radius:14px!important;padding:14px 16px!important;font-size:16px}
+@media(max-width:860px){.so-g{grid-template-columns:1fr;gap:24px}}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -440,12 +449,12 @@ window.dataLayer=window.dataLayer||[];const N='{WA_NUM}',d=document.getElementBy
 const modo=(f,k)=>{{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od')}};
 document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();const fo=d.querySelector('form');modo(fo,a.dataset.wz);fo.elements.es.value=a.dataset.es||'No estoy seguro';d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
 d.addEventListener('click',e=>{{if(e.target===d||e.target.closest('.nx-x'))d.close()}});
-const R='{rel}';document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
+const R='{rel}';document.querySelectorAll('.nx-wz:not(#ped)').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
 const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'.';
 dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});try{{sessionStorage.setItem('nxwa',t)}}catch(_){{}};location.href=R+'gracias/?t='+encodeURIComponent(t)}}));
-const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();const es=[...pe.querySelectorAll('[name=es]:checked')].map(x=>x.value);const r=n=>(pe.querySelector('[name='+n+']:checked')||{{}}).value||'';
-const t='Pedido de estudio para Nexora Imagen\\nOdontólogo: '+g('od')+'\\nPaciente: '+g('pa')+'\\nEstudios: '+(es.join(', ')||'a definir')+'\\nCarpeta de ortodoncia: '+r('ca')+'\\nEnviar a: '+r('en')+(g('ob')?'\\nIndicaciones: '+g('ob'):'');
-dataLayer.push({{event:'pedido_odontologo',estudios:es.length}});location.href=R+'gracias/?t='+encodeURIComponent(t)}});
+const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();
+const t='Hola Nexora, soy '+g('od')+(g('co')?' de '+g('co'):'')+'. Quiero ser odontólogo socio de Nexora.';
+dataLayer.push({{event:'pedido_odontologo',tipo:'socio'}});location.href=R+'gracias/?t='+encodeURIComponent(t)}});
 const rvs=document.querySelectorAll('.rv');if('IntersectionObserver' in window){{const ro=new IntersectionObserver(es=>es.forEach(en=>{{if(en.isIntersecting){{en.target.classList.add('vi');ro.unobserve(en.target)}}}}),{{rootMargin:'0px 0px -8% 0px'}});rvs.forEach(x=>ro.observe(x))}}else rvs.forEach(x=>x.classList.add('vi'));
 const cargarMapa=x=>{{if(!x.dataset.ok){{x.dataset.ok=1;x.innerHTML='<iframe src="'+x.dataset.src+'" title="Mapa de Nexora Imagen en Av. Rivera 3784, dentro de CIEL Clínicas" referrerpolicy="no-referrer-when-downgrade"></iframe>'}}}};
 const mapas=document.querySelectorAll('.nx-map');if('IntersectionObserver' in window){{const io=new IntersectionObserver(es=>es.forEach(en=>{{if(en.isIntersecting){{cargarMapa(en.target);io.unobserve(en.target)}}}}),{{rootMargin:'400px'}});mapas.forEach(m=>io.observe(m))}}else mapas.forEach(cargarMapa);
@@ -548,17 +557,16 @@ ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1100.web
 <ul class="nx-li"><li>Panorámica, bitewing, ATM y senos maxilares.</li><li>Telerradiografía lateral, frontal AP/PA, oblicua y carpal.</li><li>Programa Eagle Eye: elige el mejor foco de la panorámica para ver con más detalle incisivos, caninos, ATM y conductos.</li></ul>
 <div class="nx-ctas"><a class="nx-btn p" href="../estudios/">Ver ejemplos de cada estudio</a></div></div></div></section>
 <section class="nx-sec os"><div class="nx-w"><span class="nx-k">Cómo derivar</span><h2 class="nx-h2 rv">Tres pasos, todo por WhatsApp</h2>
-<ol class="nx-ps od-ps"><li class="rv"><b>Haz el pedido</b><span>Usa el pedido online de abajo o escríbenos por WhatsApp con el paciente y el estudio.</span></li>
+<ol class="nx-ps od-ps"><li class="rv"><b>Haz el pedido</b><span>Escríbenos por WhatsApp con el paciente y el estudio.</span></li>
 <li class="rv"><b>Coordinamos con tu paciente</b><span>Le confirmamos precio y horario.</span></li>
 <li class="rv"><b>Recibe el estudio</b><span>Entregamos el estudio en formato digital el mismo día.</span></li></ol></div></section>
-<section class="nx-sec nx-an" id="pedido"><div class="nx-w" style="max-width:860px"><span class="nx-k">Pedido online</span><h2 class="nx-h2 rv">Indica el estudio en un minuto</h2><p class="nx-sub">Marca lo que necesita tu paciente y se abre WhatsApp con el pedido listo para enviar.</p>
-<form class="nx-wz nx-ped" id="ped" style="margin-top:24px">
-<div class="nx-g2" style="margin-top:0"><label>Tu nombre y consultorio<input name="od" required autocomplete="name"></label><label>Nombre del paciente<input name="pa" required autocomplete="off"></label></div>
-<fieldset><legend>Estudios</legend><div class="nx-chs">{''.join(f'<label class="nx-ch"><input type="checkbox" name="es" value="{t}"><span>{t}</span></label>' for t, _ in ESTUDIOS)}</div></fieldset>
-<fieldset><legend>Carpeta de ortodoncia</legend><div class="nx-chs">{''.join(f'<label class="nx-ch"><input type="radio" name="ca" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["No corresponde", "Sin mediciones", "Con mediciones"]))}</div></fieldset>
-<fieldset><legend>Enviar el estudio a</legend><div class="nx-chs">{''.join(f'<label class="nx-ch"><input type="radio" name="en" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["El odontólogo y el paciente", "Solo al odontólogo", "Solo al paciente"]))}</div></fieldset>
-<label>Indicaciones o comentarios<textarea name="ob" rows="3"></textarea></label>
-<button class="nx-btn p" type="submit">{ICON["wa"]}Enviar pedido por WhatsApp</button></form></div></section>
+<section class="nx-sec nx-an so-s" id="pedido"><div class="nx-w so-g"><div class="so-t rv"><span class="nx-k">Programa de odontólogos aliados</span><h2 class="nx-h2">Hazte socio de Nexora</h2>
+<p class="nx-sub">Súmate gratis y tus pacientes acceden a radiografías a precio accesible, en el día.</p>
+<ul class="so-l"><li>Tu paciente paga hasta en 6 cuotas</li><li>Estudio listo el mismo día</li><li>Sin costo ni compromiso</li></ul></div>
+<form class="nx-wz so-f rv" id="ped"><div class="wz-hd"><span class="wz-av">{ICON["wa"]}</span><span><b>Quiero ser socio</b><small><i></i>Te escribimos por WhatsApp</small></span></div>
+<label class="wz-f"><span>Tu nombre</span><input name="od" required autocomplete="name" placeholder="Dr. / Dra."></label>
+<label class="wz-f"><span>Consultorio o clínica</span><input name="co" autocomplete="organization" placeholder="Nombre del consultorio"></label>
+<button class="nx-btn wz-go" type="submit">{ICON["wa"]}Hacerme socio</button><small class="wz-ok">🔒 Solo usamos tus datos para contactarte.</small></form></div></section>
 <section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2 rv">Estudios disponibles</h2>{estudios('../')}
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>'''
 
