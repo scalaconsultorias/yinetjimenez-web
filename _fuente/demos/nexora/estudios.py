@@ -42,7 +42,7 @@ GRUPOS=[
 ]
 RX={'Ortopantomografía (panorámica)':('panoramica',760,341),'Bitewing':('bitewing',760,461),'ATM':('atm',760,461),'Senos maxilares':('senos',760,702),
  'Telerradiografía':('tele-lateral',760,616),'Cefalometría oblicua':('oblicua',760,602),'Frontal AP / PA':('frontal',760,600),'Carpal':('carpal',760,601),
- 'Carpeta de estudio para ortodoncia':('orto',760,462)}
+ 'Carpeta de estudio para ortodoncia':('orto',760,462),'Mediciones · telemetría':('mediciones',760,600),'Fotografía clínica':('foto-clinica',760,528)}
 def visual(t):
     if t in RX:
         n,w,h=RX[t]
@@ -58,7 +58,7 @@ def pagina(WA_GEN, ICONWA):
             out+=f'''<article class="nx-ec">{visual(t)}<div class="nx-eb"><h3>{t}</h3><span class="nx-ea">{alias}</span>
 <p><b>Qué muestra:</b> {que}</p><p><b>Para qué se usa:</b> {para}</p>
 <a class="nx-el" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener">{ICONWA}Consultar precio</a></div></article>'''
-        out+='</div><p class="nx-nota">Imágenes de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
+        out+='</div><p class="nx-nota">Radiografías de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
     out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué radiografía es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
     return out
 CSS=r"""

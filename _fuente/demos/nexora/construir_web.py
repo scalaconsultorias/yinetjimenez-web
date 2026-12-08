@@ -212,6 +212,9 @@ p{margin:0;text-wrap:pretty}
 .nx-ch input:focus-visible+span{outline:2px solid var(--az);outline-offset:2px}
 .nx-wn{font-size:13px;color:var(--su);text-align:center}
 .nx-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:var(--ce);font-size:22px;line-height:1;cursor:pointer;color:var(--nv)}
+.nx-ped textarea{font:inherit;font-weight:400;padding:12px 14px;border-radius:12px;border:1.5px solid #c9d7e8;background:#f7faff;width:100%}
+.nx-ped .nx-ch span{font-weight:500}
+.nx-ped{box-shadow:0 10px 30px rgba(18,40,74,.08)}
 .nx-mapb{width:100%;height:100%;min-height:340px;border:0;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:6px;background:linear-gradient(135deg,#dbe9f8,#c7ddf3);color:var(--nv);font:inherit}
 .nx-mapb b{font-size:18px}.nx-mapb span{font-size:15px;color:var(--az);font-weight:600}
 [hidden]{display:none!important}
@@ -261,7 +264,12 @@ d.addEventListener('click',e=>{{if(e.target===d||e.target.closest('.nx-x'))d.clo
 document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
 const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'. Disponibilidad: '+cu+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'. Me gustaría ir: '+cu+'.';
 dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});const u='https://wa.me/'+N+'?text='+encodeURIComponent(t);if(!window.open(u,'_blank','noopener'))location.href=u;if(d.open)d.close()}}));
-document.querySelectorAll('.nx-map').forEach(x=>x.querySelector('button').addEventListener('click',()=>{{x.innerHTML='<iframe src="'+x.dataset.src+'" title="Mapa de Nexora Imagen en Av. Rivera 3784" referrerpolicy="no-referrer-when-downgrade"></iframe>'}}))}})()</script>
+const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();const es=[...pe.querySelectorAll('[name=es]:checked')].map(x=>x.value);const r=n=>(pe.querySelector('[name='+n+']:checked')||{{}}).value||'';
+const t='Pedido de estudio para Nexora Imagen\\nOdontólogo: '+g('od')+'\\nPaciente: '+g('pa')+'\\nEstudios: '+(es.join(', ')||'a definir')+'\\nCarpeta de ortodoncia: '+r('ca')+'\\nEnviar a: '+r('en')+(g('ob')?'\\nIndicaciones: '+g('ob'):'');
+dataLayer.push({{event:'pedido_odontologo',estudios:es.length}});const u='https://wa.me/'+N+'?text='+encodeURIComponent(t);if(!window.open(u,'_blank','noopener'))location.href=u}});
+const cargarMapa=x=>{{if(!x.dataset.ok){{x.dataset.ok=1;x.innerHTML='<iframe src="'+x.dataset.src+'" title="Mapa de Nexora Imagen en Av. Rivera 3784, dentro de CIEL Clínicas" referrerpolicy="no-referrer-when-downgrade"></iframe>'}}}};
+const mapas=document.querySelectorAll('.nx-map');if('IntersectionObserver' in window){{const io=new IntersectionObserver(es=>es.forEach(en=>{{if(en.isIntersecting){{cargarMapa(en.target);io.unobserve(en.target)}}}}),{{rootMargin:'400px'}});mapas.forEach(m=>io.observe(m))}}else mapas.forEach(cargarMapa);
+mapas.forEach(x=>x.querySelector('button').addEventListener('click',()=>cargarMapa(x)))}})()</script>
 </body></html>'''
 
 ESTUDIOS = [
@@ -334,6 +342,7 @@ FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><spa
 <details><summary>¿Cómo agendo? ¿Atienden los sábados?</summary><p>Por WhatsApp al 094 056 919. Atendemos con hora o por orden de llegada, de lunes a viernes de 10 a 18 h y los sábados de 10 a 14 h, en Av. Rivera 3784, dentro de CIEL Clínicas.</p></details>
 <details><summary>¿Cuándo me entregan el estudio y cómo lo recibo?</summary><p>Te lo entregamos en el día, en formato digital. Si quieres que también le llegue a tu odontólogo, avísanos por WhatsApp.</p></details>
 <details><summary>¿Qué medios de pago aceptan?</summary><p>Efectivo, transferencia, tarjeta de débito y tarjeta de crédito hasta en 6 cuotas.</p></details>
+<details><summary>¿Cuánto tiempo lleva el estudio?</summary><p>Pocos minutos. La toma en sí dura unos segundos; el resto es acomodarte bien en el equipo.</p></details>
 <details><summary>¿Tengo que ir en ayunas o quitarme los brackets?</summary><p>No hace falta ayuno ni quitarte aparatos fijos. El equipo te indica qué accesorios removibles debes sacarte.</p></details>
 </div></div></section>'''
 
@@ -350,9 +359,17 @@ ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="
 <ul class="nx-li"><li>Panorámica, bitewing, ATM y senos maxilares.</li><li>Telerradiografía lateral, frontal AP/PA, oblicua y carpal.</li><li>Programa Eagle Eye: elige el mejor foco de la panorámica para ver con más detalle incisivos, caninos, ATM y conductos.</li></ul>
 <div class="nx-ctas"><a class="nx-btn p" href="../estudios/">Ver ejemplos de cada estudio</a></div></div></div></section>
 <section class="nx-sec os"><div class="nx-w"><span class="nx-k">Cómo derivar</span><h2 class="nx-h2">Tres pasos, todo por WhatsApp</h2>
-<ol class="nx-ps"><li><b>Escríbenos</b><span>Envía por WhatsApp el nombre del paciente y el estudio que indicas.</span></li>
+<ol class="nx-ps"><li><b>Haz el pedido</b><span>Usa el pedido online de abajo o escríbenos por WhatsApp con el paciente y el estudio.</span></li>
 <li><b>Coordinamos con tu paciente</b><span>Le confirmamos precio y horario.</span></li>
 <li><b>Recibe el estudio</b><span>Entregamos el estudio en formato digital el mismo día.</span></li></ol></div></section>
+<section class="nx-sec nx-an" id="pedido"><div class="nx-w" style="max-width:860px"><span class="nx-k">Pedido online</span><h2 class="nx-h2">Indica el estudio en un minuto</h2><p class="nx-sub">Marca lo que necesita tu paciente y se abre WhatsApp con el pedido listo para enviar.</p>
+<form class="nx-wz nx-ped" id="ped" style="margin-top:24px">
+<div class="nx-g2" style="margin-top:0"><label>Tu nombre y consultorio<input name="od" required autocomplete="name"></label><label>Nombre del paciente<input name="pa" required autocomplete="off"></label></div>
+<fieldset><legend>Estudios</legend><div class="nx-chs">{''.join(f'<label class="nx-ch"><input type="checkbox" name="es" value="{t}"><span>{t}</span></label>' for t, _ in ESTUDIOS)}</div></fieldset>
+<fieldset><legend>Carpeta de ortodoncia</legend><div class="nx-chs">{''.join(f'<label class="nx-ch"><input type="radio" name="ca" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["No corresponde", "Sin mediciones", "Con mediciones"]))}</div></fieldset>
+<fieldset><legend>Enviar el estudio a</legend><div class="nx-chs">{''.join(f'<label class="nx-ch"><input type="radio" name="en" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["El odontólogo y el paciente", "Solo al odontólogo", "Solo al paciente"]))}</div></fieldset>
+<label>Indicaciones o comentarios<textarea name="ob" rows="3"></textarea></label>
+<button class="nx-btn p" type="submit">{ICON["wa"]}Enviar pedido por WhatsApp</button></form></div></section>
 <section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Estudios disponibles</h2>{estudios('../')}
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>'''
 
