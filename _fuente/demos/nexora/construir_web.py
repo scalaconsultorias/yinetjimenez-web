@@ -449,7 +449,7 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <h1>La radiografía dental que <em>sí puedes pagar.</em></h1>
 <p>Precios accesibles, hasta 6 cuotas y tu estudio listo el mismo día.</p>
 <div class="nx-ctas"><a class="nx-btn p h2-cta" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div>
-<a class="h2-od" href="odontologos/">¿Eres odontólogo? Envíanos pacientes →</a></div>
+</div>
 <figure class="h2-f"><img src="img/hero-sonrisa-1100.webp" srcset="img/hero-sonrisa-600.webp 600w,img/hero-sonrisa-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="1258" alt="Paciente sonriendo junto a su odontólogo" fetchpriority="high">
 <figcaption class="h2-chip"><span class="dot"></span>Precio accesible · en el día</figcaption></figure></div></section>
 <section class="h2-bar"><div class="nx-w">
@@ -462,7 +462,6 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <section class="nx-sec cl"><div class="nx-w"><h2 class="nx-h2" style="text-align:center">Así de simple</h2>
 <ol class="h2-steps"><li><i>1</i><b>Pregunta el precio</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
 <div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></section>
-<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Un precio que tus pacientes sí pueden pagar, y el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
 {contacto_mapa()}'''
 
 PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>
