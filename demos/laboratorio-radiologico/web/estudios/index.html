@@ -203,10 +203,11 @@ p{margin:0;text-wrap:pretty}
 .gr-v{color:var(--nv);font-weight:600;text-decoration:none;margin-top:4px}
 @media(max-width:860px){.gr-s{padding:28px 0 50px}.gr-g{grid-template-columns:1fr;gap:26px}.gr-i{max-width:300px;justify-self:center}}
 /* preparacion */
-.pr-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.pr-w{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}.pr-i{width:100%;height:auto;border-radius:24px;display:block}
+.pr-g{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
 .pr-g>div{background:var(--ce);border-radius:18px;padding:20px;display:grid;gap:4px}
 .pr-g i{font-style:normal;font-size:28px}.pr-g b{font-size:17px;color:var(--nv)}.pr-g span{font-size:15px;color:var(--su)}
-@media(max-width:860px){.pr-g{grid-template-columns:1fr 1fr;gap:10px}.pr-g>div{padding:16px}}
+@media(max-width:860px){.pr-w{grid-template-columns:1fr;gap:22px}.pr-g{grid-template-columns:1fr 1fr;gap:10px}.pr-g>div{padding:16px}}
 
 /* formulario lindo */
 .nx-wz:not(.nx-ped){gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.25)}
@@ -274,7 +275,8 @@ p{margin:0;text-wrap:pretty}
 .h2-card:hover{transform:translateY(-4px)}
 .h2-card img{width:100%!important;height:190px!important;max-height:none!important;object-fit:cover;object-position:center 30%;display:block;opacity:.92}
 .h2-card b{display:block;padding:12px 14px;font-size:15px}
-.h2-steps{list-style:none;padding:0;margin:28px auto 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px}
+.sp-w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.sp-i{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(18,40,74,.15)}
+.h2-steps{list-style:none;padding:0;margin:24px 0 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px}
 .h2-steps li{text-align:center;display:grid;justify-items:center;gap:4px}
 .h2-steps i{font-style:normal;width:64px;height:64px;border-radius:50%;background:var(--az);color:#fff;font-weight:800;font-size:26px;display:grid;place-items:center;margin-bottom:8px;box-shadow:0 12px 26px rgba(36,87,214,.3)}
 .h2-steps b{font-size:20px;color:var(--nv)}.h2-steps span{color:var(--su)}
@@ -285,6 +287,7 @@ p{margin:0;text-wrap:pretty}
  .h2-rail{grid-template-columns:1fr 1fr;gap:12px}
  .h2-card img{height:150px!important}
  .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
+ .sp-w{grid-template-columns:1fr;gap:24px}
  .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
 }
 
@@ -344,6 +347,10 @@ p{margin:0;text-wrap:pretty}
 .nx-hxc.c2{bottom:0;right:-10px;flex-direction:column;align-items:flex-start;gap:6px;padding:8px 8px 10px;font-size:12px;background:#0b1c33;color:#cfe8ff}
 .nx-hxc.c2 img{width:170px;height:auto;border-radius:10px;display:block}
 @media(max-width:860px){.nx-hx{padding:40px 0 56px}.nx-hxg{grid-template-columns:1fr;gap:34px}.nx-hxbg img{width:160%;right:-60%;top:24%;opacity:.35}.nx-hxp{transform:none}.nx-hxc.c1{left:8px;top:-14px}.nx-hxc.c2{right:6px;bottom:4px}.nx-hxc.c2 img{width:120px}.nx-hxf{padding:0 0 30px}.nx-hxs{gap:20px}}
+
+.es-hg{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.es-hi{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+@media(max-width:860px){.es-hg{grid-template-columns:1fr;gap:24px}}
 
 .es-g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
 .es-c{display:flex;flex-direction:column;background:#05080d;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s,box-shadow .25s}
@@ -405,8 +412,8 @@ p{margin:0;text-wrap:pretty}
 <nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../estudios/" class="on" aria-current="page">estudios</a><a href="../odontologos/">odontólogos</a><a href="../contacto/">contacto</a></nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span class="tx">Agendar</span></a></div></header>
-<main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg><section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
-<div class="nx-jump"><a href="#g0">Diagnóstico general</a><a href="#g1">Estudios de ortodoncia</a><a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div></section><section class="nx-sec nx-an" id="g0"><div class="nx-w"><h2 class="nx-h2">Diagnóstico general</h2><p class="nx-sub">Para controles, caries, dolor y planificación de tratamientos.</p><div class="es-g"><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Ortopantomografía (panorámica)" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-panoramica.webp" width="760" height="341" alt="Ejemplo de ortopantomografía (panorámica)" loading="lazy" decoding="async"></span>
+<main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg><section class="nx-ph es-h"><div class="nx-w es-hg"><div><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
+<div class="nx-jump"><a href="#g0">Diagnóstico general</a><a href="#g1">Estudios de ortodoncia</a><a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div><img class="es-hi" src="../img/equipo-paciente-1100.webp" srcset="../img/equipo-paciente-600.webp 600w,../img/equipo-paciente-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="735" alt="Paciente haciéndose una radiografía panorámica digital" fetchpriority="high"></div></section><section class="nx-sec nx-an" id="g0"><div class="nx-w"><h2 class="nx-h2">Diagnóstico general</h2><p class="nx-sub">Para controles, caries, dolor y planificación de tratamientos.</p><div class="es-g"><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Ortopantomografía (panorámica)" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-panoramica.webp" width="760" height="341" alt="Ejemplo de ortopantomografía (panorámica)" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>Ortopantomografía</b><span>Todos tus dientes en una sola imagen.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Bitewing" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-bitewing.webp" width="760" height="461" alt="Ejemplo de bitewing" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>Bitewing</b><span>Para encontrar caries entre los dientes.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="ATM" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-atm.webp" width="760" height="461" alt="Ejemplo de atm" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>ATM</b><span>Si te duele o te suena la mandíbula.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Senos maxilares" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-senos.webp" width="760" height="702" alt="Ejemplo de senos maxilares" loading="lazy" decoding="async"></span>
@@ -417,11 +424,11 @@ p{margin:0;text-wrap:pretty}
 <span class="es-b"><b>Cefalometría oblicua</b><span>Una vista en ángulo que completa el perfil.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Frontal AP / PA" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-frontal.webp" width="760" height="600" alt="Ejemplo de frontal ap / pa" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>Frontal AP / PA</b><span>Tu cara de frente, para ver la simetría.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Carpal" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-carpal.webp" width="760" height="601" alt="Ejemplo de carpal" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>Carpal</b><span>Para saber cuánto te falta crecer.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Fotografía clínica" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-foto-clinica.webp" width="760" height="528" alt="Ejemplo de fotografía clínica" loading="lazy" decoding="async"></span>
-<span class="es-b"><b>Fotografía clínica</b><span>Fotos de tu cara y tu sonrisa.</span><em>Ver precio →</em></span></a></div><p class="nx-nota">Radiografías de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section><section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><h2 class="nx-h2">Antes de venir</h2>
+<span class="es-b"><b>Fotografía clínica</b><span>Fotos de tu cara y tu sonrisa.</span><em>Ver precio →</em></span></a></div><p class="nx-nota">Radiografías de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section><section class="nx-sec nx-an" id="preparacion"><div class="nx-w pr-w"><img class="pr-i" src="../img/paciente-delantal-600.webp" width="600" height="401" alt="Paciente con delantal protector listo para su radiografía" loading="lazy" decoding="async"><div><h2 class="nx-h2">Antes de venir</h2>
 <div class="pr-g"><div><i>📄</i><b>Trae la orden</b><span>Si no la tienes, aquí te la indican.</span></div>
 <div><i>🍽️</i><b>No hace falta ayuno</b><span>Come y toma agua normal.</span></div>
 <div><i>💍</i><b>Sin metales</b><span>Lentes, aretes y cadenas fuera. Los brackets no.</span></div>
-<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div></div></section><section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
+<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div></div></div></section><section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
 <details><summary>¿Cuánto cuesta una ortopantomografía o una radiografía dental?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
 <details><summary>¿Dónde hacerme una radiografía dental en Montevideo?</summary><p>En Nexora Imagen, en Av. Rivera 3784, dentro de CIEL Clínicas. Atendemos de lunes a sábado, con hora o por orden de llegada.</p></details>
 <details><summary>¿Hacen el estudio que me pidió mi odontólogo?</summary><p>Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes.</p></details>

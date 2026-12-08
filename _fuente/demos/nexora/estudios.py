@@ -51,8 +51,8 @@ def visual(t):
     return f'<div class="nx-ei">{ILU[t]}</div>'
 def pagina(WA_GEN, ICONWA):
     defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
-    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
-<div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'<a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div></section>'
+    out=defs+'''<section class="nx-ph es-h"><div class="nx-w es-hg"><div><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
+<div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'<a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div><img class="es-hi" src="../img/equipo-paciente-1100.webp" srcset="../img/equipo-paciente-600.webp 600w,../img/equipo-paciente-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="735" alt="Paciente haciéndose una radiografía panorámica digital" fetchpriority="high"></div></section>'
     for i,(g,sub,items) in enumerate(GRUPOS):
         out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="es-g">'
         for t,alias,que,para in items:
@@ -63,6 +63,10 @@ def pagina(WA_GEN, ICONWA):
     out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué radiografía es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
     return out
 CSS=r"""
+.es-hg{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.es-hi{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+@media(max-width:860px){.es-hg{grid-template-columns:1fr;gap:24px}}
+
 .es-g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
 .es-c{display:flex;flex-direction:column;background:#05080d;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s,box-shadow .25s}
 .es-c:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,40,74,.25)}

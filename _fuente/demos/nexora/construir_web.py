@@ -231,10 +231,11 @@ p{margin:0;text-wrap:pretty}
 .gr-v{color:var(--nv);font-weight:600;text-decoration:none;margin-top:4px}
 @media(max-width:860px){.gr-s{padding:28px 0 50px}.gr-g{grid-template-columns:1fr;gap:26px}.gr-i{max-width:300px;justify-self:center}}
 /* preparacion */
-.pr-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.pr-w{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}.pr-i{width:100%;height:auto;border-radius:24px;display:block}
+.pr-g{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
 .pr-g>div{background:var(--ce);border-radius:18px;padding:20px;display:grid;gap:4px}
 .pr-g i{font-style:normal;font-size:28px}.pr-g b{font-size:17px;color:var(--nv)}.pr-g span{font-size:15px;color:var(--su)}
-@media(max-width:860px){.pr-g{grid-template-columns:1fr 1fr;gap:10px}.pr-g>div{padding:16px}}
+@media(max-width:860px){.pr-w{grid-template-columns:1fr;gap:22px}.pr-g{grid-template-columns:1fr 1fr;gap:10px}.pr-g>div{padding:16px}}
 
 /* formulario lindo */
 .nx-wz:not(.nx-ped){gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.25)}
@@ -302,7 +303,8 @@ p{margin:0;text-wrap:pretty}
 .h2-card:hover{transform:translateY(-4px)}
 .h2-card img{width:100%!important;height:190px!important;max-height:none!important;object-fit:cover;object-position:center 30%;display:block;opacity:.92}
 .h2-card b{display:block;padding:12px 14px;font-size:15px}
-.h2-steps{list-style:none;padding:0;margin:28px auto 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px}
+.sp-w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.sp-i{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(18,40,74,.15)}
+.h2-steps{list-style:none;padding:0;margin:24px 0 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px}
 .h2-steps li{text-align:center;display:grid;justify-items:center;gap:4px}
 .h2-steps i{font-style:normal;width:64px;height:64px;border-radius:50%;background:var(--az);color:#fff;font-weight:800;font-size:26px;display:grid;place-items:center;margin-bottom:8px;box-shadow:0 12px 26px rgba(36,87,214,.3)}
 .h2-steps b{font-size:20px;color:var(--nv)}.h2-steps span{color:var(--su)}
@@ -313,6 +315,7 @@ p{margin:0;text-wrap:pretty}
  .h2-rail{grid-template-columns:1fr 1fr;gap:12px}
  .h2-card img{height:150px!important}
  .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
+ .sp-w{grid-template-columns:1fr;gap:24px}
  .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
 }
 
@@ -521,16 +524,16 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>Hasta 6 cuotas</b>sin complicarte</span></div></div></section>
 <section class="nx-sec"><div class="nx-w"><div class="h2-hd"><h2 class="nx-h2">Nuestros estudios</h2><a class="h2-more" href="estudios/">Ver todos →</a></div>
 <div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></section>
-<section class="nx-sec cl"><div class="nx-w"><h2 class="nx-h2" style="text-align:center">Así de simple</h2>
+<section class="nx-sec cl"><div class="nx-w sp-w"><img class="sp-i" src="img/explicacion-rx-1100.webp" srcset="img/explicacion-rx-600.webp 600w,img/explicacion-rx-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="735" alt="Radiografía panorámica digital en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Así de simple</h2><p class="nx-sub">Tres pasos y te llevas tu estudio el mismo día.</p>
 <ol class="h2-steps"><li><i>1</i><b>Pregunta el precio</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
-<div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></section>
+<div class="nx-ctas"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></div></section>
 {contacto_mapa()}'''
 
-PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><h2 class="nx-h2">Antes de venir</h2>
+PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w pr-w"><img class="pr-i" src="../img/paciente-delantal-600.webp" width="600" height="401" alt="Paciente con delantal protector listo para su radiografía" loading="lazy" decoding="async"><div><h2 class="nx-h2">Antes de venir</h2>
 <div class="pr-g"><div><i>📄</i><b>Trae la orden</b><span>Si no la tienes, aquí te la indican.</span></div>
 <div><i>🍽️</i><b>No hace falta ayuno</b><span>Come y toma agua normal.</span></div>
 <div><i>💍</i><b>Sin metales</b><span>Lentes, aretes y cadenas fuera. Los brackets no.</span></div>
-<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div></div></section>'''
+<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div></div></div></section>'''
 FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
 <details><summary>¿Cuánto cuesta una ortopantomografía o una radiografía dental?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
 <details><summary>¿Dónde hacerme una radiografía dental en Montevideo?</summary><p>En Nexora Imagen, en Av. Rivera 3784, dentro de CIEL Clínicas. Atendemos de lunes a sábado, con hora o por orden de llegada.</p></details>
