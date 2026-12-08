@@ -13,6 +13,7 @@ BASE = os.environ.get('NX_BASE', 'https://yinetjimenez.com/demos/laboratorio-rad
 INDEXAR = os.environ.get('NX_INDEXAR') == '1'  # solo en nexoraimagen.com
 GTM_ID = os.environ.get('NX_GTM', '')  # producción: GTM-5K4HHWGW (cuenta nexoraimagen@gmail.com)
 NOMBRES = {'':'Inicio','estudios/':'Estudios','odontologos/':'Odontólogos','contacto/':'Contacto','privacidad/':'Aviso de privacidad','gracias/':'Gracias'}
+REDES = {'instagram': os.environ.get('NX_IG',''), 'facebook': os.environ.get('NX_FB','')}  # URLs de las redes de Nexora
 MAPF = None
 MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay') + '&z=16&output=embed'
 
@@ -20,14 +21,18 @@ MAPF = f'<div class="nx-map" data-src="{MAP_EMBED}"><button type="button" class=
 
 def wzform(fid, inline=False):
     est = ''.join(f'<option>{t}</option>' for t, _ in ESTUDIOS)
-    cuando = ''.join(f'<label class="nx-ch"><input type="radio" name="cu" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["Hoy", "Mañana", "Esta semana", "Un sábado", "Más adelante"]))
     cerrar = '' if inline else '<button type="button" class="nx-x" aria-label="Cerrar">×</button>'
-    return f'''<form class="nx-wz" id="{fid}" data-modo="pac">{cerrar}
-<div class="wz-hd"><span class="wz-av">{ICON["wa"]}</span><span><b data-pac>Te pasamos el precio</b><b data-od hidden>Envíanos a tu paciente</b><small><i></i>Respondemos por WhatsApp</small></span></div>
-<label class="wz-f"><span>¿Qué estudio necesitas?</span><select name="es"><option>No estoy seguro</option>{est}</select></label>
+    cal = '' if inline else '''<div class="wz-cal" data-pac><span class="wz-l">Elige día y hora</span><div class="wz-days" role="radiogroup" aria-label="Día"></div><div class="wz-slots" role="radiogroup" aria-label="Hora"></div></div>'''
+    tit = 'Agenda tu estudio' if not inline else 'Te pasamos el precio'
+    sub = 'Te confirmamos por WhatsApp' if not inline else 'Respondemos por WhatsApp'
+    btn = 'Solicitar turno' if not inline else 'Quiero mi precio'
+    return f'''<form class="nx-wz" id="{fid}" data-modo="pac"{' data-cal="1"' if not inline else ''}>{cerrar}
+<div class="wz-hd"><span class="wz-av"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-pac>{tit}</b><b data-od hidden>Envíanos a tu paciente</b><small><i></i>{sub}</small></span></div>
+<label class="wz-f"><span>¿Qué estudio necesitas?</span><select name="es"><option data-pac>No estoy seguro</option><option data-od hidden value="" disabled>Elige el estudio</option>{est}</select></label>
+{cal}<input type="hidden" name="dia"><input type="hidden" name="hora">
 <label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
 <label class="wz-f"><span data-pac>¿Cómo te llamas?</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name" placeholder="Tu nombre"></label>
-<button class="nx-btn wz-go" type="submit">{ICON["wa"]}Quiero mi precio</button><small class="wz-ok">🔒 Solo usamos tus datos para responderte.</small>
+<button class="nx-btn wz-go" type="submit"><span data-pac>{btn}</span><span data-od hidden>Enviar paciente</span></button><small class="wz-ok">🔒 Solo usamos tus datos para responderte.</small>
 </form>'''
 
 CSS = r"""
@@ -411,6 +416,20 @@ p{margin:0;text-wrap:pretty}
 """
 
 SUAVE = r'''
+.ft-rs{display:flex;gap:12px;margin-top:4px}.ft-rs a{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--az);display:grid;place-items:center;border:1px solid #E3EBF6}
+
+/* calendario */
+.wz-l{font-size:14px;font-weight:700;color:var(--nv);display:block;margin-bottom:8px}
+.wz-days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.wz-dy,.wz-sl{font:inherit;border:1.5px solid #E3EBF6;background:#fff;border-radius:12px;cursor:pointer;color:var(--nv)}
+.wz-dy{flex:0 0 58px;display:grid;justify-items:center;padding:8px 4px;line-height:1.15}
+.wz-dy small{font-size:11px;color:var(--su);text-transform:uppercase;letter-spacing:.04em}.wz-dy b{font-size:19px}
+.wz-slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;max-height:132px;overflow-y:auto}
+.wz-sl{padding:8px 0;font-size:14px;font-weight:600}
+.wz-dy.on,.wz-sl.on{background:var(--az);border-color:var(--az);color:#fff}.wz-dy.on small{color:#dfe8fb}
+.nx-dlg{max-width:440px;width:calc(100% - 24px);border:0;border-radius:24px;padding:0}
+.nx-dlg .nx-wz{max-height:92vh;overflow-y:auto;width:100%;box-sizing:border-box}.nx-wz>*{min-width:0}.wz-cal{min-width:0;max-width:100%}
+
 /* contacto aireado + más aire general */
 .cm-s{padding:110px 0;background:#fff}
 .cm-g{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:start;min-height:0}
@@ -441,7 +460,7 @@ SUAVE = r'''
 :root{--nv:#1F3356;--az:#3F6FD1;--ce:#F3F7FC;--su:#5B6B80;--ac:#7FD8C6}
 .nx-ph{background:var(--ce);color:var(--nv)}.nx-ph p{color:var(--su)}.nx-ph .nx-k{color:var(--az)!important}
 .es-hi{box-shadow:0 10px 30px rgba(31,51,86,.10)}
-.nx-sec.os{background:#EEF3FA;color:var(--nv)}.os .nx-k{color:var(--az)}.os .nx-sub,.os .nx-ps span,.os .nx-cd p{color:var(--su)}
+.nx-sec.os{background:#EEF3FA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='320' viewBox='0 0 520 320' fill='none' stroke='%233F6FD1' stroke-width='1.2' opacity='.18'%3E%3Cpath d='M20 300C60 120 160 40 260 40s200 80 240 260'/%3E%3Cpath d='M60 300C95 160 175 90 260 90s165 70 200 210'/%3E%3Cpath d='M100 300C130 200 190 140 260 140s130 60 160 160'/%3E%3Cpath d='M140 300C165 235 205 190 260 190s95 45 120 110'/%3E%3Ccircle cx='260' cy='300' r='36'/%3E%3C/svg%3E") no-repeat right -40px bottom -60px/560px auto;color:var(--nv)}.os .nx-k{color:var(--az)}.os .nx-sub,.os .nx-ps span,.os .nx-cd p{color:var(--su)}
 .os .nx-ps li,.os .nx-cd{background:#fff}
 .nx-btn.b{background:var(--az);color:#fff}
 .nx-ft{background:var(--ce);color:var(--su)}.nx-ft b{color:var(--nv)}.nx-ft .lg,.nx-ft .lg a{color:var(--su)}
@@ -491,6 +510,7 @@ def page(slug, title, desc, body, on, rel, ld=None):
     if qs:
         lds.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":re.sub('<[^>]+>','',q).strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',a)).strip()}} for q,a in qs]})
     ldj = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
+    redes_html = ('<div class="ft-rs">' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n.capitalize()} de Nexora Imagen">{s}</a>' for n,u,s in (('instagram',REDES['instagram'],'''<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'''),('facebook',REDES['facebook'],'''<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>''')) if u) + '</div>') if any(REDES.values()) else ''
     rob = 'index, follow, max-image-preview:large' if INDEXAR and slug != 'gracias/' else 'noindex, nofollow'
     tags = '' if not GTM_ID else ("<script>(function(){var c=0;function g(){if(c)return;c=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtm.js?id=" + GTM_ID + "';document.head.appendChild(s);dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'})}" + ("g()" if slug == 'gracias/' else "['scroll','pointerdown','touchstart','keydown','mousemove'].forEach(function(e){addEventListener(e,g,{once:true,passive:true})})") + "})()</script>")
     return f'''<!DOCTYPE html><html lang="es-UY"><head><meta charset="utf-8"><script>(function(){{try{{var q=new URLSearchParams(location.search),g=function(k){{return q.get(k)||''}},c=g('gclid')||g('gbraid')||g('wbraid'),u=g('utm_source')||g('utm_medium')||g('utm_campaign');if(!c&&!u)return;['ag_source','ag_medium','ag_campaign','ag_content','ag_term','ag_gclid'].forEach(function(n){{document.cookie=n+'=; path=/; max-age=0'}});var p=function(n,v){{if(v)document.cookie=n+'='+encodeURIComponent(v)+'; path=/; max-age=7776000; SameSite=Lax'}};p('ag_source',g('utm_source')||(c?'google':''));p('ag_medium',g('utm_medium')||(c?'cpc':''));p('ag_campaign',g('utm_campaign'));p('ag_content',g('utm_content'));p('ag_term',g('utm_term'));p('ag_gclid',c)}}catch(e){{}}}})()</script><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -504,15 +524,20 @@ def page(slug, title, desc, body, on, rel, ld=None):
 <a class="nx-btn p" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp">{ICON['wa']}<span class="tx">Agendar</span></a></div></header>
 <main>{body.replace(f'href="{WA_GEN}"', f'href="{WA_GEN}" data-wz="pac"').replace(f'href="{WA_OD}"', f'href="{WA_OD}" data-wz="od"')}</main>
 <footer class="nx-ft"><div class="nx-w"><b>Nexora Imagen</b><span>Radiología odontológica en Montevideo.</span>
-<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="{rel}privacidad/">Aviso de privacidad</a><a class="nw" href="https://yinetjimenez.com/" target="_blank" rel="noopener">Sitio por Yinet Jiménez</a></div></div></footer>
+{redes_html}<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="{rel}privacidad/">Aviso de privacidad</a><a class="nw" href="https://yinetjimenez.com/" target="_blank" rel="noopener">Sitio por Yinet Jiménez</a></div></div></footer>
 <dialog class="nx-dlg" id="dlg">{wzform('wzd')}</dialog>
 <script>(()=>{{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)}});
 window.dataLayer=window.dataLayer||[];const N='{WA_NUM}',d=document.getElementById('dlg');
-const modo=(f,k)=>{{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od')}};
-document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();const fo=d.querySelector('form');modo(fo,a.dataset.wz);fo.elements.es.value=a.dataset.es||'No estoy seguro';d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
+const modo=(f,k)=>{{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od');const s=f.elements.es;if(s){{s.required=k==='od';s.value=k==='od'?'':'No estoy seguro'}}}};
+document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();const fo=d.querySelector('form');modo(fo,a.dataset.wz);if(a.dataset.es)fo.elements.es.value=a.dataset.es;d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
 d.addEventListener('click',e=>{{if(e.target===d||e.target.closest('.nx-x'))d.close()}});
-const ck=n=>{{const m=document.cookie.match('(^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[2]):''}};const ref=()=>{{const s=ck('ag_source'),m=ck('ag_medium');if(!s)return '';return '\\n\\n(Ref: '+s+(m?'/'+m:'')+(ck('ag_term')?' · '+ck('ag_term'):'')+')'}};const R='{rel}';document.querySelectorAll('.nx-wz:not(#ped)').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
-const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'.';
+const ck=n=>{{const m=document.cookie.match('(^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[2]):''}};const ref=()=>{{const s=ck('ag_source'),m=ck('ag_medium');if(!s)return '';return '\\n\\n(Ref: '+s+(m?'/'+m:'')+(ck('ag_term')?' · '+ck('ag_term'):'')+')'}};const D=['dom','lun','mar','mié','jue','vie','sáb'],M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+document.querySelectorAll('form[data-cal]').forEach(f=>{{const dw=f.querySelector('.wz-days'),sw=f.querySelector('.wz-slots');if(!dw)return;const now=new Date(Date.now()-3*3600e3);let n=0,k=0;
+const pintar=(d)=>{{sw.innerHTML='';const fin=d.getUTCDay()==6?14:18,hoy=d.getUTCDate()==now.getUTCDate()&&d.getUTCMonth()==now.getUTCMonth();for(let h=10;h<fin;h+=.5){{if(hoy&&h<=now.getUTCHours()+now.getUTCMinutes()/60+.5)continue;const t=Math.floor(h)+':'+(h%1?'30':'00');const x=document.createElement('button');x.type='button';x.className='wz-sl';x.textContent=t;x.onclick=()=>{{sw.querySelectorAll('.on').forEach(y=>y.classList.remove('on'));x.classList.add('on');f.elements.hora.value=t}};sw.appendChild(x)}}if(!sw.children.length)sw.innerHTML='<small>Sin horarios hoy, elige otro día.</small>'}};
+while(n<8&&k<14){{const d=new Date(now.getTime()+k*864e5);k++;if(d.getUTCDay()==0)continue;const fin=d.getUTCDay()==6?14:18;if(k==1&&now.getUTCHours()+now.getUTCMinutes()/60>=fin-1)continue;n++;const x=document.createElement('button');x.type='button';x.className='wz-dy';x.innerHTML='<small>'+(k==1?'hoy':D[d.getUTCDay()])+'</small><b>'+d.getUTCDate()+'</b><small>'+M[d.getUTCMonth()]+'</small>';x.onclick=()=>{{dw.querySelectorAll('.on').forEach(y=>y.classList.remove('on'));x.classList.add('on');f.elements.dia.value=(k==1?'hoy ':'')+D[d.getUTCDay()]+' '+d.getUTCDate()+' de '+M[d.getUTCMonth()];f.elements.hora.value='';pintar(d)}};const kk=k;x.onclick=((xx,dd,kq)=>()=>{{dw.querySelectorAll('.on').forEach(y=>y.classList.remove('on'));xx.classList.add('on');f.elements.dia.value=(kq==1?'hoy, ':'')+D[dd.getUTCDay()]+' '+dd.getUTCDate()+' de '+M[dd.getUTCMonth()];f.elements.hora.value='';pintar(dd)}})(x,d,kk);dw.appendChild(x)}}
+dw.firstChild&&dw.firstChild.click()}});
+const R='{rel}';document.querySelectorAll('.nx-wz:not(#ped)').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
+const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'.':(g('dia')?'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero agendar '+(g('es')==='No estoy seguro'?'un estudio':g('es'))+' para el '+g('dia')+(g('hora')?' a las '+g('hora'):'')+'. ¿Me confirman el turno y el precio?':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'.');
 dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});try{{sessionStorage.setItem('nxwa',t)}}catch(_){{}};location.href=R+'gracias/?k='+f.dataset.modo+'&t='+encodeURIComponent(t+ref())}}));
 const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();
 const t='Hola Nexora, soy '+g('od')+(g('co')?' de '+g('co'):'')+'. Quiero ser odontólogo socio de Nexora.';
