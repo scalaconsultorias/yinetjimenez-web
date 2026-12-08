@@ -259,7 +259,7 @@ p{margin:0;text-wrap:pretty}
 .od-t>*{opacity:0;transform:translateY(24px);animation:odup .8s cubic-bezier(.2,.7,.2,1) forwards}
 .od-t>*:nth-child(1){animation-delay:.2s}.od-t>*:nth-child(2){animation-delay:.4s}.od-t>*:nth-child(3){animation-delay:.65s}
 @keyframes odup{to{opacity:1;transform:none}}
-.od-b1{position:relative;overflow:hidden}.od-b1:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:odsh 3.2s 1.6s infinite}
+.od-b1{position:relative;overflow:hidden}.od-b1:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:odsh 3.2s 1.6s infinite}
 @keyframes odsh{0%{left:-60%}35%,100%{left:130%}}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.vi{opacity:1;transform:none}
@@ -555,7 +555,7 @@ FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><spa
 
 
 ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1400.webp" srcset="../img/odonto-800.webp 800w,../img/odonto-1400.webp 1400w,../img/odonto-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
-<div class="od-t nx-w"><p class="od-k">Radiología para odontólogos · Montevideo</p><h1>Que ningún paciente se quede sin su radiografía</h1>
+<div class="od-t nx-w"><p class="od-k">Radiología para odontólogos · Montevideo</p><h1>Estudios de calidad para garantizar un buen diagnóstico</h1>
 <div class="nx-ctas"><a class="nx-btn od-b1" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2 rv">Un laboratorio pensado para tu consultorio</h2>
 <div class="nx-g2"><div class="nx-cd rv">{ic('archivo')}<h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
