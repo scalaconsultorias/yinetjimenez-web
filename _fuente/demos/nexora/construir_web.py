@@ -161,6 +161,45 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+/* inicio simple v2 */
+.h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
+.h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.h2-k{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
+.h2-hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;line-height:1;letter-spacing:-.035em;color:var(--nv);margin:14px 0 16px}
+.h2-hero h1 em{font-style:normal;color:var(--az)}
+.h2-t>p{font-size:20px;color:var(--su)}
+.h2-cta{font-size:17px;padding:16px 26px;box-shadow:0 14px 30px rgba(36,87,214,.3)}
+.h2-od{display:inline-block;margin-top:18px;color:var(--nv);font-weight:600;text-decoration:none;border-bottom:2px solid var(--ac)}
+.h2-f{margin:0;position:relative}
+.h2-f img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px rgba(18,40,74,.18)}
+.h2-chip{position:absolute;left:-18px;bottom:36px;background:#fff;border-radius:999px;padding:12px 18px;font-weight:700;color:var(--nv);box-shadow:0 14px 30px rgba(18,40,74,.18);display:flex;align-items:center;gap:10px}
+.h2-chip .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.h2-bar{background:#fff;padding:6px 0 28px}
+.h2-bar .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.h2-bar .nx-w>*{display:flex;align-items:center;gap:12px;background:var(--ce);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--tx)}
+.h2-bar svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.h2-bar span{display:grid;font-size:13px;color:var(--su)}.h2-bar b{font-size:16px;color:var(--nv)}
+.h2-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.h2-more{color:var(--az);font-weight:700;text-decoration:none;white-space:nowrap}
+.h2-rail{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px}
+.h2-card{display:block;background:#05080d;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s}
+.h2-card:hover{transform:translateY(-4px)}
+.h2-card img{width:100%!important;height:190px!important;max-height:none!important;object-fit:cover;object-position:center 30%;display:block;opacity:.92}
+.h2-card b{display:block;padding:12px 14px;font-size:15px}
+.h2-steps{list-style:none;padding:0;margin:28px auto 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px}
+.h2-steps li{text-align:center;display:grid;justify-items:center;gap:4px}
+.h2-steps i{font-style:normal;width:64px;height:64px;border-radius:50%;background:var(--az);color:#fff;font-weight:800;font-size:26px;display:grid;place-items:center;margin-bottom:8px;box-shadow:0 12px 26px rgba(36,87,214,.3)}
+.h2-steps b{font-size:20px;color:var(--nv)}.h2-steps span{color:var(--su)}
+@media(max-width:860px){
+ .h2-hero{padding:26px 0 18px}.h2-g{grid-template-columns:1fr;gap:26px}
+ .h2-chip{left:12px;bottom:14px}
+ .h2-bar .nx-w{grid-template-columns:1fr 1fr}
+ .h2-rail{grid-template-columns:1fr 1fr;gap:12px}
+ .h2-card img{height:150px!important}
+ .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
+ .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
+}
+
 /* portada de foto a todo lo ancho */
 .nx-hv{position:relative;min-height:640px;display:flex;align-items:center;background:#0d2342;color:#fff;overflow:hidden;isolation:isolate}
 .nx-hvbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%;z-index:-2}
@@ -332,24 +371,25 @@ def ubicacion(cls='cl'):
 <a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
 {MAPF}</div></div></section>'''
 
-INICIO = f'''<section class="nx-hv"><img class="nx-hvbg" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="100vw" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle" fetchpriority="high">
-<div class="nx-w nx-hvc"><span class="nx-hvk">Centro de radiología dental en Montevideo</span>
-<h1>Tu radiografía dental, lista el mismo día</h1>
-<p class="ld">Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con equipo Eagle de Dabi Atlante.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a><a class="nx-btn g" href="tel:+59894056919">094 056 919</a></div>
-<a class="nx-loc" href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784, Montevideo</b>Dentro de CIEL Clínicas · Cómo llegar →</span></a></div>
-<div class="nx-hvx"><img src="img/rx-panoramica.webp" width="760" height="341" alt="" loading="lazy"><span><b>Tu estudio, listo hoy</b>Entrega digital en el día</span></div></section>
-<section class="nx-hvb"><div class="nx-w"><div><b>En el día</b><span>entrega digital</span></div><div><b>Lun a sáb</b><span>con o sin hora</span></div><div><b>6 cuotas</b><span>con tarjeta</span></div><div><b>Eagle</b><span>equipo Dabi Atlante</span></div></div></section>
-<section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
-<div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo Eagle de Dabi Atlante y su programa Eagle Eye, que busca el mejor foco de cada panorámica.</p></div>
-<div class="nx-cd">{ic('reloj')}<h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>
-<div class="nx-cd">{ic('pago')}<h3>Precios competitivos</h3><p>Aceptamos efectivo, transferencia, débito y crédito hasta en 6 cuotas.</p></div></div></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Radiografías dentales que realizamos</h2><p class="nx-sub">Consulta el precio de tu estudio por WhatsApp antes de venir.</p>{estudios()}</div></section>
-<section class="nx-sec"><div class="nx-w"><span class="nx-k">Cómo funciona</span><h2 class="nx-h2">Tu estudio en tres pasos</h2>
-<ol class="nx-ps"><li><b>Escríbenos por WhatsApp</b><span>Cuéntanos qué estudio te indicó tu odontólogo.</span></li>
-<li><b>Te confirmamos precio y horario</b><span>Puedes venir con hora o sin agendar, de lunes a sábado.</span></li>
-<li><b>Recibes tu estudio el mismo día</b><span>Te lo entregamos en formato digital.</span></li></ol></div></section>
-<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes por WhatsApp y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Ver cómo trabajamos</a></div></section>
+INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
+<span class="h2-k">Radiología dental · Montevideo</span>
+<h1>Tu radiografía dental, <em>lista hoy.</em></h1>
+<p>Escríbenos, ven y llévate tu estudio el mismo día.</p>
+<div class="nx-ctas"><a class="nx-btn p h2-cta" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div>
+<a class="h2-od" href="odontologos/">¿Eres odontólogo? Envíanos pacientes →</a></div>
+<figure class="h2-f"><img src="img/hero-sonrisa-1100.webp" srcset="img/hero-sonrisa-600.webp 600w,img/hero-sonrisa-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="1258" alt="Paciente sonriendo junto a su odontólogo" fetchpriority="high">
+<figcaption class="h2-chip"><span class="dot"></span>Resultado en el día</figcaption></figure></div></section>
+<section class="h2-bar"><div class="nx-w">
+<a href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></a>
+<div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lun a sáb</b>con o sin hora</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span><b>En el día</b>entrega digital</span></div>
+<div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>6 cuotas</b>con tarjeta</span></div></div></section>
+<section class="nx-sec"><div class="nx-w"><div class="h2-hd"><h2 class="nx-h2">Nuestros estudios</h2><a class="h2-more" href="estudios/">Ver todos →</a></div>
+<div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></section>
+<section class="nx-sec cl"><div class="nx-w"><h2 class="nx-h2" style="text-align:center">Así de simple</h2>
+<ol class="h2-steps"><li><i>1</i><b>Escríbenos</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
+<div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></section>
+<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
 {ubicacion()}'''
 
 PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w"><span class="nx-k">Antes de venir</span><h2 class="nx-h2">Cómo prepararte para tu radiografía</h2>

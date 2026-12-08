@@ -136,6 +136,45 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+/* inicio simple v2 */
+.h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
+.h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.h2-k{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
+.h2-hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;line-height:1;letter-spacing:-.035em;color:var(--nv);margin:14px 0 16px}
+.h2-hero h1 em{font-style:normal;color:var(--az)}
+.h2-t>p{font-size:20px;color:var(--su)}
+.h2-cta{font-size:17px;padding:16px 26px;box-shadow:0 14px 30px rgba(36,87,214,.3)}
+.h2-od{display:inline-block;margin-top:18px;color:var(--nv);font-weight:600;text-decoration:none;border-bottom:2px solid var(--ac)}
+.h2-f{margin:0;position:relative}
+.h2-f img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px rgba(18,40,74,.18)}
+.h2-chip{position:absolute;left:-18px;bottom:36px;background:#fff;border-radius:999px;padding:12px 18px;font-weight:700;color:var(--nv);box-shadow:0 14px 30px rgba(18,40,74,.18);display:flex;align-items:center;gap:10px}
+.h2-chip .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.h2-bar{background:#fff;padding:6px 0 28px}
+.h2-bar .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.h2-bar .nx-w>*{display:flex;align-items:center;gap:12px;background:var(--ce);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--tx)}
+.h2-bar svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.h2-bar span{display:grid;font-size:13px;color:var(--su)}.h2-bar b{font-size:16px;color:var(--nv)}
+.h2-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.h2-more{color:var(--az);font-weight:700;text-decoration:none;white-space:nowrap}
+.h2-rail{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px}
+.h2-card{display:block;background:#05080d;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s}
+.h2-card:hover{transform:translateY(-4px)}
+.h2-card img{width:100%!important;height:190px!important;max-height:none!important;object-fit:cover;object-position:center 30%;display:block;opacity:.92}
+.h2-card b{display:block;padding:12px 14px;font-size:15px}
+.h2-steps{list-style:none;padding:0;margin:28px auto 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px}
+.h2-steps li{text-align:center;display:grid;justify-items:center;gap:4px}
+.h2-steps i{font-style:normal;width:64px;height:64px;border-radius:50%;background:var(--az);color:#fff;font-weight:800;font-size:26px;display:grid;place-items:center;margin-bottom:8px;box-shadow:0 12px 26px rgba(36,87,214,.3)}
+.h2-steps b{font-size:20px;color:var(--nv)}.h2-steps span{color:var(--su)}
+@media(max-width:860px){
+ .h2-hero{padding:26px 0 18px}.h2-g{grid-template-columns:1fr;gap:26px}
+ .h2-chip{left:12px;bottom:14px}
+ .h2-bar .nx-w{grid-template-columns:1fr 1fr}
+ .h2-rail{grid-template-columns:1fr 1fr;gap:12px}
+ .h2-card img{height:150px!important}
+ .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
+ .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
+}
+
 /* portada de foto a todo lo ancho */
 .nx-hv{position:relative;min-height:640px;display:flex;align-items:center;background:#0d2342;color:#fff;overflow:hidden;isolation:isolate}
 .nx-hvbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%;z-index:-2}
@@ -243,24 +282,25 @@ p{margin:0;text-wrap:pretty}
 <nav class="nx-mn" id="mn" aria-label="Menú"><a href="" class="on" aria-current="page">inicio</a><a href="estudios/">estudios</a><a href="odontologos/">odontólogos</a><a href="contacto/">contacto</a></nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span class="tx">Agendar</span></a></div></header>
-<main><section class="nx-hv"><img class="nx-hvbg" src="img/paciente-eagle-1080.webp" srcset="img/paciente-eagle-640.webp 640w,img/paciente-eagle-1080.webp 1080w" sizes="100vw" width="1080" height="556" alt="Paciente haciéndose una radiografía panorámica en un equipo Eagle" fetchpriority="high">
-<div class="nx-w nx-hvc"><span class="nx-hvk">Centro de radiología dental en Montevideo</span>
-<h1>Tu radiografía dental, lista el mismo día</h1>
-<p class="ld">Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con equipo Eagle de Dabi Atlante.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Agendar por WhatsApp</a><a class="nx-btn g" href="tel:+59894056919">094 056 919</a></div>
-<a class="nx-loc" href="https://www.google.com/maps/search/?api=1&query=Avenida%20Rivera%203784%2C%20Montevideo%2C%20Uruguay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784, Montevideo</b>Dentro de CIEL Clínicas · Cómo llegar →</span></a></div>
-<div class="nx-hvx"><img src="img/rx-panoramica.webp" width="760" height="341" alt="" loading="lazy"><span><b>Tu estudio, listo hoy</b>Entrega digital en el día</span></div></section>
-<section class="nx-hvb"><div class="nx-w"><div><b>En el día</b><span>entrega digital</span></div><div><b>Lun a sáb</b><span>con o sin hora</span></div><div><b>6 cuotas</b><span>con tarjeta</span></div><div><b>Eagle</b><span>equipo Dabi Atlante</span></div></div></section>
-<section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
-<div class="nx-g3"><div class="nx-cd"><div class="nx-ic"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z"/><path d="M8 21h8M12 17v4"/><path d="M7 12h3l1.5-3 2 6 1.5-3H17"/></svg></div><h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo Eagle de Dabi Atlante y su programa Eagle Eye, que busca el mejor foco de cada panorámica.</p></div>
-<div class="nx-cd"><div class="nx-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>
-<div class="nx-cd"><div class="nx-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Precios competitivos</h3><p>Aceptamos efectivo, transferencia, débito y crédito hasta en 6 cuotas.</p></div></div></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Radiografías dentales que realizamos</h2><p class="nx-sub">Consulta el precio de tu estudio por WhatsApp antes de venir.</p><div class="nx-es"><div><b>Ortopantomografía (panorámica)</b><span>Una sola imagen con todos los dientes, los maxilares y las articulaciones.</span></div><div><b>Telerradiografía</b><span>Radiografía lateral de cráneo, base del estudio de ortodoncia.</span></div><div><b>Carpeta de estudio para ortodoncia</b><span>Los estudios que pide tu ortodoncista, juntos, con o sin mediciones.</span></div><div><b>Cefalometría oblicua</b><span>Estudio de cráneo para el diagnóstico y la planificación de ortodoncia.</span></div><div><b>Mediciones · telemetría</b><span>Medidas sobre las radiografías para planificar el tratamiento.</span></div><div><b>Frontal AP / PA</b><span>Radiografía frontal de cráneo para evaluar la simetría.</span></div><div><b>Bitewing</b><span>Muestra las caras entre los dientes para detectar caries.</span></div><div><b>ATM</b><span>Estudio de la articulación temporomandibular.</span></div><div><b>Carpal</b><span>Radiografía de mano y muñeca para conocer la edad ósea.</span></div><div><b>Senos maxilares</b><span>Imagen de los senos maxilares.</span></div><div><b>Fotografía clínica</b><span>Fotos de la cara y la boca para el registro del caso.</span></div></div><div class="nx-ctas"><a class="nx-btn p" href="estudios/">Ver todos los estudios con ejemplos</a></div></div></section>
-<section class="nx-sec"><div class="nx-w"><span class="nx-k">Cómo funciona</span><h2 class="nx-h2">Tu estudio en tres pasos</h2>
-<ol class="nx-ps"><li><b>Escríbenos por WhatsApp</b><span>Cuéntanos qué estudio te indicó tu odontólogo.</span></li>
-<li><b>Te confirmamos precio y horario</b><span>Puedes venir con hora o sin agendar, de lunes a sábado.</span></li>
-<li><b>Recibes tu estudio el mismo día</b><span>Te lo entregamos en formato digital.</span></li></ol></div></section>
-<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes por WhatsApp y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Ver cómo trabajamos</a></div></section>
+<main><section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
+<span class="h2-k">Radiología dental · Montevideo</span>
+<h1>Tu radiografía dental, <em>lista hoy.</em></h1>
+<p>Escríbenos, ven y llévate tu estudio el mismo día.</p>
+<div class="nx-ctas"><a class="nx-btn p h2-cta" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Agendar por WhatsApp</a></div>
+<a class="h2-od" href="odontologos/">¿Eres odontólogo? Envíanos pacientes →</a></div>
+<figure class="h2-f"><img src="img/hero-sonrisa-1100.webp" srcset="img/hero-sonrisa-600.webp 600w,img/hero-sonrisa-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="1258" alt="Paciente sonriendo junto a su odontólogo" fetchpriority="high">
+<figcaption class="h2-chip"><span class="dot"></span>Resultado en el día</figcaption></figure></div></section>
+<section class="h2-bar"><div class="nx-w">
+<a href="https://www.google.com/maps/search/?api=1&query=Avenida%20Rivera%203784%2C%20Montevideo%2C%20Uruguay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></a>
+<div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lun a sáb</b>con o sin hora</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span><b>En el día</b>entrega digital</span></div>
+<div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>6 cuotas</b>con tarjeta</span></div></div></section>
+<section class="nx-sec"><div class="nx-w"><div class="h2-hd"><h2 class="nx-h2">Nuestros estudios</h2><a class="h2-more" href="estudios/">Ver todos →</a></div>
+<div class="h2-rail"><a class="h2-card" href="estudios/"><img src="img/rx-panoramica.webp" width="760" height="341" alt="Ejemplo de panorámica" loading="lazy" decoding="async"><b>Panorámica</b></a><a class="h2-card" href="estudios/"><img src="img/rx-tele-lateral.webp" width="760" height="616" alt="Ejemplo de telerradiografía" loading="lazy" decoding="async"><b>Telerradiografía</b></a><a class="h2-card" href="estudios/"><img src="img/rx-orto.webp" width="760" height="462" alt="Ejemplo de carpeta de ortodoncia" loading="lazy" decoding="async"><b>Carpeta de ortodoncia</b></a><a class="h2-card" href="estudios/"><img src="img/rx-bitewing.webp" width="760" height="461" alt="Ejemplo de bitewing" loading="lazy" decoding="async"><b>Bitewing</b></a><a class="h2-card" href="estudios/"><img src="img/rx-atm.webp" width="760" height="461" alt="Ejemplo de atm" loading="lazy" decoding="async"><b>ATM</b></a><a class="h2-card" href="estudios/"><img src="img/rx-carpal.webp" width="760" height="601" alt="Ejemplo de carpal" loading="lazy" decoding="async"><b>Carpal</b></a></div></div></section>
+<section class="nx-sec cl"><div class="nx-w"><h2 class="nx-h2" style="text-align:center">Así de simple</h2>
+<ol class="h2-steps"><li><i>1</i><b>Escríbenos</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
+<div class="nx-ctas" style="justify-content:center"><a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Agendar por WhatsApp</a></div></div></section>
+<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">Para odontólogos</span><h2>Envíanos a tus pacientes y recibe el estudio en el día.</h2></div><a class="nx-btn b" href="odontologos/">Hacer un pedido</a></div></section>
 <section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Dónde estamos</span><h2 class="nx-h2">Centro de radiología dental en Montevideo</h2><p class="nx-sub">Estamos dentro de CIEL Clínicas, en Av. Rivera 3784.</p>
 <div class="nx-ub"><div class="nx-dt">
 <div><small>Dirección</small><b>Av. Rivera 3784, Montevideo · dentro de CIEL Clínicas</b></div>
