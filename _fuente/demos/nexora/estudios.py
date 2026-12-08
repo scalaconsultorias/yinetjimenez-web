@@ -1,0 +1,73 @@
+# Página /estudios/ con ilustración tipo radiografía de cada estudio
+S='stroke="#cfe3ff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"'
+F='fill="#e8f1fb"'
+def box(inner):
+    return f'<svg viewBox="0 0 160 110" role="img" aria-hidden="true"><rect width="160" height="110" rx="12" fill="url(#xr)"/>{inner}</svg>'
+def teeth(y0,n,w,h,curve,inv=False):
+    out=''
+    for i in range(n):
+        c=abs(i-(n-1)/2)
+        y=y0+(c**2*curve if not inv else -c**2*curve)
+        out+=f'<rect x="{18+i*(124/n):.1f}" y="{y:.1f}" width="{124/n-2:.1f}" height="{h-c*1.2:.1f}" rx="3" {F} opacity=".85"/>'
+    return out
+ILU={
+'Ortopantomografía (panorámica)': box(teeth(30,16,7,22,.18)+teeth(56,16,7,20,.14,True)+f'<path d="M12 22 Q80 2 148 22" {S} opacity=".5"/><path d="M12 92 Q80 112 148 92" {S} opacity=".5"/>'),
+'Bitewing': box(''.join(f'<path d="M{30+i*26} 54 v-22 q11 -8 22 0 v22 z" {F} opacity=".85"/><path d="M{30+i*26} 58 v22 q11 8 22 0 v-22 z" {F} opacity=".85"/>' for i in range(4))+f'<circle cx="69" cy="44" r="4" fill="#12284A"/><circle cx="69" cy="44" r="8" {S}/>'),
+'ATM': box(f'<path d="M30 30 Q60 18 92 30 Q118 40 120 62" {S}/><path d="M50 86 Q78 70 96 74 L118 56" {S}/><circle cx="118" cy="52" r="9" {F} opacity=".85"/><path d="M104 40 q14 -6 26 6" {S} opacity=".6"/>'),
+'Senos maxilares': box(f'<ellipse cx="80" cy="55" rx="42" ry="44" {S} opacity=".55"/><path d="M52 40 q10 -8 20 0 q-4 22 -10 24 q-6 -2 -10 -24z" {F} opacity=".8"/><path d="M88 40 q10 -8 20 0 q-4 22 -10 24 q-6 -2 -10 -24z" {F} opacity=".8"/><path d="M80 34 v30" {S}/><path d="M60 82 q20 10 40 0" {S}/>'),
+'Telerradiografía': box(f'<path d="M58 92 Q40 80 42 56 Q42 24 76 18 Q112 14 122 40 Q126 56 116 62 L120 72 L112 74 L114 84 Q100 94 84 90 L78 98" {S}/><circle cx="102" cy="44" r="7" {S} opacity=".6"/><path d="M92 76 h16" {S} opacity=".7"/>'),
+'Cefalometría oblicua': box(f'<g transform="rotate(-14 80 55)"><path d="M58 92 Q40 80 42 56 Q42 24 76 18 Q112 14 122 40 Q126 56 116 62 L120 72 L112 74 L114 84 Q100 94 84 90 L78 98" {S}/></g><path d="M22 96 L138 16" stroke="#5FE0C8" stroke-width="2" stroke-dasharray="5 5"/>'),
+'Mediciones · telemetría': box(f'<path d="M58 92 Q40 80 42 56 Q42 24 76 18 Q112 14 122 40 Q126 56 116 62 L120 72 L112 74 L114 84 Q100 94 84 90 L78 98" {S} opacity=".55"/><g stroke="#5FE0C8" stroke-width="2" fill="none"><path d="M60 40 L104 46 L96 86"/><path d="M50 62 L120 66"/></g><g fill="#5FE0C8"><circle cx="60" cy="40" r="3.5"/><circle cx="104" cy="46" r="3.5"/><circle cx="96" cy="86" r="3.5"/><circle cx="50" cy="62" r="3.5"/><circle cx="120" cy="66" r="3.5"/></g>'),
+'Frontal AP / PA': box(f'<path d="M80 12 Q118 12 120 50 Q120 74 106 88 Q94 100 80 100 Q66 100 54 88 Q40 74 40 50 Q42 12 80 12z" {S}/><ellipse cx="64" cy="48" rx="10" ry="9" {F} opacity=".75"/><ellipse cx="96" cy="48" rx="10" ry="9" {F} opacity=".75"/><path d="M80 56 l-5 12 h10z" {F} opacity=".75"/><path d="M62 80 q18 8 36 0" {S}/><path d="M80 12 v88" stroke="#5FE0C8" stroke-width="1.5" stroke-dasharray="4 5"/>'),
+'Carpal': box(f'<path d="M58 100 L60 66 Q62 56 72 54 L98 54 Q108 56 108 66 L106 100" {S}/>'+''.join(f'<g {F} opacity=".85"><rect x="{x}" y="{y}" width="7" height="12" rx="3"/><rect x="{x}" y="{y-15}" width="7" height="12" rx="3"/><rect x="{x}" y="{y-28}" width="7" height="10" rx="3"/></g>' for x,y in ((64,40),(75,36),(86,38),(97,44)))+f'<rect x="44" y="62" width="7" height="12" rx="3" {F} opacity=".85" transform="rotate(-35 47 68)"/><g {F} opacity=".7"><circle cx="72" cy="78" r="4"/><circle cx="82" cy="76" r="4"/><circle cx="92" cy="78" r="4"/><circle cx="77" cy="88" r="4"/><circle cx="88" cy="88" r="4"/></g>'),
+'Carpeta de estudio para ortodoncia': box(f'<rect x="30" y="30" width="66" height="54" rx="6" {S} opacity=".45" transform="rotate(-9 63 57)"/><rect x="48" y="22" width="80" height="64" rx="7" fill="#0d3466" stroke="#cfe3ff" stroke-width="2.2"/><path d="M60 46 Q88 34 116 46" {S}/><path d="M60 62 Q88 74 116 62" {S}/><path d="M60 76 h30" stroke="#5FE0C8" stroke-width="2.2"/><path d="M48 30 h28 l6 -8 h-34z" {F} opacity=".6"/>'),
+'Fotografía clínica': box(f'<rect x="38" y="30" width="84" height="56" rx="10" {S}/><path d="M62 30 l6 -9 h24 l6 9" {S}/><circle cx="80" cy="58" r="17" {S}/><path d="M72 58 q8 7 16 0" stroke="#5FE0C8" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="110" cy="40" r="3" {F}/>'),
+}
+GRUPOS=[
+ ('Diagnóstico general','Para controles, caries, dolor y planificación de tratamientos.',[
+  ('Ortopantomografía (panorámica)','Panorámica u OPT','Muestra en una sola imagen todos los dientes, las raíces, los maxilares y las articulaciones.','Controles generales, muelas de juicio y planificación de tratamientos.'),
+  ('Bitewing','Aleta de mordida','Muestra las coronas de los dientes de arriba y de abajo, una junto a la otra.','Detectar caries entre los dientes y controlar el nivel del hueso.'),
+  ('ATM','Articulación temporomandibular','Muestra las articulaciones que unen la mandíbula con el cráneo.','Dolor, ruidos o dificultad para abrir y cerrar la boca.'),
+  ('Senos maxilares','Senos paranasales','Muestra los senos maxilares, por encima de las muelas superiores.','Estudios previos a implantes o molestias en el maxilar superior.'),
+ ]),
+ ('Ortodoncia','Los estudios que pide tu ortodoncista para planificar el tratamiento.',[
+  ('Carpeta de estudio para ortodoncia','Con o sin mediciones','Reúne en un solo paquete los estudios que pide tu ortodoncista. La versión con mediciones incluye también el análisis de medidas.','Diagnóstico y planificación del tratamiento de ortodoncia.'),
+  ('Telerradiografía','Lateral de cráneo','Muestra el perfil del cráneo, los maxilares y los dientes.','Base de la cefalometría y del diagnóstico de ortodoncia.'),
+  ('Mediciones · telemetría','Análisis de medidas','Trazados de puntos, ángulos y distancias sobre las radiografías.','Que el ortodoncista planifique el tratamiento con datos precisos.'),
+  ('Cefalometría oblicua','Proyección oblicua','Imagen del cráneo tomada en ángulo, que complementa el estudio de perfil.','Completar el diagnóstico cuando el ortodoncista lo indica.'),
+  ('Frontal AP / PA','Cráneo de frente','Muestra el cráneo y la cara de frente.','Evaluar la simetría de la cara y de los maxilares.'),
+  ('Carpal','Mano y muñeca','Muestra los huesos de la mano y la muñeca.','Conocer la edad ósea y la etapa de crecimiento antes de un tratamiento.'),
+  ('Fotografía clínica','Fotos de cara y boca','Fotos de frente, de perfil y del interior de la boca.','Registrar el caso y comparar el antes y el después.'),
+ ]),
+]
+def pagina(WA_GEN, ICONWA):
+    defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
+    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Todos nuestros estudios</h1><p>Mira qué muestra cada estudio y para qué se usa. Consulta el precio por WhatsApp y recibe tu estudio el mismo día.</p>
+<div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'</div></div></section>'
+    for i,(g,sub,items) in enumerate(GRUPOS):
+        out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><span class="nx-k">{len(items)} estudios</span><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="nx-eg">'
+        for t,alias,que,para in items:
+            out+=f'''<article class="nx-ec"><div class="nx-ei">{ILU[t]}</div><div class="nx-eb"><h3>{t}</h3><span class="nx-ea">{alias}</span>
+<p><b>Qué muestra:</b> {que}</p><p><b>Para qué se usa:</b> {para}</p>
+<a class="nx-el" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener">{ICONWA}Consultar precio</a></div></article>'''
+        out+='</div></div></section>'
+    out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué estudio es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
+    return out
+CSS=r"""
+.nx-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.nx-jump a{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.nx-eg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.nx-ec{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(18,40,74,.07)}
+.nx-sec:not(.cl) .nx-ec{background:var(--ce);box-shadow:none}
+.nx-ei{padding:14px 14px 0}
+.nx-ei svg{display:block;width:100%;height:auto;border-radius:12px}
+.nx-eb{padding:16px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.nx-eb h3{font-size:19px;font-weight:800;color:var(--nv)}
+.nx-ea{font-size:13px;font-weight:600;color:var(--az);margin-top:-4px}
+.nx-eb p{font-size:15px;color:var(--su)}
+.nx-eb p b{color:var(--tx);font-weight:600}
+.nx-el{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--az);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.nx-el svg{width:17px;height:17px}
+@media(max-width:1080px){.nx-eg{grid-template-columns:repeat(3,1fr)}}@media(max-width:860px){.nx-eg{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nx-eg{grid-template-columns:1fr}}
+"""

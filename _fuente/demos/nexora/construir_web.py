@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Genera la web de Nexora Imagen (4 páginas + aviso de privacidad)
 import os, shutil, json, urllib.parse
+import estudios as EST
 OUT = '/home/claude/yinetjimenez-web/demos/laboratorio-radiologico/web'
 WA_NUM = '59894056919'
 def wa(msg): return f'https://wa.me/{WA_NUM}?text=' + urllib.parse.quote(msg)
@@ -154,6 +155,7 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .lg a{color:#b9cde6}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
+"""+EST.CSS+r"""
 
 /* formulario que lleva a WhatsApp */
 .nx-dlg{border:0;padding:0;border-radius:22px;max-width:460px;width:calc(100% - 24px);box-shadow:0 30px 80px rgba(0,0,0,.3)}
@@ -198,7 +200,7 @@ PANO = '''<svg viewBox="0 0 400 210" aria-hidden="true"><defs><radialGradient id
 <g fill="none" stroke="#7CC4FF" stroke-width="2" opacity=".55"><path d="M30 40 Q200 -10 370 40"/><path d="M30 172 Q200 222 370 172"/></g></svg>'''
 
 def page(slug, title, desc, body, on, rel, ld=None):
-    menu = [('', 'inicio'), ('pacientes/', 'pacientes'), ('odontologos/', 'odontólogos'), ('contacto/', 'contacto')]
+    menu = [('', 'inicio'), ('estudios/', 'estudios'), ('pacientes/', 'pacientes'), ('odontologos/', 'odontólogos'), ('contacto/', 'contacto')]
     mn = ''.join(f'<a href="{rel}{h}"' + (' class="on" aria-current="page"' if h == on else '') + f'>{t}</a>' for h, t in menu)
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     return f'''<!DOCTYPE html><html lang="es-UY"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -217,7 +219,7 @@ def page(slug, title, desc, body, on, rel, ld=None):
 <script>(()=>{{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)}});
 window.dataLayer=window.dataLayer||[];const N='{WA_NUM}',d=document.getElementById('dlg');
 const modo=(f,k)=>{{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od')}};
-document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();modo(d.querySelector('form'),a.dataset.wz);d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
+document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();const fo=d.querySelector('form');modo(fo,a.dataset.wz);fo.elements.es.value=a.dataset.es||'No estoy seguro';d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
 d.addEventListener('click',e=>{{if(e.target===d||e.target.closest('.nx-x'))d.close()}});
 document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
 const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'. Disponibilidad: '+cu+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'. Me gustaría ir: '+cu+'.';
@@ -238,7 +240,7 @@ ESTUDIOS = [
  ('Senos maxilares', 'Imagen de los senos maxilares.'),
  ('Fotografía clínica', 'Fotos de la cara y la boca para el registro del caso.'),
 ]
-def estudios(): return '<div class="nx-es">' + ''.join(f'<div><b>{t}</b><span>{d}</span></div>' for t, d in ESTUDIOS) + '</div>'
+def estudios(rel=''): return '<div class="nx-es">' + ''.join(f'<div><b>{t}</b><span>{d}</span></div>' for t, d in ESTUDIOS) + f'</div><div class="nx-ctas"><a class="nx-btn p" href="{rel}estudios/">Ver todos los estudios con ejemplos</a></div>'
 
 HORARIO = 'Lunes a viernes de 10 a 18 h · sábados de 10 a 14 h'
 LD = {"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Nexora Imagen",
@@ -286,7 +288,7 @@ PACIENTES = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" styl
 <li>Al llegar te pediremos que te quites lentes, aretes, piercings de la cara, cadenas y prótesis o aparatos removibles. No intentes quitarte brackets ni aparatos fijos.</li>
 <li>Si estás embarazada o crees que podrías estarlo, avísanos antes del estudio.</li>
 <li>Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</li></ul></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2>{estudios()}</div></section>
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2>{estudios('../')}</div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
 <details><summary>¿Cuánto cuesta mi estudio?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
 <details><summary>¿Hacen el estudio que me pidió mi odontólogo?</summary><p>Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes.</p></details>
@@ -309,7 +311,7 @@ ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="
 <ol class="nx-ps"><li><b>Escríbenos</b><span>Envía por WhatsApp el nombre del paciente y el estudio que indicas.</span></li>
 <li><b>Coordinamos con tu paciente</b><span>Le confirmamos precio y horario.</span></li>
 <li><b>Recibe el estudio</b><span>Entregamos el estudio en formato digital el mismo día.</span></li></ol></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Estudios disponibles</h2>{estudios()}
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Estudios disponibles</h2>{estudios('../')}
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>'''
 
 CONTACTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Contacto</span><h1>Agenda tu estudio</h1><p>Elige tu estudio y el día, y te respondemos por WhatsApp con el precio y el horario.</p></div></section>
@@ -330,6 +332,7 @@ PRIV = '''<section class="nx-ph"><div class="nx-w"><h1>Aviso de privacidad</h1><
 
 PAGES = [
  ('', '', 'Nexora Imagen · Radiología odontológica en Montevideo', 'Panorámica, telerradiografía y carpeta de ortodoncia en Av. Rivera 3784. Resultados en el día, abrimos los sábados. Consulta el precio por WhatsApp.', INICIO, LD),
+ ('estudios/', '../', 'Estudios · Nexora Imagen', 'Panorámica, telerradiografía, carpeta de ortodoncia, bitewing, ATM, carpal y más: qué muestra cada estudio y para qué se usa. Resultados en el día.', EST.pagina(WA_GEN, ICON['wa']), None),
  ('pacientes/', '../', 'Pacientes · Nexora Imagen', 'Cómo prepararte para tu radiografía dental, estudios, precios por WhatsApp y preguntas frecuentes.', PACIENTES, None),
  ('odontologos/', '../', 'Odontólogos · Nexora Imagen', 'Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.', ODONTO, None),
  ('contacto/', '../', 'Contacto · Nexora Imagen', 'Agenda tu estudio por WhatsApp al 094 056 919. Av. Rivera 3784, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.', CONTACTO, LD),

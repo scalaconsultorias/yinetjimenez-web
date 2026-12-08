@@ -131,6 +131,24 @@ p{margin:0;text-wrap:pretty}
 .nx-ft .nw{white-space:nowrap}
 .nx-an{scroll-margin-top:90px}
 
+.nx-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.nx-jump a{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.nx-eg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.nx-ec{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(18,40,74,.07)}
+.nx-sec:not(.cl) .nx-ec{background:var(--ce);box-shadow:none}
+.nx-ei{padding:14px 14px 0}
+.nx-ei svg{display:block;width:100%;height:auto;border-radius:12px}
+.nx-eb{padding:16px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.nx-eb h3{font-size:19px;font-weight:800;color:var(--nv)}
+.nx-ea{font-size:13px;font-weight:600;color:var(--az);margin-top:-4px}
+.nx-eb p{font-size:15px;color:var(--su)}
+.nx-eb p b{color:var(--tx);font-weight:600}
+.nx-el{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--az);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.nx-el svg{width:17px;height:17px}
+@media(max-width:1080px){.nx-eg{grid-template-columns:repeat(3,1fr)}}@media(max-width:860px){.nx-eg{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nx-eg{grid-template-columns:1fr}}
+
+
 /* formulario que lleva a WhatsApp */
 .nx-dlg{border:0;padding:0;border-radius:22px;max-width:460px;width:calc(100% - 24px);box-shadow:0 30px 80px rgba(0,0,0,.3)}
 .nx-dlg::backdrop{background:rgba(10,25,50,.55)}
@@ -154,7 +172,7 @@ p{margin:0;text-wrap:pretty}
 [hidden]{display:none!important}
 </style></head><body>
 <header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="../" aria-label="Nexora Imagen, inicio"><img src="../img/icono-96.webp" srcset="../img/icono-48.webp 48w,../img/icono-96.webp 96w,../img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
-<nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../pacientes/" class="on" aria-current="page">pacientes</a><a href="../odontologos/">odontólogos</a><a href="../contacto/">contacto</a></nav>
+<nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../estudios/">estudios</a><a href="../pacientes/" class="on" aria-current="page">pacientes</a><a href="../odontologos/">odontólogos</a><a href="../contacto/">contacto</a></nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span class="tx">Agendar</span></a></div></header>
 <main><section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para pacientes</span><h1>Tu radiografía dental, fácil y rápida</h1><p>Consulta el precio por WhatsApp, ven con hora o sin agendar y recibe tu estudio el mismo día.</p>
@@ -165,7 +183,7 @@ p{margin:0;text-wrap:pretty}
 <li>Al llegar te pediremos que te quites lentes, aretes, piercings de la cara, cadenas y prótesis o aparatos removibles. No intentes quitarte brackets ni aparatos fijos.</li>
 <li>Si estás embarazada o crees que podrías estarlo, avísanos antes del estudio.</li>
 <li>Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</li></ul></div></section>
-<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2><div class="nx-es"><div><b>Ortopantomografía (panorámica)</b><span>Una sola imagen con todos los dientes, los maxilares y las articulaciones.</span></div><div><b>Telerradiografía</b><span>Radiografía lateral de cráneo, base del estudio de ortodoncia.</span></div><div><b>Carpeta de estudio para ortodoncia</b><span>Los estudios que pide tu ortodoncista, juntos, con o sin mediciones.</span></div><div><b>Cefalometría oblicua</b><span>Estudio de cráneo para el diagnóstico y la planificación de ortodoncia.</span></div><div><b>Mediciones · telemetría</b><span>Medidas sobre las radiografías para planificar el tratamiento.</span></div><div><b>Frontal AP / PA</b><span>Radiografía frontal de cráneo para evaluar la simetría.</span></div><div><b>Bitewing</b><span>Muestra las caras entre los dientes para detectar caries.</span></div><div><b>ATM</b><span>Estudio de la articulación temporomandibular.</span></div><div><b>Carpal</b><span>Radiografía de mano y muñeca para conocer la edad ósea.</span></div><div><b>Senos maxilares</b><span>Imagen de los senos maxilares.</span></div><div><b>Fotografía clínica</b><span>Fotos de la cara y la boca para el registro del caso.</span></div></div></div></section>
+<section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2><div class="nx-es"><div><b>Ortopantomografía (panorámica)</b><span>Una sola imagen con todos los dientes, los maxilares y las articulaciones.</span></div><div><b>Telerradiografía</b><span>Radiografía lateral de cráneo, base del estudio de ortodoncia.</span></div><div><b>Carpeta de estudio para ortodoncia</b><span>Los estudios que pide tu ortodoncista, juntos, con o sin mediciones.</span></div><div><b>Cefalometría oblicua</b><span>Estudio de cráneo para el diagnóstico y la planificación de ortodoncia.</span></div><div><b>Mediciones · telemetría</b><span>Medidas sobre las radiografías para planificar el tratamiento.</span></div><div><b>Frontal AP / PA</b><span>Radiografía frontal de cráneo para evaluar la simetría.</span></div><div><b>Bitewing</b><span>Muestra las caras entre los dientes para detectar caries.</span></div><div><b>ATM</b><span>Estudio de la articulación temporomandibular.</span></div><div><b>Carpal</b><span>Radiografía de mano y muñeca para conocer la edad ósea.</span></div><div><b>Senos maxilares</b><span>Imagen de los senos maxilares.</span></div><div><b>Fotografía clínica</b><span>Fotos de la cara y la boca para el registro del caso.</span></div></div><div class="nx-ctas"><a class="nx-btn p" href="../estudios/">Ver todos los estudios con ejemplos</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
 <details><summary>¿Cuánto cuesta mi estudio?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
 <details><summary>¿Hacen el estudio que me pidió mi odontólogo?</summary><p>Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes.</p></details>
@@ -196,7 +214,7 @@ p{margin:0;text-wrap:pretty}
 <script>(()=>{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)});
 window.dataLayer=window.dataLayer||[];const N='59894056919',d=document.getElementById('dlg');
 const modo=(f,k)=>{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od')};
-document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{if(!d.showModal)return;e.preventDefault();modo(d.querySelector('form'),a.dataset.wz);d.showModal();dataLayer.push({event:'abrir_formulario',tipo:a.dataset.wz})}));
+document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{if(!d.showModal)return;e.preventDefault();const fo=d.querySelector('form');modo(fo,a.dataset.wz);fo.elements.es.value=a.dataset.es||'No estoy seguro';d.showModal();dataLayer.push({event:'abrir_formulario',tipo:a.dataset.wz})}));
 d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.nx-x'))d.close()});
 document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{}).value||'';
 const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'. Disponibilidad: '+cu+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'. Me gustaría ir: '+cu+'.';
