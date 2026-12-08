@@ -529,7 +529,7 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></div></section>
 {contacto_mapa()}'''
 
-PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w pr-w"><img class="pr-i" src="../img/paciente-delantal-600.webp" width="600" height="401" alt="Paciente con delantal protector listo para su radiografía" loading="lazy" decoding="async"><div><h2 class="nx-h2">Antes de venir</h2>
+PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w pr-w"><img class="pr-i" src="../img/sala-panoramica-700.webp" srcset="../img/sala-panoramica-700.webp 700w,../img/sala-panoramica-1400.webp 1400w" sizes="(max-width:860px) 92vw,460px" width="1400" height="1050" alt="Sala de radiografía panorámica con delantal protector y radiografía en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Antes de venir</h2>
 <div class="pr-g"><div><i>📄</i><b>Trae la orden</b><span>Si no la tienes, aquí te la indican.</span></div>
 <div><i>🍽️</i><b>No hace falta ayuno</b><span>Come y toma agua normal.</span></div>
 <div><i>💍</i><b>Sin metales</b><span>Lentes, aretes y cadenas fuera. Los brackets no.</span></div>
@@ -547,7 +547,7 @@ FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><spa
 </div></div></section>'''
 
 
-ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1100.webp" srcset="../img/odonto-700.webp 700w,../img/odonto-1100.webp 1100w" sizes="100vw" width="1100" height="734" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
+ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1400.webp" srcset="../img/odonto-800.webp 800w,../img/odonto-1400.webp 1400w,../img/odonto-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
 <div class="od-t nx-w"><p class="od-k">aliados de los odontólogos de Montevideo</p><h1>Para que tu paciente sí se haga el estudio</h1>
 <div class="nx-ctas"><a class="nx-btn od-b1" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2 rv">Un laboratorio pensado para tu consultorio</h2>
