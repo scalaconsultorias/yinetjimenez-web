@@ -80,6 +80,9 @@ p{margin:0;text-wrap:pretty}
 .nx-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .nx-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .nx-chips span{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 13px;font-size:14px;color:#e6eef9}
+.nx-eq{margin:0;background:#fff;border-radius:22px;padding:18px 18px 12px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.nx-eq img{width:100%;height:auto;display:block}
+.nx-eq figcaption{font-size:13px;color:var(--su);text-align:center;margin-top:6px}
 .nx-pano{background:#06203f;border-radius:22px;padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
 .nx-pano svg{width:100%;height:auto;display:block}
 .nx-pano .lb{display:flex;justify-content:space-between;font-size:13px;color:#9fc1e6;margin-top:12px}
@@ -267,9 +270,9 @@ INICIO = f'''<section class="nx-hero"><div class="nx-w"><div><span class="nx-k">
 <p class="ld">En Nexora sabes qué estudio te vas a hacer, cuánto cuesta y cuándo puedes venir. Todo por WhatsApp.</p>
 <div class="nx-ctas"><a class="nx-btn b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Consultar por WhatsApp</a><a class="nx-btn g" href="odontologos/">Soy odontólogo</a></div>
 <div class="nx-chips"><span>Resultados en el día</span><span>Entrega digital</span><span>Abrimos los sábados</span><span>Hasta 6 cuotas</span></div></div>
-<div class="nx-pano">{PANO}<div class="lb"><span>Ortopantomografía</span><span>Eagle Eye · panorámico 2D</span></div></div></div></section>
+<figure class="nx-eq"><img src="img/eagle-2d-ceph-900.webp" srcset="img/eagle-2d-ceph-480.webp 480w,img/eagle-2d-ceph-900.webp 900w" sizes="(max-width:860px) 92vw,480px" width="900" height="787" alt="Equipo panorámico y cefalométrico Eagle de Dabi Atlante" fetchpriority="high"><figcaption>Equipo Eagle de Dabi Atlante · panorámica y telerradiografía</figcaption></figure></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué Nexora</span><h2 class="nx-h2">El estudio que necesitas, sin vueltas</h2>
-<div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo panorámico Eagle Eye para obtener imágenes nítidas.</p></div>
+<div class="nx-g3"><div class="nx-cd">{ic('tec')}<h3>Equipo de última tecnología</h3><p>Trabajamos con un equipo Eagle de Dabi Atlante y su programa Eagle Eye, que busca el mejor foco de cada panorámica.</p></div>
 <div class="nx-cd">{ic('reloj')}<h3>Resultados en el día</h3><p>Recibes tu estudio en formato digital el mismo día.</p></div>
 <div class="nx-cd">{ic('pago')}<h3>Precios competitivos</h3><p>Aceptamos efectivo, transferencia, débito y crédito hasta en 6 cuotas.</p></div></div></div></section>
 <section class="nx-sec cl"><div class="nx-w"><span class="nx-k">Estudios</span><h2 class="nx-h2">Qué estudios realizamos</h2><p class="nx-sub">Consulta el precio de tu estudio por WhatsApp antes de venir.</p>{estudios()}</div></section>
@@ -307,6 +310,10 @@ ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="
 <div class="nx-cd">{ic('diente')}<h3>Carpeta de ortodoncia</h3><p>Telerradiografía, cefalometría, mediciones y fotografía clínica, con o sin mediciones.</p></div>
 <div class="nx-cd">{ic('cal')}<h3>Abrimos los sábados</h3><p>{HORARIO}, con hora o por orden de llegada.</p></div>
 <div class="nx-cd">{ic('pago')}<h3>Facilidades para tu paciente</h3><p>Precios competitivos y pago en efectivo, transferencia, débito o crédito hasta en 6 cuotas.</p></div></div></div></section>
+<section class="nx-sec cl"><div class="nx-w nx-g2" style="margin-top:0;align-items:center"><figure class="nx-eq" style="box-shadow:none"><img src="../img/eagle-tele-900.webp" srcset="../img/eagle-tele-480.webp 480w,../img/eagle-tele-900.webp 900w" sizes="(max-width:860px) 92vw,540px" width="900" height="620" alt="Brazo cefalométrico del equipo Eagle de Dabi Atlante" loading="lazy"><figcaption>Brazo cefalométrico del equipo Eagle</figcaption></figure>
+<div><span class="nx-k">Nuestro equipo</span><h2 class="nx-h2">Eagle de Dabi Atlante</h2><p class="nx-sub">Un solo equipo para la panorámica y las telerradiografías que pide el ortodoncista.</p>
+<ul class="nx-li"><li>Panorámica, bitewing, ATM y senos maxilares.</li><li>Telerradiografía lateral, frontal AP/PA, oblicua y carpal.</li><li>Programa Eagle Eye: elige el mejor foco de la panorámica para ver con más detalle incisivos, caninos, ATM y conductos.</li></ul>
+<div class="nx-ctas"><a class="nx-btn p" href="../estudios/">Ver ejemplos de cada estudio</a></div></div></div></section>
 <section class="nx-sec os"><div class="nx-w"><span class="nx-k">Cómo derivar</span><h2 class="nx-h2">Tres pasos, todo por WhatsApp</h2>
 <ol class="nx-ps"><li><b>Escríbenos</b><span>Envía por WhatsApp el nombre del paciente y el estudio que indicas.</span></li>
 <li><b>Coordinamos con tu paciente</b><span>Le confirmamos precio y horario.</span></li>

@@ -40,17 +40,25 @@ GRUPOS=[
   ('Fotografía clínica','Fotos de cara y boca','Fotos de frente, de perfil y del interior de la boca.','Registrar el caso y comparar el antes y el después.'),
  ]),
 ]
+RX={'Ortopantomografía (panorámica)':('panoramica',609,274),'Bitewing':('bitewing',453,275),'ATM':('atm',452,275),'Senos maxilares':('senos',449,415),
+ 'Telerradiografía':('tele-lateral',453,368),'Cefalometría oblicua':('oblicua',452,358),'Frontal AP / PA':('frontal',453,358),'Carpal':('carpal',453,359),
+ 'Carpeta de estudio para ortodoncia':('orto',452,275)}
+def visual(t):
+    if t in RX:
+        n,w,h=RX[t]
+        return f'<div class="nx-ei rx"><img src="../img/rx-{n}.webp" width="{w}" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"></div>'
+    return f'<div class="nx-ei">{ILU[t]}</div>'
 def pagina(WA_GEN, ICONWA):
     defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg>'
-    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Todos nuestros estudios</h1><p>Mira qué muestra cada estudio y para qué se usa. Consulta el precio por WhatsApp y recibe tu estudio el mismo día.</p>
+    out=defs+'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Todos nuestros estudios</h1><p>Mira un ejemplo real de cada estudio, qué muestra y para qué se usa. Consulta el precio por WhatsApp y recibe tu estudio el mismo día.</p>
 <div class="nx-jump">'''+''.join(f'<a href="#g{i}">{g}</a>' for i,(g,_,_) in enumerate(GRUPOS))+'</div></div></section>'
     for i,(g,sub,items) in enumerate(GRUPOS):
         out+=f'<section class="nx-sec{" cl" if i%2 else ""} nx-an" id="g{i}"><div class="nx-w"><span class="nx-k">{len(items)} estudios</span><h2 class="nx-h2">{g}</h2><p class="nx-sub">{sub}</p><div class="nx-eg">'
         for t,alias,que,para in items:
-            out+=f'''<article class="nx-ec"><div class="nx-ei">{ILU[t]}</div><div class="nx-eb"><h3>{t}</h3><span class="nx-ea">{alias}</span>
+            out+=f'''<article class="nx-ec">{visual(t)}<div class="nx-eb"><h3>{t}</h3><span class="nx-ea">{alias}</span>
 <p><b>Qué muestra:</b> {que}</p><p><b>Para qué se usa:</b> {para}</p>
 <a class="nx-el" href="{WA_GEN}" data-wz="pac" data-es="{t}" target="_blank" rel="noopener">{ICONWA}Consultar precio</a></div></article>'''
-        out+='</div></div></section>'
+        out+='</div><p class="nx-nota">Imágenes de ejemplo tomadas con equipos Eagle de Dabi Atlante, la misma línea de equipos que usamos en Nexora.</p></div></section>'
     out+=f'''<section class="nx-sec os"><div class="nx-w nx-bd"><div><span class="nx-k">¿No sabes cuál necesitas?</span><h2>Envíanos una foto de la orden de tu odontólogo y te decimos qué estudio es y cuánto cuesta.</h2></div><a class="nx-btn b" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener">{ICONWA}Consultar por WhatsApp</a></div></section>'''
     return out
 CSS=r"""
@@ -61,6 +69,9 @@ CSS=r"""
 .nx-sec:not(.cl) .nx-ec{background:var(--ce);box-shadow:none}
 .nx-ei{padding:14px 14px 0}
 .nx-ei svg{display:block;width:100%;height:auto;border-radius:12px}
+.nx-ei.rx{aspect-ratio:160/110;margin:14px 14px 0;padding:0;background:#05080d;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+.nx-ei.rx img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+.nx-nota{font-size:13px;color:var(--su);margin-top:18px}
 .nx-eb{padding:16px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .nx-eb h3{font-size:19px;font-weight:800;color:var(--nv)}
 .nx-ea{font-size:13px;font-weight:600;color:var(--az);margin-top:-4px}
