@@ -415,6 +415,32 @@ p{margin:0;text-wrap:pretty}
 .nx-mapb b{font-size:18px}.nx-mapb span{font-size:15px;color:var(--az);font-weight:600}
 [hidden]{display:none!important}
 
+/* contacto aireado + más aire general */
+.cm-s{padding:110px 0;background:#fff}
+.cm-g{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:start;min-height:0}
+.cm-l{display:grid;gap:28px}
+.cm-c{position:static;transform:none;display:grid;grid-template-columns:1fr;max-width:none;box-shadow:none;border-radius:0;overflow:visible}
+.cm-t{padding:0;background:none;gap:16px}
+.cm-t h2{font-size:clamp(28px,3.4vw,38px)}
+.cm-d{background:none;padding:0;grid-template-columns:1fr 1fr;gap:18px 24px}
+.cm-m{position:relative;background:var(--ce);border-radius:20px;overflow:hidden;height:240px;min-height:0;display:block}
+.cm-m .nx-map{position:absolute;inset:0;border-radius:0;min-height:0;height:100%}
+.cm-m .nx-map iframe,.cm-m .nx-mapb{min-height:0;height:100%}
+.cm-f{background:none;padding:0;gap:16px}
+.cm-f h2{text-align:left;font-size:clamp(26px,3vw,32px)}.cm-fs{text-align:left;margin-top:0}
+.nx-sec{padding:96px 0}
+.h2-hero{padding:72px 0 40px}
+.h2-g{gap:64px}
+.h2-bar{padding:8px 0 40px}
+.h2-steps{gap:28px;margin:32px 0 34px}
+.sp-w{gap:72px}
+.pr-g{gap:18px}.pr-g>div{padding:24px}
+.es-g{gap:22px;margin-top:36px}
+@media(max-width:860px){
+ .cm-s{padding:72px 0}.cm-g{grid-template-columns:1fr;gap:48px}.cm-d{grid-template-columns:1fr}.cm-m{height:200px}
+ .nx-sec{padding:68px 0}.h2-hero{padding:36px 0 24px}.h2-g{gap:32px}.sp-w{gap:32px}.cm-f{padding:0}
+}
+
 /* ===== suave y minimalista (8 dic) ===== */
 :root{--nv:#1F3356;--az:#3F6FD1;--ce:#F3F7FC;--su:#5B6B80;--ac:#7FD8C6}
 .nx-ph{background:var(--ce);color:var(--nv)}.nx-ph p{color:var(--su)}.nx-ph .nx-k{color:var(--az)!important}
@@ -434,10 +460,11 @@ p{margin:0;text-wrap:pretty}
 .h2-f img,.sp-i{box-shadow:0 10px 30px rgba(31,51,86,.10)}
 .h2-steps i{background:var(--ce);color:var(--az);box-shadow:none;width:54px;height:54px;font-size:22px}
 .nx-sec.cl{background:#F7F9FC}
-.h2-card,.es-c{background:#1F3356}
+.h2-card,.es-c{background:#fff;color:var(--nv);box-shadow:0 1px 0 rgba(31,51,86,.06),0 6px 18px rgba(31,51,86,.06);border:1px solid #E6ECF5}.h2-card img,.es-i img{opacity:1}.es-b span{color:var(--su)}.es-b em{color:var(--az)}.h2-card b{color:var(--nv)}
 .od-h:after{background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.85))}
 .od-b1{background:#fff;color:var(--nv)}.od-b1:after{display:none}
 .nx-hd .nx-btn.p{box-shadow:none}
+.cm-c{box-shadow:none;background:none;gap:28px}.cm-f{background:none}.cm-d{background:none}.cm-bt{margin-top:6px}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/"}, {"@type": "ListItem", "position": 2, "name": "Odontólogos", "item": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/odontologos/"}]}</script></head><body>
 <header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="../" aria-label="Nexora Imagen, inicio"><img src="../img/icono-96.webp" srcset="../img/icono-48.webp 48w,../img/icono-96.webp 96w,../img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
 <nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../estudios/">estudios</a><a href="../odontologos/" class="on" aria-current="page">odontólogos</a><a href="../contacto/">contacto</a></nav>

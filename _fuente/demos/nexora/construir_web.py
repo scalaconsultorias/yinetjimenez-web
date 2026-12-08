@@ -411,6 +411,32 @@ p{margin:0;text-wrap:pretty}
 """
 
 SUAVE = r'''
+/* contacto aireado + más aire general */
+.cm-s{padding:110px 0;background:#fff}
+.cm-g{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:start;min-height:0}
+.cm-l{display:grid;gap:28px}
+.cm-c{position:static;transform:none;display:grid;grid-template-columns:1fr;max-width:none;box-shadow:none;border-radius:0;overflow:visible}
+.cm-t{padding:0;background:none;gap:16px}
+.cm-t h2{font-size:clamp(28px,3.4vw,38px)}
+.cm-d{background:none;padding:0;grid-template-columns:1fr 1fr;gap:18px 24px}
+.cm-m{position:relative;background:var(--ce);border-radius:20px;overflow:hidden;height:240px;min-height:0;display:block}
+.cm-m .nx-map{position:absolute;inset:0;border-radius:0;min-height:0;height:100%}
+.cm-m .nx-map iframe,.cm-m .nx-mapb{min-height:0;height:100%}
+.cm-f{background:none;padding:0;gap:16px}
+.cm-f h2{text-align:left;font-size:clamp(26px,3vw,32px)}.cm-fs{text-align:left;margin-top:0}
+.nx-sec{padding:96px 0}
+.h2-hero{padding:72px 0 40px}
+.h2-g{gap:64px}
+.h2-bar{padding:8px 0 40px}
+.h2-steps{gap:28px;margin:32px 0 34px}
+.sp-w{gap:72px}
+.pr-g{gap:18px}.pr-g>div{padding:24px}
+.es-g{gap:22px;margin-top:36px}
+@media(max-width:860px){
+ .cm-s{padding:72px 0}.cm-g{grid-template-columns:1fr;gap:48px}.cm-d{grid-template-columns:1fr}.cm-m{height:200px}
+ .nx-sec{padding:68px 0}.h2-hero{padding:36px 0 24px}.h2-g{gap:32px}.sp-w{gap:32px}.cm-f{padding:0}
+}
+
 /* ===== suave y minimalista (8 dic) ===== */
 :root{--nv:#1F3356;--az:#3F6FD1;--ce:#F3F7FC;--su:#5B6B80;--ac:#7FD8C6}
 .nx-ph{background:var(--ce);color:var(--nv)}.nx-ph p{color:var(--su)}.nx-ph .nx-k{color:var(--az)!important}
@@ -430,10 +456,11 @@ SUAVE = r'''
 .h2-f img,.sp-i{box-shadow:0 10px 30px rgba(31,51,86,.10)}
 .h2-steps i{background:var(--ce);color:var(--az);box-shadow:none;width:54px;height:54px;font-size:22px}
 .nx-sec.cl{background:#F7F9FC}
-.h2-card,.es-c{background:#1F3356}
+.h2-card,.es-c{background:#fff;color:var(--nv);box-shadow:0 1px 0 rgba(31,51,86,.06),0 6px 18px rgba(31,51,86,.06);border:1px solid #E6ECF5}.h2-card img,.es-i img{opacity:1}.es-b span{color:var(--su)}.es-b em{color:var(--az)}.h2-card b{color:var(--nv)}
 .od-h:after{background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.85))}
 .od-b1{background:#fff;color:var(--nv)}.od-b1:after{display:none}
 .nx-hd .nx-btn.p{box-shadow:none}
+.cm-c{box-shadow:none;background:none;gap:28px}.cm-f{background:none}.cm-d{background:none}.cm-bt{margin-top:6px}
 '''
 ICON = {
  'wa':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>',
@@ -532,13 +559,12 @@ def ubicacion(cls='cl'):
 {MAPF}</div></div></section>'''
 
 def contacto_mapa():
-    return f'''<section class="cm-s"><div class="cm-g"><div class="cm-m">{MAPF}
-<div class="cm-c"><div class="cm-t"><span class="cm-ab" id="cmab"><span class="dot"></span><b>Lun a sáb</b></span><h2>Ven hoy, sin turno, y vuelve a casa con tu radiografía</h2><p>Te esperamos dentro de CIEL Clínicas, sobre Av. Rivera. Pagas como te quede cómodo.</p>
+    return f'''<section class="cm-s"><div class="nx-w cm-g"><div class="cm-l"><div class="cm-c"><div class="cm-t"><span class="cm-ab"><span class="dot"></span><b>Lun a sáb</b></span><h2>Ven hoy, sin turno, y vuelve a casa con tu radiografía</h2><p>Te esperamos dentro de CIEL Clínicas, sobre Av. Rivera. Pagas como te quede cómodo.</p>
 <div class="cm-bt"><a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a><a class="nx-btn cm-ll" href="tel:+59894056919">Llamar</a></div></div>
 <ul class="cm-d"><li><i><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></li>
 <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Lun a vie 10 a 18</b>Sábados 10 a 14</span></li>
 <li><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span><b><a href="tel:+59894056919">094 056 919</a></b>llamada o WhatsApp</span></li>
-<li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div></div>
+<li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div><div class="cm-m">{MAPF}</div></div>
 <div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p>{wzform('wzh', True)}</div></div></section><script>(function(){{var n=new Date(Date.now()-3*3600e3),d=n.getUTCDay(),h=n.getUTCHours()+n.getUTCMinutes()/60,c=d>=1&&d<=5?18:d==6?14:0,ab=c&&h>=10&&h<c,t=ab?'Abierto ahora · hasta las '+c+' h':'Cerrado ahora · abrimos '+(d==6&&h>=14||d==0?'el lunes':h<10&&c?'hoy':'mañana')+' a las 10';document.querySelectorAll('.cm-ab').forEach(function(e){{e.querySelector('b').textContent=t;if(!ab)e.classList.add('ce')}})}})()</script>'''
 
 INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
