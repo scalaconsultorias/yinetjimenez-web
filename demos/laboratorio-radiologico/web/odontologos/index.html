@@ -160,6 +160,21 @@ p{margin:0;text-wrap:pretty}
  .cm-d{padding:22px 20px;grid-template-columns:1fr 1fr}
  .cm-f{padding:40px 20px}.cm-f h2{font-size:26px}
 }
+
+/* odontologos portada */
+.od-h{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;background:#0b1424;overflow:hidden}
+.od-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.od-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(180deg,rgba(8,16,30,0),rgba(8,16,30,.88))}
+.od-t{position:relative;z-index:2;width:100%;padding-bottom:54px}
+.od-k{color:#fff;font-size:clamp(20px,2.6vw,30px);font-weight:400;line-height:1.3;margin-bottom:6px}
+.od-t h1{color:#fff;font-size:clamp(32px,4.6vw,54px);font-weight:800;letter-spacing:-.02em;margin-bottom:24px;max-width:640px}
+.od-b1{background:var(--ac);color:var(--nv)}.od-b2{background:#fff;color:var(--nv)}
+@media(max-width:860px){
+ .od-h{display:block;min-height:0}
+ .od-i{position:static;height:auto;aspect-ratio:1100/734}
+ .od-h:after{display:none}
+ .od-t{padding:28px 20px 40px}
+}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -306,8 +321,9 @@ p{margin:0;text-wrap:pretty}
 <nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../estudios/">estudios</a><a href="../odontologos/" class="on" aria-current="page">odontólogos</a><a href="../contacto/">contacto</a></nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span class="tx">Agendar</span></a></div></header>
-<main><section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para odontólogos</span><h1>Envíanos a tus pacientes por WhatsApp</h1><p>Imágenes nítidas, entrega digital en el día y todos los medios de pago para tu paciente.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20soy%20odont%C3%B3logo%20y%20quiero%20enviarles%20un%20paciente." data-wz="od" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Enviar un paciente</a></div></div></section>
+<main><section class="od-h"><img class="od-i" src="../img/odonto-1100.webp" srcset="../img/odonto-700.webp 700w,../img/odonto-1100.webp 1100w" sizes="100vw" width="1100" height="734" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
+<div class="od-t nx-w"><p class="od-k">aliados de los odontólogos de Montevideo</p><h1>Tus pacientes, en buenas manos</h1>
+<div class="nx-ctas"><a class="nx-btn od-b1" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20soy%20odont%C3%B3logo%20y%20quiero%20enviarles%20un%20paciente." data-wz="od" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Enviar un paciente</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2">Un laboratorio pensado para tu consultorio</h2>
 <div class="nx-g2"><div class="nx-cd"><div class="nx-ic"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg></div><h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
 <div class="nx-cd"><div class="nx-ic"><svg viewBox="0 0 24 24"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .5 3 1 6.5 2.5 6.5S9.5 16 12 16s3 5 4.5 5S18.5 17.5 19 14.5c.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></div><h3>Carpeta de ortodoncia</h3><p>Telerradiografía, cefalometría, mediciones y fotografía clínica, con o sin mediciones.</p></div>

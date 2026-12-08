@@ -185,6 +185,21 @@ p{margin:0;text-wrap:pretty}
  .cm-d{padding:22px 20px;grid-template-columns:1fr 1fr}
  .cm-f{padding:40px 20px}.cm-f h2{font-size:26px}
 }
+
+/* odontologos portada */
+.od-h{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;background:#0b1424;overflow:hidden}
+.od-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.od-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(180deg,rgba(8,16,30,0),rgba(8,16,30,.88))}
+.od-t{position:relative;z-index:2;width:100%;padding-bottom:54px}
+.od-k{color:#fff;font-size:clamp(20px,2.6vw,30px);font-weight:400;line-height:1.3;margin-bottom:6px}
+.od-t h1{color:#fff;font-size:clamp(32px,4.6vw,54px);font-weight:800;letter-spacing:-.02em;margin-bottom:24px;max-width:640px}
+.od-b1{background:var(--ac);color:var(--nv)}.od-b2{background:#fff;color:var(--nv)}
+@media(max-width:860px){
+ .od-h{display:block;min-height:0}
+ .od-i{position:static;height:auto;aspect-ratio:1100/734}
+ .od-h:after{display:none}
+ .od-t{padding:28px 20px 40px}
+}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -441,8 +456,9 @@ FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><spa
 </div></div></section>'''
 
 
-ODONTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Para odontólogos</span><h1>Envíanos a tus pacientes por WhatsApp</h1><p>Imágenes nítidas, entrega digital en el día y todos los medios de pago para tu paciente.</p>
-<div class="nx-ctas"><a class="nx-btn b" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a></div></div></section>
+ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1100.webp" srcset="../img/odonto-700.webp 700w,../img/odonto-1100.webp 1100w" sizes="100vw" width="1100" height="734" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
+<div class="od-t nx-w"><p class="od-k">aliados de los odontólogos de Montevideo</p><h1>Tus pacientes, en buenas manos</h1>
+<div class="nx-ctas"><a class="nx-btn od-b1" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2">Un laboratorio pensado para tu consultorio</h2>
 <div class="nx-g2"><div class="nx-cd">{ic('archivo')}<h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
 <div class="nx-cd">{ic('diente')}<h3>Carpeta de ortodoncia</h3><p>Telerradiografía, cefalometría, mediciones y fotografía clínica, con o sin mediciones.</p></div>
