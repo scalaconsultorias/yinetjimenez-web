@@ -2,15 +2,15 @@
 # Genera la web de Nexora Imagen (4 páginas + aviso de privacidad)
 import re, os, shutil, json, urllib.parse
 import estudios as EST
-OUT = '/home/claude/yinetjimenez-web/demos/laboratorio-radiologico/web'
+OUT = os.environ.get('NX_OUT', '/home/claude/yinetjimenez-web/demos/laboratorio-radiologico/web')
 WA_NUM = '59894056919'
 def wa(msg): return f'https://wa.me/{WA_NUM}?text=' + urllib.parse.quote(msg)
 WA_GEN = wa('Hola Nexora, quiero consultar por un estudio.')
 WA_OD = wa('Hola Nexora, soy odontólogo y quiero enviarles un paciente.')
 DIR = 'Av. Rivera 3784, Montevideo · dentro de CIEL Clínicas'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay')
-BASE = 'https://yinetjimenez.com/demos/laboratorio-radiologico/web/'  # cambiar al dominio de Nexora
-INDEXAR = False  # True cuando la web esté en su dominio
+BASE = os.environ.get('NX_BASE', 'https://yinetjimenez.com/demos/laboratorio-radiologico/web/')  # producción: https://nexoraimagen.com/
+INDEXAR = os.environ.get('NX_INDEXAR') == '1'  # solo en nexoraimagen.com
 GTM_ID = ''  # GTM-XXXX de la cuenta de Nexora
 NOMBRES = {'':'Inicio','estudios/':'Estudios','odontologos/':'Odontólogos','contacto/':'Contacto','privacidad/':'Aviso de privacidad','gracias/':'Gracias'}
 MAPF = None
@@ -426,7 +426,7 @@ def page(slug, title, desc, body, on, rel, ld=None):
 <title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="{rob}"><link rel="canonical" href="{BASE}{slug}"><meta property="og:url" content="{BASE}{slug}">
 <link rel="preload" href="{rel}fuentes/j800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{rel}fuentes/j400.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#12284A"><link rel="icon" type="image/png" sizes="32x32" href="{rel}img/favicon-32.png"><link rel="apple-touch-icon" href="{rel}img/apple-touch-icon.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Nexora Imagen"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://yinetjimenez.com/demos/laboratorio-radiologico/web/img/compartir.jpg"><meta property="og:locale" content="es_UY"><meta name="twitter:card" content="summary_large_image"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nexora Imagen"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{BASE}img/compartir.jpg"><meta property="og:locale" content="es_UY"><meta name="twitter:card" content="summary_large_image"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
 <header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="{rel}" aria-label="Nexora Imagen, inicio"><img src="{rel}img/icono-96.webp" srcset="{rel}img/icono-48.webp 48w,{rel}img/icono-96.webp 96w,{rel}img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
 <nav class="nx-mn" id="mn" aria-label="Menú">{mn}</nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -599,8 +599,11 @@ PAGES = [
 ]
 
 if __name__ == '__main__':
-    if os.path.isdir(OUT): shutil.rmtree(OUT)
-    os.makedirs(OUT + '/fuentes')
+    if os.path.isdir(OUT):
+        for n in os.listdir(OUT):
+            if n in ('.git', 'README.md', '_headers', '404.html', '_redirects'): continue
+            p = os.path.join(OUT, n); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+    os.makedirs(OUT + '/fuentes', exist_ok=True)
     for w in (400, 600, 800):
         shutil.copy(f'package/files/plus-jakarta-sans-latin-{w}-normal.woff2', f'{OUT}/fuentes/j{w}.woff2')
     shutil.copytree('img', OUT + '/img')
