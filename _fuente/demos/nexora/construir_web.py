@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Genera la web de Nexora Imagen (4 páginas + aviso de privacidad)
-import os, shutil, json, urllib.parse
+import re, os, shutil, json, urllib.parse
 import estudios as EST
 OUT = '/home/claude/yinetjimenez-web/demos/laboratorio-radiologico/web'
 WA_NUM = '59894056919'
@@ -9,6 +9,10 @@ WA_GEN = wa('Hola Nexora, quiero consultar por un estudio.')
 WA_OD = wa('Hola Nexora, soy odontólogo y quiero enviarles un paciente.')
 DIR = 'Av. Rivera 3784, Montevideo · dentro de CIEL Clínicas'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay')
+BASE = 'https://yinetjimenez.com/demos/laboratorio-radiologico/web/'  # cambiar al dominio de Nexora
+INDEXAR = False  # True cuando la web esté en su dominio
+GTM_ID = ''  # GTM-XXXX de la cuenta de Nexora
+NOMBRES = {'':'Inicio','estudios/':'Estudios','odontologos/':'Odontólogos','contacto/':'Contacto','privacidad/':'Aviso de privacidad','gracias/':'Gracias'}
 MAPF = None
 MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay') + '&z=16&output=embed'
 
@@ -19,13 +23,12 @@ def wzform(fid, inline=False):
     cuando = ''.join(f'<label class="nx-ch"><input type="radio" name="cu" value="{v}"{" checked" if i==0 else ""}><span>{v}</span></label>' for i, v in enumerate(["Hoy", "Mañana", "Esta semana", "Un sábado", "Más adelante"]))
     cerrar = '' if inline else '<button type="button" class="nx-x" aria-label="Cerrar">×</button>'
     return f'''<form class="nx-wz" id="{fid}" data-modo="pac">{cerrar}
-<p class="nx-wt" data-pac>Te respondemos por WhatsApp con el precio y el horario</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
-<label>¿Qué estudio necesitas?<select name="es"><option>No estoy seguro</option>{est}</select></label>
+<p class="nx-wt" data-pac>Te respondemos por WhatsApp</p><p class="nx-wt" data-od hidden>Envíanos a tu paciente por WhatsApp</p>
+<label>Estudio<select name="es"><option>No estoy seguro</option>{est}</select></label>
 <label data-od hidden>Nombre del paciente<input name="pa" autocomplete="off"></label>
-<fieldset><legend>¿Cuándo te gustaría venir?</legend><div class="nx-chs">{cuando}</div></fieldset>
-<label><span data-pac>Tu nombre (opcional)</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
+<label><span data-pac>Tu nombre</span><span data-od hidden>Tu nombre y consultorio</span><input name="no" autocomplete="name"></label>
 <button class="nx-btn p" type="submit">{ICON["wa"]}Continuar en WhatsApp</button>
-<small class="nx-wn">Se abre WhatsApp con tu mensaje listo para enviar.</small></form>'''
+</form>'''
 
 CSS = r"""
 @font-face{font-family:Jakarta;font-weight:400;font-display:optional;src:url(%(r)sfuentes/j400.woff2) format('woff2')}
@@ -200,6 +203,23 @@ p{margin:0;text-wrap:pretty}
  .od-h:after{display:none}
  .od-t{padding:28px 20px 40px}
 }
+
+/* gracias */
+.gr-s{background:var(--ce);padding:56px 0 70px}
+.gr-g{display:grid;grid-template-columns:420px 1fr;gap:48px;align-items:center}
+.gr-i{width:100%;height:auto;border-radius:26px;display:block;box-shadow:0 26px 50px rgba(18,40,74,.16)}
+.gr-b{display:grid;gap:14px;justify-items:start}
+.gr-k{font-size:14px;font-weight:600;color:var(--az)}
+.gr-st{display:flex;align-items:center;gap:10px;font-weight:700;color:#15803d}
+.gr-st span{width:30px;height:30px;border-radius:50%;background:#22c55e;color:#fff;display:grid;place-items:center}
+.gr-b h1{font-size:clamp(40px,6vw,64px);font-weight:800;color:var(--nv);letter-spacing:-.03em}
+.gr-b>p{color:var(--su)}
+.gr-p{list-style:none;padding:0;margin:6px 0;display:grid;gap:10px}
+.gr-p li{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:12px 16px;font-weight:600;color:var(--nv)}
+.gr-p i{font-style:normal;width:30px;height:30px;flex:none;border-radius:50%;background:var(--az);color:#fff;display:grid;place-items:center;font-size:15px}
+.gr-m{background:#fff;color:var(--nv)}
+.gr-v{color:var(--nv);font-weight:600;text-decoration:none;margin-top:4px}
+@media(max-width:860px){.gr-s{padding:28px 0 50px}.gr-g{grid-template-columns:1fr;gap:26px}.gr-i{max-width:300px;justify-self:center}}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -345,9 +365,17 @@ PANO = '''<svg viewBox="0 0 400 210" aria-hidden="true"><defs><radialGradient id
 def page(slug, title, desc, body, on, rel, ld=None):
     menu = [('', 'inicio'), ('estudios/', 'estudios'), ('odontologos/', 'odontólogos'), ('contacto/', 'contacto')]
     mn = ''.join(f'<a href="{rel}{h}"' + (' class="on" aria-current="page"' if h == on else '') + f'>{t}</a>' for h, t in menu)
-    ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
+    lds = [ld] if ld else []
+    if slug and slug != 'gracias/':
+        lds.append({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":BASE},{"@type":"ListItem","position":2,"name":NOMBRES[slug],"item":BASE+slug}]})
+    qs = re.findall(r'<details><summary>(.*?)</summary>(.*?)</details>', body, re.S)
+    if qs:
+        lds.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":re.sub('<[^>]+>','',q).strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',a)).strip()}} for q,a in qs]})
+    ldj = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
+    rob = 'index, follow, max-image-preview:large' if INDEXAR and slug != 'gracias/' else 'noindex, nofollow'
+    tags = '' if not GTM_ID else ("<script>(function(){var c=0;function g(){if(c)return;c=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtm.js?id=" + GTM_ID + "';document.head.appendChild(s);dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'})}" + ("g()" if slug == 'gracias/' else "['scroll','pointerdown','touchstart','keydown','mousemove'].forEach(function(e){addEventListener(e,g,{once:true,passive:true})})") + "})()</script>")
     return f'''<!DOCTYPE html><html lang="es-UY"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="noindex, nofollow">
+<title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="{rob}"><link rel="canonical" href="{BASE}{slug}"><meta property="og:url" content="{BASE}{slug}">
 <link rel="preload" href="{rel}fuentes/j800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{rel}fuentes/j400.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#12284A"><link rel="icon" type="image/png" sizes="32x32" href="{rel}img/favicon-32.png"><link rel="apple-touch-icon" href="{rel}img/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Nexora Imagen"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://yinetjimenez.com/demos/laboratorio-radiologico/web/img/compartir.jpg"><meta property="og:locale" content="es_UY"><meta name="twitter:card" content="summary_large_image"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
@@ -364,16 +392,16 @@ window.dataLayer=window.dataLayer||[];const N='{WA_NUM}',d=document.getElementBy
 const modo=(f,k)=>{{f.dataset.modo=k;f.querySelectorAll('[data-od]').forEach(e=>e.hidden=k!=='od');f.querySelectorAll('[data-pac]').forEach(e=>e.hidden=k==='od')}};
 document.querySelectorAll('[data-wz]').forEach(a=>a.addEventListener('click',e=>{{if(!d.showModal)return;e.preventDefault();const fo=d.querySelector('form');modo(fo,a.dataset.wz);fo.elements.es.value=a.dataset.es||'No estoy seguro';d.showModal();dataLayer.push({{event:'abrir_formulario',tipo:a.dataset.wz}})}}));
 d.addEventListener('click',e=>{{if(e.target===d||e.target.closest('.nx-x'))d.close()}});
-document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
-const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'. Disponibilidad: '+cu+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'. Me gustaría ir: '+cu+'.';
-dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});const u='https://wa.me/'+N+'?text='+encodeURIComponent(t);if(!window.open(u,'_blank','noopener'))location.href=u;if(d.open)d.close()}}));
+const R='{rel}';document.querySelectorAll('.nx-wz').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
+const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'.':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'.';
+dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});try{{sessionStorage.setItem('nxwa',t)}}catch(_){{}};location.href=R+'gracias/?t='+encodeURIComponent(t)}}));
 const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();const es=[...pe.querySelectorAll('[name=es]:checked')].map(x=>x.value);const r=n=>(pe.querySelector('[name='+n+']:checked')||{{}}).value||'';
 const t='Pedido de estudio para Nexora Imagen\\nOdontólogo: '+g('od')+'\\nPaciente: '+g('pa')+'\\nEstudios: '+(es.join(', ')||'a definir')+'\\nCarpeta de ortodoncia: '+r('ca')+'\\nEnviar a: '+r('en')+(g('ob')?'\\nIndicaciones: '+g('ob'):'');
-dataLayer.push({{event:'pedido_odontologo',estudios:es.length}});const u='https://wa.me/'+N+'?text='+encodeURIComponent(t);if(!window.open(u,'_blank','noopener'))location.href=u}});
+dataLayer.push({{event:'pedido_odontologo',estudios:es.length}});location.href=R+'gracias/?t='+encodeURIComponent(t)}});
 const cargarMapa=x=>{{if(!x.dataset.ok){{x.dataset.ok=1;x.innerHTML='<iframe src="'+x.dataset.src+'" title="Mapa de Nexora Imagen en Av. Rivera 3784, dentro de CIEL Clínicas" referrerpolicy="no-referrer-when-downgrade"></iframe>'}}}};
 const mapas=document.querySelectorAll('.nx-map');if('IntersectionObserver' in window){{const io=new IntersectionObserver(es=>es.forEach(en=>{{if(en.isIntersecting){{cargarMapa(en.target);io.unobserve(en.target)}}}}),{{rootMargin:'400px'}});mapas.forEach(m=>io.observe(m))}}else mapas.forEach(cargarMapa);
 mapas.forEach(x=>x.querySelector('button').addEventListener('click',()=>cargarMapa(x)))}})()</script>
-</body></html>'''
+{tags}</body></html>'''
 
 ESTUDIOS = [
  ('Ortopantomografía (panorámica)', 'Una sola imagen con todos los dientes, los maxilares y las articulaciones.'),
@@ -499,11 +527,23 @@ PRIV = '''<section class="nx-ph"><div class="nx-w"><h1>Aviso de privacidad</h1><
 <p>Los estudios y datos de salud se guardan con confidencialidad y solo se comparten contigo o con el profesional que tú nos indiques.</p>
 <p>Puedes pedir el acceso, la corrección o la eliminación de tus datos escribiendo a nexoraimagen@gmail.com o al 094 056 919, de acuerdo con la Ley N.º 18.331 de Protección de Datos Personales.</p></div></section>'''
 
+GRACIAS = f'''<section class="gr-s"><div class="nx-w gr-g">
+<img class="gr-i" src="../img/hero-sonrisa-600.webp" width="600" height="686" alt="Paciente sonriendo junto a su odontólogo">
+<div class="gr-b"><p class="gr-k">Nexora Imagen · Gracias por elegirnos</p>
+<p class="gr-st"><span>✓</span>Mensaje listo</p>
+<h1>¡Listo!</h1>
+<p>Te abrimos WhatsApp con tu consulta escrita. Solo toca <b>Enviar</b>.</p>
+<ol class="gr-p"><li><i>1</i>Envías el mensaje por WhatsApp.</li><li><i>2</i>Te respondemos con el precio y el horario.</li><li><i>3</i>Vienes y te llevas tu estudio el mismo día.</li></ol>
+<div class="nx-ctas"><a class="nx-btn p" id="grwa" href="{WA_GEN}">{ICON['wa']}¿No se abrió? Escríbenos aquí</a><a class="nx-btn gr-m" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
+<a class="gr-v" href="../">← Volver al inicio</a></div></div></section>
+<script>(function(){{var t=new URLSearchParams(location.search).get('t');(window.dataLayer=window.dataLayer||[]).push({{event:'gracias_formulario'}});if(!t)return;var u='https://wa.me/{WA_NUM}?text='+encodeURIComponent(t);document.getElementById('grwa').href=u;setTimeout(function(){{location.href=u}},1500)}})()</script>'''
+
 PAGES = [
  ('', '', 'Radiografía dental en Montevideo · Ortopantomografía en el día | Nexora Imagen', 'Centro de radiología dental en Montevideo, dentro de CIEL Clínicas. Ortopantomografía (placa panorámica), telerradiografía y estudios de ortodoncia con resultados en el día. Consulta el precio por WhatsApp.', INICIO, LD),
  ('estudios/', '../', 'Ortopantomografía, telerradiografía y estudios de ortodoncia en Montevideo | Nexora Imagen', 'Radiografías dentales en Montevideo: ortopantomografía, bitewing, ATM, senos maxilares, telerradiografía, carpal y carpeta de ortodoncia. Ejemplos, cómo prepararte y cuánto cuesta.', EST.pagina(WA_GEN, ICON['wa']).replace('<section class="nx-sec os">', PREP + FAQ + '<section class="nx-sec os">'), None),
  ('odontologos/', '../', 'Radiología odontológica para odontólogos en Montevideo | Nexora Imagen', 'Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.', ODONTO, None),
  ('contacto/', '../', 'Dónde hacer una radiografía dental en Montevideo | Nexora Imagen', 'Agenda tu radiografía dental por WhatsApp al 094 056 919. Av. Rivera 3784, dentro de CIEL Clínicas, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.', CONTACTO, LD),
+ ('gracias/', '../', 'Gracias · Nexora Imagen', 'Gracias por escribir a Nexora Imagen.', GRACIAS, None),
  ('privacidad/', '../', 'Aviso de privacidad · Nexora Imagen', 'Aviso de privacidad de Nexora Imagen.', PRIV, None),
 ]
 
@@ -516,4 +556,11 @@ if __name__ == '__main__':
     for slug, rel, title, desc, body, ld in PAGES:
         os.makedirs(OUT + '/' + slug, exist_ok=True)
         open(f'{OUT}/{slug}index.html', 'w', encoding='utf-8').write(page(slug, title, desc, body, slug, rel, ld))
+    hoy = __import__('datetime').date.today().isoformat()
+    urls = ''.join(f'<url><loc>{BASE}{s}</loc><lastmod>{hoy}</lastmod></url>' for s, *_ in PAGES if s not in ('gracias/',))
+    open(f'{OUT}/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
+    open(f'{OUT}/robots.txt','w').write(('User-agent: *\nDisallow: /gracias/\n' if INDEXAR else 'User-agent: *\nDisallow: /\n') + f'Sitemap: {BASE}sitemap.xml\n')
+    os.makedirs(f'{OUT}/.well-known', exist_ok=True)
+    cat = {'entries':[{'identifier':'urn:air:nexora:'+(s.strip('/') or 'inicio'),'displayName':NOMBRES[s]+' · Nexora Imagen','type':'text/html','url':BASE+s,'description':d,'representativeQueries':q} for s,_,_,d,_,_ in PAGES if s not in ('gracias/','privacidad/') for q in [{'':['radiografía dental Montevideo','ortopantomografía Montevideo','centro de radiología dental'],'estudios/':['precio ortopantomografía Montevideo','telerradiografía','estudios de ortodoncia'],'odontologos/':['laboratorio radiológico para odontólogos Montevideo'],'contacto/':['dónde hacer una radiografía dental en Montevideo']}[s]]]}
+    open(f'{OUT}/.well-known/ai-catalog.json','w').write(json.dumps(cat, ensure_ascii=False, indent=1))
     print('ok')
