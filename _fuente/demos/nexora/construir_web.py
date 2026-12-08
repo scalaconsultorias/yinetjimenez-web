@@ -19,14 +19,15 @@ MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rive
 
 MAPF = f'<div class="nx-map" data-src="{MAP_EMBED}"><button type="button" class="nx-mapb"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Av. Rivera 3784</b><span>Ver mapa</span></button></div>'
 
-def wzform(fid, inline=False):
+def wzform(fid, inline=False, cal_on=None):
+    cal_on = (not inline) if cal_on is None else cal_on
     est = ''.join(f'<option>{t}</option>' for t, _ in ESTUDIOS)
     cerrar = '' if inline else '<button type="button" class="nx-x" aria-label="Cerrar">×</button>'
-    cal = '' if inline else '''<div class="wz-cal" data-pac><span class="wz-l">Elige día y hora</span><div class="wz-days" role="radiogroup" aria-label="Día"></div><div class="wz-slots" role="radiogroup" aria-label="Hora"></div></div>'''
-    tit = 'Agenda tu estudio' if not inline else 'Te pasamos el precio'
-    sub = 'Te confirmamos por WhatsApp' if not inline else 'Respondemos por WhatsApp'
-    btn = 'Solicitar turno' if not inline else 'Quiero mi precio'
-    return f'''<form class="nx-wz" id="{fid}" data-modo="pac"{' data-cal="1"' if not inline else ''}>{cerrar}
+    cal = '' if not cal_on else '''<div class="wz-cal" data-pac><span class="wz-l">Elige día y hora</span><div class="wz-days" role="radiogroup" aria-label="Día"></div><div class="wz-slots" role="radiogroup" aria-label="Hora"></div></div>'''
+    tit = 'Agenda tu estudio' if cal_on else 'Te pasamos el precio'
+    sub = 'Te confirmamos por WhatsApp' if cal_on else 'Respondemos por WhatsApp'
+    btn = 'Solicitar turno' if cal_on else 'Quiero mi precio'
+    return f'''<form class="nx-wz" id="{fid}" data-modo="pac"{' data-cal="1"' if cal_on else ''}>{cerrar}
 <div class="wz-hd"><span class="wz-av"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-pac>{tit}</b><b data-od hidden>Envíanos a tu paciente</b><small><i></i>{sub}</small></span></div>
 <label class="wz-f"><span>¿Qué estudio necesitas?</span><select name="es"><option data-pac>No estoy seguro</option><option data-od hidden value="" disabled>Elige el estudio</option>{est}</select></label>
 {cal}<input type="hidden" name="dia"><input type="hidden" name="hora">
@@ -416,6 +417,38 @@ p{margin:0;text-wrap:pretty}
 """
 
 SUAVE = r'''
+/* portada inicio con fotos que pasan */
+.hx-h{position:relative;min-height:min(86vh,740px);display:flex;align-items:flex-end;background:#1F3356;overflow:hidden}
+.hx-sl{position:absolute;inset:0}
+.hx-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:0;animation:hxf 18s infinite}
+.hx-i:nth-child(1){opacity:1;animation-delay:0s}.hx-i:nth-child(2){animation-delay:6s}.hx-i:nth-child(3){animation-delay:12s}
+@keyframes hxf{0%{opacity:0;transform:scale(1.06)}5%{opacity:1}33%{opacity:1}38%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hx-h:after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.88));z-index:1}
+.hx-t{position:relative;z-index:2;width:100%;padding-bottom:56px;color:#fff;display:grid;gap:10px;justify-items:start}
+.hx-k{font-size:clamp(18px,2.2vw,26px);font-weight:400;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hx-t h1{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.02;max-width:760px}
+.hx-t h1 em{font-style:normal;color:#BFD3FF}
+.hx-p{font-size:18px;color:#e3ebf7;max-width:560px}
+.hx-b{background:#fff;color:var(--nv);margin-top:6px}
+.hx-t .cm-ab{background:rgba(255,255,255,.92)}
+@media(max-width:860px){
+ .hx-h{display:block;min-height:0}
+ .hx-sl{position:relative;aspect-ratio:4/3}
+ .hx-h:after{display:none}
+ .hx-t{background:#1F3356;padding:26px 20px 36px}
+}
+@media(prefers-reduced-motion:reduce){.hx-i{animation:none}.hx-i:not(:first-child){display:none}}
+
+.od-st{background:#fff;border-bottom:1px solid #EEF2F8}
+.od-st .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-top:26px;padding-bottom:26px}
+.od-st div div{display:grid;gap:2px}.od-st b{font-size:20px;color:var(--nv)}.od-st span{font-size:14px;color:var(--su)}
+.oq-s{background:#0f1726}.oq-s .nx-h2{color:#fff}.oq-s .nx-sub{color:#aab6c8}.oq-s .nx-k{color:var(--ac)}
+.oq-g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:16px;margin-top:34px}
+.oq-f{margin:0;background:#05080d;border-radius:18px;overflow:hidden}
+.oq-f img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .5s}.oq-f:hover img{transform:scale(1.05)}
+.oq-f figcaption{color:#dce5f2;font-size:14px;font-weight:600;padding:12px 14px}
+@media(max-width:860px){.od-st .nx-w{grid-template-columns:1fr 1fr}.oq-g{grid-template-columns:1fr 1fr;gap:10px}.oq-f img{height:150px}}
+
 .ft-rs{display:flex;gap:12px;margin-top:4px}.ft-rs a{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--az);display:grid;place-items:center;border:1px solid #E3EBF6}
 
 /* calendario */
@@ -480,6 +513,29 @@ SUAVE = r'''
 .od-b1{background:#fff;color:var(--nv)}.od-b1:after{display:none}
 .nx-hd .nx-btn.p{box-shadow:none}
 .cm-c{box-shadow:none;background:none;gap:28px}.cm-f{background:none}.cm-d{background:none}.cm-bt{margin-top:6px}
+/* contacto */
+.ct-h{background:var(--ce);padding:64px 0 48px}.ct-h .nx-w{display:grid;gap:12px;justify-items:start}
+.ct-h h1{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.03em;color:var(--nv)}.ct-h p{color:var(--su);font-size:18px;max-width:560px}
+.ct-s{padding:64px 0 96px;background:#fff}
+.ct-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.ct-fm .nx-wz{box-shadow:0 10px 30px rgba(31,51,86,.08);border:1px solid #E6ECF5}
+.ct-in{display:grid;gap:22px;justify-items:start}
+.ct-l{list-style:none;margin:0;padding:0;display:grid;gap:18px;width:100%}
+.ct-l li{display:flex;gap:14px;align-items:center}
+.ct-l i{width:44px;height:44px;flex:none;border-radius:14px;background:var(--ce);display:grid;place-items:center}
+.ct-l svg{width:21px;height:21px;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ct-l span{display:grid;line-height:1.35}.ct-l small{font-size:13px;color:var(--su)}.ct-l b,.ct-l a{font-size:16px;color:var(--nv);font-weight:700;text-decoration:none}
+.ct-m{width:100%;height:240px;border-radius:20px;overflow:hidden;position:relative;background:var(--ce)}
+.ct-m .nx-map{position:absolute;inset:0;min-height:0;border-radius:0;height:100%}.ct-m .nx-map iframe,.ct-m .nx-mapb{min-height:0;height:100%}
+@media(max-width:860px){.ct-h{padding:40px 0 32px}.ct-s{padding:40px 0 64px}.ct-g{grid-template-columns:1fr;gap:40px}}
+/* botones azules en portadas, H2 más azul, bloque oscuro en azul de marca */
+.hx-b,.od-b1,.od-b2{background:var(--az)!important;color:#fff!important}
+.od-b2{background:rgba(255,255,255,.16)!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.nx-h2,h2{color:#25467A}
+.oq-s{background:#1F3356}.oq-s .nx-h2{color:#fff}
+.nx-btn.b{background:var(--az);color:#fff}
+@media(max-width:860px){.hx-t{gap:8px;padding:24px 20px 32px}}
+
 '''
 ICON = {
  'wa':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>',
@@ -536,7 +592,7 @@ document.querySelectorAll('form[data-cal]').forEach(f=>{{const dw=f.querySelecto
 const pintar=(d)=>{{sw.innerHTML='';const fin=d.getUTCDay()==6?14:18,hoy=d.getUTCDate()==now.getUTCDate()&&d.getUTCMonth()==now.getUTCMonth();for(let h=10;h<fin;h+=.5){{if(hoy&&h<=now.getUTCHours()+now.getUTCMinutes()/60+.5)continue;const t=Math.floor(h)+':'+(h%1?'30':'00');const x=document.createElement('button');x.type='button';x.className='wz-sl';x.textContent=t;x.onclick=()=>{{sw.querySelectorAll('.on').forEach(y=>y.classList.remove('on'));x.classList.add('on');f.elements.hora.value=t}};sw.appendChild(x)}}if(!sw.children.length)sw.innerHTML='<small>Sin horarios hoy, elige otro día.</small>'}};
 while(n<8&&k<14){{const d=new Date(now.getTime()+k*864e5);k++;if(d.getUTCDay()==0)continue;const fin=d.getUTCDay()==6?14:18;if(k==1&&now.getUTCHours()+now.getUTCMinutes()/60>=fin-1)continue;n++;const x=document.createElement('button');x.type='button';x.className='wz-dy';x.innerHTML='<small>'+(k==1?'hoy':D[d.getUTCDay()])+'</small><b>'+d.getUTCDate()+'</b><small>'+M[d.getUTCMonth()]+'</small>';x.onclick=()=>{{dw.querySelectorAll('.on').forEach(y=>y.classList.remove('on'));x.classList.add('on');f.elements.dia.value=(k==1?'hoy ':'')+D[d.getUTCDay()]+' '+d.getUTCDate()+' de '+M[d.getUTCMonth()];f.elements.hora.value='';pintar(d)}};const kk=k;x.onclick=((xx,dd,kq)=>()=>{{dw.querySelectorAll('.on').forEach(y=>y.classList.remove('on'));xx.classList.add('on');f.elements.dia.value=(kq==1?'hoy, ':'')+D[dd.getUTCDay()]+' '+dd.getUTCDate()+' de '+M[dd.getUTCMonth()];f.elements.hora.value='';pintar(dd)}})(x,d,kk);dw.appendChild(x)}}
 dw.firstChild&&dw.firstChild.click()}});
-const R='{rel}';document.querySelectorAll('.nx-wz:not(#ped)').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
+(function(){{var n=new Date(Date.now()-3*3600e3),d=n.getUTCDay(),h=n.getUTCHours()+n.getUTCMinutes()/60,c=d>=1&&d<=5?18:d==6?14:0,ab=c&&h>=10&&h<c,t=ab?'Abierto ahora · hasta las '+c+' h':'Cerrado ahora · abrimos '+(d==6&&h>=14||d==0?'el lunes':h<10&&c?'hoy':'mañana')+' a las 10';document.querySelectorAll('.cm-ab').forEach(function(e){{e.querySelector('b').textContent=t;if(!ab)e.classList.add('ce')}})}})();const R='{rel}';document.querySelectorAll('.nx-wz:not(#ped)').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(f.elements[n]&&f.elements[n].value||'').trim(),cu=(f.querySelector('[name=cu]:checked')||{{}}).value||'';
 const t=f.dataset.modo==='od'?'Hola Nexora, soy '+(g('no')||'odontólogo')+'. Les envío a mi paciente'+(g('pa')?' '+g('pa'):'')+' para: '+(g('es')==='No estoy seguro'?'un estudio a definir':g('es'))+'.':(g('dia')?'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero agendar '+(g('es')==='No estoy seguro'?'un estudio':g('es'))+' para el '+g('dia')+(g('hora')?' a las '+g('hora'):'')+'. ¿Me confirman el turno y el precio?':'Hola Nexora'+(g('no')?', soy '+g('no'):'')+'. Quiero consultar por: '+g('es')+'.');
 dataLayer.push({{event:'whatsapp_formulario',tipo:f.dataset.modo,estudio:g('es')}});try{{sessionStorage.setItem('nxwa',t)}}catch(_){{}};location.href=R+'gracias/?k='+f.dataset.modo+'&t='+encodeURIComponent(t+ref())}}));
 const pe=document.getElementById('ped');if(pe)pe.addEventListener('submit',e=>{{e.preventDefault();const g=n=>(pe.elements[n]&&pe.elements[n].value||'').trim();
@@ -590,16 +646,14 @@ def contacto_mapa():
 <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Lun a vie 10 a 18</b>Sábados 10 a 14</span></li>
 <li><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span><b><a href="tel:+59894056919">094 056 919</a></b>llamada o WhatsApp</span></li>
 <li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div><div class="cm-m">{MAPF}</div></div>
-<div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p>{wzform('wzh', True)}</div></div></section><script>(function(){{var n=new Date(Date.now()-3*3600e3),d=n.getUTCDay(),h=n.getUTCHours()+n.getUTCMinutes()/60,c=d>=1&&d<=5?18:d==6?14:0,ab=c&&h>=10&&h<c,t=ab?'Abierto ahora · hasta las '+c+' h':'Cerrado ahora · abrimos '+(d==6&&h>=14||d==0?'el lunes':h<10&&c?'hoy':'mañana')+' a las 10';document.querySelectorAll('.cm-ab').forEach(function(e){{e.querySelector('b').textContent=t;if(!ab)e.classList.add('ce')}})}})()</script>'''
+<div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p>{wzform('wzh', True)}</div></div></section>'''
 
-INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
-<span class="cm-ab h2-ab"><span class="dot"></span><b>Lun a sáb</b></span>
-<span class="h2-k">Radiología accesible en Montevideo</span>
+INICIO = f'''<section class="hx-h"><div class="hx-sl"><img class="hx-i" src="img/paciente-panoramica-sonrie-1400.webp" srcset="img/paciente-panoramica-sonrie-700.webp 700w,img/paciente-panoramica-sonrie-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="Paciente sonriendo mientras se hace una radiografía panorámica" fetchpriority="high"><img class="hx-i" src="img/tecnica-paciente-mayor-1400.webp" srcset="img/tecnica-paciente-mayor-700.webp 700w,img/tecnica-paciente-mayor-1400.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Técnica acompañando a un paciente en el equipo panorámico" fetchpriority="low"><img class="hx-i" src="img/odonto-1400.webp" srcset="img/odonto-800.webp 800w,img/odonto-1400.webp 1400w,img/odonto-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="low"></div>
+<div class="hx-t nx-w"><span class="cm-ab"><span class="dot"></span><b>Lun a sáb</b></span>
+<p class="hx-k">Radiología accesible en Montevideo</p>
 <h1>La radiografía dental que <em>sí puedes pagar.</em></h1>
-<p>Precios accesibles, hasta 6 cuotas y tu estudio listo el mismo día.</p>
-<div class="nx-ctas"><a class="nx-btn p h2-cta" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div>
-</div>
-<figure class="h2-f"><img src="img/paciente-panoramica-sonrie-1400.webp" srcset="img/paciente-panoramica-sonrie-700.webp 700w,img/paciente-panoramica-sonrie-1400.webp 1400w" sizes="(max-width:860px) 92vw,560px" width="1400" height="933" alt="Paciente sonriendo mientras se hace una radiografía panorámica" fetchpriority="high"></figure></div></section>
+<p class="hx-p">Precios accesibles, hasta 6 cuotas y tu estudio listo el mismo día.</p>
+<div class="nx-ctas"><a class="nx-btn hx-b" href="{WA_GEN}" target="_blank" rel="noopener">Agendar mi estudio</a></div></div></section>
 <section class="h2-bar"><div class="nx-w">
 <a href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></a>
 <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lun a sáb</b>con o sin hora</span></div>
@@ -633,6 +687,9 @@ FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><spa
 ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1400.webp" srcset="../img/odonto-800.webp 800w,../img/odonto-1400.webp 1400w,../img/odonto-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="high">
 <div class="od-t nx-w"><p class="od-k">Radiología para odontólogos · Montevideo</p><h1>Estudios de calidad para garantizar un buen diagnóstico</h1>
 <div class="nx-ctas"><a class="nx-btn od-b1" href="{WA_OD}" target="_blank" rel="noopener">{ICON['wa']}Enviar un paciente</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
+<section class="od-st"><div class="nx-w"><div><b>En el día</b><span>estudio digital</span></div><div><b>Lun a sáb</b><span>con o sin hora</span></div><div><b>Hasta 6 cuotas</b><span>para tu paciente</span></div><div><b>Eagle</b><span>de Dabi Atlante</span></div></div></section>
+<section class="nx-sec oq-s"><div class="nx-w"><span class="nx-k">Calidad de imagen</span><h2 class="nx-h2 rv">La nitidez que necesitas para diagnosticar</h2><p class="nx-sub rv">Ejemplos reales tomados con equipos Eagle de Dabi Atlante, la misma línea que usamos en Nexora.</p>
+<div class="oq-g"><figure class="oq-f rv"><img src="../img/rx-panoramica.webp" width="760" height="341" alt="Ejemplo de panorámica tomada con equipo Eagle" loading="lazy" decoding="async"><figcaption>Panorámica</figcaption></figure><figure class="oq-f rv"><img src="../img/rx-tele-lateral.webp" width="760" height="616" alt="Ejemplo de telerradiografía lateral tomada con equipo Eagle" loading="lazy" decoding="async"><figcaption>Telerradiografía lateral</figcaption></figure><figure class="oq-f rv"><img src="../img/rx-orto.webp" width="760" height="462" alt="Ejemplo de carpeta de ortodoncia tomada con equipo Eagle" loading="lazy" decoding="async"><figcaption>Carpeta de ortodoncia</figcaption></figure><figure class="oq-f rv"><img src="../img/rx-carpal.webp" width="760" height="601" alt="Ejemplo de carpal tomada con equipo Eagle" loading="lazy" decoding="async"><figcaption>Carpal</figcaption></figure></div></div></section>
 <section class="nx-sec"><div class="nx-w"><span class="nx-k">Por qué trabajar con Nexora</span><h2 class="nx-h2 rv">Un laboratorio pensado para tu consultorio</h2>
 <div class="nx-g2"><div class="nx-cd rv">{ic('archivo')}<h3>Estudio digital en el día</h3><p>Tu paciente se hace el estudio y lo recibe el mismo día en formato digital.</p></div>
 <div class="nx-cd rv">{ic('diente')}<h3>Carpeta de ortodoncia</h3><p>Telerradiografía, cefalometría, mediciones y fotografía clínica, con o sin mediciones.</p></div>
@@ -655,14 +712,15 @@ ODONTO = f'''<section class="od-h"><img class="od-i" src="../img/odonto-1400.web
 <button class="nx-btn wz-go" type="submit">{ICON["wa"]}Hacerme socio</button><small class="wz-ok">🔒 Solo usamos tus datos para contactarte.</small></form></div></section>
 '''
 
-CONTACTO = f'''<section class="nx-ph"><div class="nx-w"><span class="nx-k" style="color:var(--ac)">Contacto</span><h1>Agenda tu estudio</h1><p>Elige tu estudio y el día, y te respondemos por WhatsApp con el precio y el horario.</p></div></section>
-<section class="nx-sec"><div class="nx-w nx-g2" style="margin-top:0;align-items:start">
-{wzform('wzc', True)}
-<div class="nx-dt"><div><small>WhatsApp y teléfono</small><b>094 056 919</b></div><div><small>Correo</small><b>nexoraimagen@gmail.com</b></div>
-<div><small>Dirección</small><b>{DIR}</b></div><div><small>Horario</small><b>{HORARIO}</b></div>
-<div><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito (hasta 6 cuotas)</b></div></div></div></section>
-<section class="nx-sec cl"><div class="nx-w">{MAPF}
-<div class="nx-ctas"><a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div></div></section>
+CONTACTO = f'''<section class="ct-h"><div class="nx-w"><span class="cm-ab"><span class="dot"></span><b>Lun a sáb</b></span><h1>Agenda tu radiografía</h1><p>Elige el día y la hora, y te confirmamos el turno y el precio por WhatsApp.</p></div></section>
+<section class="ct-s"><div class="nx-w ct-g"><div class="ct-fm">{wzform('wzc', True, True)}</div>
+<div class="ct-in"><ul class="ct-l">
+<li><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span><small>WhatsApp y teléfono</small><a href="tel:+59894056919">094 056 919</a></span></li>
+<li><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><span><small>Correo</small><a href="mailto:nexoraimagen@gmail.com">nexoraimagen@gmail.com</a></span></li>
+<li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><small>Horario</small><b>Lun a vie 10 a 18 · Sáb 10 a 14</b></span></li>
+<li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><small>Medios de pago</small><b>Efectivo, transferencia, débito y crédito hasta 6 cuotas</b></span></li>
+<li><i><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Dirección</small><b>Av. Rivera 3784, dentro de CIEL Clínicas</b></span></li></ul>
+<div class="ct-m">{MAPF}</div><a class="nx-btn p" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div></div></section>
 '''
 
 PRIV = '''<section class="nx-ph"><div class="nx-w"><h1>Aviso de privacidad</h1></div></section>
