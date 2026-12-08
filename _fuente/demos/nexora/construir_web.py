@@ -240,7 +240,7 @@ p{margin:0;text-wrap:pretty}
 /* formulario lindo */
 .nx-wz:not(.nx-ped){gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.25)}
 .wz-hd{display:flex;align-items:center;gap:12px;padding-bottom:16px;margin-bottom:2px;background:linear-gradient(90deg,transparent,transparent)}
-.wz-av{width:48px;height:48px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;flex:none;box-shadow:0 8px 18px rgba(37,211,102,.35)}
+.wz-av{width:48px;height:48px;border-radius:50%;background:var(--ce);color:var(--az);display:grid;place-items:center;flex:none}
 .wz-av svg{width:26px;height:26px}
 .wz-hd>span:last-child{display:grid}.wz-hd b{font-size:20px;color:var(--nv);line-height:1.2}
 .wz-hd small{display:flex;align-items:center;gap:6px;color:#15803d;font-size:13px;font-weight:600}
@@ -249,8 +249,8 @@ p{margin:0;text-wrap:pretty}
 .nx-wz:not(.nx-ped) select,.nx-wz:not(.nx-ped) input:not([type=radio]){border:2px solid #e3ebf6;background:#f5f8fd;border-radius:14px;padding:14px 16px;font-size:16px;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
 .nx-wz:not(.nx-ped) select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%232457D6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
 .nx-wz:not(.nx-ped) select:focus,.nx-wz:not(.nx-ped) input:focus{outline:0;border-color:var(--az);background-color:#fff;box-shadow:0 0 0 4px rgba(36,87,214,.12)}
-.wz-go{background:linear-gradient(135deg,#25D366,#12a150);color:#fff;font-size:17px;padding:16px 22px;box-shadow:0 12px 26px rgba(18,161,80,.35);transition:transform .15s,box-shadow .15s}
-.wz-go:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(18,161,80,.45)}
+.wz-go{background:linear-gradient(135deg,var(--az),var(--nv));color:#fff;font-size:17px;padding:16px 22px;box-shadow:0 12px 26px rgba(36,87,214,.3);transition:transform .15s,box-shadow .15s}
+.wz-go:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(36,87,214,.4)}
 .wz-ok{text-align:center;color:var(--su);font-size:13px}
 
 /* odontologos animado */
@@ -281,7 +281,8 @@ p{margin:0;text-wrap:pretty}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.h2-k{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
+.h2-ab{margin-bottom:14px}
+.h2-k{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
 .h2-hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;line-height:1;letter-spacing:-.035em;color:var(--nv);margin:14px 0 16px}
 .h2-hero h1 em{font-style:normal;color:var(--az)}
 .h2-t>p{font-size:20px;color:var(--su)}
@@ -298,7 +299,12 @@ p{margin:0;text-wrap:pretty}
 .h2-bar span{display:grid;font-size:13px;color:var(--su)}.h2-bar b{font-size:16px;color:var(--nv)}
 .h2-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
 .h2-more{color:var(--az);font-weight:700;text-decoration:none;white-space:nowrap}
-.h2-rail{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px}
+.h2-mq{overflow:hidden;margin-top:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.h2-rail{display:flex;gap:14px;width:max-content;animation:h2mq 40s linear infinite}
+.h2-mq:hover .h2-rail{animation-play-state:paused}
+.h2-card{flex:0 0 200px}
+@keyframes h2mq{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.h2-rail{animation:none}}
 .h2-card{display:block;background:#05080d;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s}
 .h2-card:hover{transform:translateY(-4px)}
 .h2-card img{width:100%!important;height:190px!important;max-height:none!important;object-fit:cover;object-position:center 30%;display:block;opacity:.92}
@@ -312,8 +318,8 @@ p{margin:0;text-wrap:pretty}
  .h2-hero{padding:26px 0 18px}.h2-g{grid-template-columns:1fr;gap:26px}
  .h2-chip{left:12px;bottom:14px}
  .h2-bar .nx-w{grid-template-columns:1fr 1fr}
- .h2-rail{grid-template-columns:1fr 1fr;gap:12px}
- .h2-card img{height:150px!important}
+ .h2-rail{gap:10px;animation-duration:30s}.h2-card{flex-basis:150px}
+ .h2-card img{height:130px!important}
  .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
  .sp-w{grid-template-columns:1fr;gap:24px}
  .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
@@ -507,9 +513,10 @@ def contacto_mapa():
 <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Lun a vie 10 a 18</b>Sábados 10 a 14</span></li>
 <li><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span><b><a href="tel:+59894056919">094 056 919</a></b>llamada o WhatsApp</span></li>
 <li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div></div>
-<div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p>{wzform('wzh', True)}</div></div></section><script>(function(){{var e=document.getElementById('cmab');if(!e)return;var n=new Date(Date.now()-3*3600e3),d=n.getUTCDay(),h=n.getUTCHours()+n.getUTCMinutes()/60,c=d>=1&&d<=5?18:d==6?14:0,ab=c&&h>=10&&h<c;e.querySelector('b').textContent=ab?'Abierto ahora · hasta las '+c+' h':'Cerrado ahora · abrimos '+(d==6&&h>=14||d==0?'el lunes':h<10&&c?'hoy':'mañana')+' a las 10';if(!ab)e.classList.add('ce')}})()</script>'''
+<div class="cm-f"><h2>¿Cuánto sale tu estudio?</h2><p class="cm-fs">Elige el estudio y te pasamos el precio por WhatsApp. Sin compromiso.</p>{wzform('wzh', True)}</div></div></section><script>(function(){{var n=new Date(Date.now()-3*3600e3),d=n.getUTCDay(),h=n.getUTCHours()+n.getUTCMinutes()/60,c=d>=1&&d<=5?18:d==6?14:0,ab=c&&h>=10&&h<c,t=ab?'Abierto ahora · hasta las '+c+' h':'Cerrado ahora · abrimos '+(d==6&&h>=14||d==0?'el lunes':h<10&&c?'hoy':'mañana')+' a las 10';document.querySelectorAll('.cm-ab').forEach(function(e){{e.querySelector('b').textContent=t;if(!ab)e.classList.add('ce')}})}})()</script>'''
 
 INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
+<span class="cm-ab h2-ab"><span class="dot"></span><b>Lun a sáb</b></span>
 <span class="h2-k">Radiología accesible en Montevideo</span>
 <h1>La radiografía dental que <em>sí puedes pagar.</em></h1>
 <p>Precios accesibles, hasta 6 cuotas y tu estudio listo el mismo día.</p>
@@ -523,8 +530,8 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <div><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span><b>En el día</b>entrega digital</span></div>
 <div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>Hasta 6 cuotas</b>sin complicarte</span></div></div></section>
 <section class="nx-sec"><div class="nx-w"><div class="h2-hd"><h2 class="nx-h2">Nuestros estudios</h2><a class="h2-more" href="estudios/">Ver todos →</a></div>
-<div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></section>
-<section class="nx-sec cl"><div class="nx-w sp-w"><img class="sp-i" src="img/explicacion-rx-1100.webp" srcset="img/explicacion-rx-600.webp 600w,img/explicacion-rx-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="735" alt="Radiografía panorámica digital en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Así de simple</h2><p class="nx-sub">Tres pasos y te llevas tu estudio el mismo día.</p>
+<div class="h2-mq"><div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}{''.join(f'<a class="h2-card" href="estudios/" aria-hidden="true" tabindex="-1"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></div></section>
+<section class="nx-sec cl"><div class="nx-w sp-w"><img class="sp-i" src="img/sala-panoramica-1400.webp" srcset="img/sala-panoramica-700.webp 700w,img/sala-panoramica-1400.webp 1400w" sizes="(max-width:860px) 92vw,520px" width="1400" height="1050" alt="Sala de radiografía panorámica con la radiografía en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Así de simple</h2><p class="nx-sub">Tres pasos y te llevas tu estudio el mismo día.</p>
 <ol class="h2-steps"><li><i>1</i><b>Pregunta el precio</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></div></section>
 {contacto_mapa()}'''

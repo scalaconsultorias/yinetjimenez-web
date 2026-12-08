@@ -212,7 +212,7 @@ p{margin:0;text-wrap:pretty}
 /* formulario lindo */
 .nx-wz:not(.nx-ped){gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.25)}
 .wz-hd{display:flex;align-items:center;gap:12px;padding-bottom:16px;margin-bottom:2px;background:linear-gradient(90deg,transparent,transparent)}
-.wz-av{width:48px;height:48px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;flex:none;box-shadow:0 8px 18px rgba(37,211,102,.35)}
+.wz-av{width:48px;height:48px;border-radius:50%;background:var(--ce);color:var(--az);display:grid;place-items:center;flex:none}
 .wz-av svg{width:26px;height:26px}
 .wz-hd>span:last-child{display:grid}.wz-hd b{font-size:20px;color:var(--nv);line-height:1.2}
 .wz-hd small{display:flex;align-items:center;gap:6px;color:#15803d;font-size:13px;font-weight:600}
@@ -221,8 +221,8 @@ p{margin:0;text-wrap:pretty}
 .nx-wz:not(.nx-ped) select,.nx-wz:not(.nx-ped) input:not([type=radio]){border:2px solid #e3ebf6;background:#f5f8fd;border-radius:14px;padding:14px 16px;font-size:16px;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
 .nx-wz:not(.nx-ped) select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%232457D6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
 .nx-wz:not(.nx-ped) select:focus,.nx-wz:not(.nx-ped) input:focus{outline:0;border-color:var(--az);background-color:#fff;box-shadow:0 0 0 4px rgba(36,87,214,.12)}
-.wz-go{background:linear-gradient(135deg,#25D366,#12a150);color:#fff;font-size:17px;padding:16px 22px;box-shadow:0 12px 26px rgba(18,161,80,.35);transition:transform .15s,box-shadow .15s}
-.wz-go:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(18,161,80,.45)}
+.wz-go{background:linear-gradient(135deg,var(--az),var(--nv));color:#fff;font-size:17px;padding:16px 22px;box-shadow:0 12px 26px rgba(36,87,214,.3);transition:transform .15s,box-shadow .15s}
+.wz-go:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(36,87,214,.4)}
 .wz-ok{text-align:center;color:var(--su);font-size:13px}
 
 /* odontologos animado */
@@ -253,7 +253,8 @@ p{margin:0;text-wrap:pretty}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.h2-k{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
+.h2-ab{margin-bottom:14px}
+.h2-k{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
 .h2-hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;line-height:1;letter-spacing:-.035em;color:var(--nv);margin:14px 0 16px}
 .h2-hero h1 em{font-style:normal;color:var(--az)}
 .h2-t>p{font-size:20px;color:var(--su)}
@@ -270,7 +271,12 @@ p{margin:0;text-wrap:pretty}
 .h2-bar span{display:grid;font-size:13px;color:var(--su)}.h2-bar b{font-size:16px;color:var(--nv)}
 .h2-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
 .h2-more{color:var(--az);font-weight:700;text-decoration:none;white-space:nowrap}
-.h2-rail{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px}
+.h2-mq{overflow:hidden;margin-top:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.h2-rail{display:flex;gap:14px;width:max-content;animation:h2mq 40s linear infinite}
+.h2-mq:hover .h2-rail{animation-play-state:paused}
+.h2-card{flex:0 0 200px}
+@keyframes h2mq{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.h2-rail{animation:none}}
 .h2-card{display:block;background:#05080d;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s}
 .h2-card:hover{transform:translateY(-4px)}
 .h2-card img{width:100%!important;height:190px!important;max-height:none!important;object-fit:cover;object-position:center 30%;display:block;opacity:.92}
@@ -284,8 +290,8 @@ p{margin:0;text-wrap:pretty}
  .h2-hero{padding:26px 0 18px}.h2-g{grid-template-columns:1fr;gap:26px}
  .h2-chip{left:12px;bottom:14px}
  .h2-bar .nx-w{grid-template-columns:1fr 1fr}
- .h2-rail{grid-template-columns:1fr 1fr;gap:12px}
- .h2-card img{height:150px!important}
+ .h2-rail{gap:10px;animation-duration:30s}.h2-card{flex-basis:150px}
+ .h2-card img{height:130px!important}
  .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
  .sp-w{grid-template-columns:1fr;gap:24px}
  .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
@@ -350,7 +356,7 @@ p{margin:0;text-wrap:pretty}
 
 .es-hg{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
 .es-hi{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.35)}
-@media(max-width:860px){.es-hg{grid-template-columns:1fr;gap:24px}}
+@media(max-width:860px){.es-hg{grid-template-columns:1fr;gap:28px}.es-hi{margin-top:8px}}
 
 .es-g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
 .es-c{display:flex;flex-direction:column;background:#05080d;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .25s,box-shadow .25s}
@@ -413,7 +419,7 @@ p{margin:0;text-wrap:pretty}
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="nx-btn p" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span class="tx">Agendar</span></a></div></header>
 <main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xr" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#06203f"/></radialGradient></defs></svg><section class="nx-ph es-h"><div class="nx-w es-hg"><div><span class="nx-k" style="color:var(--ac)">Estudios</span><h1>Estudios dentales a precio accesible</h1><p>Toca el estudio que te pidieron y te pasamos el precio por WhatsApp. Hasta 6 cuotas.</p>
-<div class="nx-jump"><a href="#g0">Diagnóstico general</a><a href="#g1">Estudios de ortodoncia</a><a href="#preparacion">Cómo prepararte</a><a href="#preguntas">Preguntas frecuentes</a></div></div><img class="es-hi" src="../img/equipo-paciente-1100.webp" srcset="../img/equipo-paciente-600.webp 600w,../img/equipo-paciente-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="735" alt="Paciente haciéndose una radiografía panorámica digital" fetchpriority="high"></div></section><section class="nx-sec nx-an" id="g0"><div class="nx-w"><h2 class="nx-h2">Diagnóstico general</h2><p class="nx-sub">Para controles, caries, dolor y planificación de tratamientos.</p><div class="es-g"><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Ortopantomografía (panorámica)" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-panoramica.webp" width="760" height="341" alt="Ejemplo de ortopantomografía (panorámica)" loading="lazy" decoding="async"></span>
+<div class="nx-ctas" style="margin-top:22px"><a class="nx-btn b" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Consultar precio</a></div></div></div><img class="es-hi" src="../img/equipo-paciente-1100.webp" srcset="../img/equipo-paciente-600.webp 600w,../img/equipo-paciente-1100.webp 1100w" sizes="(max-width:860px) 92vw,520px" width="1100" height="735" alt="Paciente haciéndose una radiografía panorámica digital" fetchpriority="high"></div></section><section class="nx-sec nx-an" id="g0"><div class="nx-w"><h2 class="nx-h2">Diagnóstico general</h2><p class="nx-sub">Para controles, caries, dolor y planificación de tratamientos.</p><div class="es-g"><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Ortopantomografía (panorámica)" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-panoramica.webp" width="760" height="341" alt="Ejemplo de ortopantomografía (panorámica)" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>Ortopantomografía</b><span>Todos tus dientes en una sola imagen.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Bitewing" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-bitewing.webp" width="760" height="461" alt="Ejemplo de bitewing" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>Bitewing</b><span>Para encontrar caries entre los dientes.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="ATM" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-atm.webp" width="760" height="461" alt="Ejemplo de atm" loading="lazy" decoding="async"></span>
 <span class="es-b"><b>ATM</b><span>Si te duele o te suena la mandíbula.</span><em>Ver precio →</em></span></a><a class="es-c" href="https://wa.me/59894056919?text=Hola%20Nexora%2C%20quiero%20consultar%20por%20un%20estudio." data-wz="pac" data-wz="pac" data-es="Senos maxilares" target="_blank" rel="noopener"><span class="es-i"><img src="../img/rx-senos.webp" width="760" height="702" alt="Ejemplo de senos maxilares" loading="lazy" decoding="async"></span>
