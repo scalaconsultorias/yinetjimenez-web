@@ -278,6 +278,7 @@ p{margin:0;text-wrap:pretty}
 .so-f.nx-wz{gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.18)}
 .so-f input{border:2px solid #e3ebf6!important;background:#f5f8fd!important;border-radius:14px!important;padding:14px 16px!important;font-size:16px}
 @media(max-width:860px){.so-g{grid-template-columns:1fr;gap:24px}}
+.pr-n{margin-top:14px;font-size:15px;color:var(--su)}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -292,11 +293,11 @@ p{margin:0;text-wrap:pretty}
 .h2-f img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px rgba(18,40,74,.18)}
 .h2-chip{position:absolute;left:-18px;bottom:36px;background:#fff;border-radius:999px;padding:12px 18px;font-weight:700;color:var(--nv);box-shadow:0 14px 30px rgba(18,40,74,.18);display:flex;align-items:center;gap:10px}
 .h2-chip .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
-.h2-bar{background:#fff;padding:6px 0 28px}
-.h2-bar .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.h2-bar .nx-w>*{display:flex;align-items:center;gap:12px;background:var(--ce);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--tx)}
-.h2-bar svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.h2-bar span{display:grid;font-size:13px;color:var(--su)}.h2-bar b{font-size:16px;color:var(--nv)}
+.h2-bar{background:#fff;padding:4px 0 18px}
+.h2-bar .nx-w{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.h2-bar .nx-w>*{display:flex;align-items:center;gap:7px;text-decoration:none;color:var(--tx)}
+.h2-bar svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.h2-bar span{display:flex;gap:5px;font-size:13px;color:var(--su);white-space:nowrap}.h2-bar b{font-size:13px;color:var(--nv)}
 .h2-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
 .h2-more{color:var(--az);font-weight:700;text-decoration:none;white-space:nowrap}
 .h2-mq{overflow:hidden;margin-top:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -317,10 +318,10 @@ p{margin:0;text-wrap:pretty}
 @media(max-width:860px){
  .h2-hero{padding:26px 0 18px}.h2-g{grid-template-columns:1fr;gap:26px}
  .h2-chip{left:12px;bottom:14px}
- .h2-bar .nx-w{grid-template-columns:1fr 1fr}
+ .h2-bar .nx-w{gap:8px 16px}
  .h2-rail{gap:10px;animation-duration:30s}.h2-card{flex-basis:150px}
  .h2-card img{height:130px!important}
- .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
+
  .sp-w{grid-template-columns:1fr;gap:24px}
  .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
 }
@@ -409,6 +410,31 @@ p{margin:0;text-wrap:pretty}
 [hidden]{display:none!important}
 """
 
+SUAVE = r'''
+/* ===== suave y minimalista (8 dic) ===== */
+:root{--nv:#1F3356;--az:#3F6FD1;--ce:#F3F7FC;--su:#5B6B80;--ac:#7FD8C6}
+.nx-ph{background:var(--ce);color:var(--nv)}.nx-ph p{color:var(--su)}.nx-ph .nx-k{color:var(--az)!important}
+.es-hi{box-shadow:0 10px 30px rgba(31,51,86,.10)}
+.nx-sec.os{background:#EEF3FA;color:var(--nv)}.os .nx-k{color:var(--az)}.os .nx-sub,.os .nx-ps span,.os .nx-cd p{color:var(--su)}
+.os .nx-ps li,.os .nx-cd{background:#fff}
+.nx-btn.b{background:var(--az);color:#fff}
+.nx-ft{background:var(--ce);color:var(--su)}.nx-ft b{color:var(--nv)}.nx-ft .lg,.nx-ft .lg a{color:var(--su)}
+.cm-d{background:#fff;color:var(--nv)}.cm-d i{background:var(--ce)}.cm-d svg{stroke:var(--az)}.cm-d span{color:var(--su)}.cm-d b,.cm-d a{color:var(--nv)}
+.cm-f{background:#EEF3FA}.cm-f h2{color:var(--nv)}.cm-fs{color:var(--su)}
+.cm-c{box-shadow:0 12px 30px rgba(31,51,86,.12)}
+.nx-wz:not(.nx-ped),.so-f.nx-wz{box-shadow:0 8px 24px rgba(31,51,86,.08)}
+.wz-go{background:var(--az);box-shadow:none}.wz-go:hover{box-shadow:0 8px 18px rgba(63,111,209,.25)}
+.h2-cta,.nx-btn.p{box-shadow:none}
+.h2-hero{background:#fff}
+.h2-hero h1{font-size:clamp(36px,5.4vw,60px)}
+.h2-f img,.sp-i{box-shadow:0 10px 30px rgba(31,51,86,.10)}
+.h2-steps i{background:var(--ce);color:var(--az);box-shadow:none;width:54px;height:54px;font-size:22px}
+.nx-sec.cl{background:#F7F9FC}
+.h2-card,.es-c{background:#1F3356}
+.od-h:after{background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.85))}
+.od-b1{background:#fff;color:var(--nv)}.od-b1:after{display:none}
+.nx-hd .nx-btn.p{box-shadow:none}
+'''
 ICON = {
  'wa':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>',
  'tec':'<path d="M4 7h16v10H4z"/><path d="M8 21h8M12 17v4"/><path d="M7 12h3l1.5-3 2 6 1.5-3H17"/>',
@@ -444,7 +470,7 @@ def page(slug, title, desc, body, on, rel, ld=None):
 <title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="{rob}"><link rel="canonical" href="{BASE}{slug}"><meta property="og:url" content="{BASE}{slug}">
 <link rel="preload" href="{rel}fuentes/j800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{rel}fuentes/j400.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#12284A"><link rel="icon" type="image/png" sizes="32x32" href="{rel}img/favicon-32.png"><link rel="apple-touch-icon" href="{rel}img/apple-touch-icon.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Nexora Imagen"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{BASE}img/compartir.jpg"><meta property="og:locale" content="es_UY"><meta name="twitter:card" content="summary_large_image"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}</style>{ldj}</head><body>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nexora Imagen"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{BASE}img/compartir.jpg"><meta property="og:locale" content="es_UY"><meta name="twitter:card" content="summary_large_image"><style>{CSS.replace('%(r)s', rel).replace('%%', '%')}{SUAVE}</style>{ldj}</head><body>
 <header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="{rel}" aria-label="Nexora Imagen, inicio"><img src="{rel}img/icono-96.webp" srcset="{rel}img/icono-48.webp 48w,{rel}img/icono-96.webp 96w,{rel}img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
 <nav class="nx-mn" id="mn" aria-label="Menú">{mn}</nav>
 <button class="nx-tg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2E59" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -529,9 +555,9 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lun a sáb</b>con o sin hora</span></div>
 <div><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span><b>En el día</b>entrega digital</span></div>
 <div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span><b>Hasta 6 cuotas</b>sin complicarte</span></div></div></section>
-<section class="nx-sec"><div class="nx-w"><div class="h2-hd"><h2 class="nx-h2">Nuestros estudios</h2><a class="h2-more" href="estudios/">Ver todos →</a></div>
+<section class="nx-sec"><div class="nx-w"><div class="h2-hd"><div><h2 class="nx-h2">Nuestros estudios</h2><p class="nx-sub" style="margin-top:-6px">Con equipo de última tecnología y resultados en el día.</p></div><a class="h2-more" href="estudios/">Ver todos →</a></div>
 <div class="h2-mq"><div class="h2-rail">{''.join(f'<a class="h2-card" href="estudios/"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}{''.join(f'<a class="h2-card" href="estudios/" aria-hidden="true" tabindex="-1"><img src="img/rx-{n}.webp" width="760" height="{h}" alt="Ejemplo de {t.lower()}" loading="lazy" decoding="async"><b>{t}</b></a>' for t,n,h in [('Panorámica','panoramica',341),('Telerradiografía','tele-lateral',616),('Carpeta de ortodoncia','orto',462),('Bitewing','bitewing',461),('ATM','atm',461),('Carpal','carpal',601)])}</div></div></div></section>
-<section class="nx-sec cl"><div class="nx-w sp-w"><img class="sp-i" src="img/sala-panoramica-1400.webp" srcset="img/sala-panoramica-700.webp 700w,img/sala-panoramica-1400.webp 1400w" sizes="(max-width:860px) 92vw,520px" width="1400" height="1050" alt="Sala de radiografía panorámica con la radiografía en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Así de simple</h2><p class="nx-sub">Tres pasos y te llevas tu estudio el mismo día.</p>
+<section class="nx-sec cl"><div class="nx-w sp-w"><img class="sp-i" src="img/sala-panoramica-1400.webp" srcset="img/sala-panoramica-700.webp 700w,img/sala-panoramica-1400.webp 1400w" sizes="(max-width:860px) 92vw,520px" width="1400" height="1050" alt="Sala de radiografía panorámica con la radiografía en pantalla" loading="lazy" decoding="async"><div><h2 class="nx-h2">Así de simple</h2><p class="nx-sub">En Nexora sabes qué estudio te vas a hacer, cuánto te va a costar y cuándo puedes venir, todo por WhatsApp.</p>
 <ol class="h2-steps"><li><i>1</i><b>Pregunta el precio</b><span>por WhatsApp</span></li><li><i>2</i><b>Ven</b><span>con o sin hora</span></li><li><i>3</i><b>Llévatelo</b><span>el mismo día</span></li></ol>
 <div class="nx-ctas"><a class="nx-btn p" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div></div></div></section>
 {contacto_mapa()}'''
@@ -540,7 +566,7 @@ PREP = f'''<section class="nx-sec nx-an" id="preparacion"><div class="nx-w pr-w"
 <div class="pr-g"><div><i>📄</i><b>Trae la orden</b><span>Si no la tienes, aquí te la indican.</span></div>
 <div><i>🍽️</i><b>No hace falta ayuno</b><span>Come y toma agua normal.</span></div>
 <div><i>💍</i><b>Sin metales</b><span>Lentes, aretes y cadenas fuera. Los brackets no.</span></div>
-<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div></div></div></section>'''
+<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div><p class="pr-n">Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</p></div></div></section>'''
 FAQ = f'''<section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
 <details><summary>¿Cuánto cuesta una ortopantomografía o una radiografía dental?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
 <details><summary>¿Dónde hacerme una radiografía dental en Montevideo?</summary><p>En Nexora Imagen, en Av. Rivera 3784, dentro de CIEL Clínicas. Atendemos de lunes a sábado, con hora o por orden de llegada.</p></details>

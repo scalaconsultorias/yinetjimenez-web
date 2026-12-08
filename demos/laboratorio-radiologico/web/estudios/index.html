@@ -250,6 +250,7 @@ p{margin:0;text-wrap:pretty}
 .so-f.nx-wz{gap:16px;padding:26px;border-radius:24px;box-shadow:0 24px 50px rgba(8,20,45,.18)}
 .so-f input{border:2px solid #e3ebf6!important;background:#f5f8fd!important;border-radius:14px!important;padding:14px 16px!important;font-size:16px}
 @media(max-width:860px){.so-g{grid-template-columns:1fr;gap:24px}}
+.pr-n{margin-top:14px;font-size:15px;color:var(--su)}
 /* inicio simple v2 */
 .h2-hero{background:linear-gradient(180deg,#eef5fd 0%,#fff 100%);padding:48px 0 30px}
 .h2-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -264,11 +265,11 @@ p{margin:0;text-wrap:pretty}
 .h2-f img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px rgba(18,40,74,.18)}
 .h2-chip{position:absolute;left:-18px;bottom:36px;background:#fff;border-radius:999px;padding:12px 18px;font-weight:700;color:var(--nv);box-shadow:0 14px 30px rgba(18,40,74,.18);display:flex;align-items:center;gap:10px}
 .h2-chip .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
-.h2-bar{background:#fff;padding:6px 0 28px}
-.h2-bar .nx-w{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.h2-bar .nx-w>*{display:flex;align-items:center;gap:12px;background:var(--ce);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--tx)}
-.h2-bar svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.h2-bar span{display:grid;font-size:13px;color:var(--su)}.h2-bar b{font-size:16px;color:var(--nv)}
+.h2-bar{background:#fff;padding:4px 0 18px}
+.h2-bar .nx-w{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.h2-bar .nx-w>*{display:flex;align-items:center;gap:7px;text-decoration:none;color:var(--tx)}
+.h2-bar svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--az);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.h2-bar span{display:flex;gap:5px;font-size:13px;color:var(--su);white-space:nowrap}.h2-bar b{font-size:13px;color:var(--nv)}
 .h2-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
 .h2-more{color:var(--az);font-weight:700;text-decoration:none;white-space:nowrap}
 .h2-mq{overflow:hidden;margin-top:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -289,10 +290,10 @@ p{margin:0;text-wrap:pretty}
 @media(max-width:860px){
  .h2-hero{padding:26px 0 18px}.h2-g{grid-template-columns:1fr;gap:26px}
  .h2-chip{left:12px;bottom:14px}
- .h2-bar .nx-w{grid-template-columns:1fr 1fr}
+ .h2-bar .nx-w{gap:8px 16px}
  .h2-rail{gap:10px;animation-duration:30s}.h2-card{flex-basis:150px}
  .h2-card img{height:130px!important}
- .h2-bar span{font-size:12px}.h2-bar .nx-w>*{padding:12px}
+
  .sp-w{grid-template-columns:1fr;gap:24px}
  .h2-steps{grid-template-columns:repeat(3,1fr);gap:8px}.h2-steps i{width:52px;height:52px;font-size:22px}.h2-steps b{font-size:17px}.h2-steps span{font-size:14px}
 }
@@ -413,6 +414,30 @@ p{margin:0;text-wrap:pretty}
 .nx-mapb{width:100%;height:100%;min-height:340px;border:0;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:6px;background:linear-gradient(135deg,#dbe9f8,#c7ddf3);color:var(--nv);font:inherit}
 .nx-mapb b{font-size:18px}.nx-mapb span{font-size:15px;color:var(--az);font-weight:600}
 [hidden]{display:none!important}
+
+/* ===== suave y minimalista (8 dic) ===== */
+:root{--nv:#1F3356;--az:#3F6FD1;--ce:#F3F7FC;--su:#5B6B80;--ac:#7FD8C6}
+.nx-ph{background:var(--ce);color:var(--nv)}.nx-ph p{color:var(--su)}.nx-ph .nx-k{color:var(--az)!important}
+.es-hi{box-shadow:0 10px 30px rgba(31,51,86,.10)}
+.nx-sec.os{background:#EEF3FA;color:var(--nv)}.os .nx-k{color:var(--az)}.os .nx-sub,.os .nx-ps span,.os .nx-cd p{color:var(--su)}
+.os .nx-ps li,.os .nx-cd{background:#fff}
+.nx-btn.b{background:var(--az);color:#fff}
+.nx-ft{background:var(--ce);color:var(--su)}.nx-ft b{color:var(--nv)}.nx-ft .lg,.nx-ft .lg a{color:var(--su)}
+.cm-d{background:#fff;color:var(--nv)}.cm-d i{background:var(--ce)}.cm-d svg{stroke:var(--az)}.cm-d span{color:var(--su)}.cm-d b,.cm-d a{color:var(--nv)}
+.cm-f{background:#EEF3FA}.cm-f h2{color:var(--nv)}.cm-fs{color:var(--su)}
+.cm-c{box-shadow:0 12px 30px rgba(31,51,86,.12)}
+.nx-wz:not(.nx-ped),.so-f.nx-wz{box-shadow:0 8px 24px rgba(31,51,86,.08)}
+.wz-go{background:var(--az);box-shadow:none}.wz-go:hover{box-shadow:0 8px 18px rgba(63,111,209,.25)}
+.h2-cta,.nx-btn.p{box-shadow:none}
+.h2-hero{background:#fff}
+.h2-hero h1{font-size:clamp(36px,5.4vw,60px)}
+.h2-f img,.sp-i{box-shadow:0 10px 30px rgba(31,51,86,.10)}
+.h2-steps i{background:var(--ce);color:var(--az);box-shadow:none;width:54px;height:54px;font-size:22px}
+.nx-sec.cl{background:#F7F9FC}
+.h2-card,.es-c{background:#1F3356}
+.od-h:after{background:linear-gradient(180deg,rgba(31,51,86,0),rgba(31,51,86,.55) 45%,rgba(31,51,86,.85))}
+.od-b1{background:#fff;color:var(--nv)}.od-b1:after{display:none}
+.nx-hd .nx-btn.p{box-shadow:none}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/"}, {"@type": "ListItem", "position": 2, "name": "Estudios", "item": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/estudios/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta una ortopantomografía o una radiografía dental?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir."}}, {"@type": "Question", "name": "¿Dónde hacerme una radiografía dental en Montevideo?", "acceptedAnswer": {"@type": "Answer", "text": "En Nexora Imagen, en Av. Rivera 3784, dentro de CIEL Clínicas. Atendemos de lunes a sábado, con hora o por orden de llegada."}}, {"@type": "Question", "name": "¿Hacen el estudio que me pidió mi odontólogo?", "acceptedAnswer": {"@type": "Answer", "text": "Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes."}}, {"@type": "Question", "name": "¿Necesito orden del odontólogo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, trae la indicación escrita de tu odontólogo. Si no la tienes, en Nexora hay odontólogos que pueden indicar el estudio."}}, {"@type": "Question", "name": "¿Cómo agendo? ¿Atienden los sábados?", "acceptedAnswer": {"@type": "Answer", "text": "Por WhatsApp al 094 056 919. Atendemos con hora o por orden de llegada, de lunes a viernes de 10 a 18 h y los sábados de 10 a 14 h, en Av. Rivera 3784, dentro de CIEL Clínicas."}}, {"@type": "Question", "name": "¿Cuándo me entregan el estudio y cómo lo recibo?", "acceptedAnswer": {"@type": "Answer", "text": "Te lo entregamos en el día, en formato digital. Si quieres que también le llegue a tu odontólogo, avísanos por WhatsApp."}}, {"@type": "Question", "name": "¿Qué medios de pago aceptan?", "acceptedAnswer": {"@type": "Answer", "text": "Efectivo, transferencia, tarjeta de débito y tarjeta de crédito hasta en 6 cuotas."}}, {"@type": "Question", "name": "¿Cuánto tiempo lleva el estudio?", "acceptedAnswer": {"@type": "Answer", "text": "Pocos minutos. La toma en sí dura unos segundos; el resto es acomodarte bien en el equipo."}}, {"@type": "Question", "name": "¿Tengo que ir en ayunas o quitarme los brackets?", "acceptedAnswer": {"@type": "Answer", "text": "No hace falta ayuno ni quitarte aparatos fijos. El equipo te indica qué accesorios removibles debes sacarte."}}]}</script></head><body>
 <header class="nx-hd"><div class="nx-w"><a class="nx-logo" href="../" aria-label="Nexora Imagen, inicio"><img src="../img/icono-96.webp" srcset="../img/icono-48.webp 48w,../img/icono-96.webp 96w,../img/icono-144.webp 144w" sizes="44px" width="44" height="44" alt="" fetchpriority="high"><span>NEXORA<small>imagen</small></span></a>
 <nav class="nx-mn" id="mn" aria-label="Menú"><a href="../">inicio</a><a href="../estudios/" class="on" aria-current="page">estudios</a><a href="../odontologos/">odontólogos</a><a href="../contacto/">contacto</a></nav>
@@ -434,7 +459,7 @@ p{margin:0;text-wrap:pretty}
 <div class="pr-g"><div><i>📄</i><b>Trae la orden</b><span>Si no la tienes, aquí te la indican.</span></div>
 <div><i>🍽️</i><b>No hace falta ayuno</b><span>Come y toma agua normal.</span></div>
 <div><i>💍</i><b>Sin metales</b><span>Lentes, aretes y cadenas fuera. Los brackets no.</span></div>
-<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div></div></div></section><section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
+<div><i>🤰</i><b>¿Embarazada?</b><span>Avísanos antes del estudio.</span></div></div><p class="pr-n">Durante la toma te guiamos para que te ubiques bien y te quedes quieto unos segundos. Si te cuesta estar de pie o quedarte quieto, avísanos al agendar.</p></div></div></section><section class="nx-sec cl nx-an" id="preguntas"><div class="nx-w"><span class="nx-k">Preguntas frecuentes</span><h2 class="nx-h2">Lo que más nos preguntan</h2><div class="nx-fq">
 <details><summary>¿Cuánto cuesta una ortopantomografía o una radiografía dental?</summary><p>Depende del estudio. Escríbenos por WhatsApp al 094 056 919 con el estudio que te indicaron y te decimos el precio final antes de venir.</p></details>
 <details><summary>¿Dónde hacerme una radiografía dental en Montevideo?</summary><p>En Nexora Imagen, en Av. Rivera 3784, dentro de CIEL Clínicas. Atendemos de lunes a sábado, con hora o por orden de llegada.</p></details>
 <details><summary>¿Hacen el estudio que me pidió mi odontólogo?</summary><p>Realizamos panorámica (ortopantomografía u OPT), lateral de cráneo (telerradiografía), carpeta de estudio para ortodoncia y el resto de los estudios de la lista. La carpeta con mediciones incluye, además de las imágenes, las medidas que tu ortodoncista usa para planificar el tratamiento; la carpeta sin mediciones incluye solo las imágenes.</p></details>
