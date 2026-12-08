@@ -548,7 +548,7 @@ INICIO = f'''<section class="h2-hero"><div class="nx-w h2-g"><div class="h2-t">
 <p>Precios accesibles, hasta 6 cuotas y tu estudio listo el mismo día.</p>
 <div class="nx-ctas"><a class="nx-btn p h2-cta" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar por WhatsApp</a></div>
 </div>
-<figure class="h2-f"><img src="img/sala-panoramica-paciente-1400.webp" srcset="img/sala-panoramica-paciente-700.webp 700w,img/sala-panoramica-paciente-1400.webp 1400w" sizes="(max-width:860px) 92vw,560px" width="1400" height="1050" alt="Técnica ubicando a un paciente en el equipo de radiografía panorámica" fetchpriority="high">
+<figure class="h2-f"><img src="img/paciente-panoramica-sonrie-1400.webp" srcset="img/paciente-panoramica-sonrie-700.webp 700w,img/paciente-panoramica-sonrie-1400.webp 1400w" sizes="(max-width:860px) 92vw,560px" width="1400" height="933" alt="Paciente sonriendo mientras se hace una radiografía panorámica" fetchpriority="high">
 <figcaption class="h2-chip"><span class="dot"></span>Precio accesible · en el día</figcaption></figure></div></section>
 <section class="h2-bar"><div class="nx-w">
 <a href="{MAPS}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Av. Rivera 3784</b>dentro de CIEL Clínicas</span></a>
