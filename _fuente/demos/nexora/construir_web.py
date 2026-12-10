@@ -659,7 +659,7 @@ def contacto_mapa():
 <li><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></i><span><b>Hasta 6 cuotas</b>efectivo, débito o crédito</span></li></ul></div><div class="cm-m">{MAPF}</div></div></div></section>'''
 
 INICIO = f'''<section class="hx-h"><div class="hx-sl"><img class="hx-i" src="img/paciente-panoramica-sonrie-1400.webp" srcset="img/paciente-panoramica-sonrie-700.webp 700w,img/paciente-panoramica-sonrie-1000.webp 1000w,img/paciente-panoramica-sonrie-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="Paciente sonriendo mientras se hace una radiografía panorámica" fetchpriority="high"><img class="hx-i" data-src="img/tecnica-paciente-mayor-1400.webp" data-srcset="img/tecnica-paciente-mayor-700.webp 700w,img/tecnica-paciente-mayor-1000.webp 1000w,img/tecnica-paciente-mayor-1400.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Técnica acompañando a un paciente en el equipo panorámico" fetchpriority="low"><img class="hx-i" data-src="img/odonto-1400.webp" data-srcset="img/odonto-800.webp 800w,img/odonto-1400.webp 1400w,img/odonto-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="Odontóloga mostrando un modelo dental a su paciente" fetchpriority="low"></div>
-<div class="hx-t nx-w"><p class="hx-k">Radiología accesible · Montevideo</p>
+<div class="hx-t nx-w"><p class="hx-k">Radiología dental · Montevideo</p>
 <h1>Radiografía dental de calidad, a precio accesible</h1>
 <div class="nx-ctas"><a class="nx-btn hx-b" href="{WA_GEN}" target="_blank" rel="noopener">{ICON['wa']}Agendar mi estudio</a><a class="nx-btn od-b2" href="tel:+59894056919">Llamar 094 056 919</a></div></div></section>
 <section class="h2-bar"><div class="nx-w">
@@ -773,7 +773,6 @@ if __name__ == '__main__':
     urls = ''.join(f'<url><loc>{BASE}{s}</loc><lastmod>{hoy}</lastmod></url>' for s, *_ in PAGES if s not in ('gracias/',))
     open(f'{OUT}/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
     open(f'{OUT}/robots.txt','w').write(('User-agent: *\nDisallow: /gracias/\n' if INDEXAR else 'User-agent: *\nDisallow: /\n') + f'Sitemap: {BASE}sitemap.xml\n')
-    if INDEXAR: open(f'{OUT}/google48066b9d897b981b.html','w').write('google-site-verification: google48066b9d897b981b.html')  # Search Console (nexoraimagen@gmail.com)
     os.makedirs(f'{OUT}/.well-known', exist_ok=True)
     cat = {'entries':[{'identifier':'urn:air:nexora:'+(s.strip('/') or 'inicio'),'displayName':NOMBRES[s]+' · Nexora Imagen','type':'text/html','url':BASE+s,'description':d,'representativeQueries':q} for s,_,_,d,_,_ in PAGES if s not in ('gracias/','privacidad/') for q in [{'':['radiografía dental Montevideo','ortopantomografía Montevideo','centro de radiología dental'],'estudios/':['precio ortopantomografía Montevideo','telerradiografía','estudios de ortodoncia'],'odontologos/':['laboratorio radiológico para odontólogos Montevideo'],'contacto/':['dónde hacer una radiografía dental en Montevideo']}[s]]]}
     open(f'{OUT}/.well-known/ai-catalog.json','w').write(json.dumps(cat, ensure_ascii=False, indent=1))
