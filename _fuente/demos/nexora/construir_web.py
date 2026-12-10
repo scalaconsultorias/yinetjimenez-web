@@ -773,6 +773,8 @@ if __name__ == '__main__':
     hoy = __import__('datetime').date.today().isoformat()
     urls = ''.join(f'<url><loc>{BASE}{s}</loc><lastmod>{hoy}</lastmod></url>' for s, *_ in PAGES if s not in ('gracias/',))
     open(f'{OUT}/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
+    if INDEXAR:  # verificación de Search Console (no borrar)
+        open(f'{OUT}/google48066b9d897b981b.html','w').write('google-site-verification: google48066b9d897b981b.html')
     open(f'{OUT}/robots.txt','w').write(('User-agent: *\nDisallow: /gracias/\n' if INDEXAR else 'User-agent: *\nDisallow: /\n') + f'Sitemap: {BASE}sitemap.xml\n')
     os.makedirs(f'{OUT}/.well-known', exist_ok=True)
     cat = {'entries':[{'identifier':'urn:air:nexora:'+(s.strip('/') or 'inicio'),'displayName':NOMBRES[s]+' · Nexora Imagen','type':'text/html','url':BASE+s,'description':d,'representativeQueries':q} for s,_,_,d,_,_ in PAGES if s not in ('gracias/','privacidad/') for q in [{'':['radiografía dental Montevideo','ortopantomografía Montevideo','centro de radiología dental'],'estudios/':['precio ortopantomografía Montevideo','telerradiografía','estudios de ortodoncia'],'odontologos/':['laboratorio radiológico para odontólogos Montevideo'],'contacto/':['dónde hacer una radiografía dental en Montevideo']}[s]]]}
