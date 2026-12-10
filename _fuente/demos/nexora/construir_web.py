@@ -13,7 +13,7 @@ BASE = os.environ.get('NX_BASE', 'https://yinetjimenez.com/demos/laboratorio-rad
 INDEXAR = os.environ.get('NX_INDEXAR') == '1'  # solo en nexoraimagen.com
 GTM_ID = os.environ.get('NX_GTM', '')  # producción: GTM-5K4HHWGW (cuenta nexoraimagen@gmail.com)
 NOMBRES = {'':'Inicio','estudios/':'Estudios','odontologos/':'Odontólogos','contacto/':'Contacto','privacidad/':'Aviso de privacidad','gracias/':'Gracias'}
-REDES = {'instagram': os.environ.get('NX_IG',''), 'facebook': os.environ.get('NX_FB','')}  # URLs de las redes de Nexora
+REDES = {'instagram': os.environ.get('NX_IG','https://www.instagram.com/nexoraimagen/'), 'facebook': os.environ.get('NX_FB','https://www.facebook.com/profile.php?id=61596788625020')}  # URLs de las redes de Nexora
 MAPF = None
 MAP_EMBED = 'https://maps.google.com/maps?q=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay') + '&z=16&output=embed'
 
@@ -639,6 +639,7 @@ LD = {"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Nex
         {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"},
         {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00"}],
       "paymentAccepted": "Efectivo, transferencia, tarjeta de débito, tarjeta de crédito"}
+LD['sameAs'] = [u for u in REDES.values() if u]
 
 def ubicacion(cls='cl'):
     return f'''<section class="nx-sec {cls}"><div class="nx-w"><span class="nx-k">Dónde estamos</span><h2 class="nx-h2">Centro de radiología dental en Montevideo</h2><p class="nx-sub">Estamos dentro de CIEL Clínicas, en Av. Rivera 3784.</p>
