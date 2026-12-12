@@ -24,7 +24,11 @@ shutil.copy('sitio/favicon/logo-yinet-jimenez.png', DST+'/img/logo-yinet-jimenez
 open(DST+'/OneSignalSDKWorker.js','w').write('importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");\n')
 PUSH='<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"9c6f9a02-9481-4119-ba5f-86aea4116b60"});try{OneSignal.User.addTag("origen",location.pathname)}catch(e){}});addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=1;document.head.appendChild(s)},1500)});</script>'
 FAV='<link rel="icon" href="/favicon.ico?v=3" sizes="48x48"><link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml"><link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png?v=3"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png?v=3"><link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png?v=3"><meta name="theme-color" content="#14110F">'
-def clean(slug): return '/' if slug=='index' else '/'+slug
+def clean(slug):
+    if slug=='index': return '/'
+    if slug.startswith('portafolio-'): return '/portafolio/'+slug[11:]  # fichas dentro de /portafolio/ (pedido de Yinet, 12-dic-2026)
+    return '/'+slug
+PF_LINK=re.compile(r'(href="|yinetjimenez\.com)/portafolio-([a-z0-9\-]+)(?=["#?<])')
 for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
     slug=f[:-5]
@@ -49,6 +53,7 @@ for f in pages:
     h=h.replace('2026 Yinet Jiménez · CEO de Scala Consultorías. Todos los derechos reservados.','2026 Yinet Jiménez · CEO de <a href="https://scalaconsultorias.com/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Scala Consultorías</a>. Todos los derechos reservados.')
     k=h.rfind('</body>'); h=h+PUSH if k==-1 else h[:k]+PUSH+h[k:]
     h=seo_pass.aplicar(h, slug, canon, f in NOINDEX)
+    h=PF_LINK.sub(r'\1/portafolio/\2', h)
     open(os.path.join(DST,f),'w',encoding='utf-8').write(h)
 # sitemap
 hoy=datetime.date.today().isoformat()
@@ -68,6 +73,7 @@ for vieja,dest in red:
     else: L.append(f'RewriteRule {pat} {dest} [L,R=301,QSD]')
 L+=['RewriteRule ^masterclass/?$ / [L,R=301]','RewriteRule ^styles/?$ / [L,R=301]','RewriteRule ^feed/?$ /blog [L,R=301]','',
     '# Barra final -> sin barra (URLs viejas de WordPress con la misma ruta)','RewriteCond %{REQUEST_FILENAME} !-d','RewriteRule ^(.+)/$ /$1 [L,R=301]','',
+    '# Fichas del portafolio: /portafolio-x -> /portafolio/x (301) y /portafolio/x sirve portafolio-x.html','RewriteCond %{THE_REQUEST} \\s/portafolio-([a-z0-9\\-]+)(\\.html)?[\\s?/]','RewriteRule ^ /portafolio/%1 [L,R=301]','RewriteCond %{DOCUMENT_ROOT}/portafolio-$1.html -f','RewriteRule ^portafolio/([a-z0-9\\-]+)/?$ portafolio-$1.html [L]','',
     '# /pagina.html -> /pagina','RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\\.html$','RewriteCond %{THE_REQUEST} \\s/([^.\\s?]+)\\.html[\\s?]','RewriteRule ^ /%1 [L,R=301]','RewriteRule ^index$ / [L,R=301]','',
     '# /pagina -> pagina.html','RewriteCond %{REQUEST_FILENAME} !-f','RewriteCond %{REQUEST_FILENAME} !-d','RewriteCond %{DOCUMENT_ROOT}/$1.html -f','RewriteRule ^([a-z0-9\\-]+)/?$ $1.html [L]','',
     'ErrorDocument 404 /404.html','',

@@ -44,6 +44,12 @@ RewriteRule ^feed/?$ /blog [L,R=301]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)/$ /$1 [L,R=301]
 
+# Fichas del portafolio: /portafolio-x -> /portafolio/x (301) y /portafolio/x sirve portafolio-x.html
+RewriteCond %{THE_REQUEST} \s/portafolio-([a-z0-9\-]+)(\.html)?[\s?/]
+RewriteRule ^ /portafolio/%1 [L,R=301]
+RewriteCond %{DOCUMENT_ROOT}/portafolio-$1.html -f
+RewriteRule ^portafolio/([a-z0-9\-]+)/?$ portafolio-$1.html [L]
+
 # /pagina.html -> /pagina
 RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\.html$
 RewriteCond %{THE_REQUEST} \s/([^.\s?]+)\.html[\s?]
