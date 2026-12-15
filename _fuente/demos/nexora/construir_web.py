@@ -9,7 +9,7 @@ WA_GEN = wa('Hola Nexora, quiero consultar por un estudio.')
 WA_OD = wa('Hola Nexora, soy odontólogo y quiero enviarles un paciente.')
 DIR = 'Av. Rivera 3784, Montevideo · dentro de CIEL Clínicas'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote('Avenida Rivera 3784, Montevideo, Uruguay')
-BASE = os.environ.get('NX_BASE', 'https://yinetjimenez.com/demos/laboratorio-radiologico/web/')  # producción: https://nexoraimagen.com/
+BASE = os.environ.get('NX_BASE', 'https://yinetjimenez.mx/demos/laboratorio-radiologico/web/')  # producción: https://nexoraimagen.com/
 INDEXAR = os.environ.get('NX_INDEXAR') == '1'  # solo en nexoraimagen.com
 GTM_ID = os.environ.get('NX_GTM', '')  # producción: GTM-5K4HHWGW (cuenta nexoraimagen@gmail.com)
 NOMBRES = {'':'Inicio','estudios/':'Estudios','odontologos/':'Odontólogos','contacto/':'Contacto','privacidad/':'Aviso de privacidad','gracias/':'Gracias'}
@@ -589,7 +589,7 @@ def page(slug, title, desc, body, on, rel, ld=None):
 <a class="nx-btn p" href="{WA_GEN}" data-wz="pac" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp">{ICON['wa']}<span class="tx">Agendar</span></a></div></header>
 <main>{body.replace(f'href="{WA_GEN}"', f'href="{WA_GEN}" data-wz="pac"').replace(f'href="{WA_OD}"', f'href="{WA_OD}" data-wz="od"')}</main>
 <footer class="nx-ft"><div class="nx-w"><a class="ft-lg" href="{rel}" aria-label="Nexora Imagen, inicio"><img src="{rel}img/icono-ft-64.webp" width="32" height="32" alt="" loading="lazy"><span>NEXORA<small>imagen</small></span></a><span>Radiología odontológica en Montevideo.</span>
-{redes_html}<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="{rel}privacidad/">Aviso de privacidad</a><a class="nw" href="https://yinetjimenez.com/" target="_blank" rel="noopener">Sitio por Yinet Jiménez</a></div></div></footer>
+{redes_html}<div class="lg"><span>© 2026 Nexora Imagen, todos los derechos reservados</span><a href="{rel}privacidad/">Aviso de privacidad</a><a class="nw" href="https://yinetjimenez.mx/" target="_blank" rel="noopener">Sitio por Yinet Jiménez</a></div></div></footer>
 <dialog class="nx-dlg" id="dlg">{wzform('wzd')}</dialog>
 <script>(()=>{{const b=document.querySelector('.nx-tg'),m=document.getElementById('mn');b.addEventListener('click',()=>{{const a=m.classList.toggle('ab');b.setAttribute('aria-expanded',a)}});
 window.dataLayer=window.dataLayer||[];const N='{WA_NUM}',d=document.getElementById('dlg');

@@ -1,11 +1,11 @@
 TITULO: Aviso legal
 CATEGORIA: Legal
 FECHA: Última actualización: 28 de noviembre de 2026
-DESC: Datos de la titular de yinetjimenez.com, finalidad del sitio, propiedad intelectual, enlaces externos y legislación aplicable.
+DESC: Datos de la titular de yinetjimenez.mx, finalidad del sitio, propiedad intelectual, enlaces externos y legislación aplicable.
 VIEJA: /aviso-legal/
 ---
 ## 1. Titular del sitio
-yinetjimenez.com es el sitio de la marca personal de **Yinet Jiménez**, consultora en ventas y marketing, especialista en publicidad integral, growth marketing y administración de empresas, y CEO de **Scala Consultorías** ([scalaconsultorias.com](https://scalaconsultorias.com/)).
+yinetjimenez.mx es el sitio de la marca personal de **Yinet Jiménez**, consultora en ventas y marketing, especialista en publicidad integral, growth marketing y administración de empresas, y CEO de **Scala Consultorías** ([scalaconsultorias.com](https://scalaconsultorias.com/)).
 - **Titular:** Yinet Jiménez
 - **Actividad:** consultoría en ventas, marketing digital, publicidad e inteligencia artificial aplicada a negocios
 - **País:** México

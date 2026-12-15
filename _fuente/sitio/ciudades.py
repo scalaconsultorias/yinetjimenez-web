@@ -131,7 +131,7 @@ POST_CIUDAD = {'celaya': 'marketing-digital-en-celaya', 'leon': 'marketing-digit
 
 def _url_c(c): return f'marketing-digital-{c["slug"]}.html'
 
-DOMINIO = 'yinetjimenez.com'
+DOMINIO = 'yinetjimenez.mx'
 def _xy(lat, lon): return round((lon + 102.45) / 2.6 * 500 + 40), round((22.0 - lat) / 1.9 * 330 + 45)
 
 def mapa_bajio(actual):

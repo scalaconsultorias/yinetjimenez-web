@@ -1,13 +1,13 @@
 <?php
-// Recibe los formularios de las propuestas-demo (yinetjimenez.com/demos/...) con archivos adjuntos
+// Recibe los formularios de las propuestas-demo (yinetjimenez.mx/demos/...) con archivos adjuntos
 // y los manda por correo a contacto@scalaconsultorias.com. Copia de los datos en ../solicitudes-demos.csv (fuera de public_html).
 header('Content-Type: application/json; charset=utf-8');
 header('X-Robots-Tag: noindex');
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') { http_response_code(405); echo '{"ok":false}'; exit; }
 
-// Solo desde las demos de yinetjimenez.com
+// Solo desde las demos de yinetjimenez.mx
 $origen = $_SERVER['HTTP_ORIGIN'] ?? ($_SERVER['HTTP_REFERER'] ?? '');
-if ($origen !== '' && !preg_match('#^https?://(www\.)?yinetjimenez\.com(/|$)#i', $origen)) { http_response_code(403); echo '{"ok":false}'; exit; }
+if ($origen !== '' && !preg_match('#^https?://(www\.)?yinetjimenez\.(com|mx)(/|$)#i', $origen)) { http_response_code(403); echo '{"ok":false}'; exit; }
 // Trampa para robots
 if (!empty($_POST['sitio_web_confirmar'])) { echo '{"ok":true}'; exit; }
 
@@ -50,7 +50,7 @@ $asunto = 'Demo · ' . $titulo . ($quien !== '' ? ': ' . $quien : '');
 $cuerpo = $asunto . "\n\n" . implode("\n", $lineas)
   . "\n\nArchivos adjuntos: " . (count($adjuntos) ? implode(', ', array_column($adjuntos, 0)) : 'ninguno')
   . (count($omitidos) ? "\nArchivos no adjuntados (formato o tamaño no permitido): " . implode(', ', $omitidos) : '')
-  . "\n\nEnviado desde yinetjimenez.com/demos/" . $demo . "/ el " . date('d/m/Y H:i') . ".\n";
+  . "\n\nEnviado desde yinetjimenez.mx/demos/" . $demo . "/ el " . date('d/m/Y H:i') . ".\n";
 
 $limite = 'scala_' . bin2hex(random_bytes(8));
 $cab = "From: Demos Scala Consultorías <no-reply@yinetjimenez.com>\r\n" . ($email ? "Reply-To: " . $email . "\r\n" : '')

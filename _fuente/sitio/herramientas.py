@@ -1,4 +1,4 @@
-# Herramientas (calculadoras y contrato) de Scala, rehechas dentro de yinetjimenez.com
+# Herramientas (calculadoras y contrato) de Scala, rehechas dentro de yinetjimenez.mx
 # para que los posts las usen sin mandar a la gente a otro dominio.
 # Fuente: herr_src/<slug>.html (copia de scalaconsultorias-web/sitio/recursos/<slug>/index.html) + herr_src/scala.css
 # Salida: OUT/herramienta-<slug>.html (noindex, canónica al post que la usa). El post la muestra en un iframe que se ajusta solo.
@@ -47,19 +47,19 @@ def portar(slug, titulo):
     cuerpo = re.sub(r'<div class="cta">.*?</div>\s*(?=\n\s*\n|\s*<p class="legal"|\s*</section>|\s*</div>)', '<a id="wa" hidden></a>', cuerpo, flags=re.S)
     cuerpo = re.sub(r'<p class="enlaces">.*?</p>', '', cuerpo, flags=re.S)
     # textos de marca
-    rep = [('Scala Consultorias  ·  Metodologia de precios de Yinet Jimenez', 'Yinet Jimenez  ·  yinetjimenez.com'),
-           ('Scala Consultorias  ·  Metodologia de Yinet Jimenez', 'Yinet Jimenez  ·  yinetjimenez.com'),
+    rep = [('Scala Consultorias  ·  Metodologia de precios de Yinet Jimenez', 'Yinet Jimenez  ·  yinetjimenez.mx'),
+           ('Scala Consultorias  ·  Metodologia de Yinet Jimenez', 'Yinet Jimenez  ·  yinetjimenez.mx'),
            ('Scala Consultorías  ·  Contenido, publicidad y ventas para clínicas', 'Yinet Jiménez  ·  Consultora en ventas y marketing'),
-           ('Scala Consultorías  ·  scalaconsultorias.mx', 'Yinet Jiménez  ·  yinetjimenez.com'),
-           ('Generado con la herramienta gratuita de Scala Consultorías · scalaconsultorias.com', 'Generado con la herramienta gratuita de yinetjimenez.com'),
-           ('Calculado en la Calculadora de Hora Clínica de Scala Consultorías', 'Calculado en la calculadora de hora clínica de yinetjimenez.com'),
-           ('Calculadora de hora clínica de Scala Consultorías.', 'Calculadora de hora clínica de yinetjimenez.com.'),
+           ('Scala Consultorías  ·  scalaconsultorias.mx', 'Yinet Jiménez  ·  yinetjimenez.mx'),
+           ('Generado con la herramienta gratuita de Scala Consultorías · scalaconsultorias.com', 'Generado con la herramienta gratuita de yinetjimenez.mx'),
+           ('Calculado en la Calculadora de Hora Clínica de Scala Consultorías', 'Calculado en la calculadora de hora clínica de yinetjimenez.mx'),
+           ('Calculadora de hora clínica de Scala Consultorías.', 'Calculadora de hora clínica de yinetjimenez.mx.'),
            ('Scala Consultorías no almacena', 'Esta herramienta no almacena'),
            ('escr\\u00edbenos a contacto@scalaconsultorias.com', 'escr\\u00edbenos desde el formulario de diagn\\u00f3stico'),
            ('>WhatsApp <span style="font-weight:400">(opcional)</span>', '>Teléfono <span style="font-weight:400">(opcional)</span>'),
            ('Correo o WhatsApp para coordinar', 'Correo o teléfono para coordinar'), ('Su correo o WhatsApp', 'Su correo o teléfono'),
-           ('Escríbenos por WhatsApp al +598 99 587 725 y lo miramos juntos en 20 minutos, sin costo.', 'Pide tu diagnóstico en yinetjimenez.com y lo miramos juntos, sin costo.'),
-           ('texto("scalaconsultorias.com/recursos"', 'texto("yinetjimenez.com"'), ('245,194,48', '232,162,127'),
+           ('Escríbenos por WhatsApp al +598 99 587 725 y lo miramos juntos en 20 minutos, sin costo.', 'Pide tu diagnóstico en yinetjimenez.mx y lo miramos juntos, sin costo.'),
+           ('texto("scalaconsultorias.com/recursos"', 'texto("yinetjimenez.mx"'), ('245,194,48', '232,162,127'),
            ('Lo amarillo es lo único', 'Lo resaltado es lo único'), ('En amarillo, tu situación de hoy', 'Resaltada, tu situación de hoy'),
            ('mándanoslos por correo', 'escríbeme desde el formulario de diagnóstico')]
     for a, b in rep: cuerpo = cuerpo.replace(a, b)
@@ -67,7 +67,7 @@ def portar(slug, titulo):
     if quedan: print('  herramienta', slug, 'aún menciona:', len(quedan), quedan[:4])
     post = HERR_POST.get(slug, 'blog')
     head = ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{titulo} | Yinet Jiménez</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://yinetjimenez.com/{post}">'
+            f'<title>{titulo} | Yinet Jiménez</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://yinetjimenez.mx/{post}">'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">'
             f'<style>{SCALA_CSS}\n{css_pag}\n{TEMA}</style><base target="_top"></head>')

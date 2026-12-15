@@ -1,10 +1,10 @@
 TITULO: Política de cookies
 CATEGORIA: Legal
 FECHA: Última actualización: 28 de noviembre de 2026
-DESC: Qué cookies y tecnologías similares usa yinetjimenez.com, para qué sirven y cómo puedes gestionarlas o desactivarlas.
+DESC: Qué cookies y tecnologías similares usa yinetjimenez.mx, para qué sirven y cómo puedes gestionarlas o desactivarlas.
 VIEJA: /politica-de-cookies/
 ---
-Esta política explica qué cookies y tecnologías similares usa yinetjimenez.com. Complementa el [aviso de privacidad](politica-de-privacidad.html).
+Esta política explica qué cookies y tecnologías similares usa yinetjimenez.mx. Complementa el [aviso de privacidad](politica-de-privacidad.html).
 ## 1. Qué son las cookies
 Las cookies son pequeños archivos que un sitio guarda en tu navegador para recordar información de tu visita. Hay tecnologías parecidas, como el almacenamiento local del navegador o los píxeles de medición, que cumplen funciones similares.
 ## 2. Qué usa este sitio hoy

@@ -1,10 +1,10 @@
 TITULO: Aviso de privacidad
 CATEGORIA: Legal
 FECHA: Última actualización: 28 de noviembre de 2026
-DESC: Aviso de privacidad integral de yinetjimenez.com: qué datos personales recabo, para qué los uso, con quién los comparto y cómo ejercer tus derechos ARCO.
+DESC: Aviso de privacidad integral de yinetjimenez.mx: qué datos personales recabo, para qué los uso, con quién los comparto y cómo ejercer tus derechos ARCO.
 VIEJA: /politica-de-privacidad/
 ---
-Este aviso de privacidad integral se emite conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y demás normas aplicables en México. Explica qué datos personales recabo a través de yinetjimenez.com, para qué los uso y cómo puedes ejercer tus derechos.
+Este aviso de privacidad integral se emite conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y demás normas aplicables en México. Explica qué datos personales recabo a través de yinetjimenez.mx, para qué los uso y cómo puedes ejercer tus derechos.
 ## 1. Quién es la responsable de tus datos
 La responsable del tratamiento de tus datos personales es **Yinet Jiménez**, consultora en ventas y marketing y CEO de **Scala Consultorías**, con domicilio para oír y recibir notificaciones en **México**.
 Para cualquier asunto relacionado con tus datos personales puedes escribir a **contacto@scalaconsultorias.com**.

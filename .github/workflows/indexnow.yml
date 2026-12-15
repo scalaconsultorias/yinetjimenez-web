@@ -1,4 +1,4 @@
-# Avisa a Bing, Yandex, Seznam, Naver y Yep (IndexNow) cuando cambian páginas de yinetjimenez.com.
+# Avisa a Bing, Yandex, Seznam, Naver y Yep (IndexNow) cuando cambian páginas de yinetjimenez.mx.
 # - En cada push a main: manda solo las páginas que cambiaron (espera a que Hostinger publique).
 # - A mano (Actions > IndexNow > Run workflow): manda todas las URLs del sitemap.
 name: IndexNow
@@ -18,7 +18,7 @@ jobs:
           KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
           echo "KEY=$KEY" >> $GITHUB_ENV
           for i in $(seq 1 20); do
-            if curl -fsS "https://yinetjimenez.com/$KEY.txt" | grep -q "$KEY"; then echo "clave en línea"; break; fi
+            if curl -fsS "https://yinetjimenez.mx/$KEY.txt" | grep -q "$KEY"; then echo "clave en línea"; break; fi
             sleep 30
           done
           sleep 60
@@ -34,7 +34,7 @@ jobs:
               try: cambios = subprocess.check_output(['git', 'diff', '--name-only', antes, 'HEAD'], text=True).split()
               except Exception: cambios = []
               rutas = {('/' if f == 'index.html' else '/' + f[:-5]) for f in cambios if f.endswith('.html') and '/' not in f}
-              urls = [u for u in todas if u.replace('https://yinetjimenez.com', '') in rutas]
+              urls = [u for u in todas if u.replace('https://yinetjimenez.mx', '') in rutas]
           print(len(urls), 'URLs'); json.dump(urls, open('urls.json', 'w'))
           PY
         env:
@@ -46,7 +46,7 @@ jobs:
           urls = json.load(open('urls.json'))
           if not urls: print('nada que avisar'); raise SystemExit
           key = os.environ['KEY']
-          body = json.dumps({'host': 'yinetjimenez.com', 'key': key, 'keyLocation': f'https://yinetjimenez.com/{key}.txt', 'urlList': urls}).encode()
+          body = json.dumps({'host': 'yinetjimenez.mx', 'key': key, 'keyLocation': f'https://yinetjimenez.mx/{key}.txt', 'urlList': urls}).encode()
           for ep in ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow', 'https://yandex.com/indexnow']:
               req = urllib.request.Request(ep, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
               try:

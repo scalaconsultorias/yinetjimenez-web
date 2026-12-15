@@ -10,7 +10,7 @@ import re, os
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 base = open(os.path.join(R, 'newsletter.html'), encoding='utf-8').read()
 cuerpo_clinica = open(os.path.join(R, '_fuente/estaticas/regalo-crm-clinica.cuerpo.html'), encoding='utf-8').read()
-IMG = 'https://yinetjimenez.com/img/regalo-crm/compartir-regalo.jpg'
+IMG = 'https://yinetjimenez.mx/img/regalo-crm/compartir-regalo.jpg'
 
 RUBROS = {
   'belleza': {
@@ -79,7 +79,7 @@ def cuerpo_para(k, c):
   return s
 
 def armar(k, c):
-  url = f'https://yinetjimenez.com/regalo-crm-{k}'
+  url = f'https://yinetjimenez.mx/regalo-crm-{k}'
   head = base[:base.find('<body')]
   head = re.sub(r'<title>.*?</title>', f'<title>{c["tit"]}</title>', head, flags=re.S)
   head = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{c["des"]}">\n<meta name="robots" content="noindex,follow">', head)

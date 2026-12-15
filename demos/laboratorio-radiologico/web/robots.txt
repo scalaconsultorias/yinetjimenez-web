@@ -1,3 +1,3 @@
 User-agent: *
 Disallow: /
-Sitemap: https://yinetjimenez.com/demos/laboratorio-radiologico/web/sitemap.xml
+Sitemap: https://yinetjimenez.mx/demos/laboratorio-radiologico/web/sitemap.xml

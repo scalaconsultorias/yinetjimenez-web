@@ -1,6 +1,6 @@
 # Copia landings/out a deploy/ lista para Hostinger (Apache): URLs sin .html, canónicas, sitemap, robots, .htaccess con 301 desde WordPress
 import os, re, shutil, json, datetime
-SRC='landings/out'; DST='deploy'; BASE='https://yinetjimenez.com'
+SRC='landings/out'; DST='deploy'; BASE='https://yinetjimenez.mx'
 if os.path.exists(DST):
     for f in os.listdir(DST):
         if f=='.git': continue
@@ -28,7 +28,7 @@ def clean(slug):
     if slug=='index': return '/'
     if slug.startswith('portafolio-'): return '/portafolio/'+slug[11:]  # fichas dentro de /portafolio/ (pedido de Yinet, 12-dic-2026)
     return '/'+slug
-PF_LINK=re.compile(r'(href="|yinetjimenez\.com)/portafolio-([a-z0-9\-]+)(?=["#?<])')
+PF_LINK=re.compile(r'(href="|yinetjimenez\.mx)/portafolio-([a-z0-9\-]+)(?=["#?<])')
 for f in pages:
     h=open(os.path.join(SRC,f),encoding='utf-8').read()
     slug=f[:-5]
@@ -62,8 +62,8 @@ open(DST+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<url
 open(DST+'/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 # .htaccess
 red=json.load(open(SRC+'/_redir.json'))
-L=['# Web nueva de yinetjimenez.com (generada; no editar a mano)','Options -MultiViews','DirectoryIndex index.html','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git|\.github)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
-   '# https, sin www y cualquier otro dominio (yinetjimenez.mx) -> yinetjimenez.com','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} !^yinetjimenez\\.com$ [NC]','RewriteRule ^ https://yinetjimenez.com%{REQUEST_URI} [L,R=301]','',
+L=['# Web nueva de yinetjimenez.mx (generada; no editar a mano)','Options -MultiViews','DirectoryIndex index.html','RewriteEngine On','','# Carpetas internas que no deben verse','RewriteRule ^(_fuente|\.git|\.github)(/|$) - [F,L]','RewriteRule ^README\.md$ - [F,L]','',
+   '# https, sin www y cualquier otro dominio (yinetjimenez.com) -> yinetjimenez.mx','RewriteCond %{HTTPS} off [OR]','RewriteCond %{HTTP_HOST} !^yinetjimenez\\.mx$ [NC]','RewriteRule ^ https://yinetjimenez.mx%{REQUEST_URI} [L,R=301]','',
    '# URLs viejas de WordPress -> paginas nuevas (301)']
 for vieja,dest in red:
     if dest.strip('/')==vieja.strip('/'): continue  # misma URL: la cubre la regla de barra final

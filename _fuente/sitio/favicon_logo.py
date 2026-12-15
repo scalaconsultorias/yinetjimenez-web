@@ -19,10 +19,10 @@ FAV = ('<link rel="icon" href="/favicon.ico?v=' + V + '" sizes="48x48">'
        '<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png?v=' + V + '">'
        '<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png?v=' + V + '">')
 SCALA = 'https://scalaconsultorias.com/#organizacion'
-LOGO = {'@type': 'ImageObject', 'url': 'https://yinetjimenez.com/img/logo-yinet-jimenez.png', 'width': 512, 'height': 512}
+LOGO = {'@type': 'ImageObject', 'url': 'https://yinetjimenez.mx/img/logo-yinet-jimenez.png', 'width': 512, 'height': 512}
 # Organization propia del sitio (url = la portada): es la que Google usa para el logo en la Búsqueda.
-MARCA = {'@type': 'Organization', '@id': 'https://yinetjimenez.com/#marca', 'name': 'Yinet Jiménez',
-         'url': 'https://yinetjimenez.com/', 'logo': LOGO, 'founder': {'@id': 'https://yinetjimenez.com/#yinet'},
+MARCA = {'@type': 'Organization', '@id': 'https://yinetjimenez.mx/#marca', 'name': 'Yinet Jiménez',
+         'url': 'https://yinetjimenez.mx/', 'logo': LOGO, 'founder': {'@id': 'https://yinetjimenez.mx/#yinet'},
          'parentOrganization': {'@id': SCALA},
          'sameAs': ['https://www.instagram.com/yinetjimenezh/', 'https://www.linkedin.com/in/yinetjimenezconsultora/', 'https://www.youtube.com/@yinet.jimenez']}
 PORTADA = [False]

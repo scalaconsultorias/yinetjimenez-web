@@ -1,5 +1,5 @@
-# Listado: cada dirección de yinetjimenez.com y su página nueva
-V = 'https://yinetjimenez.com'
+# Listado: cada dirección de yinetjimenez.mx y su página nueva
+V = 'https://yinetjimenez.mx'
 A = {a['slug']: a for a in LISTA['arts']}
 FILAS = [
  ('Páginas principales', [
@@ -38,7 +38,7 @@ NUEVAS = [('agencia-de-marketing.html', 'Agencia de marketing'), ('consultoria-d
 total = sum(len(f) for _, f in FILAS)
 con = sum(1 for _, f in FILAS for r in f if r[1])
 html_g = ''
-md_t = f'# Listado de páginas: web actual → web nueva\n\nRevisado el 27 de noviembre de 2026 con el mapa del sitio (sitemap) de yinetjimenez.com. {total} direcciones en total: {con} ya tienen su página nueva y 2 no la necesitan.\n\n'
+md_t = f'# Listado de páginas: web actual → web nueva\n\nRevisado el 27 de noviembre de 2026 con el mapa del sitio (sitemap) de yinetjimenez.mx. {total} direcciones en total: {con} ya tienen su página nueva y 2 no la necesitan.\n\n'
 for grupo, filas in FILAS:
     html_g += f'<h2 class="map-h rv">{grupo}</h2><div class="map-g">'
     md_t += f'## {grupo}\n\n| Dirección actual | Página nueva | Qué tiene |\n|---|---|---|\n'
@@ -55,9 +55,9 @@ html_g += '<h2 class="map-h rv">Páginas nuevas que no existían</h2><div class=
 md_t += '## Páginas nuevas que no existían\n\n' + ''.join(f'- {h} ({t})\n' for h, t in NUEVAS)
 md_t += '\n## Qué no se pudo pasar\n\n- Las imágenes dentro de los artículos (gráficos de Google Trends, capturas de campañas y de la landing bilingüe). Las cifras de esas imágenes quedaron escritas como recuadros.\n- Los testimonios de /servicios/ y los casos de Dream Smile e Ivonelia Moncada: en tu web son imágenes o no tienen cifras.\n- La guía "Plan de ventas Q4": el botón de tu web apunta a una página que no existe.\n'
 
-mp = top('Mapa del sitio', 'Cada página de tu web,', 'con su versión nueva.', f'{total} direcciones de yinetjimenez.com, sacadas de su mapa del sitio. {con} ya tienen página nueva. Toca cualquiera para verla.')
+mp = top('Mapa del sitio', 'Cada página de tu web,', 'con su versión nueva.', f'{total} direcciones de yinetjimenez.mx, sacadas de su mapa del sitio. {con} ya tienen página nueva. Toca cualquiera para verla.')
 mp += f'<section class="blk" style="padding-top:8px"><div class="blk-w">{html_g}</div></section>'
-open(OUT + 'mapa.html', 'w').write(pagina2('mapa', 'Mapa del sitio nuevo | Yinet Jiménez', 'Cada página de yinetjimenez.com y su página nueva.', mp))
+open(OUT + 'mapa.html', 'w').write(pagina2('mapa', 'Mapa del sitio nuevo | Yinet Jiménez', 'Cada página de yinetjimenez.mx y su página nueva.', mp))
 open(B + 'sitio/listado-paginas.md', 'w').write(md_t)
 
 # detalles finales

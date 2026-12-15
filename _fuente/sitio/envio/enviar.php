@@ -1,5 +1,5 @@
 <?php
-// Recibe los formularios de yinetjimenez.com y los manda a contacto@scalaconsultorias.com.
+// Recibe los formularios de yinetjimenez.mx y los manda a contacto@scalaconsultorias.com.
 // Además guarda una copia en ../solicitudes-web.csv (fuera de public_html) por si el correo falla.
 header('Content-Type: application/json; charset=utf-8');
 header('X-Robots-Tag: noindex');
@@ -35,7 +35,7 @@ foreach ($d as $k => $v) { // cualquier campo nuevo que no esté en la lista
 $quien = $limpio(($d['nombre'] ?? '') . ' ' . ($d['empresa'] ?? ($d['clinica'] ?? '')), 120);
 $titulos = ['diagnostico' => 'Nueva solicitud de diagnóstico', 'newsletter' => 'Nueva suscripción al newsletter', 'guia' => 'Nueva descarga de la guía', 'regalo-crm' => 'Pedido del regalo de Navidad (CRM Clínica)'];
 $asunto = ($titulos[$tipo] ?? 'Nuevo formulario de la web') . ($quien !== '' ? ': ' . $quien : '');
-$cuerpo = $asunto . "\n\n" . implode("\n", $lineas) . "\n\nEnviado desde yinetjimenez.com el " . date('d/m/Y H:i') . ".\n";
+$cuerpo = $asunto . "\n\n" . implode("\n", $lineas) . "\n\nEnviado desde yinetjimenez.mx el " . date('d/m/Y H:i') . ".\n";
 $cab = "From: Web Yinet Jiménez <no-reply@yinetjimenez.com>\r\n"
      . "Reply-To: " . $email . "\r\n"
      . "MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\n";

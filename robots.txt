@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /demos/
 
-Sitemap: https://yinetjimenez.com/sitemap.xml
+Sitemap: https://yinetjimenez.mx/sitemap.xml

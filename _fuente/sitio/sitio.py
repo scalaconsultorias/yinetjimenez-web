@@ -1,4 +1,4 @@
-# Genera las páginas del sitio completo (todo lo que existe hoy en yinetjimenez.com)
+# Genera las páginas del sitio completo (todo lo que existe hoy en yinetjimenez.mx)
 # Se ejecuta después de landings/build2.py, reutilizando sus globales (doc, nav, modal, pie, S, PAGINAS...)
 import re, os, html as H, json, difflib, shutil
 

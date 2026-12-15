@@ -1,6 +1,6 @@
 # Paso SEO final sobre cada página publicada: títulos cortos, Open Graph, datos estructurados (JSON-LD).
 import re, json, html as H
-BASE = 'https://yinetjimenez.com'
+BASE = 'https://yinetjimenez.mx'
 PERSONA = BASE + '/#yinet'; WEB = BASE + '/#web'; SCALA = 'https://scalaconsultorias.com/#organizacion'
 LOGO = {'@type': 'ImageObject', 'url': BASE + '/img/logo-yinet-jimenez.png', 'width': 512, 'height': 512}
 SAMEAS = ['https://www.instagram.com/yinetjimenezh/', 'https://www.linkedin.com/in/yinetjimenezconsultora/', 'https://www.youtube.com/@yinet.jimenez']
@@ -28,7 +28,7 @@ MARCA = ' | Yinet Jiménez'
 LIM_T = 60; LIM_D = 158
 DESCS = {
   'index': 'Yinet Jiménez, consultora integral en ventas y CEO de Scala Consultorías: publicidad, CRM, IA aplicada y números claros. Solicita tu diagnóstico.',
-  '404': 'La página que buscas no existe o cambió de dirección. Vuelve al inicio de yinetjimenez.com.',
+  '404': 'La página que buscas no existe o cambió de dirección. Vuelve al inicio de yinetjimenez.mx.',
   'quien-es-yinet-jimenez': 'Cubana, periodista y consultora integral en ventas con más de 10 años en marketing. Conoce la historia de Yinet Jiménez, CEO de Scala Consultorías.',
   'consultora-ia-empresas': 'IA aplicada a negocios y administración de empresas: números en regla, control financiero, tableros y automatización. Caso de éxito: Eventia.',
   'agencia-de-marketing': '¿Buscas una agencia de marketing? Dirijo tu publicidad en Google y Meta, tu equipo comercial y tus números para que tu empresa venda más.',

@@ -594,7 +594,7 @@ def e_casosweb(p, d):
     cards = ''.join(f'''<a class="x-case rv" href="{c["url"]}" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>{c["dom"]}</span></div><div class="im"><img src="img/{c["img"]}" alt="Página web de {c["nombre"]}" loading="lazy"></div><div class="tx"><small>{c["rubro"]}</small><h3>{c["nombre"]}</h3><p>{c["txt"]}</p><div class="ch">{"".join(f"<span>{x}</span>" for x in c["ch"])}</div><em>Ver la web →</em></div></a>''' for c in CASOS_WEB)
     return f'<section class="scr light"><p class="eye rv">Casos de éxito</p><h2 class="rv">Webs que ya venden.<br><span class="gt">Míralas en vivo.</span></h2><div class="x-cw">{cards}</div></section>'
 
-BLOG = 'https://yinetjimenez.com/analisis-de-casos/'
+BLOG = 'https://yinetjimenez.mx/analisis-de-casos/'
 CASOS = {
  'viajes': ('trend', 'Agencia de viajes · Miami, EE. UU.', '+50%', 'viajes por carretera en temporada alta', ['Más consultas y ventas en viajes por carretera y a Punta Cana', 'Líder en viajes por carretera en Florida'], None),
  'plantas_g': ('cart', 'Tienda online de plantas · Montevideo, Uruguay', '+40%', 'conversiones con menor costo por clic', ['+60% de conversiones desde Google Ads', '+20% de ventas en temporadas fuertes'], None),

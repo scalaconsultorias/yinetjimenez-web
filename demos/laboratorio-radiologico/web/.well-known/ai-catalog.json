@@ -4,7 +4,7 @@
    "identifier": "urn:air:nexora:inicio",
    "displayName": "Inicio · Nexora Imagen",
    "type": "text/html",
-   "url": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/",
+   "url": "https://yinetjimenez.mx/demos/laboratorio-radiologico/web/",
    "description": "Radiografía dental de calidad, a precio accesible: ortopantomografía, telerradiografía y estudios de ortodoncia a precio accesible, hasta 6 cuotas y resultado en el día. Dentro de CIEL Clínicas, Montevideo.",
    "representativeQueries": [
     "radiografía dental Montevideo",
@@ -16,7 +16,7 @@
    "identifier": "urn:air:nexora:estudios",
    "displayName": "Estudios · Nexora Imagen",
    "type": "text/html",
-   "url": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/estudios/",
+   "url": "https://yinetjimenez.mx/demos/laboratorio-radiologico/web/estudios/",
    "description": "Radiografías dentales en Montevideo: ortopantomografía, bitewing, ATM, senos maxilares, telerradiografía, carpal y carpeta de ortodoncia. Ejemplos, cómo prepararte y cuánto cuesta.",
    "representativeQueries": [
     "precio ortopantomografía Montevideo",
@@ -28,7 +28,7 @@
    "identifier": "urn:air:nexora:odontologos",
    "displayName": "Odontólogos · Nexora Imagen",
    "type": "text/html",
-   "url": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/odontologos/",
+   "url": "https://yinetjimenez.mx/demos/laboratorio-radiologico/web/odontologos/",
    "description": "Envía a tus pacientes por WhatsApp y recibe el estudio digital en el día. Carpeta de ortodoncia, panorámica y más.",
    "representativeQueries": [
     "laboratorio radiológico para odontólogos Montevideo"
@@ -38,7 +38,7 @@
    "identifier": "urn:air:nexora:contacto",
    "displayName": "Contacto · Nexora Imagen",
    "type": "text/html",
-   "url": "https://yinetjimenez.com/demos/laboratorio-radiologico/web/contacto/",
+   "url": "https://yinetjimenez.mx/demos/laboratorio-radiologico/web/contacto/",
    "description": "Agendá tu radiografía dental por WhatsApp al 094 056 919. Av. Rivera 3784, dentro de CIEL Clínicas, Montevideo. Lunes a viernes de 10 a 18 h y sábados de 10 a 14 h.",
    "representativeQueries": [
     "dónde hacer una radiografía dental en Montevideo"

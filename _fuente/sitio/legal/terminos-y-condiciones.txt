@@ -1,10 +1,10 @@
 TITULO: Términos y condiciones
 CATEGORIA: Legal
 FECHA: Última actualización: 28 de noviembre de 2026
-DESC: Condiciones de uso de yinetjimenez.com y reglas generales para solicitar un diagnóstico y contratar los servicios de Yinet Jiménez y Scala Consultorías.
+DESC: Condiciones de uso de yinetjimenez.mx y reglas generales para solicitar un diagnóstico y contratar los servicios de Yinet Jiménez y Scala Consultorías.
 VIEJA: /terminos-y-condiciones/
 ---
-Estos términos regulan el uso de yinetjimenez.com y la relación con quienes solicitan un diagnóstico o contratan mis servicios. Al navegar por el sitio o enviar un formulario, aceptas estas condiciones.
+Estos términos regulan el uso de yinetjimenez.mx y la relación con quienes solicitan un diagnóstico o contratan mis servicios. Al navegar por el sitio o enviar un formulario, aceptas estas condiciones.
 ## 1. Quién ofrece los servicios
 Los servicios son prestados por **Yinet Jiménez**, consultora en ventas y marketing, junto con el equipo de **Scala Consultorías** ([scalaconsultorias.com](https://scalaconsultorias.com/)). Contacto: **contacto@scalaconsultorias.com**.
 ## 2. Uso del sitio

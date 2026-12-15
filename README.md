@@ -1,4 +1,4 @@
-# yinetjimenez.com
+# yinetjimenez.mx
 
 Web de Yinet Jiménez (Scala Consultorías). Sitio estático en HTML, listo para Hostinger (Apache).
 

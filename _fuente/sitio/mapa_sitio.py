@@ -24,7 +24,7 @@ for g_t, items in _GR:
     _ms += f'<section class="blk ms-g" style="padding-top:8px"><div class="blk-w"><h2>{g_t}</h2><ul class="ms">{li}</ul></div></section>'
 _css = '<style>.ms-g.blk{padding-bottom:24px}.ms-g h2{font:600 clamp(24px,3vw,32px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 18px;color:var(--dark,#14110F)}.ms{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}.ms a{display:block;height:100%;box-sizing:border-box;padding:18px 20px;border:1px solid var(--line,#EED9CC);border-radius:16px;background:#fff;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}.ms a:hover{border-color:var(--acc2,#B5532B);transform:translateY(-2px)}.ms b{display:block;font:600 17px/1.3 "Inter Tight",sans-serif;color:var(--dark,#14110F);margin-bottom:6px;text-wrap:balance}.ms span{display:block;font:14px/1.5 Inter,sans-serif;color:var(--muted,#5E4A40);text-wrap:pretty}</style>'
 _cu = top('Mapa del sitio', 'Todo lo que hay', 'en esta web.', 'Servicios, artículos, recursos y páginas legales, en un solo lugar.') + _ms
-_t = pagina2('mapa-del-sitio', 'Mapa del sitio | Yinet Jiménez', 'Todas las páginas de yinetjimenez.com: servicios, blog, recursos y páginas legales.', _cu)
+_t = pagina2('mapa-del-sitio', 'Mapa del sitio | Yinet Jiménez', 'Todas las páginas de yinetjimenez.mx: servicios, blog, recursos y páginas legales.', _cu)
 _t = _t.replace('</head>', _css + '</head>', 1) if '</head>' in _t else _t.replace('</style>', '</style>' + _css, 1)
 i = _t.index('</nav>', _t.index('<nav class="nav sn"')) + 6
 _t = _t[:i] + _miga([INI, (None, 'Mapa del sitio')]) + _t[i:]

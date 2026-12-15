@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculadora de hora clínica | Yinet Jiménez</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://yinetjimenez.com/blog"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet"><style>:root{
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculadora de hora clínica | Yinet Jiménez</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://yinetjimenez.mx/blog"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet"><style>:root{
   color-scheme: light;
 
   
@@ -644,7 +644,7 @@ precio = costo real/hora ÷ (1 − honorarios% − impuestos% − comisión% −
     L.push("  · Quien atiende: " + fmt(r.segHon) + "  · Impuestos y comisiones: " + fmt(r.segImp) + "  · Ganancia: " + fmt(r.segUtil));
     L.push("Para cubrir gastos necesito vender " + num(r.beHoras,0) + " h al mes (agenda llena al " + num(r.beOcup*100,0) + "%)");
     L.push("Facturación del mes: " + fmt(r.facturacion) + " · Ganancia: " + fmt(r.utilidad));
-    L.push("Calculado en la calculadora de hora clínica de yinetjimenez.com");
+    L.push("Calculado en la calculadora de hora clínica de yinetjimenez.mx");
     var txt = L.join("\n");
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(txt).then(function(){ toast("Resultado copiado"); }, function(){ toast("No se pudo copiar"); });
@@ -747,10 +747,10 @@ precio = costo real/hora ÷ (1 − honorarios% − impuestos% − comisión% −
     doc.setFillColor(27,23,16);
     doc.roundedRect(M, y, AN, 74, 10, 10, "F");
     texto("Si el número te dio incómodo, casi siempre no es el precio: es la agenda.", M+20, y+27, 10.5, true, [255,255,255]);
-    texto("Pide tu diagnóstico en yinetjimenez.com y lo miramos juntos, sin costo.", M+20, y+45, 9.5, false, [201,194,180]);
-    texto("yinetjimenez.com", M+20, y+61, 9, false, [232,162,127]);
+    texto("Pide tu diagnóstico en yinetjimenez.mx y lo miramos juntos, sin costo.", M+20, y+45, 9.5, false, [201,194,180]);
+    texto("yinetjimenez.mx", M+20, y+61, 9, false, [232,162,127]);
 
-    texto("Calculadora de hora clínica de yinetjimenez.com. Estimación orientativa a partir de los datos que cargaste.", M, 812, 8, false, [138,130,114]);
+    texto("Calculadora de hora clínica de yinetjimenez.mx. Estimación orientativa a partir de los datos que cargaste.", M, 812, 8, false, [138,130,114]);
 
     return doc;
   }
