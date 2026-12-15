@@ -22,6 +22,11 @@ head = re.sub(r'<meta (property|name)="(og:image[^"]*|twitter:image[^"]*)"[^>]*>
 head = head.replace('<meta name="twitter:card"', f'<meta property="og:image" content="{IMG}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Caja de regalo de Navidad: Tienes un regalo">\n<meta name="twitter:image" content="{IMG}">\n<meta name="twitter:card"', 1)
 head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', head, flags=re.S)
 
+# Las etiquetas de vista previa van al principio (WhatsApp solo lee el comienzo de la página)
+metas = re.findall(r'<meta (?:property|name)="(?:og:|twitter:|description|robots)[^>]*>|<link rel="canonical"[^>]*>|<title>.*?</title>', head)
+for m in metas: head = head.replace(m + '\n', '', 1).replace(m, '', 1)
+extra = [f'<meta property="og:image:secure_url" content="{IMG}">', '<meta property="og:image:type" content="image/jpeg">']
+head = head.replace('<meta name="viewport"', '\n'.join(metas + extra) + '\n<meta name="viewport"', 1)
 b = base.find('<body')
 fin_nav = base.find('</nav>', base.find('class="nav sn"')) + len('</nav>')
 apertura = base[b:fin_nav].replace(' aria-current="page"', '')
