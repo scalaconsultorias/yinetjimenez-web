@@ -96,10 +96,37 @@ body.rg-cerrado{overflow:hidden}
 .rg-listo{display:none;margin-top:44px;background:#fff;color:var(--ink);border-radius:32px;padding:48px 28px}
 .ap .rg-listo h3{font:600 34px "Inter Tight",sans-serif;letter-spacing:-.04em;margin:0}
 .ap .rg-listo p{color:var(--gray);margin-top:10px}
+.rg-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 auto 18px}
+.rg-tabs button{font:600 14.5px "Inter",sans-serif;border:1px solid var(--rule);background:#fff;color:var(--ink);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.rg-tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.rg-vis{position:relative;aspect-ratio:1315/701;background:#fff;overflow:hidden}
+.rg-sl{position:absolute;inset:0;margin:0;opacity:0;transform:translateX(40px) scale(.985);transition:opacity .55s ease,transform .7s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.rg-sl.on{opacity:1;transform:none;pointer-events:auto}
+.rg-sl.sale{opacity:0;transform:translateX(-40px) scale(.985)}
+.rg-sl img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+.rg-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}
+.rg-fl{flex:none;width:52px;height:52px;border-radius:50%;border:1px solid var(--rule);background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
+.rg-fl:hover{background:var(--soft)}
+.rg-fl svg,.rg-sig svg{width:20px;height:20px}
+.ap .rg-cap{flex:1;text-align:center;font-size:16px;color:var(--gray);margin:0}
+.rg-cap b{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--acc2);margin-bottom:2px}
+.rg-sig{flex:none}
+@media (max-width:734px){.rg-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0 -18px 14px;padding:0 18px;scrollbar-width:none}.rg-tabs::-webkit-scrollbar{display:none}.rg-tabs button{flex:none}.rg-fl{width:46px;height:46px}.ap .rg-cap{font-size:14px}.rg-sig{padding:0 18px}}
+.rg-son{position:fixed;left:18px;bottom:18px;z-index:210;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(29,29,31,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;font:600 14px "Inter",sans-serif;cursor:pointer;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s,background .2s}
+.rg-son.ver{opacity:1;transform:none}
+.rg-son:hover{background:#000}
+.rg-son .eqm{display:flex;align-items:flex-end;gap:3px;height:16px;width:18px}
+.rg-son .eqm i{flex:1;border-radius:2px;background:#E8A27F;height:30%;transition:height .3s}
+.rg-son.suena .eqm i{animation:rgeq .9s ease-in-out infinite}
+.rg-son.suena .eqm i:nth-child(2){animation-delay:.2s}.rg-son.suena .eqm i:nth-child(3){animation-delay:.4s}
+@keyframes rgeq{0%,100%{height:25%}50%{height:100%}}
+.rg-son:not(.suena) .eqm i{background:rgba(255,255,255,.45)}
 @media (max-width:860px){.rg-panel{grid-template-columns:minmax(0,1fr)}.rg-lado{display:none}.rg-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.rg-g3{grid-template-columns:minmax(0,1fr)}.rg-sv{grid-template-columns:105px minmax(0,1fr) 34px}.rg-cont{padding:18px}}
 @media (prefers-reduced-motion:reduce){.rg-intro *{animation:none!important}}
 </style>
 
+<audio id="rg-musica" src="/img/regalo-crm/navidad-cascabeles.mp3" loop preload="auto"></audio>
+<button type="button" class="rg-son" id="rg-son" aria-pressed="false" aria-label="Encender música"><span class="eqm" aria-hidden="true"><i></i><i></i><i></i></span><span id="rg-son-t">Música</span></button>
 <!-- Apertura del regalo -->
 <div class="rg-intro" id="rg-intro" role="dialog" aria-label="Abre tu regalo de Navidad">
   <div class="rg-halo" aria-hidden="true"></div>
@@ -184,32 +211,16 @@ body.rg-cerrado{overflow:hidden}
   <p class="sub in d2">CRM Clínica: agenda, pacientes, cobros y reactivación en un solo lugar. <b class="sb">Gratis, en Google Sheets.</b></p>
   <div class="rg-acc in d2"><a class="btn btn-a" href="#pedir">Pedir mi regalo</a><small>Sin costo · Sin instalar nada</small></div>
   <div class="rg-marco rv">
-    <div class="rg-ventana" aria-label="Panel del CRM Clínica con datos de muestra">
-      <div class="rg-barra"><i></i><i></i><i></i><b>CRM Clínica · Panel</b></div>
-      <div class="rg-panel">
-        <aside class="rg-lado">
-          <div class="m"><i></i>CRM Clínica</div>
-          <div class="f">Mensual</div><div class="f">Diciembre</div><div class="f">2026</div>
-          <ul><li class="on">Panel</li><li>Agenda</li><li>Nueva cita</li><li>Registro de visitas</li><li>Pacientes</li><li>Reactivar</li></ul>
-        </aside>
-        <div class="rg-cont">
-          <div class="rg-cab"><h3>Panel</h3><span>+ Nueva cita</span></div>
-          <p class="rg-res">Hoy tienes <b>8 citas</b> (6 confirmadas). Pendiente: <b>3 por confirmar</b> y <b>5 pacientes para reactivar</b>.</p>
-          <div class="rg-kpis">
-            <div class="rg-kpi"><small>Cobrado</small><b>$48,200</b><em>▲ 18% vs. mes anterior</em></div>
-            <div class="rg-kpi"><small>Pacientes nuevos</small><b>14</b><em>▲ 27%</em></div>
-            <div class="rg-kpi"><small>Citas agendadas</small><b>96</b><em>▲ 12%</em></div>
-            <div class="rg-kpi"><small>Inasistencia</small><b>4%</b><em>▼ 3 pts</em></div>
-          </div>
-          <div class="rg-serv">
-            <div class="rg-sv">Limpieza dental<span></span><em>32</em></div>
-            <div class="rg-sv">Ortodoncia<span style="width:72%"></span><em>23</em></div>
-            <div class="rg-sv">Valoración<span style="width:53%"></span><em>17</em></div>
-          </div>
-        </div>
-      </div>
+    <div class="rg-tabs" role="tablist" aria-label="Hojas del CRM"><button type="button" role="tab" aria-selected="true" data-i="0">Panel</button><button type="button" role="tab" aria-selected="false" data-i="1">Nueva cita</button><button type="button" role="tab" aria-selected="false" data-i="2">Agenda</button><button type="button" role="tab" aria-selected="false" data-i="3">Registro de visitas</button><button type="button" role="tab" aria-selected="false" data-i="4">Pacientes</button><button type="button" role="tab" aria-selected="false" data-i="5">Reactivar</button></div>
+    <div class="rg-ventana">
+      <div class="rg-barra"><i></i><i></i><i></i><b id="rg-tit">CRM Clínica · Panel</b></div>
+      <div class="rg-vis" id="rg-vis"><figure class="rg-sl on" data-t="Todo tu mes de un vistazo."><img src="/img/regalo-crm/crm-panel.webp" width="1315" height="701" alt="Hoja Panel del CRM Clínica" decoding="async"></figure><figure class="rg-sl" data-t="Agenda en segundos."><img src="/img/regalo-crm/crm-nueva-cita.webp" width="1315" height="701" alt="Hoja Nueva cita del CRM Clínica" loading="lazy" decoding="async"></figure><figure class="rg-sl" data-t="Tu semana, por colores."><img src="/img/regalo-crm/crm-agenda.webp" width="1315" height="701" alt="Hoja Agenda del CRM Clínica" loading="lazy" decoding="async"></figure><figure class="rg-sl" data-t="Cada consulta y cada cobro."><img src="/img/regalo-crm/crm-registro.webp" width="921" height="490" alt="Hoja Registro de visitas del CRM Clínica" loading="lazy" decoding="async"></figure><figure class="rg-sl" data-t="La ficha completa de cada paciente."><img src="/img/regalo-crm/crm-pacientes.webp" width="1250" height="666" alt="Hoja Pacientes del CRM Clínica" loading="lazy" decoding="async"></figure><figure class="rg-sl" data-t="Quién no volvió, con WhatsApp a un toque."><img src="/img/regalo-crm/crm-reactivar.webp" width="1250" height="666" alt="Hoja Reactivar del CRM Clínica" loading="lazy" decoding="async"></figure></div>
     </div>
-    <p class="rg-nota">Vista con datos de muestra</p>
+    <div class="rg-nav">
+      <button type="button" class="rg-fl" id="rg-ant" aria-label="Hoja anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <p class="rg-cap"><b id="rg-num">1 / 6</b><span id="rg-txt">Todo tu mes de un vistazo.</span></p>
+      <button type="button" class="btn btn-a rg-sig" id="rg-sig">Siguiente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
   </div>
 </div></section>
 
@@ -249,6 +260,15 @@ body.rg-cerrado{overflow:hidden}
   if(!intro)return;
   var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.body.classList.add('rg-cerrado');
+  /* música navideña */
+  var mus=document.getElementById('rg-musica'),son=document.getElementById('rg-son'),sonT=document.getElementById('rg-son-t'),apagada=false;
+  try{apagada=localStorage.getItem('rg-musica')==='no'}catch(e){}
+  mus.volume=.55;
+  function pinta(){var on=!mus.paused;son.classList.toggle('suena',on);son.setAttribute('aria-pressed',on?'true':'false');son.setAttribute('aria-label',on?'Apagar música':'Encender música');sonT.textContent=on?'Apagar música':'Poner música'}
+  function tocar(){var p=mus.play();if(p&&p.catch)p.catch(function(){});}
+  mus.addEventListener('play',pinta);mus.addEventListener('pause',pinta);
+  son.addEventListener('click',function(){if(mus.paused){tocar();apagada=false}else{mus.pause();apagada=true}try{localStorage.setItem('rg-musica',apagada?'no':'si')}catch(e){}});
+  function musicaInicio(){son.classList.add('ver');if(!apagada)tocar();pinta()}
   /* polvo dorado flotando */
   var pc=document.getElementById('rg-polvo'),px=pc.getContext('2d'),W,H,dpr=Math.min(devicePixelRatio||1,2),motas=[],vivo=true;
   function tam(){W=innerWidth;H=innerHeight;[pc,cc].forEach(function(c){c.width=W*dpr;c.height=H*dpr});px.setTransform(dpr,0,0,dpr,0,0);cx.setTransform(dpr,0,0,dpr,0,0)}
@@ -270,9 +290,21 @@ body.rg-cerrado{overflow:hidden}
     esc.classList.add('rg-sacude');
     setTimeout(function(){esc.classList.remove('rg-sacude');esc.classList.add('rg-abre');intro.classList.add('abierta');intro.querySelector('.rg-luz').classList.add('on');intro.classList.add('rg-abre');rafaga()},560);
     setTimeout(cerrar,3600)}
-  caja.addEventListener('click',abrir);
-  document.getElementById('rg-saltar').addEventListener('click',function(){abierto=true;cerrar()});
-  if(location.hash==='#pedir'){abierto=true;cerrar()}
+  caja.addEventListener('click',function(){musicaInicio();abrir()});
+  document.getElementById('rg-saltar').addEventListener('click',function(){musicaInicio();abierto=true;cerrar()});
+  if(location.hash==='#pedir'){abierto=true;cerrar();son.classList.add('ver');pinta()}
+
+  /* carrusel de hojas */
+  var sl=[].slice.call(document.querySelectorAll('.rg-sl')),tb=[].slice.call(document.querySelectorAll('.rg-tabs button')),ac=0;
+  function ir(n){n=(n+sl.length)%sl.length;if(n===ac)return;var v=sl[ac];v.classList.remove('on');v.classList.add('sale');setTimeout(function(){v.classList.remove('sale')},700);sl[n].classList.add('on');tb.forEach(function(b,i){b.setAttribute('aria-selected',i===n?'true':'false')});ac=n;
+    document.getElementById('rg-num').textContent=(n+1)+' / '+sl.length;document.getElementById('rg-txt').textContent=sl[n].dataset.t;document.getElementById('rg-tit').textContent='CRM Clínica · '+tb[n].textContent;
+    var t=tb[n];t.parentNode.scrollTo({left:t.offsetLeft-40,behavior:'smooth'})}
+  tb.forEach(function(b,i){b.addEventListener('click',function(){ir(i)})});
+  document.getElementById('rg-sig').addEventListener('click',function(){ir(ac+1)});
+  document.getElementById('rg-ant').addEventListener('click',function(){ir(ac-1)});
+  var vis=document.getElementById('rg-vis'),x0=null;
+  vis.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  vis.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ir(ac+(dx<0?1:-1));x0=null});
 
   /* formulario */
   var f=document.getElementById('rg-form'),err=document.getElementById('rg-err');
