@@ -33,7 +33,7 @@ foreach ($d as $k => $v) { // cualquier campo nuevo que no esté en la lista
   if (!isset($nombres[$k]) && !in_array($k, ['tipo', 'web'], true)) { $v = $limpio($v); if ($v !== '') { $lineas[] = $k . ': ' . $v; $fila[] = $k . '=' . $v; } }
 }
 $quien = $limpio(($d['nombre'] ?? '') . ' ' . ($d['empresa'] ?? ($d['clinica'] ?? '')), 120);
-$titulos = ['diagnostico' => 'Nueva solicitud de diagnóstico', 'newsletter' => 'Nueva suscripción al newsletter', 'guia' => 'Nueva descarga de la guía', 'regalo-crm' => 'Pedido del regalo de Navidad (CRM Clínica)'];
+$titulos = ['diagnostico' => 'Nueva solicitud de diagnóstico', 'newsletter' => 'Nueva suscripción al newsletter', 'guia' => 'Nueva descarga de la guía', 'regalo-crm' => 'Pedido del regalo de Navidad (CRM Clínica)', 'regalo-crm-belleza' => 'Pedido del regalo de Navidad (CRM Belleza)', 'regalo-crm-negocios' => 'Pedido del regalo de Navidad (CRM Negocios)'];
 $asunto = ($titulos[$tipo] ?? 'Nuevo formulario de la web') . ($quien !== '' ? ': ' . $quien : '');
 $cuerpo = $asunto . "\n\n" . implode("\n", $lineas) . "\n\nEnviado desde yinetjimenez.com el " . date('d/m/Y H:i') . ".\n";
 $cab = "From: Web Yinet Jiménez <no-reply@yinetjimenez.com>\r\n"
