@@ -21,7 +21,7 @@ $nombres = [
   'nombre' => 'Nombre', 'apellidos' => 'Apellidos', 'empresa' => 'Empresa', 'email' => 'Correo', 'telefono' => 'Teléfono',
   'pais' => 'País', 'rubro' => 'A qué se dedica', 'facturacion' => 'Facturación mensual', 'equipo_ventas' => 'Personas que venden',
   'resolver' => 'Quiere resolver', 'cuando' => 'Cuándo empezar', 'reto' => 'Qué intentó y no funcionó', 'etapa' => 'Etapa',
-  'origen' => 'Palabra clave (Google Ads)', 'pagina' => 'Página', 'utm' => 'Campaña'
+  'clinica' => 'Clínica o consultorio', 'whatsapp' => 'WhatsApp', 'origen' => 'Palabra clave (Google Ads)', 'pagina' => 'Página', 'utm' => 'Campaña'
 ];
 $lineas = []; $fila = [date('c'), $tipo];
 foreach ($nombres as $k => $t) {
@@ -32,8 +32,8 @@ foreach ($nombres as $k => $t) {
 foreach ($d as $k => $v) { // cualquier campo nuevo que no esté en la lista
   if (!isset($nombres[$k]) && !in_array($k, ['tipo', 'web'], true)) { $v = $limpio($v); if ($v !== '') { $lineas[] = $k . ': ' . $v; $fila[] = $k . '=' . $v; } }
 }
-$quien = $limpio(($d['nombre'] ?? '') . ' ' . ($d['empresa'] ?? ''), 120);
-$titulos = ['diagnostico' => 'Nueva solicitud de diagnóstico', 'newsletter' => 'Nueva suscripción al newsletter', 'guia' => 'Nueva descarga de la guía'];
+$quien = $limpio(($d['nombre'] ?? '') . ' ' . ($d['empresa'] ?? ($d['clinica'] ?? '')), 120);
+$titulos = ['diagnostico' => 'Nueva solicitud de diagnóstico', 'newsletter' => 'Nueva suscripción al newsletter', 'guia' => 'Nueva descarga de la guía', 'regalo-crm' => 'Pedido del regalo de Navidad (CRM Clínica)'];
 $asunto = ($titulos[$tipo] ?? 'Nuevo formulario de la web') . ($quien !== '' ? ': ' . $quien : '');
 $cuerpo = $asunto . "\n\n" . implode("\n", $lineas) . "\n\nEnviado desde yinetjimenez.com el " . date('d/m/Y H:i') . ".\n";
 $cab = "From: Web Yinet Jiménez <no-reply@yinetjimenez.com>\r\n"
