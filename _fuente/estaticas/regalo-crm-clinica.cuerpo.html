@@ -112,6 +112,10 @@ body.rg-cerrado{overflow:hidden}
 .rg-cap b{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--acc2);margin-bottom:2px}
 .rg-sig{flex:none}
 @media (max-width:734px){.rg-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0 -18px 14px;padding:0 18px;scrollbar-width:none}.rg-tabs::-webkit-scrollbar{display:none}.rg-tabs button{flex:none}.rg-fl{width:46px;height:46px}.ap .rg-cap{font-size:14px}.rg-sig{padding:0 18px}}
+.rg-yt{position:fixed;left:18px;bottom:78px;z-index:209;width:200px;height:200px;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 24px 50px -18px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.12);opacity:0;transform:translateY(16px) scale(.96);pointer-events:none;transition:opacity .45s,transform .45s}
+.rg-yt.ver{opacity:1;transform:none;pointer-events:auto}
+.rg-yt iframe{display:block;width:100%;height:100%;border:0}
+.rg-yt-x{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(0,0,0,.7);color:#fff;font:400 20px/1 "Inter",sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .rg-son{position:fixed;left:18px;bottom:18px;z-index:210;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(29,29,31,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;font:600 14px "Inter",sans-serif;cursor:pointer;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s,background .2s}
 .rg-son.ver{opacity:1;transform:none}
 .rg-son:hover{background:#000}
@@ -126,6 +130,7 @@ body.rg-cerrado{overflow:hidden}
 </style>
 
 <audio id="rg-musica" src="/img/regalo-crm/navidad-cascabeles.mp3" loop preload="auto"></audio>
+<div class="rg-yt" id="rg-yt"><div id="rg-ytp"></div><button type="button" class="rg-yt-x" id="rg-yt-x" aria-label="Apagar y cerrar">×</button></div>
 <button type="button" class="rg-son" id="rg-son" aria-pressed="false" aria-label="Encender música"><span class="eqm" aria-hidden="true"><i></i><i></i><i></i></span><span id="rg-son-t">Música</span></button>
 <!-- Apertura del regalo -->
 <div class="rg-intro" id="rg-intro" role="dialog" aria-label="Abre tu regalo de Navidad">
@@ -260,14 +265,24 @@ body.rg-cerrado{overflow:hidden}
   if(!intro)return;
   var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.body.classList.add('rg-cerrado');
-  /* música navideña */
-  var mus=document.getElementById('rg-musica'),son=document.getElementById('rg-son'),sonT=document.getElementById('rg-son-t'),apagada=false;
+  /* música navideña: video oficial de YouTube (respaldo: caja musical propia) */
+  var VID='aAkMkVFwAoo',mus=document.getElementById('rg-musica'),son=document.getElementById('rg-son'),sonT=document.getElementById('rg-son-t'),yt=document.getElementById('rg-yt'),apagada=false,pl=null,listo=false,usaYT=true,pide=false,suena=false;
   try{apagada=localStorage.getItem('rg-musica')==='no'}catch(e){}
   mus.volume=.55;
-  function pinta(){var on=!mus.paused;son.classList.toggle('suena',on);son.setAttribute('aria-pressed',on?'true':'false');son.setAttribute('aria-label',on?'Apagar música':'Encender música');sonT.textContent=on?'Apagar música':'Poner música'}
-  function tocar(){var p=mus.play();if(p&&p.catch)p.catch(function(){});}
-  mus.addEventListener('play',pinta);mus.addEventListener('pause',pinta);
-  son.addEventListener('click',function(){if(mus.paused){tocar();apagada=false}else{mus.pause();apagada=true}try{localStorage.setItem('rg-musica',apagada?'no':'si')}catch(e){}});
+  function pinta(){son.classList.toggle('suena',suena);son.setAttribute('aria-pressed',suena?'true':'false');son.setAttribute('aria-label',suena?'Apagar música':'Encender música');sonT.textContent=suena?'Apagar música':'Poner música';yt.classList.toggle('ver',usaYT&&suena)}
+  function respaldo(){usaYT=false;yt.classList.remove('ver');if(pide&&!apagada){var q=mus.play();if(q&&q.catch)q.catch(function(){})}}
+  mus.addEventListener('play',function(){suena=true;pinta()});mus.addEventListener('pause',function(){if(!usaYT){suena=false;pinta()}});
+  window.onYouTubeIframeAPIReady=function(){
+    pl=new YT.Player('rg-ytp',{videoId:VID,host:'https://www.youtube-nocookie.com',playerVars:{playsinline:1,rel:0,loop:1,playlist:VID,modestbranding:1},
+      events:{onReady:function(){listo=true;pl.setVolume(60);if(pide&&!apagada)pl.playVideo()},
+        onStateChange:function(e){if(e.data===1){suena=true;pinta()}else if(e.data===2){suena=false;pinta()}else if(e.data===0){pl.playVideo()}},
+        onError:respaldo}})};
+  (function(){var t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';t.onerror=respaldo;document.head.appendChild(t)})();
+  setTimeout(function(){if(!listo&&usaYT)respaldo()},12000);
+  function tocar(){pide=true;if(usaYT){if(listo)pl.playVideo();else{suena=true;pinta()}}else{var q=mus.play();if(q&&q.catch)q.catch(function(){})}}
+  function parar(){if(usaYT&&listo)pl.pauseVideo();mus.pause();suena=false;pinta()}
+  son.addEventListener('click',function(){if(suena){parar();apagada=true}else{tocar();apagada=false}try{localStorage.setItem('rg-musica',apagada?'no':'si')}catch(e){}});
+  document.getElementById('rg-yt-x').addEventListener('click',function(){parar();apagada=true;try{localStorage.setItem('rg-musica','no')}catch(e){}});
   function musicaInicio(){son.classList.add('ver');if(!apagada)tocar();pinta()}
   /* polvo dorado flotando */
   var pc=document.getElementById('rg-polvo'),px=pc.getContext('2d'),W,H,dpr=Math.min(devicePixelRatio||1,2),motas=[],vivo=true;
